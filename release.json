@@ -1,4 +1,9 @@
 {
-  "file": "site.zip",
-  "sha256": "904edc00066f51bee7b00255d869073a1528fb486e67643e3f47fdf9b665d815"
+  "file": "site.zip.parts",
+  "size": 16333890,
+  "sha256": "47dc9f668b009ad8e8e49e0fd34b2de6e483ac506bd76dc9282fc99b75a5000a",
+  "parts": [
+    "97e3888656da1d6dfc28b70db70ebd4ececf051661fca0859ebc046e3c013c55",
+    "c18302bd8281f633b077cd1a743619244c48c061afa7b5a2802689026adf56e2"
+  ]
 }
