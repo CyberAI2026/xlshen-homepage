@@ -88,6 +88,73 @@ button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px soli
 
 .entries .news-date-label {
   display: block;
+  width: fit-content;
   margin-top: .35rem;
   line-height: 1.45;
+  font-size: .83rem;
+}
+
+.news-date-label[aria-current="true"] {
+  font-weight: 700;
+}
+
+.citation-history-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem 1rem;
+  margin: .25rem 0 .75rem;
+}
+
+.citation-chart-scroll {
+  overflow-x: auto;
+  padding: 0 .25rem .25rem;
+}
+
+.citation-bars {
+  display: flex;
+  gap: .35rem;
+  min-width: 41rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  font-size: .8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.citation-bars li {
+  flex: 1;
+}
+
+.citation-bar-track {
+  display: flex;
+  height: 8.75rem;
+  padding: 1.5rem 0 0;
+  align-items: flex-end;
+  justify-content: center;
+  border-bottom: 1px solid var(--line);
+}
+
+.citation-bar {
+  position: relative;
+  display: block;
+  width: 65%;
+  max-width: 2.75rem;
+  height: var(--citation-height);
+  background: var(--green);
+  border-radius: 3px 3px 0 0;
+}
+
+.citation-count {
+  position: absolute;
+  bottom: 100%;
+  inset-inline: 0;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.citation-history-note {
+  color: var(--muted);
+  font-size: .84rem;
+  margin: .45rem 0 0;
 }

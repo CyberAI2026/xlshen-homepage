@@ -144,7 +144,7 @@ def build():
 
 def version_page_assets(files):
     """Refresh browser cache keys for shared code and public certificates."""
-    versioned = ['assets/site.css', 'assets/archive.js']
+    versioned = ['assets/site.css', 'assets/archive.js', 'assets/citations.js']
     versioned.extend(name for name in files
                      if Path(name).parent.as_posix() == 'assets'
                      and Path(name).suffix.lower() in {'.pdf', '.png', '.webp'})

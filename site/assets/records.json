@@ -832,6 +832,10 @@
       {
         "label": "人大复印报刊资料 · 2026年第4期转载目录",
         "url": "https://wap.ipub.exuezhe.com/Qk/Qk_menu?dh=G9&nf=2026&qh=04"
+      },
+      {
+        "label": "查看 2024 年中国情报学年会会议论文",
+        "url": "research.html#paper-pub-b9acb25bbb8f60"
       }
     ]
   },
@@ -1279,6 +1283,10 @@
       {
         "label": "《图书情报知识》原文",
         "url": "https://dik.whu.edu.cn/jwk3/tsqbzs/CN/10.13366/j.dik.2025.05.087"
+      },
+      {
+        "label": "查看 iConference 2024 入围论文",
+        "url": "research.html#paper-pub-1a4f9ddcd33777"
       }
     ]
   },
@@ -1901,6 +1909,10 @@
       {
         "label": "iSchools 入围名单",
         "url": "https://www.ischools.org/post/iconference-2024-paper-award-finalist-announcement"
+      },
+      {
+        "label": "查看《图书情报知识》期刊论文",
+        "url": "research.html#paper-paper-rumor-verification-2025"
       }
     ]
   },
@@ -1988,7 +2000,12 @@
     "title": "超越价值沉淀：基于价值释放视角的数据要素应用价值分类体系构建",
     "role": "",
     "detail": "沈校亮、王晨悦 · 2024 年中国情报学年会 · 会议论文",
-    "sources": []
+    "sources": [
+      {
+        "label": "查看《情报理论与实践》期刊论文",
+        "url": "research.html#paper-pub-3ce0d3364d4f30"
+      }
+    ]
   },
   {
     "id": "grant-ai-governance-2024",
