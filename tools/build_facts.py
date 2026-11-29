@@ -5,6 +5,8 @@ from pathlib import Path, PurePosixPath
 import re
 from urllib.parse import urlsplit
 
+from archive_labels import TAGS, tag_link
+
 
 CATEGORIES = {
     "teaching": ("教学", "课程、教学成果与学生学科竞赛"),
@@ -44,6 +46,8 @@ def load_records(site):
         if not all(isinstance(row[key], str) and row[key].strip()
                    for key in ("title", "subcategory", "detail")) or not isinstance(row["role"], str):
             raise ValueError(f"Missing public record text: {rid}")
+        if row["subcategory"] not in TAGS:
+            raise ValueError(f"Missing public tag for {rid}: {row['subcategory']}")
         if row["date"] is not None and not isinstance(row["date"], str):
             raise ValueError(f"Invalid date: {rid}")
         if row["date_label"] is not None and not isinstance(row["date_label"], str):
@@ -61,7 +65,7 @@ def load_records(site):
 
 
 def record_html(row):
-    tag = escape(row["subcategory"])
+    tag = tag_link(TAGS[row["subcategory"]], "facts.html", "fact-tag")
     date_label = escape(row["date_label"] or row["date"] or "日期未载")
     sources = []
     for src in row["sources"]:
@@ -93,7 +97,7 @@ def record_html(row):
     actions = f'\n        <div class="fact-actions">{source_block}{news_link}</div>'
     return f"""
     <li class="fact" id="record-{rid}" data-category="{row['category']}" data-year="{year}">
-      <div class="fact-meta"><span class="fact-date">{date_label}</span><span class="fact-tag">{tag}</span></div>
+      <div class="fact-meta"><span class="fact-date">{date_label}</span>{tag}</div>
       <div class="fact-main">
         <h3 class="fact-title">{escape(row['title'])}</h3>{role}
         <p class="fact-detail">{escape(row['detail'])}</p>{actions}
@@ -128,9 +132,9 @@ def build_facts(site=SITE):
     head = head.replace('class="nav-link" href="facts.html"', 'class="nav-link" href="facts.html" aria-current="page"')
     body = f"""<main id="main"><div class="wrap inner archive">
       <h1>成果与活动</h1>
-      <p class="lead">查阅教学、科研与社会服务记录，可按年份、类别或关键词筛选。</p>
+      <p class="lead">查阅教学、科研与社会服务记录，可按年份、类别或关键词筛选。点击条目标签可查看同类记录。</p>
       <div class="archive-tools" data-archive-controls hidden>
-        <div class="filter-row"><div class="filter-options" role="group" aria-label="按类别筛选">{''.join(filters)}</div>
+        <div class="filter-row"><div class="filter-options" role="group" aria-label="按类别筛选">{''.join(filters)}<button class="topic-filter" type="button" data-clear-archive-tag hidden>清除标签</button></div>
           <label class="record-search"><span>检索记录</span><input type="search" id="archive-search" placeholder="名称、年份或关键词" autocomplete="off"></label>
           <label class="archive-year">年份　<select data-year-filter aria-label="按年份筛选">{''.join(options)}</select></label>
         </div>

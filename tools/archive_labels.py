@@ -1,0 +1,30 @@
+"""Share the public archive labels across news, records, and the homepage."""
+
+from html import escape
+from urllib.parse import urlencode
+
+
+TAG_GROUPS = {
+    '期刊论文': {'期刊录用', '期刊导言'},
+    '会议论文': {'会议报告', '会议海报'},
+    '期刊工作': set(),
+    '社会服务': {'会议服务', '学术服务', '校园志愿服务'},
+    '活动交流': {'学术交流', '学术讲座', '学术会议', '青年教职工交流', '会议预告'},
+    '研究项目': {'教学改革', '项目获批'},
+    '教学荣誉': {'教学获奖'},
+    '学术荣誉': {'科研获奖', '学术影响', '人才计划'},
+    '知识产权': {'软件著作权', '发明专利'},
+    '竞赛指导': set(),
+    '研究生培养': {'研究生暑期学校'},
+    '教学培训': set(),
+    '教学资源': {'课程建设', '课程实验', '教材出版'},
+    '研究传播': {'人物专访'},
+    '著作与其他成果': {'学术专著', '书籍章节', '学位论文', '研究工具'},
+}
+TAGS = {kind: label for label, kinds in TAG_GROUPS.items() for kind in kinds | {label}}
+
+
+def tag_link(label, page, css_class):
+    href = page + '?' + urlencode({'tag': label})
+    return (f'<a class="{css_class}" data-archive-tag="{escape(label)}" '
+            f'href="{escape(href)}">{escape(label)}</a>')

@@ -98,8 +98,9 @@ button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px soli
   font-size: .83rem;
 }
 
-.news-date-label[aria-current="true"] {
+.news-date-label[aria-current="true"], .fact-tag[aria-current="true"] {
   font-weight: 700;
+  text-decoration-thickness: 2px;
 }
 
 .citation-history-links {

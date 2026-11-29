@@ -11,8 +11,10 @@
   const yearLinks = Array.from(document.querySelectorAll('[data-jump-year]'));
   const output = controls.querySelector('.results-status');
   const empty = document.querySelector('.no-results');
-  const clearTag = controls.querySelector('[data-clear-news-tag]');
-  const tagLinks = items.map(item => item.querySelector('[data-news-tag]'));
+  const clearTag = controls.querySelector('[data-clear-archive-tag]');
+  const tagLinks = items.map(item => item.querySelector('[data-archive-tag]'));
+  const availableTags = new Set(tagLinks.filter(Boolean).map(link => link.dataset.archiveTag));
+  const isNews = output.hasAttribute('data-news-tag-status');
   const normalize = (text) => text.normalize('NFKC').toLocaleLowerCase().replace(/\s+/g, ' ').trim();
   const indexes = items.map(item => normalize(['沈校亮', labels[item.dataset.category], item.textContent].join(' ')));
   let category = 'all';
@@ -22,7 +24,8 @@
     const params = new URLSearchParams(location.search);
     const requested = params.get('category');
     category = filters.some(button => button.dataset.filter === requested) ? requested : 'all';
-    if (clearTag) tag = params.get('tag') || '';
+    const requestedTag = params.get('tag');
+    tag = availableTags.has(requestedTag) ? requestedTag : '';
     if (input) input.value = params.get('q') || '';
     if (years) {
       const year = params.get('year') || 'all';
@@ -38,24 +41,21 @@
     let visible = 0;
     items.forEach((item, i) => {
       item.hidden = (category !== 'all' && item.dataset.category !== category) ||
-        (tag !== '' && tagLinks[i]?.dataset.newsTag !== tag) ||
+        (tag !== '' && tagLinks[i]?.dataset.archiveTag !== tag) ||
         (year !== 'all' && item.dataset.year !== year) ||
         !terms.every(term => indexes[i].includes(term));
       if (!item.hidden) { visible += 1; visibleYears.add(item.dataset.year); }
       const link = tagLinks[i];
-      if (link?.dataset.newsTag === tag) link.setAttribute('aria-current', 'true');
+      if (link?.dataset.archiveTag === tag) link.setAttribute('aria-current', 'true');
       else if (link) link.removeAttribute('aria-current');
     });
     groups.forEach(group => { group.hidden = !group.querySelector('li[data-category]:not([hidden])'); });
     yearLinks.forEach(link => { link.hidden = !visibleYears.has(link.dataset.jumpYear); });
     filters.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === category)));
-    if (clearTag) {
-      clearTag.hidden = tag === '';
-      output.hidden = tag === '';
-      output.textContent = tag ? '「' + tag + '」 · ' + visible + ' 条动态' : '';
-    } else if (output) {
-      output.textContent = '显示 ' + visible + ' 条记录';
-    }
+    clearTag.hidden = tag === '';
+    output.hidden = isNews && tag === '';
+    const count = visible + (isNews ? ' 条动态' : ' 条记录');
+    output.textContent = tag ? '「' + tag + '」 · ' + count : '显示 ' + count;
     if (empty) empty.hidden = visible !== 0;
     if (locationAction) {
       const url = new URL(location.href);
@@ -65,10 +65,8 @@
       else url.searchParams.set('year', year);
       if (query) url.searchParams.set('q', query);
       else url.searchParams.delete('q');
-      if (clearTag) {
-        if (tag) url.searchParams.set('tag', tag);
-        else url.searchParams.delete('tag');
-      }
+      if (tag) url.searchParams.set('tag', tag);
+      else url.searchParams.delete('tag');
       url.hash = '';
       try {
         if (url.href !== location.href) history[locationAction](null, '', url);
@@ -84,22 +82,22 @@
   }));
   if (input) input.addEventListener('input', () => render('replaceState'));
   if (years) years.addEventListener('change', () => render('replaceState'));
-  if (clearTag) {
-    tagLinks.filter(Boolean).forEach(link => link.addEventListener('click', event => {
-      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
-      category = 'all';
-      tag = link.dataset.newsTag;
-      render('pushState');
-      controls.scrollIntoView({block: 'start'});
-      clearTag.focus({preventScroll: true});
-    }));
-    clearTag.addEventListener('click', () => {
-      tag = '';
-      render('pushState');
-      controls.querySelector('[data-filter="all"]').focus();
-    });
-  }
+  tagLinks.filter(Boolean).forEach(link => link.addEventListener('click', event => {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    category = 'all';
+    tag = link.dataset.archiveTag;
+    if (years) years.value = 'all';
+    if (input) input.value = '';
+    render('pushState');
+    controls.scrollIntoView({block: 'start'});
+    clearTag.focus({preventScroll: true});
+  }));
+  clearTag.addEventListener('click', () => {
+    tag = '';
+    render('pushState');
+    controls.querySelector('[data-filter="all"]').focus();
+  });
   const reset = document.querySelector('.reset-filters');
   if (reset) reset.addEventListener('click', () => {
     const locationAction = tag ? 'pushState' : 'replaceState';
