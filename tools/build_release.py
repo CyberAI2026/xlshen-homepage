@@ -14,6 +14,7 @@ from build_facts import build_facts, load_records
 from build_links import set_link_targets
 from build_news import CONFERENCE_TYPES, HISTORY, LAST_HISTORICAL_YEAR, ORAL_ACCEPTANCE, PAPER_TYPES, build_news
 from build_research import build_research
+from build_service import build_service
 from conference_schedule import archive_date, conference_lead, load_conference_events, news_date_html
 
 
@@ -140,6 +141,7 @@ def public_files(site):
 
 def build():
     build_research(ROOT / 'site')
+    build_service(ROOT / 'site')
     build_news(ROOT / 'site', archive_entries(ROOT / 'site' / 'research.html'))
     build_facts(ROOT / 'site')
     validate_archive(ROOT / 'site')

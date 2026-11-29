@@ -1516,7 +1516,7 @@
     "detail": "沈校亮、吴忧 · 2025 年中国情报学年会 · 长论文 · 分会场报告",
     "sources": [
       {
-        "label": "武汉纺织大学 · 吴忧同题会议报告",
+        "label": "武汉纺织大学 · 同题学术报告",
         "url": "https://em.wtu.edu.cn/info/1051/17668.htm"
       },
       {
@@ -2000,8 +2000,8 @@
     "id": "fact-e4bfb93a939383",
     "category": "service",
     "subcategory": "会议服务",
-    "date": "2024",
-    "date_label": "2024年",
+    "date": "2024-12-04",
+    "date_label": "2024年12月4日至6日",
     "title": "ICSeB 2024 程序委员会主席",
     "role": "",
     "detail": "担任第8届 International Conference on Software and e-Business（ICSeB 2024）程序委员会主席。",
@@ -2039,8 +2039,8 @@
     "detail": "共同担任《Electronic Markets》专刊“Cyberspace Governance in the AI Era”客座编辑。",
     "sources": [
       {
-        "label": "AISWorld · 专刊征稿",
-        "url": "https://lists.aisnet.org/pipermail/aisworld_lists.aisnet.org/20240101/050605.html"
+        "url": "https://link.springer.com/collections/bhghgahhif",
+        "label": "Springer Nature · 专刊主页"
       }
     ]
   },
@@ -2331,8 +2331,8 @@
     "id": "fact-b72412a8a25b44",
     "category": "service",
     "subcategory": "会议服务",
-    "date": "2023",
-    "date_label": "2023年",
+    "date": "2023-01-03",
+    "date_label": "2023年1月3日至6日",
     "title": "HICSS 元宇宙专题共同主席",
     "role": "",
     "detail": "担任第56届夏威夷系统科学年会（HICSS）“Opportunities and Challenges in the Metaverse”专题共同主席。",
@@ -2347,8 +2347,8 @@
     "id": "fact-6ce93660438456",
     "category": "service",
     "subcategory": "会议服务",
-    "date": "2023",
-    "date_label": "2023年",
+    "date": "2023-12-21",
+    "date_label": "2023年12月21日至23日",
     "title": "ICSeB 2023 程序委员会主席",
     "role": "",
     "detail": "担任第7届 International Conference on Software and e-Business（ICSeB 2023）程序委员会主席。",
@@ -2391,7 +2391,7 @@
     "sources": [
       {
         "label": "Elsevier · 专刊导言",
-        "url": "https://doi.org/10.1016/j.dim.2023.100048"
+        "url": "https://www.sciencedirect.com/science/article/pii/S2543925123000220"
       },
       {
         "url": "https://lists.aisnet.org/pipermail/aisworld_lists.aisnet.org/20220818/045869.html",
@@ -2699,8 +2699,8 @@
     "id": "fact-727464dd4f7748",
     "category": "service",
     "subcategory": "会议服务",
-    "date": "2022",
-    "date_label": "2022年",
+    "date": "2022-01-04",
+    "date_label": "2022年1月4日至7日",
     "title": "HICSS 人工智能专题共同主席",
     "role": "",
     "detail": "担任第55届夏威夷系统科学年会（HICSS）“The Dark Sides of AI”专题共同主席。",
@@ -2715,8 +2715,8 @@
     "id": "pacis-track-2022",
     "category": "service",
     "subcategory": "会议服务",
-    "date": "2022",
-    "date_label": "2022年",
+    "date": "2022-07-05",
+    "date_label": "2022年7月5日至9日",
     "title": "PACIS 信息系统教育与电子学习分会共同主席",
     "role": "",
     "detail": "担任第26届亚太信息系统年会（PACIS 2022）“IS Education and e-Learning”分会共同主席。",
@@ -2774,8 +2774,8 @@
     "id": "fact-53b8926dbeec41",
     "category": "service",
     "subcategory": "会议服务",
-    "date": "2022",
-    "date_label": "2022年",
+    "date": "2022-05-27",
+    "date_label": "2022年5月27日至29日",
     "title": "WHICEB 2022“数字赋能与数字治理”专题分会共同主席",
     "role": "专题分会共同主席",
     "detail": "担任第21届武汉电子商务国际会议“数字赋能与数字治理”专题共同主席，并在正式会议议程列为分会评议人。",
@@ -2934,8 +2934,8 @@
     "id": "fact-e53c8d65c47759",
     "category": "service",
     "subcategory": "会议服务",
-    "date": "2021",
-    "date_label": "2021年",
+    "date": "2021-11-12",
+    "date_label": "2021年11月12日至14日",
     "title": "ICEBE 2021 程序委员会委员",
     "role": "",
     "detail": "担任 IEEE International Conference on e-Business Engineering（ICEBE 2021）程序委员会委员。",
@@ -2950,8 +2950,8 @@
     "id": "fact-ba946c39598e2a",
     "category": "service",
     "subcategory": "会议服务",
-    "date": "2021",
-    "date_label": "2021年",
+    "date": "2021-10-25",
+    "date_label": "2021年10月25日至27日",
     "title": "KMIS 2021 程序委员会委员",
     "role": "",
     "detail": "担任 International Conference on Knowledge Management and Information Systems（KMIS 2021）程序委员会委员。",
@@ -2967,15 +2967,15 @@
     "id": "management-science-editor-2016",
     "category": "service",
     "subcategory": "期刊工作",
-    "date": "2021",
-    "date_label": "2016–2021年",
+    "date": "2021-09",
+    "date_label": "2016年10月至2021年9月",
     "title": "《管理科学》管理信息系统领域副主编",
     "role": "",
-    "detail": "2016年至2021年担任《管理科学》“管理信息系统”领域副主编。",
+    "detail": "2016年10月至2021年9月担任《管理科学》“管理信息系统”领域副主编。",
     "sources": [
       {
-        "url": "https://mp.weixin.qq.com/s/PU2d711xA6tLkRh-fARuSA",
-        "label": "武汉大学学生会 · 《师道风范》专访"
+        "url": "assets/journal-management-science-editor-certificate.pdf",
+        "label": "《管理科学》编辑部 · 任职证明（PDF）"
       }
     ]
   },
@@ -2995,8 +2995,8 @@
     "category": "service",
     "subcategory": "会议服务",
     "title": "WHICEB 2021“电子商务的积极与消极影响”专题分会共同主席",
-    "date": "2021",
-    "date_label": "2021年",
+    "date": "2021-05-28",
+    "date_label": "2021年5月28日至30日",
     "detail": "第20届武汉电子商务国际会议征稿通知列沈校亮为“Bright and Dark Sides in E-Business”专题共同主席。",
     "sources": [
       {
@@ -4391,14 +4391,14 @@
     "category": "service",
     "subcategory": "期刊工作",
     "title": "任《管理科学》管理信息系统领域副主编",
-    "date": "2016",
-    "date_label": "2016",
+    "date": "2016-10",
+    "date_label": "2016年10月",
     "role": "",
-    "detail": "沈校亮于 2016–2021 年担任《管理科学》管理信息系统领域副主编。",
+    "detail": "2016年10月至2021年9月担任《管理科学》“管理信息系统”领域副主编。",
     "sources": [
       {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
+        "url": "assets/journal-management-science-editor-certificate.pdf",
+        "label": "《管理科学》编辑部 · 任职证明（PDF）"
       }
     ]
   },
