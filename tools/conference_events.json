@@ -1,0 +1,612 @@
+[
+  {
+    "name": "第十届神经管理学与神经经济学国际会议（ICNN 2026）",
+    "sessions": [
+      {
+        "start": "2026-11-06",
+        "end": "2026-11-07",
+        "place": "浙江杭州"
+      }
+    ],
+    "source": "https://silc.shu.edu.cn/info/1036/100673.htm",
+    "records": [
+      "icnn-neurois-multimodal-richness-2026"
+    ]
+  },
+  {
+    "name": "ASIS&T 2026 年会",
+    "sessions": [
+      {
+        "start": "2026-11-06",
+        "end": "2026-11-10",
+        "place": "泰国曼谷"
+      }
+    ],
+    "source": "https://www.asist.org/am2026/am26-attendee-faq/",
+    "records": [
+      "pub-asist-upcib-2026"
+    ]
+  },
+  {
+    "name": "2026年中国情报学年会暨情报学与情报工作发展论坛、第十六届全国情报学博士生学术论坛",
+    "sessions": [
+      {
+        "start": "2026-07-17",
+        "end": "2026-07-20",
+        "place": "江苏南京"
+      }
+    ],
+    "source": "https://www.nju.edu.cn/info/1070/480061.htm",
+    "records": [
+      "cais-2026-aigc-auditory-modality",
+      "cais-2026-ghost-citations"
+    ]
+  },
+  {
+    "name": "JCDL 2025",
+    "sessions": [
+      {
+        "start": "2025-12-15",
+        "end": "2025-12-19",
+        "place": "线上"
+      }
+    ],
+    "source": "https://2025.jcdl.org/location/",
+    "records": [
+      "pub-165039fc595bee"
+    ]
+  },
+  {
+    "name": "ASIS&T 2025 年会的部分论文报告",
+    "sessions": [
+      {
+        "start": "2025-12-11",
+        "end": "2025-12-12",
+        "place": "线上"
+      }
+    ],
+    "source": "https://www2.asist.org/ap/Events/Register/52Fk0bDsbCWCq",
+    "records": [
+      "pub-65b09010ec49cb"
+    ]
+  },
+  {
+    "name": "CNAIS 2025 学术年会",
+    "sessions": [
+      {
+        "start": "2025-10-24",
+        "end": "2025-10-26",
+        "place": "北京"
+      }
+    ],
+    "source": "https://cnais2025.scimeeting.cn/cn/web/index/28755_",
+    "records": [
+      "pub-cnais-language-reporting-2025"
+    ]
+  },
+  {
+    "name": "2025年中国情报学年会暨情报学与情报工作发展论坛、第十五届全国情报学博士生论坛",
+    "sessions": [
+      {
+        "start": "2025-07-11",
+        "end": "2025-07-14",
+        "place": "陕西西安"
+      }
+    ],
+    "source": "https://isti.sdut.edu.cn/2025/0728/c11522a547022/page.htm",
+    "records": [
+      "pub-cc7daf4b36acf2",
+      "pub-b960ee6db408b8"
+    ]
+  },
+  {
+    "name": "iConference 2025",
+    "sessions": [
+      {
+        "start": "2025-03-11",
+        "end": "2025-03-14",
+        "place": "线上"
+      },
+      {
+        "start": "2025-03-18",
+        "end": "2025-03-22",
+        "place": "美国布卢明顿"
+      }
+    ],
+    "source": "https://www.ischools.org/post/iconference-2025-a-great-success",
+    "records": [
+      "paper-reporting-2025",
+      "pub-7703b406119335"
+    ]
+  },
+  {
+    "name": "2024年中国情报学年会暨情报学与情报工作发展论坛、第十四届全国情报学博士生学术论坛",
+    "sessions": [
+      {
+        "start": "2024-10-11",
+        "end": "2024-10-13",
+        "place": "天津"
+      }
+    ],
+    "source": "https://glxy.tjnu.edu.cn/info/1075/3571.htm",
+    "records": [
+      "pub-3e2f02e93c2a38",
+      "pub-b9acb25bbb8f60"
+    ]
+  },
+  {
+    "name": "iConference 2024",
+    "sessions": [
+      {
+        "start": "2024-04-15",
+        "end": "2024-04-18",
+        "place": "线上"
+      },
+      {
+        "start": "2024-04-22",
+        "end": "2024-04-26",
+        "place": "吉林长春"
+      }
+    ],
+    "source": "https://www.ischools.org/post/iconference-2024-successfully-finished",
+    "records": [
+      "pub-bdc4de2019b9ef",
+      "pub-d89f271d302221"
+    ]
+  },
+  {
+    "name": "iConference 2024 线下会议",
+    "sessions": [
+      {
+        "start": "2024-04-22",
+        "end": "2024-04-26",
+        "place": "吉林长春"
+      }
+    ],
+    "source": "https://www.ischools.org/event-details/iconference-2024-onsite-part",
+    "records": [
+      "pub-1a4f9ddcd33777"
+    ]
+  },
+  {
+    "name": "第57届夏威夷国际系统科学会议（HICSS）",
+    "sessions": [
+      {
+        "start": "2024-01-03",
+        "end": "2024-01-06",
+        "place": "美国夏威夷州檀香山"
+      }
+    ],
+    "source": "https://dblp.org/rec/conf/hicss/2024.html",
+    "records": [
+      "pub-a0880c04f569cd"
+    ]
+  },
+  {
+    "name": "CNAIS 2023 学术年会",
+    "sessions": [
+      {
+        "start": "2023-10-20",
+        "end": "2023-10-22",
+        "place": "浙江杭州"
+      }
+    ],
+    "source": "https://cnais.sem.tsinghua.edu.cn/info/1103/1764.htm",
+    "records": [
+      "pub-614826d63d4a02"
+    ]
+  },
+  {
+    "name": "2023年中国情报学年会暨情报学与情报工作发展论坛、全国情报学博士生学术论坛",
+    "sessions": [
+      {
+        "start": "2023-07-11",
+        "end": "2023-07-14",
+        "place": "湖南长沙"
+      }
+    ],
+    "source": "https://sim.zua.edu.cn/info/1116/3453.htm",
+    "records": [
+      "pub-fbd2262f60cfd1"
+    ]
+  },
+  {
+    "name": "PACIS 2023",
+    "sessions": [
+      {
+        "start": "2023-07-08",
+        "end": "2023-07-12",
+        "place": "江西南昌"
+      }
+    ],
+    "source": "https://archives.aisconferences.org/pacis2023/index.html",
+    "records": [
+      "pub-f5afc6b9fea49d"
+    ]
+  },
+  {
+    "name": "第56届夏威夷国际系统科学会议（HICSS）",
+    "sessions": [
+      {
+        "start": "2023-01-03",
+        "end": "2023-01-06",
+        "place": "美国夏威夷州毛伊岛"
+      }
+    ],
+    "source": "https://dblp.org/rec/conf/hicss/2023.html",
+    "records": [
+      "pub-44d45b958c11c4"
+    ]
+  },
+  {
+    "name": "CNAIS 2022 学术年会",
+    "sessions": [
+      {
+        "start": "2022-12-02",
+        "end": "2022-12-04",
+        "place": "线上"
+      }
+    ],
+    "source": "https://cnais.sem.tsinghua.edu.cn/info/1047/1613.htm",
+    "records": [
+      "pub-7e978e2fc97328"
+    ]
+  },
+  {
+    "name": "第55届夏威夷国际系统科学会议（HICSS）",
+    "sessions": [
+      {
+        "start": "2022-01-03",
+        "end": "2022-01-08",
+        "place": "线上"
+      }
+    ],
+    "source": "https://shidler.hawaii.edu/news/2022/01/26/hicss-2022-welcomes-1400-world-wide-participants",
+    "records": [
+      "pub-efcaa32c061261"
+    ]
+  },
+  {
+    "name": "中国系统工程学会数据科学与知识系统工程专业委员会第一届学术年会",
+    "sessions": [
+      {
+        "start": "2021-07-30",
+        "end": "2021-08-01",
+        "place": "线上"
+      }
+    ],
+    "source": "https://sem.dlut.edu.cn/info/1005/5785.htm",
+    "records": [
+      "pub-7b9e7cd5c7c8d8"
+    ]
+  },
+  {
+    "name": "第53届夏威夷国际系统科学会议（HICSS）",
+    "sessions": [
+      {
+        "start": "2020-01-07",
+        "end": "2020-01-10",
+        "place": "美国夏威夷州毛伊岛"
+      }
+    ],
+    "source": "https://dblp.org/rec/conf/hicss/2020.html",
+    "records": [
+      "pub-759910a5b3a3be",
+      "pub-22001be1d4c7c0",
+      "pub-e3d993609d7e0c"
+    ]
+  },
+  {
+    "name": "ICIS 2019",
+    "sessions": [
+      {
+        "start": "2019-12-15",
+        "end": "2019-12-18",
+        "place": "德国慕尼黑"
+      }
+    ],
+    "source": "https://aisel.aisnet.org/icis2019/",
+    "records": [
+      "pub-8db413bb6f7780"
+    ]
+  },
+  {
+    "name": "PACIS 2019",
+    "sessions": [
+      {
+        "start": "2019-07-08",
+        "end": "2019-07-12",
+        "place": "陕西西安"
+      }
+    ],
+    "source": "https://dblp.org/rec/conf/pacis/2019.html",
+    "records": [
+      "pub-02deccc97fa74d"
+    ]
+  },
+  {
+    "name": "第24届海峡两岸信息管理发展与策略学术研讨会（CSIM 2018）",
+    "sessions": [
+      {
+        "start": "2018-08-24",
+        "end": "2018-08-26",
+        "place": "香港大学"
+      }
+    ],
+    "source": "https://www4.fbe.hku.hk/conference/csim2018/",
+    "records": [
+      "pub-9de72d2fa98a3e"
+    ]
+  },
+  {
+    "name": "第10届先进计算智能国际会议（ICACI 2018）",
+    "sessions": [
+      {
+        "start": "2018-03-29",
+        "end": "2018-03-31",
+        "place": "福建厦门"
+      }
+    ],
+    "source": "https://www.proceedings.com/39662.html",
+    "records": [
+      "pub-b48d5684bb25d8"
+    ]
+  },
+  {
+    "name": "第50届夏威夷国际系统科学会议（HICSS）",
+    "sessions": [
+      {
+        "start": "2017-01-04",
+        "end": "2017-01-07",
+        "place": "美国夏威夷岛威可洛亚"
+      }
+    ],
+    "source": "https://hawaii.edu/news/article.php?aId=8357",
+    "records": [
+      "pub-3108dcff7d4ff9"
+    ]
+  },
+  {
+    "name": "第49届夏威夷国际系统科学会议（HICSS）",
+    "sessions": [
+      {
+        "start": "2016-01-05",
+        "end": "2016-01-08",
+        "place": "美国夏威夷州考艾岛科洛阿"
+      }
+    ],
+    "source": "https://dblp.org/rec/conf/hicss/2016.html",
+    "records": [
+      "pub-eb63d2c44fe130",
+      "pub-a9d5b6840f0fa1"
+    ]
+  },
+  {
+    "name": "ICIS 2015",
+    "sessions": [
+      {
+        "start": "2015-12-13",
+        "end": "2015-12-16",
+        "place": "美国得克萨斯州沃思堡"
+      }
+    ],
+    "source": "https://archives.aisconferences.org/icis2015/",
+    "records": [
+      "pub-df6f0fc265e72c"
+    ]
+  },
+  {
+    "name": "第24届信息系统开发国际会议（ISD 2015）",
+    "sessions": [
+      {
+        "start": "2015-08-25",
+        "end": "2015-08-27",
+        "place": "黑龙江哈尔滨"
+      }
+    ],
+    "source": "https://aisel.aisnet.org/isd2014/proceedings2015/",
+    "records": [
+      "pub-338a7e10da57bb"
+    ]
+  },
+  {
+    "name": "PACIS 2015",
+    "sessions": [
+      {
+        "start": "2015-07-05",
+        "end": "2015-07-09",
+        "place": "新加坡"
+      }
+    ],
+    "source": "https://dblp.org/rec/conf/pacis/2015.html",
+    "records": [
+      "pub-60e16d3fa48994",
+      "pub-83610694199f8c",
+      "pub-2865cfc912980e"
+    ]
+  },
+  {
+    "name": "2014年中国管理科学与工程学会年会",
+    "sessions": [
+      {
+        "start": "2014-09-20",
+        "end": "2014-09-21",
+        "place": "黑龙江哈尔滨"
+      }
+    ],
+    "source": "https://sem.hrbeu.edu.cn/info/1081/1339.htm",
+    "records": [
+      "pub-8e1e1af517d034"
+    ]
+  },
+  {
+    "name": "PACIS 2014",
+    "sessions": [
+      {
+        "start": "2014-06-24",
+        "end": "2014-06-28",
+        "place": "四川成都"
+      }
+    ],
+    "source": "https://dblp.org/rec/conf/pacis/2014.html",
+    "records": [
+      "pub-fd76e74df94406"
+    ]
+  },
+  {
+    "name": "第47届夏威夷国际系统科学会议（HICSS）",
+    "sessions": [
+      {
+        "start": "2014-01-06",
+        "end": "2014-01-09",
+        "place": "美国夏威夷岛威可洛亚"
+      }
+    ],
+    "source": "https://dblp.org/rec/conf/hicss/2014.html",
+    "records": [
+      "pub-2212e983e63d57",
+      "pub-6b1f69746acda1",
+      "pub-056711cba11caf"
+    ]
+  },
+  {
+    "name": "PACIS 2013",
+    "sessions": [
+      {
+        "start": "2013-06-18",
+        "end": "2013-06-22",
+        "place": "韩国济州岛"
+      }
+    ],
+    "source": "https://pacis2013.org/sub/sub03_1.html",
+    "records": [
+      "pub-596c5d2a502603"
+    ]
+  },
+  {
+    "name": "第12届武汉电子商务国际会议（WHICEB 2013）",
+    "sessions": [
+      {
+        "start": "2013-05-25",
+        "end": "2013-05-26",
+        "place": "湖北武汉"
+      }
+    ],
+    "source": "https://dblp.org/db/conf/whiceb/whiceb2013.html",
+    "records": [
+      "pub-a9255c5af252a8"
+    ]
+  },
+  {
+    "name": "e-CASE & e-Tech 2011",
+    "sessions": [
+      {
+        "start": "2011-01-18",
+        "end": "2011-01-20",
+        "place": "日本东京"
+      }
+    ],
+    "source": "https://repositorio.ipcb.pt/bitstreams/8240100f-6c04-4c2a-b59f-49ffb8894b7f/download",
+    "records": [
+      "pub-609d7508077810"
+    ]
+  },
+  {
+    "name": "第43届夏威夷国际系统科学会议（HICSS）",
+    "sessions": [
+      {
+        "start": "2010-01-05",
+        "end": "2010-01-08",
+        "place": "美国夏威夷州考艾岛科洛阿"
+      }
+    ],
+    "source": "https://dblp.org/rec/conf/hicss/2010.html",
+    "records": [
+      "pub-866ed66690d2bc"
+    ]
+  },
+  {
+    "name": "ICIS 2009",
+    "sessions": [
+      {
+        "start": "2009-12-15",
+        "end": "2009-12-18",
+        "place": "美国亚利桑那州菲尼克斯"
+      }
+    ],
+    "source": "https://dblp.org/db/conf/icis/icis2009.html",
+    "records": [
+      "pub-eb12de487e8e09"
+    ]
+  },
+  {
+    "name": "第9届电子商务国际会议（ICEB 2009）",
+    "sessions": [
+      {
+        "start": "2009-11-30",
+        "end": "2009-12-04",
+        "place": "中国澳门"
+      }
+    ],
+    "source": "https://iceb.johogo.com/proceedings/2009/iceb-contents.html",
+    "records": [
+      "pub-a20e92561031cb"
+    ]
+  },
+  {
+    "name": "第41届夏威夷国际系统科学会议（HICSS）",
+    "sessions": [
+      {
+        "start": "2008-01-07",
+        "end": "2008-01-10",
+        "place": "美国夏威夷岛威可洛亚"
+      }
+    ],
+    "source": "https://dblp.org/db/conf/hicss/hicss2008.html",
+    "records": [
+      "pub-21f2a01f808ceb"
+    ]
+  },
+  {
+    "name": "ICE-B 2007",
+    "sessions": [
+      {
+        "start": "2007-07-28",
+        "end": "2007-07-31",
+        "place": "西班牙巴塞罗那"
+      }
+    ],
+    "source": "https://dblp.org/rec/conf/icete/2007.html",
+    "records": [
+      "pub-289856d38c2761"
+    ]
+  },
+  {
+    "name": "PACIS 2007",
+    "sessions": [
+      {
+        "start": "2007-07-04",
+        "end": "2007-07-06",
+        "place": "新西兰奥克兰"
+      }
+    ],
+    "source": "https://dblp.org/rec/conf/pacis/2007.html",
+    "records": [
+      "pub-935887a49d778e"
+    ]
+  },
+  {
+    "name": "第15届欧洲信息系统会议（ECIS 2007）",
+    "sessions": [
+      {
+        "start": "2007-06-07",
+        "end": "2007-06-09",
+        "place": "瑞士圣加仑"
+      }
+    ],
+    "source": "https://personal.lse.ac.uk/whitley/ecis/proposals/ecis2007.pdf",
+    "records": [
+      "pub-095e6980addf9b"
+    ]
+  }
+]
