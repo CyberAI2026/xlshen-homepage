@@ -883,11 +883,11 @@
     "date_label": "2025年12月5日",
     "title": "ICSeB 2025 程序委员会共同主席",
     "role": "程序委员会共同主席",
-    "detail": "担任第9届软件与电子商务国际会议（ICSeB 2025）程序委员会共同主席（Program Committee Co-Chair）。",
+    "detail": "沈校亮担任第9届国际软件与电子商务会议（ICSeB 2025）程序委员会共同主席。",
     "sources": [
       {
-        "label": "ICSeB 2025 · 会议回顾",
-        "url": "https://www.icseb.org/2025.html"
+        "url": "assets/icseb-2025-organizing-committee.pdf",
+        "label": "ICSeB 2025 · 组委会名单留档（PDF）"
       }
     ]
   },
@@ -1130,6 +1130,26 @@
     ],
     "date_label": "2025年7月11日",
     "subcategory": "期刊工作"
+  },
+  {
+    "id": "dim-fms-2025",
+    "category": "service",
+    "subcategory": "期刊工作",
+    "title": "《Data and Information Management》入选 2025 年 FMS 高质量期刊推荐列表",
+    "date": "2025-07-07",
+    "date_label": "2025年7月7日",
+    "role": "期刊执行主编",
+    "detail": "2025年7月7日，中国优选法统筹法与经济数学研究会、管理科学与工程学会和中国系统工程学会联合发布《FMS管理科学高质量期刊推荐列表2025》。沈校亮担任执行主编的《Data and Information Management》入选该列表。",
+    "sources": [
+      {
+        "url": "assets/dim-fms-2025-certificate.png",
+        "label": "FMS 2025 收录证书"
+      },
+      {
+        "url": "https://glkxygc.cn/Content/2025/07-09/1735310020.html",
+        "label": "管理科学与工程学会 · 列表发布公告"
+      }
+    ]
   },
   {
     "id": "sim-information-analysis-summer-school-2025",
@@ -2002,13 +2022,13 @@
     "subcategory": "会议服务",
     "date": "2024-12-04",
     "date_label": "2024年12月4日至6日",
-    "title": "ICSeB 2024 程序委员会主席",
-    "role": "",
-    "detail": "担任第8届 International Conference on Software and e-Business（ICSeB 2024）程序委员会主席。",
+    "title": "ICSeB 2024 程序委员会共同主席",
+    "role": "程序委员会共同主席",
+    "detail": "沈校亮担任第8届国际软件与电子商务会议（ICSeB 2024）程序委员会共同主席。",
     "sources": [
       {
-        "url": "https://web.archive.org/web/20241107130149/https://icseb.org/committee.html",
-        "label": "ICSeB 2024 · 当届程序委员会主席（会议官网存档）"
+        "url": "assets/icseb-2024-organizing-committee.png",
+        "label": "ICSeB 2024 · 组委会名单留档（截图）"
       }
     ]
   },
@@ -2349,13 +2369,13 @@
     "subcategory": "会议服务",
     "date": "2023-12-21",
     "date_label": "2023年12月21日至23日",
-    "title": "ICSeB 2023 程序委员会主席",
-    "role": "",
-    "detail": "担任第7届 International Conference on Software and e-Business（ICSeB 2023）程序委员会主席。",
+    "title": "ICSeB 2023 程序委员会共同主席",
+    "role": "程序委员会共同主席",
+    "detail": "沈校亮担任第7届国际软件与电子商务会议（ICSeB 2023）程序委员会共同主席。",
     "sources": [
       {
-        "url": "https://web.archive.org/web/20240422142443/https://icseb.org/com.html",
-        "label": "ICSeB 2023 · 会议程序主席（主办方官网存档）"
+        "url": "assets/icseb-2023-organizing-committee.pdf",
+        "label": "ICSeB 2023 · 组委会名单留档（PDF）"
       }
     ]
   },
