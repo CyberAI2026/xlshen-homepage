@@ -14,13 +14,6 @@ CATEGORIES = {
 FIELDS = {"id", "category", "subcategory", "title", "date", "date_label", "role", "detail", "sources"}
 SITE = Path(__file__).resolve().parents[1] / "site"
 
-FIRST_NEWS_YEAR = '2021'
-
-
-def in_news_archive(row):
-    return not row['date'] or row['date'][:4] >= FIRST_NEWS_YEAR
-
-
 def safe_link(url, site):
     if not isinstance(url, str) or not url or any(c.isspace() or ord(c) < 32 for c in url) or "\\" in url:
         return False
@@ -96,8 +89,8 @@ def record_html(row):
     year = escape(row["date"][:4]) if row["date"] else "current"
     rid = row["id"]
     source_block = f'<div class="fact-sources"><span>来源</span>　{links}</div>' if links else ""
-    news_link = f'<a class="source" href="news.html#{rid}">查看新闻动态</a>' if in_news_archive(row) else ""
-    actions = f'\n        <div class="fact-actions">{source_block}{news_link}</div>' if source_block or news_link else ""
+    news_link = f'<a class="source" href="news.html#{rid}">查看新闻动态</a>'
+    actions = f'\n        <div class="fact-actions">{source_block}{news_link}</div>'
     return f"""
     <li class="fact" id="record-{rid}" data-category="{row['category']}" data-year="{year}">
       <div class="fact-meta"><span class="fact-date">{date_label}</span><span class="fact-tag">{tag}</span></div>
