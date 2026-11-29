@@ -64,7 +64,8 @@ def build_research(site):
             title = escape(row['title'])
             detail = escape(row['detail'])
             entry = (f'<li id="project-{rid}"><a class="award-title" href="facts.html#record-{rid}">{title}</a>'
-                     f'<p>{detail}</p></li>')
+                     f'<p>{detail}</p><p class="source-address">'
+                     f'<a class="source" href="news.html#{rid}">查看新闻动态</a></p></li>')
             groups.append((row['date'], entry))
         return (section.split('</h2>', 1)[0] + '</h2>\n'
                 + '\n'.join(group_records(groups, heading_id='project-year-', list_class='records sourced')))

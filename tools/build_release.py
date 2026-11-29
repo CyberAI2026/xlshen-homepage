@@ -50,20 +50,20 @@ def validate_archive(site):
     if missing_news:
         raise ValueError('Records missing from News: ' + ', '.join(sorted(missing_news)))
 
-    papers = archive_entries(site / 'research.html')
+    research = archive_entries(site / 'research.html')
     for row in records:
         rid = row['id']
         opening = re.search(r'<li id="' + re.escape(rid) + r'"[^>]*>', news_source)
         if opening and row['date'] and row['date'][:4] <= LAST_HISTORICAL_YEAR:
             if f'data-year="{HISTORY}"' not in opening[0]:
                 raise ValueError(f'Place historical news under 2020及以前: {rid}')
+        if row['category'] == 'research' and row['subcategory'] == '研究项目':
+            check_research_links(research, news, 'project', rid)
         if row['subcategory'] not in PAPER_TYPES:
             continue
-        paper_id = f'paper-{rid}'
-        if paper_id not in papers:
-            raise ValueError(f'Missing research paper: {rid}')
-        if f'href="research.html#{paper_id}"' not in news[rid]:
-            raise ValueError(f'Link the research paper and its news entry: {rid}')
+        check_research_links(research, news, 'paper', rid)
+        if row['subcategory'] in CONFERENCE_TYPES and f'<time datetime="{row["date"]}">' not in news[rid]:
+            raise ValueError(f'Use the conference date in its news entry: {rid}')
         headline = re.search(r'class="entry-title"[^>]*>([^<]+)</a>', news[rid])
         if not headline or row['title'] not in unescape(headline.group(1)):
             raise ValueError(f'Include the full paper title in its news headline: {rid}')
@@ -73,11 +73,19 @@ def validate_archive(site):
                 raise ValueError(f'Use the publication type as the news tag: {rid}')
         if row['subcategory'] == '期刊录用':
             citations = re.findall(r'《([^》]+)》', row['title'])
-            paper = unescape(papers[paper_id])
+            paper = unescape(research[f'paper-{rid}'])
             if len(citations) < 2 or '录用' not in row['title'] or '已录用' not in paper:
                 raise ValueError(f'Use the paper title, journal, and acceptance status in both entries: {rid}')
             if not all(citation in paper for citation in citations[:2]):
                 raise ValueError(f'The research entry must identify the accepted paper and journal: {rid}')
+
+
+def check_research_links(research, news, kind, rid):
+    anchor = f'{kind}-{rid}'
+    if f'href="news.html#{rid}"' not in research.get(anchor, ''):
+        raise ValueError(f'Link the research {kind} to its news entry: {rid}')
+    if f'href="research.html#{anchor}"' not in news.get(rid, ''):
+        raise ValueError(f'Link the news entry to its research {kind}: {rid}')
 
 
 def public_files(site):

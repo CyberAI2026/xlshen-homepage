@@ -64,8 +64,9 @@ def build_news(site, papers):
     section_id = f'news-{HISTORY}'
     section_opening = f'<section class="block" id="{section_id}" data-news-year="{HISTORY}">'
     preview = '<section class="block" id="news-2027"'
+    records = load_records(site)
     rows = sorted(
-        (row for row in load_records(site) if row['date'] and row['date'][:4] <= LAST_HISTORICAL_YEAR),
+        (row for row in records if row['date'] and row['date'][:4] <= LAST_HISTORICAL_YEAR),
         key=lambda row: row['date'],
         reverse=True,
     )
@@ -80,4 +81,21 @@ def build_news(site, papers):
         updated = (updated[:anchor] +
                    f'<a href="#{section_id}" data-jump-year="{HISTORY}">2020及以前</a>'
                    + updated[anchor:])
-    path.write_text(updated, encoding='utf-8')
+    project_ids = {row['id'] for row in records
+                   if row['category'] == 'research' and row['subcategory'] == '研究项目'}
+    path.write_text(link_projects(updated, project_ids), encoding='utf-8')
+
+
+def link_projects(source, project_ids):
+    def link_project(match):
+        rid, entry = match.group(1), match.group(0)
+        if rid not in project_ids or f'href="research.html#project-{rid}"' in entry:
+            return entry
+        link = f'<a class="source" href="research.html#project-{rid}">查看科研项目</a>'
+        if '<p class="source-address">' in entry:
+            end = entry.rindex('</p>')
+            return entry[:end] + ' ' + link + entry[end:]
+        end = entry.rindex('</div></li>')
+        return entry[:end] + f'<p class="source-address">{link}</p>' + entry[end:]
+
+    return re.sub(r'<li id="([a-z0-9-]+)"[^>]*>.*?</li>', link_project, source, flags=re.S)
