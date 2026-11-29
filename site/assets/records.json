@@ -544,7 +544,7 @@
   {
     "id": "ruc-press-center-visit-2026",
     "category": "service",
-    "subcategory": "活动交流",
+    "subcategory": "期刊工作",
     "date": "2026-06-01",
     "date_label": "2026年6月1日",
     "title": "赴中国人民大学书报资料中心开展专项调研",
@@ -571,7 +571,7 @@
       }
     ],
     "date_label": "2026年6月1日",
-    "subcategory": "活动交流"
+    "subcategory": "期刊工作"
   },
   {
     "category": "teaching",
@@ -664,7 +664,7 @@
   {
     "id": "whu-young-faculty-2026",
     "category": "service",
-    "subcategory": "学术组织与社会服务",
+    "subcategory": "社会服务",
     "title": "当选武汉大学青年教职工交流协会理事长",
     "date": "2026-04-26",
     "date_label": "2026年4月26日",
@@ -713,7 +713,7 @@
   {
     "id": "sim-young-faculty-publishing-2026",
     "category": "service",
-    "subcategory": "学术交流",
+    "subcategory": "期刊工作",
     "date": "2026-04-02",
     "date_label": "2026年4月2日",
     "title": "主持高质量学术发表与青年教师职业发展座谈会",
@@ -786,7 +786,7 @@
   {
     "id": "pub-f14db7777bbb49",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2026",
     "date_label": "2026年",
     "title": "Fear for me or fear for others? How self-others threat asymmetry drives misinformation correction",
@@ -802,7 +802,7 @@
   {
     "id": "pub-6ebb8c9c2ad98f",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2026",
     "date_label": "2026年",
     "title": "Unveiling the ethical decision-making process in rumor combating participation: a multi-method investigation in the USA and China",
@@ -818,7 +818,7 @@
   {
     "id": "pub-3ce0d3364d4f30",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2026",
     "date_label": "2026年",
     "title": "超越价值沉淀：数据要素应用价值分类体系构建",
@@ -912,7 +912,7 @@
     "title": "担任武汉大学信息管理学院期刊与学术交流中心主任",
     "detail": "2025年11月起，沈校亮担任武汉大学信息管理学院期刊与学术交流中心主任。",
     "date": "2025-11",
-    "subcategory": "期刊工作",
+    "subcategory": "社会服务",
     "category": "service",
     "role": "主任",
     "sources": [
@@ -1085,7 +1085,7 @@
       }
     ],
     "date_label": "2025年7月11日",
-    "subcategory": "活动交流"
+    "subcategory": "期刊工作"
   },
   {
     "id": "sim-information-analysis-summer-school-2025",
@@ -1180,7 +1180,7 @@
     "title": "担任武汉大学工程管理项目中心副主任",
     "detail": "沈校亮自武汉大学工程管理项目中心成立之日（2025年3月26日）起担任中心副主任。",
     "date": "2025-03-26",
-    "subcategory": "校内任职",
+    "subcategory": "社会服务",
     "category": "service",
     "role": "副主任",
     "sources": [
@@ -1225,14 +1225,14 @@
       }
     ],
     "date_label": "2025年3月23日",
-    "subcategory": "活动交流"
+    "subcategory": "期刊工作"
   },
   {
     "id": "whu-mem-committee-2025",
     "title": "武汉大学工程管理专业学位研究生教育指导委员会成立",
     "detail": "沈校亮自武汉大学工程管理专业学位研究生教育指导委员会成立之日（2025年3月20日）起担任副主任委员。",
     "date": "2025-03-20",
-    "subcategory": "校内任职",
+    "subcategory": "社会服务",
     "category": "service",
     "role": "副主任委员",
     "sources": [],
@@ -1273,7 +1273,7 @@
   {
     "id": "paper-rumor-verification-2025",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2025",
     "date_label": "2025年",
     "title": "信息素养对网络谣言验证的组合效应和动态影响：基于三期混合研究的实证分析",
@@ -1293,7 +1293,7 @@
   {
     "id": "teaching-digital-human-paper",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2025",
     "date_label": "2025年",
     "title": "虚拟数字人对用户在线学习效果的影响研究",
@@ -1309,7 +1309,7 @@
   {
     "id": "pub-44b0315319555b",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2025",
     "date_label": "2025年",
     "title": "An integrated model of ambivalence and deterrence of bystander inaction in delegitimizing doxing",
@@ -1325,7 +1325,7 @@
   {
     "id": "pub-505f9c8f2dba78",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2025",
     "date_label": "2025年",
     "title": "Conceptualization of privacy concerns and their influence on consumers’ resistance to AI-based recommender systems in e-commerce",
@@ -1341,7 +1341,7 @@
   {
     "id": "pub-cd6ac44b97036f",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2025",
     "date_label": "2025年",
     "title": "Co-owned information disclosure and collective privacy calculus on social network platforms: the moderating role of information ownership",
@@ -1357,7 +1357,7 @@
   {
     "id": "pub-1d73cbf33e96c6",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2025",
     "date_label": "2025年",
     "title": "Building harmonious human–AI relationship through empathy in frontline service encounters: underlying mechanisms and journey stage differences",
@@ -1373,7 +1373,7 @@
   {
     "id": "pub-20f9616100bedf",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2025-06",
     "date_label": "2025年6月",
     "title": "From Conflict to Cyber Deviance Among University Students: The Mediating Role of Negative Emotions and the Moderating Role of Confucian Values",
@@ -1389,7 +1389,7 @@
   {
     "id": "paper-reporting-2025",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "会议论文",
     "date": "2025-03-18",
     "date_label": "2025年3月18日",
     "title": "Motivational duality and fake news reporting behavior: a polynomial regression with response surface analysis",
@@ -1405,7 +1405,7 @@
   {
     "id": "pub-165039fc595bee",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "会议论文",
     "date": "2025-12-15",
     "date_label": "2025年12月15日",
     "title": "The Indispensable Ren: A Multi-Method Study of Confucian Ethical Configurations in Trolling with Misinformation",
@@ -1421,7 +1421,7 @@
   {
     "id": "pub-65b09010ec49cb",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "会议论文",
     "date": "2025-12-11",
     "date_label": "2025年12月11日",
     "title": "When Distal Duty Prevails, Does Misconduct Follow? A Latent Profile Analysis of Confucian Duty Ethics and Cyberdeviant Behaviors",
@@ -1437,7 +1437,7 @@
   {
     "id": "pub-7703b406119335",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "会议论文",
     "date": "2025-03-18",
     "date_label": "2025年3月18日",
     "title": "A meta-analysis of antecedents and consequences of misinformation credibility",
@@ -1566,7 +1566,7 @@
     "title": "接任武汉大学信息管理学院 MEM 项目主任",
     "detail": "2024年9月4日起，沈校亮担任武汉大学信息管理学院工程管理硕士（MEM）项目主任。",
     "date": "2024-09-04",
-    "subcategory": "校内任职",
+    "subcategory": "社会服务",
     "category": "service",
     "role": "项目主任",
     "sources": [],
@@ -1739,7 +1739,7 @@
   {
     "id": "pub-362e9490950092",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2024",
     "date_label": "2024年",
     "title": "农村老年人数字支付抵制行为的心理归因及其作用机制研究",
@@ -1755,7 +1755,7 @@
   {
     "id": "paper-rumor-atmosphere-2024",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2024",
     "date_label": "2024年",
     "title": "From whispers to warriors: Public atmosphere’s role in mobilizing social media users against rumors",
@@ -1771,7 +1771,7 @@
   {
     "id": "pub-7d6f9bf5d25af3",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2024",
     "date_label": "2024年",
     "title": "Understanding users’ voice assistant exploration intention: unraveling the differential mechanisms of the multiple dimensions of perceived intelligence",
@@ -1787,7 +1787,7 @@
   {
     "id": "pub-da1cd6ea145741",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2024",
     "date_label": "2024年",
     "title": "Disentangling the antecedents of rational versus emotional negative electronic word of mouth on a peer-to-peer accommodation platform",
@@ -1803,7 +1803,7 @@
   {
     "id": "pub-39d2a0baefd7e3",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2024",
     "date_label": "2024年",
     "title": "Building an economically sustainable online learning ecosystem with freemium model: A sequential mixed-method approach",
@@ -1819,7 +1819,7 @@
   {
     "id": "paper-doxing-2024",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2024",
     "date_label": "2024年",
     "title": "Doxing on Social Networking Sites: An Extension of the Social Cognitive Theory of Moral Thought and Action",
@@ -1835,7 +1835,7 @@
   {
     "id": "pub-831b9bbd3c147c",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2024",
     "date_label": "2024年",
     "title": "Guest editorial: Exploring the research opportunities and challenges in the metaverse",
@@ -1851,7 +1851,7 @@
   {
     "id": "pub-bdc4de2019b9ef",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "会议论文",
     "date": "2024-04-15",
     "date_label": "2024年4月15日",
     "title": "Understanding the Motivations Behind Knowingly Spreading Rumors on Social Media Using Q Methodology",
@@ -1867,7 +1867,7 @@
   {
     "id": "pub-d89f271d302221",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "会议论文",
     "date": "2024-04-15",
     "date_label": "2024年4月15日",
     "title": "Multidimensional Information Literacy and Fact-Checking Behavior: A Person-Centered Approach Using Latent Profile Analysis",
@@ -1883,7 +1883,7 @@
   {
     "id": "pub-a0880c04f569cd",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "会议论文",
     "date": "2024-01-03",
     "date_label": "2024年1月3日",
     "title": "Does High Knowledge Contribution Mean Low Knowledge Withholding? Distinguishing Their Underlying Mechanisms by Integrating the Motivation and Neutralization Perspectives",
@@ -1899,7 +1899,7 @@
   {
     "id": "pub-1a4f9ddcd33777",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "会议论文",
     "date": "2024-04-22",
     "date_label": "2024年4月22日",
     "title": "用户信息素养与谣言验证意愿：基于动态视角的组态效应研究",
@@ -2085,7 +2085,7 @@
   {
     "id": "pub-4f8493299eb5c7",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2023",
     "date_label": "2023年",
     "title": "Understanding AI-based customer service resistance: A perspective of defective AI features and tri-dimensional distrusting beliefs",
@@ -2101,7 +2101,7 @@
   {
     "id": "pub-95c42cfb250fa9",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2023",
     "date_label": "2023年",
     "title": "Establishing the typology and the underlying structure of rumor-combating behaviors: a multidimensional scaling approach",
@@ -2117,7 +2117,7 @@
   {
     "id": "pub-08720bde9652a3",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2023",
     "date_label": "2023年",
     "title": "Promoting collaborative learning in virtual worlds: the power of “we”",
@@ -2133,7 +2133,7 @@
   {
     "id": "special-human-ai-2023",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2023",
     "date_label": "2023年",
     "title": "Human-AI interaction",
@@ -2149,7 +2149,7 @@
   {
     "id": "pub-682994d91da6fc",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2023",
     "date_label": "2023年",
     "title": "Fear appeal, coping appeal and mobile health technology persuasion: a two-stage scenario-based survey of the elderly",
@@ -2165,7 +2165,7 @@
   {
     "id": "pub-5c9fe47fca1048",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2023",
     "date_label": "2023年",
     "title": "“数据要素生态体系建设”专题前言",
@@ -2181,7 +2181,7 @@
   {
     "id": "paper-data-governance-2023",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2023",
     "date_label": "2023年",
     "title": "基于价值与风险整合视角的数据要素治理困境与防范机制研究",
@@ -2197,7 +2197,7 @@
   {
     "id": "pub-f5afc6b9fea49d",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "会议论文",
     "date": "2023-07-08",
     "date_label": "2023年7月8日",
     "title": "Emphasizing Severity over Susceptibility: The Impact of Threat Warnings in Health Rumor Rebuttals",
@@ -2213,7 +2213,7 @@
   {
     "id": "pub-44d45b958c11c4",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "会议论文",
     "date": "2023-01-03",
     "date_label": "2023年1月3日",
     "title": "Introduction to the Minitrack on Opportunities and Challenges in the Metaverse",
@@ -2229,7 +2229,7 @@
   {
     "id": "pub-614826d63d4a02",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "会议论文",
     "date": "2023-10-21",
     "date_label": "2023年10月21日",
     "title": "Self-others (In)congruence and Intention to Correct Misinformation: A Polynomial Regression with Response Surface Analysis",
@@ -2329,7 +2329,7 @@
   {
     "id": "pub-fbd2262f60cfd1",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "会议论文",
     "date": "2023-07-12",
     "date_label": "2023年7月12日",
     "title": "在线信息污染：概念内涵、外延界定与多维分类",
@@ -2465,7 +2465,7 @@
   {
     "id": "lis-doctoral-journal-salon-2022",
     "category": "service",
-    "subcategory": "学术交流",
+    "subcategory": "期刊工作",
     "date": "2022-07-12",
     "date_label": "2022年7月12日至13日",
     "title": "在武汉大学图书馆学情报学博士生论坛介绍期刊投审稿流程",
@@ -2481,7 +2481,7 @@
   {
     "id": "pub-c648658694c88a",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2022",
     "date_label": "2022年",
     "title": "When Socialization Goes Wrong: Understanding the We-Intention to Participate in Collective Trolling in Virtual Communities",
@@ -2497,7 +2497,7 @@
   {
     "id": "pub-c4568eaed8c458",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2022",
     "date_label": "2022年",
     "title": "Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions",
@@ -2513,7 +2513,7 @@
   {
     "id": "pub-9dda8bf58b8a9a",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2022",
     "date_label": "2022年",
     "title": "Will extrinsic motivation motivate or demotivate knowledge contributors? A moderated mediation analysis",
@@ -2529,7 +2529,7 @@
   {
     "id": "pub-e32c6a3b3627bc",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2022",
     "date_label": "2022年",
     "title": "Beyond anger: A neutralization perspective of customer revenge",
@@ -2545,7 +2545,7 @@
   {
     "id": "pub-bc1a16a5746d56",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2022",
     "date_label": "2022年",
     "title": "The dark sides of AI",
@@ -2561,7 +2561,7 @@
   {
     "id": "pub-a2d2a65353b948",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2022",
     "date_label": "2022年",
     "title": "中和技术对辟谣信息分享的抑制作用和缓解机制",
@@ -2577,7 +2577,7 @@
   {
     "id": "pub-7e978e2fc97328",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "会议论文",
     "date": "2022-12-04",
     "date_label": "2022年12月4日",
     "title": "Empathic AI agents and Human-AI Relationship: Impact Mechanisms, Comparative Effects, and Journey Stage Differences",
@@ -2593,7 +2593,7 @@
   {
     "id": "pub-efcaa32c061261",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "会议论文",
     "date": "2022-01-03",
     "date_label": "2022年1月3日",
     "title": "Introduction to the Minitrack on The Dark Sides of AI",
@@ -2768,7 +2768,7 @@
   {
     "id": "pub-5bf75e127d4573",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2021",
     "date_label": "2021年",
     "title": "Calculus interdependency, personality contingency, and causal asymmetry: Toward a configurational privacy calculus model of information disclosure",
@@ -2784,7 +2784,7 @@
   {
     "id": "pub-4a3f086d552afc",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2021",
     "date_label": "2021年",
     "title": "Good for use, but better for choice: A relative model of competing social networking services",
@@ -2800,7 +2800,7 @@
   {
     "id": "pub-7162f9763f9eab",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "date": "2021",
     "date_label": "2021年",
     "title": "Understanding how firm attributes affect voice in brand community",
@@ -2830,6 +2830,14 @@
       {
         "url": "https://research.hkbu.edu.hk/page/detail/22696",
         "label": "香港浸会大学 · 研究项目"
+      },
+      {
+        "label": "香港浸会大学 · 正式研究周期",
+        "url": "https://scholars.hkbu.edu.hk/en/projects/cybermobbing-on-social-media-the-role-of-technology-in-formation-/"
+      },
+      {
+        "label": "武汉大学教师主页 · 学术简历",
+        "url": "https://jszy.whu.edu.cn/_resources/group1/M00/00/E8/wKgCBWZalb2ATm8wAAXwbiMZ6Gc952.pdf"
       }
     ]
   },
@@ -2901,7 +2909,7 @@
   {
     "id": "pub-7b9e7cd5c7c8d8",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "会议论文",
     "date": "2021-07-30",
     "date_label": "2021年7月30日",
     "title": "缺陷人工智能设计和不信任视角下用户对智能客服的抵制行为研究",
@@ -3060,7 +3068,7 @@
   {
     "id": "pub-f4bf4da2f92161",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "When digitalized customers meet digitalized services: A digitalized social cognitive perspective of omnichannel service usage",
     "date": "2020-10",
     "date_label": "2020.10",
@@ -3121,11 +3129,15 @@
     "date": "2020-01-07",
     "date_label": "2020.01.07",
     "role": "Y. Sun, N. Wang, Xiao-Liang Shen",
-    "detail": "获最佳论文提名。",
+    "detail": "Y. Sun、N. Wang 与沈校亮合著的论文获第53届夏威夷国际系统科学会议最佳论文奖提名。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.24251/hicss.2020.440"
+      },
+      {
+        "label": "武汉大学 · 完整论文目录",
+        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
       }
     ]
   },
@@ -3260,7 +3272,7 @@
   {
     "id": "pub-2b88236517b306",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Bias effects, synergistic effects, and information contingency effects: Developing and testing an extended information adoption model in social Q&A",
     "date": "2019-12",
     "date_label": "2019.12",
@@ -3276,7 +3288,7 @@
   {
     "id": "pub-c179416a2bc395",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Understanding students’ engagement in MOOCs: An integration of self‐determination theory and theory of relationship quality",
     "date": "2019-11",
     "date_label": "2019.11",
@@ -3292,7 +3304,7 @@
   {
     "id": "pub-00a0087a52d7a8",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "An adaptive weight vector guided evolutionary algorithm for preference-based multi-objective optimization",
     "date": "2019-09",
     "date_label": "2019.09",
@@ -3324,7 +3336,7 @@
   {
     "id": "pub-dbf6fa79ab4a93",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Knowledge Withholding in Online Knowledge Spaces: Social Deviance Behavior and Secondary Control Perspective",
     "date": "2019-04",
     "date_label": "2019.04",
@@ -3344,7 +3356,7 @@
   {
     "id": "pub-dc0666599cef71",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Understanding the Role of Technology Attractiveness in Promoting Social Commerce Engagement: Moderating Effect of Personal Interest",
     "date": "2019-03",
     "date_label": "2019.03",
@@ -3364,7 +3376,7 @@
   {
     "id": "pub-17d8db2db4cca9",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Just Being There Matters: Investigating the Role of Sense of Presence in Like Behaviors from the Perspective of Symbolic Interactionism",
     "date": "2019",
     "date_label": "2019",
@@ -3384,7 +3396,7 @@
   {
     "id": "pub-b1974980899ffb",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Social attachment, life satisfaction and SNS continuance: a dual-role perspective",
     "date": "2019",
     "date_label": "2019",
@@ -3532,7 +3544,7 @@
   {
     "id": "pub-8cb7b794518426",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "A value-justice model of knowledge integration in wikis: The moderating role of knowledge equivocality",
     "date": "2018-12",
     "date_label": "2018.12",
@@ -3548,7 +3560,7 @@
   {
     "id": "pub-377283b004c3bb",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "虚拟品牌社区知识贡献意愿研究：基于动机和匹配的整合视角",
     "date": "2018-10",
     "date_label": "2018.10",
@@ -3596,7 +3608,7 @@
   {
     "id": "pub-ed849c2ef35c02",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Channel integration quality, perceived fluency and omnichannel service usage: The moderating roles of internal and external usage experience",
     "date": "2018-05",
     "date_label": "2018.05",
@@ -3612,7 +3624,7 @@
   {
     "id": "pub-30b27362f2fa65",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Person-environment fit, commitment, and customer contribution in online brand community: A nonlinear model",
     "date": "2018-04",
     "date_label": "2018.04",
@@ -3644,7 +3656,7 @@
   {
     "id": "pub-79cce8edee9d62",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Wearable Health Information Systems Intermittent Discontinuance: A Revised Expectation-Disconfirmation Model",
     "date": "2018",
     "date_label": "2018",
@@ -3664,7 +3676,7 @@
   {
     "id": "pub-1aa10f3410424b",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Understanding the Trust Building Mechanisms in Social Media: Regulatory Effectiveness, Trust Transfer, and Gender Difference",
     "date": "2018",
     "date_label": "2018",
@@ -3700,7 +3712,7 @@
   {
     "id": "pub-9c957664d4ade2",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "A Hybrid Particle Swarm Optimization Algorithm Using Adaptive Learning Strategy",
     "date": "2018",
     "date_label": "2018",
@@ -3788,7 +3800,7 @@
   {
     "id": "pub-7d7cc042c6593d",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Understanding Users' Switching Behavior of Mobile Instant Messaging Applications: An Empirical Study from the Perspective of Push-Pull-Mooring Framework",
     "date": "2017-10",
     "date_label": "2017.10",
@@ -3824,7 +3836,7 @@
   {
     "id": "pub-2a6ddc1b50c20c",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "智能健康硬件用户间歇性中止行为影响因素研究",
     "date": "2017-01",
     "date_label": "2017.01",
@@ -4028,7 +4040,7 @@
   {
     "id": "pub-1274aa927fa024",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Herd behavior in consumers’ adoption of online reviews",
     "date": "2016-11",
     "date_label": "2016.11",
@@ -4084,7 +4096,7 @@
   {
     "id": "pub-37c8e026a23e90",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Standardization or Adaptation during the Web-Mobile Service Transition: Understanding the Moderating Role of Gender",
     "date": "2016-08",
     "date_label": "2016.08",
@@ -4352,7 +4364,7 @@
   {
     "id": "early-ems-young-faculty-association",
     "category": "service",
-    "subcategory": "学术服务",
+    "subcategory": "社会服务",
     "title": "任武汉大学经济与管理学院青年教师协会会长",
     "date": "2016",
     "date_label": "2016",
@@ -4368,7 +4380,7 @@
   {
     "id": "early-data-analysis-center",
     "category": "service",
-    "subcategory": "学术服务",
+    "subcategory": "社会服务",
     "title": "任武汉大学管理科学与数据分析研究中心副主任",
     "date": "2016",
     "date_label": "2016",
@@ -4400,7 +4412,7 @@
   {
     "id": "pub-295596230df23c",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Consumers' decisions in social commerce context: An empirical investigation",
     "date": "2015-11",
     "date_label": "2015.11",
@@ -4416,7 +4428,7 @@
   {
     "id": "pub-46905b413862bf",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Location information disclosure in location-based social network services: Privacy calculus, benefit structure, and gender differences",
     "date": "2015-11",
     "date_label": "2015.11",
@@ -4432,7 +4444,7 @@
   {
     "id": "pub-9e40375eb1077b",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "虚拟社区用户知识隐藏行为影响因素研究",
     "date": "2015-11",
     "date_label": "2015.11",
@@ -4453,7 +4465,7 @@
     "date": "2015-08-25",
     "date_label": "2015.08.25",
     "role": "Xiao-Liang Shen, Y.J. Li, Y. Sun",
-    "detail": "获大会最佳论文奖。",
+    "detail": "沈校亮、Y.J. Li 与 Y. Sun 合著的论文获第24届信息系统开发国际会议最佳论文奖。",
     "sources": [
       {
         "label": "武汉大学 · 论文成果",
@@ -4520,7 +4532,7 @@
   {
     "id": "pub-f88e311943601d",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Promoting Sales of Online Games through Customer Engagement",
     "date": "2015",
     "date_label": "2015",
@@ -4672,7 +4684,7 @@
   {
     "id": "pub-1913c313eb2eb6",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Exploring online social behavior in crowdsourcing communities: A relationship management perspective",
     "date": "2014-11",
     "date_label": "2014.11",
@@ -4704,7 +4716,7 @@
   {
     "id": "pub-99689e54dd80e1",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Understanding the role of consistency during web–mobile service transition: Dimensions and boundary conditions",
     "date": "2014-08",
     "date_label": "2014.08",
@@ -4840,7 +4852,7 @@
   {
     "id": "pub-786e5fa7be08e9",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Perceived critical mass and collective intention in social media-supported small group communication",
     "date": "2013-10",
     "date_label": "2013.10",
@@ -4888,7 +4900,7 @@
   {
     "id": "pub-8960b2ab15d69d",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "What leads students to adopt information from Wikipedia? An empirical investigation into the role of trust and information usefulness",
     "date": "2013-05",
     "date_label": "2013.05",
@@ -4904,7 +4916,7 @@
   {
     "id": "pub-8d7892d14e31d2",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Recommendations from Friends Anytime and Anywhere: Toward a Model of Contextual Offer and Consumption Values",
     "date": "2013-05",
     "date_label": "2013.05",
@@ -4920,7 +4932,7 @@
   {
     "id": "pub-bd459192baa642",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Transition of electronic word-of-mouth services from web to mobile context: A trust transfer perspective",
     "date": "2013-02",
     "date_label": "2013.02",
@@ -4936,7 +4948,7 @@
   {
     "id": "pub-aec6ea426285f3",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Unleash the Power of Mobile Word-of-Mouth: An Empirical Study of System and Information Characteristics in Ubiquitous Decision Making",
     "date": "2013",
     "date_label": "2013",
@@ -5064,7 +5076,7 @@
   {
     "id": "early-management-science-deputy-chair",
     "category": "service",
-    "subcategory": "学术服务",
+    "subcategory": "社会服务",
     "title": "任武汉大学经济与管理学院管理科学与工程系副主任",
     "date": "2013",
     "date_label": "2013",
@@ -5080,7 +5092,7 @@
   {
     "id": "pub-533a5b2cb5de71",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Harnessing collective intelligence of Web 2.0: group adoption and use of Internet-based collaboration technologies",
     "date": "2012-12",
     "date_label": "2012.12",
@@ -5185,7 +5197,7 @@
     "date": "2011-01-18",
     "date_label": "2011.01.18",
     "role": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee",
-    "detail": "获大会杰出论文奖。",
+    "detail": "沈校亮、C.M.K. Cheung 与 M.K.O. Lee 合著的论文获 e-CASE & e-Tech 2011 杰出论文奖。",
     "sources": [
       {
         "label": "武汉大学 · 论文成果",
@@ -5196,7 +5208,7 @@
   {
     "id": "pub-6479cff0b5088e",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "How Social Influence Affects We-Intention to Use Instant Messaging: The Moderating Effect of Usage Experience",
     "date": "2011",
     "date_label": "2011",
@@ -5280,7 +5292,7 @@
   {
     "id": "pub-439b6bfffc78b1",
     "category": "research",
-    "subcategory": "学术论文",
+    "subcategory": "期刊论文",
     "title": "Gender Differences in Intentional Social Action: We-Intention to Engage in Social Network-Facilitated Team Collaboration",
     "date": "2010",
     "date_label": "2010",
@@ -5406,6 +5418,30 @@
       {
         "label": "大学学术成果库",
         "url": "https://scholars.hkbu.edu.hk/en/publications/lets-work-together-we-intention-to-use-instant-messaging-for-e-co-10/"
+      }
+    ]
+  },
+  {
+    "id": "rgc-cybermobbing-funding-announced-2020",
+    "category": "research",
+    "subcategory": "项目获批",
+    "title": "参与的社交媒体网络群体攻击研究获香港研究资助局资助",
+    "date": "2020",
+    "date_label": null,
+    "role": "",
+    "detail": "香港研究资助局公布首届高级研究学者计划名单。香港浸会大学 Christy M.K. Cheung 负责社交媒体网络群体攻击研究，沈校亮作为合作研究人员参与。香港浸会大学公布的正式研究周期为2021年至2025年。",
+    "sources": [
+      {
+        "label": "香港教资会及研资局 · 2020 年高级研究学者计划",
+        "url": "https://awards.ugc.edu.hk/sc/awardees/christy-mei-kwan-cheung-2020"
+      },
+      {
+        "label": "武汉大学教师主页 · 学术简历",
+        "url": "https://jszy.whu.edu.cn/_resources/group1/M00/00/E8/wKgCBWZalb2ATm8wAAXwbiMZ6Gc952.pdf"
+      },
+      {
+        "label": "查看科研项目",
+        "url": "research.html#project-fact-6f417eb3e37c1b"
       }
     ]
   }

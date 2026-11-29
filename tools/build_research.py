@@ -3,7 +3,7 @@ from collections import defaultdict
 from html import escape
 import re
 
-from build_facts import in_news_archive, load_records
+from build_facts import load_records
 
 
 SECTION_END = '</section>'
@@ -39,8 +39,13 @@ def build_research(site):
             if not row or not row['date']:
                 raise ValueError(f'Missing publication date: {rid}')
             entry = paper[0]
-            if not in_news_archive(row):
-                entry = re.sub(r'\s*<a\b[^>]*href="news\.html#[^"]+"[^>]*>[^<]*</a>', '', entry)
+            if f'href="news.html#{rid}"' not in entry:
+                link = f'<a class="source" href="news.html#{rid}">查看新闻动态</a>'
+                if '<p class="source-address">' in entry:
+                    end = entry.rindex('</p>')
+                    entry = entry[:end] + ' ' + link + entry[end:]
+                else:
+                    entry = entry[:-len('</li>')] + f'<p class="source-address">{link}</p></li>'
             groups.append((row['date'], entry))
         if not groups or len(groups) != section.count('<li id="paper-'):
             raise ValueError('Could not read the research publication list')
