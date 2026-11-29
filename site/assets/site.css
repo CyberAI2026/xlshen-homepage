@@ -110,6 +110,27 @@ button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px soli
   margin: .25rem 0 .75rem;
 }
 
+.citation-summary {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 2rem;
+  row-gap: .65rem;
+  margin: .8rem 0 .5rem;
+}
+
+.citation-summary dt {
+  color: var(--muted);
+  font-size: .84rem;
+}
+
+.citation-summary dd {
+  margin: 0;
+  color: var(--green);
+  font-size: 1.25rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
 .citation-chart-scroll {
   overflow-x: auto;
   padding: 0 .25rem .25rem;
