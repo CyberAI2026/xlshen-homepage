@@ -1021,8 +1021,8 @@
     "role": "优秀指导老师",
     "sources": [
       {
-        "url": "https://3chuang.oss-cn-hangzhou.aliyuncs.com/uploads/file/2025/08/22/131c72eb256fcafea77332578693e8e0.pdf",
-        "label": "三创赛全国总决赛优秀指导教师公示"
+        "label": "三创赛组委会 · 商务大数据分析实战赛优秀指导老师名单（第10页）",
+        "url": "https://3chuang.oss-cn-hangzhou.aliyuncs.com/uploads/file/2025/08/22/131c72eb256fcafea77332578693e8e0.pdf#page=10"
       },
       {
         "label": "“虚假寿司”全国总决赛优秀指导老师证书",
@@ -1041,16 +1041,16 @@
     "detail": "沈校亮因指导罗曼玮等同学组成的“时迹”团队获第十五届三创赛常规赛全国总决赛优秀指导老师。该团队获全国一等奖。",
     "sources": [
       {
+        "label": "三创赛组委会 · 常规赛优秀指导老师名单（第44页）",
+        "url": "https://3chuang.oss-cn-hangzhou.aliyuncs.com/uploads/file/2025/08/22/131c72eb256fcafea77332578693e8e0.pdf#page=44"
+      },
+      {
         "label": "“时迹”全国总决赛优秀指导老师证书",
         "url": "assets/sanchuang-shiji-national-instructor-2025.jpg"
       },
       {
         "url": "https://mp.weixin.qq.com/s?__biz=MzA5MjM3MzUxMA%3D%3D&idx=1&mid=2656201074&sn=f6e10a6ac75ad58e85765f8effa9657e",
         "label": "武汉大学官方微信 · 全国总决赛收官，武大学子斩获7项奖！"
-      },
-      {
-        "label": "获奖证书",
-        "url": "assets/sanchuang-shiji-national-2025.jpg"
       }
     ],
     "role": "优秀指导老师"
@@ -1573,21 +1573,37 @@
     "date_label": "2024年9月4日起"
   },
   {
+    "id": "sanchuang-silu-national-instructor-2024",
+    "category": "teaching",
+    "subcategory": "竞赛指导",
+    "date": "2024-08-26",
+    "date_label": "2024年8月26日（公示落款）",
+    "title": "因指导“丝路小纵队”获第十四届三创赛全国总决赛优秀指导老师奖",
+    "role": "优秀指导老师",
+    "detail": "第十四届全国大学生电子商务“创新、创意及创业”挑战赛常规赛全国总决赛获奖公示将沈校亮和贺超城列入优秀指导老师名单。两人共同指导“丝路小纵队”完成《驼铃——讲述中国故事的跨境智能商务平台》。",
+    "sources": [
+      {
+        "label": "三创赛组委会 · 全国总决赛优秀指导老师名单（第10页）",
+        "url": "https://3chuang.oss-cn-hangzhou.aliyuncs.com/uploads/file/2024/08/26/927bff34787bce33c2d61be0d993d23c.pdf#page=10"
+      },
+      {
+        "label": "武汉大学新闻网 · 全国总决赛获奖报道",
+        "url": "https://news.whu.edu.cn/info/1007/464187.htm"
+      }
+    ]
+  },
+  {
     "id": "teaching-sanchuang-national-2024",
     "title": "指导“丝路小纵队”《驼铃》获第十四届三创赛常规赛全国总决赛一等奖",
-    "detail": "沈校亮与贺超城共同指导“丝路小纵队”完成《驼铃——讲述中国故事的跨境智能商务平台》，获第十四届全国大学生电子商务“创新、创意及创业”挑战赛常规赛全国总决赛一等奖。沈校亮与贺超城均获全国总决赛“优秀指导老师”奖。",
+    "detail": "沈校亮与贺超城共同指导“丝路小纵队”完成《驼铃——讲述中国故事的跨境智能商务平台》，获第十四届全国大学生电子商务“创新、创意及创业”挑战赛常规赛全国总决赛一等奖。",
     "date": "2024-08-24",
     "subcategory": "竞赛指导",
     "category": "teaching",
-    "role": "指导教师、全国总决赛优秀指导老师",
+    "role": "指导教师",
     "sources": [
       {
-        "url": "https://3chuang.oss-cn-hangzhou.aliyuncs.com/uploads/file/2024/08/26/927bff34787bce33c2d61be0d993d23c.pdf",
+        "url": "https://3chuang.oss-cn-hangzhou.aliyuncs.com/uploads/file/2024/08/26/927bff34787bce33c2d61be0d993d23c.pdf#page=2",
         "label": "三创赛全国决赛获奖公示"
-      },
-      {
-        "label": "全国总决赛优秀指导老师名单",
-        "url": "https://3chuang.oss-cn-hangzhou.aliyuncs.com/uploads/file/2024/08/26/927bff34787bce33c2d61be0d993d23c.pdf#page=10"
       },
       {
         "label": "获奖证书",
@@ -1607,8 +1623,8 @@
     "detail": "沈校亮与贺超城共同指导“丝路小纵队”的《驼铃——讲述中国故事的跨境智能商务平台》，获第十四届全国大学生电子商务“创新、创意及创业”挑战赛湖北赛区常规赛特等奖。",
     "sources": [
       {
-        "url": "https://3chuang.oss-cn-hangzhou.aliyuncs.com/uploads/file/2024/06/08/4fc1321795e0a92297434f472f6b978c.pdf#page=6",
-        "label": "三创赛湖北赛区公示 · 特等奖及最佳指导老师名单"
+        "label": "湖北赛区竞赛组委会 · 常规赛特等奖名单（第1页）",
+        "url": "https://3chuang.oss-cn-hangzhou.aliyuncs.com/uploads/file/2024/06/08/4fc1321795e0a92297434f472f6b978c.pdf#page=1"
       },
       {
         "label": "获奖证书",
