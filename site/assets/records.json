@@ -174,7 +174,7 @@
     "date": "2026-11-07",
     "date_label": "2026年11月7日",
     "role": "",
-    "detail": "Xiaoliang Shen, Chenyue Wang, Xuwen Chen · ICNN 2026 · 长论文 · 分论坛报告",
+    "detail": "Xiaoliang Shen, Chenyue Wang, Xuwen Chen · ICNN 2026 · 长论文 · 分会场报告",
     "sources": [
       {
         "label": "浙江大学神经管理学实验室 · 会议议程",
@@ -190,7 +190,7 @@
     "date_label": "2026年11月6日",
     "title": "Unethical Pro-Celebrity Information Behavior (UPCIB): Conceptualization, Scale Development, and Validation",
     "role": "",
-    "detail": "Xiao-Liang Shen, Qianwen Qian · ASIS&T 2026 年会 · 长论文 · 分论坛报告",
+    "detail": "Xiao-Liang Shen, Qianwen Qian · ASIS&T 2026 年会 · 长论文 · 分会场报告",
     "sources": [
       {
         "label": "ASIS&T 2026 · 官方论文名单",
@@ -294,8 +294,8 @@
   },
   {
     "id": "whu-mem-open-day-2026",
-    "category": "teaching",
-    "subcategory": "校园开放日",
+    "category": "service",
+    "subcategory": "社会服务",
     "date": "2026-09-19",
     "date_label": "2026年9月19日",
     "title": "在武汉大学工程管理硕士（MEM）校园开放日介绍MEM项目及招生政策",
@@ -330,7 +330,7 @@
   },
   {
     "id": "mem-offline-admissions-briefing-2026",
-    "category": "teaching",
+    "category": "service",
     "date": "2026-09-05",
     "title": "在首场线下宣讲会上解读武汉大学2027级MEM招生政策",
     "role": "招生政策宣讲",
@@ -342,12 +342,12 @@
       }
     ],
     "date_label": "2026年9月5日",
-    "subcategory": "活动交流"
+    "subcategory": "社会服务"
   },
   {
     "id": "mem-welcome-2026",
-    "category": "teaching",
-    "subcategory": "MEM人才培养",
+    "category": "service",
+    "subcategory": "社会服务",
     "date": "2026-09-02",
     "date_label": "2026年9月2日",
     "title": "在武汉大学2026级MEM新生迎新大会上解读培养方案",
@@ -383,8 +383,8 @@
   },
   {
     "id": "mem-national-presentation-2026",
-    "category": "teaching",
-    "subcategory": "MEM项目宣讲",
+    "category": "service",
+    "subcategory": "社会服务",
     "date": "2026-07-04",
     "date_label": "2026年7月4日",
     "title": "在高校MEM项目全国宣传会上介绍武汉大学MEM项目",
@@ -415,8 +415,8 @@
   },
   {
     "id": "mem-xian-alumni-2026",
-    "category": "teaching",
-    "subcategory": "MEM人才培养",
+    "category": "service",
+    "subcategory": "社会服务",
     "date": "2026-07-02",
     "date_label": "2026年7月2日",
     "title": "赴武汉大学西安校友会交流MEM人才培养",
@@ -607,8 +607,8 @@
   },
   {
     "id": "mem-alumni-advisors-2026",
-    "category": "teaching",
-    "subcategory": "MEM人才培养",
+    "category": "service",
+    "subcategory": "社会服务",
     "date": "2026-05-18",
     "date_label": "2026年5月18日",
     "title": "出席武汉大学MEM“薪火引航”校友班主任聘任仪式",
@@ -842,7 +842,7 @@
   {
     "id": "teaching-national-market-research",
     "category": "teaching",
-    "subcategory": "课程建设",
+    "subcategory": "教学荣誉",
     "date": "2025-12-17",
     "date_label": "2025年12月17日",
     "title": "《市场营销调研》获认定为国家级一流本科课程",
@@ -931,7 +931,7 @@
     "date_label": "2025年10月24日",
     "title": "语言风格对深度举报行为的影响机制研究：直接效应、倒 U 型调节与响应面分析",
     "role": "",
-    "detail": "Xiao-Liang Shen, Lin-Yao Luo, Yang-Jun Li · CNAIS 2025 学术年会 · 长论文 · 分论坛报告",
+    "detail": "Xiao-Liang Shen, Lin-Yao Luo, Yang-Jun Li · CNAIS 2025 学术年会 · 长论文 · 分会场报告",
     "sources": [
       {
         "label": "CNAIS 2025 · 会议官网",
@@ -1394,7 +1394,7 @@
     "date_label": "2025年3月18日",
     "title": "Motivational duality and fake news reporting behavior: a polynomial regression with response surface analysis",
     "role": "",
-    "detail": "Xiao-Liang Shen, Lin-Yao Liu, Yang-Jun Li · iConference 2025 · 长论文 · 分论坛报告",
+    "detail": "Xiao-Liang Shen, Lin-Yao Liu, Yang-Jun Li · iConference 2025 · 长论文 · 分会场报告",
     "sources": [
       {
         "label": "《Information Research》会议专辑原文",
@@ -1410,7 +1410,7 @@
     "date_label": "2025年12月15日",
     "title": "The Indispensable Ren: A Multi-Method Study of Confucian Ethical Configurations in Trolling with Misinformation",
     "role": "",
-    "detail": "Xiao-Liang Shen, Qianwen Qian, Jian Mou · JCDL 2025 · 长论文 · 分论坛报告",
+    "detail": "Xiao-Liang Shen, Qianwen Qian, Jian Mou · JCDL 2025 · 长论文 · 分会场报告",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -1426,7 +1426,7 @@
     "date_label": "2025年12月11日",
     "title": "When Distal Duty Prevails, Does Misconduct Follow? A Latent Profile Analysis of Confucian Duty Ethics and Cyberdeviant Behaviors",
     "role": "",
-    "detail": "Xiao-Liang Shen, Qianwen Qian · ASIS&T 2025 年会 · 长论文 · 分论坛报告",
+    "detail": "Xiao-Liang Shen, Qianwen Qian · ASIS&T 2025 年会 · 长论文 · 分会场报告",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -1453,11 +1453,11 @@
   {
     "id": "luojia-teaching-forum-paper-2025",
     "title": "获武汉大学第六届“教与学的革命”珞珈论坛教师论文二等奖",
-    "detail": "沈校亮撰写的《数智化关怀赋能拔尖创新人才培养：基于多智能体协同的大学生心理健康智能诊断研究》获武汉大学第六届“教与学的革命”珞珈论坛教师论文二等奖。",
+    "detail": "沈校亮、谢智帆撰写的《数智化关怀赋能拔尖创新人才培养：基于多智能体协同的大学生心理健康智能诊断研究》获武汉大学第六届“教与学的革命”珞珈论坛教师论文二等奖。",
     "date": "2025",
     "subcategory": "教学荣誉",
     "category": "teaching",
-    "role": "论文作者",
+    "role": "合著者",
     "sources": [],
     "date_label": "2025年"
   },
@@ -1469,7 +1469,7 @@
     "date_label": "2025年7月11日",
     "title": "双系统理论视角下助推策略对谣言脱离行为的影响：社会背书的非对称调节效应与设计脆弱性",
     "role": "",
-    "detail": "沈校亮、吴忧 · 2025 年中国情报学年会 · 长论文 · 分论坛报告",
+    "detail": "沈校亮、吴忧 · 2025 年中国情报学年会 · 长论文 · 分会场报告",
     "sources": [
       {
         "label": "武汉纺织大学 · 吴忧同题会议报告",
@@ -1489,7 +1489,7 @@
     "date_label": "2025年7月11日",
     "title": "基于情感温暖与伦理对齐的算法厌恶缓解：一项混合方法研究",
     "role": "",
-    "detail": "沈校亮、王晨悦、吴忧 · 2025 年中国情报学年会 · 长论文 · 分论坛报告",
+    "detail": "沈校亮、王晨悦、吴忧 · 2025 年中国情报学年会 · 长论文 · 分会场报告",
     "sources": [
       {
         "url": "https://mp.weixin.qq.com/s/dw2xfOPly6TQrbp4K1n4cw",
@@ -1500,7 +1500,7 @@
   {
     "id": "sim-class-mentor-visit-2024",
     "category": "teaching",
-    "subcategory": "班级导师",
+    "subcategory": "活动交流",
     "date": "2024-12-16",
     "date_label": "2024年12月16日",
     "title": "作为班级导师代表走访备考研究生入学考试的本科生",
@@ -1532,7 +1532,7 @@
   {
     "id": "sim-class-mentor-award-2024",
     "category": "teaching",
-    "subcategory": "班级导师",
+    "subcategory": "教学荣誉",
     "date": "2024-12-12",
     "date_label": "2024年12月12日",
     "title": "担任班级导师的2021级信息管理与信息系统班获武汉大学“先进班集体标兵”称号",
@@ -1876,7 +1876,7 @@
     "date_label": "2024年4月15日",
     "title": "Understanding the Motivations Behind Knowingly Spreading Rumors on Social Media Using Q Methodology",
     "role": "",
-    "detail": "Xiao-Liang Shen, Qianwen Qian, You Wu · iConference 2024 · 长论文 · 分论坛报告",
+    "detail": "Xiao-Liang Shen, Qianwen Qian, You Wu · iConference 2024 · 长论文 · 分会场报告",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -1892,7 +1892,7 @@
     "date_label": "2024年4月15日",
     "title": "Multidimensional Information Literacy and Fact-Checking Behavior: A Person-Centered Approach Using Latent Profile Analysis",
     "role": "",
-    "detail": "Xiao-Liang Shen, You Wu · iConference 2024 · 长论文 · 分论坛报告",
+    "detail": "Xiao-Liang Shen, You Wu · iConference 2024 · 长论文 · 分会场报告",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -1908,7 +1908,7 @@
     "date_label": "2024年1月3日",
     "title": "Does High Knowledge Contribution Mean Low Knowledge Withholding? Distinguishing Their Underlying Mechanisms by Integrating the Motivation and Neutralization Perspectives",
     "role": "",
-    "detail": "Yiwen Zhang, Yongqiang Sun, Nan Wang, Xiao-Liang Shen · HICSS-57 · 长论文 · 分论坛报告",
+    "detail": "Yiwen Zhang, Yongqiang Sun, Nan Wang, Xiao-Liang Shen · HICSS-57 · 长论文 · 分会场报告",
     "sources": [
       {
         "label": "AIS 电子图书馆",
@@ -1924,7 +1924,7 @@
     "date_label": "2024年4月22日",
     "title": "用户信息素养与谣言验证意愿：基于动态视角的组态效应研究",
     "role": "",
-    "detail": "沈校亮、吴忧、孙永强 · iConference 2024 · 长论文 · 分论坛报告",
+    "detail": "沈校亮、吴忧、孙永强 · iConference 2024 · 长论文 · 分会场报告",
     "sources": [
       {
         "label": "iSchools 入围名单",
@@ -1944,7 +1944,7 @@
     "date_label": "2024年10月11日",
     "title": "保持沉默还是挺身而出？基于Q方法的社交媒体用户“知假不打假”行为动机研究",
     "role": "",
-    "detail": "沈校亮、钱倩文 · 2024 年中国情报学年会 · 长论文 · 分论坛报告",
+    "detail": "沈校亮、钱倩文 · 2024 年中国情报学年会 · 长论文 · 分会场报告",
     "sources": [
       {
         "label": "《情报学报》· 会议综述参考文献第48条",
@@ -2019,7 +2019,7 @@
     "date_label": "2024年10月11日",
     "title": "超越价值沉淀：基于价值释放视角的数据要素应用价值分类体系构建",
     "role": "",
-    "detail": "沈校亮、王晨悦 · 2024 年中国情报学年会 · 长论文 · 分论坛报告",
+    "detail": "沈校亮、王晨悦 · 2024 年中国情报学年会 · 长论文 · 分会场报告",
     "sources": [
       {
         "label": "查看《情报理论与实践》期刊论文",
@@ -2222,7 +2222,7 @@
     "date_label": "2023年7月8日",
     "title": "Emphasizing Severity over Susceptibility: The Impact of Threat Warnings in Health Rumor Rebuttals",
     "role": "",
-    "detail": "Xiao-Liang Shen, You Wu · PACIS 2023 · 长论文 · 分论坛报告",
+    "detail": "Xiao-Liang Shen, You Wu · PACIS 2023 · 长论文 · 分会场报告",
     "sources": [
       {
         "label": "AIS 电子图书馆",
@@ -2254,7 +2254,7 @@
     "date_label": "2023年10月21日",
     "title": "Self-others (In)congruence and Intention to Correct Misinformation: A Polynomial Regression with Response Surface Analysis",
     "role": "",
-    "detail": "Xiao-Liang Shen, You Wu · CNAIS 2023 学术年会 · 长论文 · 分论坛报告",
+    "detail": "Xiao-Liang Shen, You Wu · CNAIS 2023 学术年会 · 长论文 · 分会场报告",
     "sources": [
       {
         "label": "CNAIS 2023 大会议程（第11页）",
@@ -2602,7 +2602,7 @@
     "date_label": "2022年12月4日",
     "title": "Empathic AI agents and Human-AI Relationship: Impact Mechanisms, Comparative Effects, and Journey Stage Differences",
     "role": "",
-    "detail": "Bo Yang, Yongqiang Sun, Xiao-Liang Shen · CNAIS 2022 学术年会 · 长论文 · 分论坛报告",
+    "detail": "Bo Yang, Yongqiang Sun, Xiao-Liang Shen · CNAIS 2022 学术年会 · 长论文 · 分会场报告",
     "sources": [
       {
         "label": "CNAIS 2022 录用论文目录",
@@ -2693,7 +2693,7 @@
   {
     "id": "teaching-market-research",
     "category": "teaching",
-    "subcategory": "课程建设",
+    "subcategory": "教学荣誉",
     "date": "2022",
     "date_label": "2022年",
     "title": "湖北高校省级一流本科课程《市场营销调研》",
@@ -2934,7 +2934,7 @@
     "date_label": "2021年7月30日",
     "title": "缺陷人工智能设计和不信任视角下用户对智能客服的抵制行为研究",
     "role": "",
-    "detail": "孙永强，杨波，沈校亮 · 中国系统工程学会数据科学与知识系统工程专业委员会第一届学术年会 · 长论文 · 分论坛报告",
+    "detail": "孙永强，杨波，沈校亮 · 中国系统工程学会数据科学与知识系统工程专业委员会第一届学术年会 · 长论文 · 分会场报告",
     "sources": []
   },
   {
@@ -3149,7 +3149,7 @@
     "date": "2020-01-07",
     "date_label": "2020.01.07",
     "role": "Y. Sun, N. Wang, Xiao-Liang Shen",
-    "detail": "Y. Sun、N. Wang 与沈校亮合著的论文获第53届夏威夷国际系统科学会议最佳论文奖提名。获大会录用为长论文，并作分论坛报告。",
+    "detail": "Y. Sun、N. Wang 与沈校亮合著的论文获第53届夏威夷国际系统科学会议最佳论文奖提名。获大会录用，并作分会场报告。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -3169,7 +3169,7 @@
     "date": "2020-01-07",
     "date_label": "2020.01.07",
     "role": "Xiao-Liang Shen, Y. Yang, Y. Sun, Y.J. Li, H. Liu",
-    "detail": "Xiao-Liang Shen, Y. Yang, Y. Sun, Y.J. Li, H. Liu · HICSS 2020 长论文 · 分论坛报告。",
+    "detail": "Xiao-Liang Shen, Y. Yang, Y. Sun, Y.J. Li, H. Liu · HICSS 2020 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -3185,7 +3185,7 @@
     "date": "2020-01-07",
     "date_label": "2020.01.07",
     "role": "Y. Sun, C. Zhao, Xiao-Liang Shen, N. Wang",
-    "detail": "Y. Sun, C. Zhao, Xiao-Liang Shen, N. Wang · HICSS 2020 长论文 · 分论坛报告。",
+    "detail": "Y. Sun, C. Zhao, Xiao-Liang Shen, N. Wang · HICSS 2020 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -3281,7 +3281,7 @@
     "date": "2019-12-15",
     "date_label": "2019.12.15",
     "role": "Y. Sun, W. Zou, N. Wang, Xiao-Liang Shen",
-    "detail": "Y. Sun, W. Zou, N. Wang, Xiao-Liang Shen · ICIS 2019 长论文 · 分论坛报告。",
+    "detail": "Y. Sun, W. Zou, N. Wang, Xiao-Liang Shen · ICIS 2019 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "AIS 原文",
@@ -3345,7 +3345,7 @@
     "date": "2019-07-08",
     "date_label": "2019.07.08",
     "role": "Y.J. Li, C.M.K. Cheung, Xiao-Liang Shen, M.K.O. Lee",
-    "detail": "Y.J. Li, C.M.K. Cheung, Xiao-Liang Shen, M.K.O. Lee · PACIS 2019 长论文 · 分论坛报告。",
+    "detail": "Y.J. Li, C.M.K. Cheung, Xiao-Liang Shen, M.K.O. Lee · PACIS 2019 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "大学学术成果库",
@@ -3601,7 +3601,7 @@
     "date": "2018-08-24",
     "date_label": "2018.08.24",
     "role": "Y.J. Li, Xiao-Liang Shen, C.M.K. Cheung,, M.K.O. Lee",
-    "detail": "Y.J. Li, Xiao-Liang Shen, C.M.K. Cheung,, M.K.O. Lee · CSIM 2018 长论文 · 分论坛报告。",
+    "detail": "Y.J. Li, Xiao-Liang Shen, C.M.K. Cheung,, M.K.O. Lee · CSIM 2018 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "武汉大学 · 论文成果",
@@ -3665,7 +3665,7 @@
     "date": "2018-03-29",
     "date_label": "2018.03.29",
     "role": "H. Zhang, Y. Zhao, F. Wang, A. Zhang, P. Yang, Xiao-Liang Shen",
-    "detail": "H. Zhang, Y. Zhao, F. Wang, A. Zhang, P. Yang, Xiao-Liang Shen · ICACI 2018 长论文 · 分论坛报告。",
+    "detail": "H. Zhang, Y. Zhao, F. Wang, A. Zhang, P. Yang, Xiao-Liang Shen · ICACI 2018 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -3845,7 +3845,7 @@
     "date": "2017-01-04",
     "date_label": "2017.01.04",
     "role": "Xiao-Liang Shen, Y.J. Li, Y. Sun, Z.J. Chen, K.Z.K. Zhang, S.J. Zhao",
-    "detail": "Xiao-Liang Shen, Y.J. Li, Y. Sun, Z.J. Chen, K.Z.K. Zhang, S.J. Zhao · HICSS 2017 长论文 · 分论坛报告。",
+    "detail": "Xiao-Liang Shen, Y.J. Li, Y. Sun, Z.J. Chen, K.Z.K. Zhang, S.J. Zhao · HICSS 2017 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -3940,7 +3940,7 @@
   {
     "id": "early-candlelight-mentor-2017",
     "category": "teaching",
-    "subcategory": "学生指导",
+    "subcategory": "教学荣誉",
     "title": "获武汉大学“烛光导航工程”优秀导航师称号",
     "date": "2017",
     "date_label": "2017",
@@ -4141,7 +4141,7 @@
     "date": "2016-01-05",
     "date_label": "2016.01.05",
     "role": "Y. Sun, Xiao-Liang Shen, N. Wang",
-    "detail": "Y. Sun, Xiao-Liang Shen, N. Wang · HICSS 2016 长论文 · 分论坛报告。",
+    "detail": "Y. Sun, Xiao-Liang Shen, N. Wang · HICSS 2016 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -4157,7 +4157,7 @@
     "date": "2016-01-05",
     "date_label": "2016.01.05",
     "role": "Y. Sun, D. Liu, Xiao-Liang Shen, X. Zhang, N. Wang",
-    "detail": "Y. Sun, D. Liu, Xiao-Liang Shen, X. Zhang, N. Wang · HICSS 2016 长论文 · 分论坛报告。",
+    "detail": "Y. Sun, D. Liu, Xiao-Liang Shen, X. Zhang, N. Wang · HICSS 2016 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -4421,7 +4421,7 @@
     "date": "2015-12-13",
     "date_label": "2015.12.13",
     "role": "Y. Sun, Xiao-Liang Shen, N. Wang",
-    "detail": "Y. Sun, Xiao-Liang Shen, N. Wang · ICIS 2015 长论文 · 分论坛报告。",
+    "detail": "Y. Sun, Xiao-Liang Shen, N. Wang · ICIS 2015 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "AIS 原文",
@@ -4485,7 +4485,7 @@
     "date": "2015-08-25",
     "date_label": "2015.08.25",
     "role": "Xiao-Liang Shen, Y.J. Li, Y. Sun",
-    "detail": "沈校亮、Y.J. Li 与 Y. Sun 合著的论文获第24届信息系统开发国际会议最佳论文奖。获大会录用为长论文，并作分论坛报告。",
+    "detail": "沈校亮、Y.J. Li 与 Y. Sun 合著的论文获第24届信息系统开发国际会议最佳论文奖。获大会录用，并作分会场报告。",
     "sources": [
       {
         "label": "武汉大学 · 论文成果",
@@ -4501,7 +4501,7 @@
     "date": "2015-07-06",
     "date_label": "2015.07.06",
     "role": "Xiao-Liang Shen, W. Gan, Y. Sun, N. Wang",
-    "detail": "Xiao-Liang Shen, W. Gan, Y. Sun, N. Wang · PACIS 2015 长论文 · 分论坛报告。",
+    "detail": "Xiao-Liang Shen, W. Gan, Y. Sun, N. Wang · PACIS 2015 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "AIS 原文",
@@ -4517,7 +4517,7 @@
     "date": "2015-07-06",
     "date_label": "2015.07.06",
     "role": "Xiao-Liang Shen, S. Ma, Y. Sun",
-    "detail": "Xiao-Liang Shen, S. Ma, Y. Sun · PACIS 2015 长论文 · 分论坛报告。",
+    "detail": "Xiao-Liang Shen, S. Ma, Y. Sun · PACIS 2015 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "AIS 会议论文集",
@@ -4537,7 +4537,7 @@
     "date": "2015-07-06",
     "date_label": "2015.07.06",
     "role": "L. Zhan, N. Wang, Xiao-Liang Shen, Y. Sun",
-    "detail": "L. Zhan, N. Wang, Xiao-Liang Shen, Y. Sun · PACIS 2015 长论文 · 分论坛报告。",
+    "detail": "L. Zhan, N. Wang, Xiao-Liang Shen, Y. Sun · PACIS 2015 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "AIS 会议论文集",
@@ -4604,7 +4604,7 @@
   {
     "id": "early-undergraduate-thesis-2015",
     "category": "teaching",
-    "subcategory": "学生指导",
+    "subcategory": "教学荣誉",
     "title": "指导论文获湖北省优秀学士学位论文",
     "date": "2015",
     "date_label": "2015",
@@ -4725,7 +4725,7 @@
     "date": "2014-09-20",
     "date_label": "2014.09.20",
     "role": "Xiao-Liang Shen, W. Gan",
-    "detail": "Xiao-Liang Shen, W. Gan · 2014 年中国管理科学与工程学会年会 长论文 · 分论坛报告。",
+    "detail": "Xiao-Liang Shen, W. Gan · 2014 年中国管理科学与工程学会年会 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "武汉大学 · 论文成果",
@@ -4757,7 +4757,7 @@
     "date": "2014-06-24",
     "date_label": "2014.06.24",
     "role": "Y. Sun, N. Wang, Xiao-Liang Shen",
-    "detail": "Y. Sun, N. Wang, Xiao-Liang Shen · PACIS 2014 长论文 · 分论坛报告。",
+    "detail": "Y. Sun, N. Wang, Xiao-Liang Shen · PACIS 2014 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "论文目录",
@@ -4777,7 +4777,7 @@
     "date": "2014-01-06",
     "date_label": "2014.01.06",
     "role": "Xiao-Liang Shen, K. Zhang, S. Zhao",
-    "detail": "Xiao-Liang Shen, K. Zhang, S. Zhao · HICSS 2014 长论文 · 分论坛报告。",
+    "detail": "Xiao-Liang Shen, K. Zhang, S. Zhao · HICSS 2014 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "出版原文",
@@ -4793,7 +4793,7 @@
     "date": "2014-01-06",
     "date_label": "2014.01.06",
     "role": "J. Chen, Xiao-Liang Shen, Z. Chen",
-    "detail": "J. Chen, Xiao-Liang Shen, Z. Chen · HICSS 2014 长论文 · 分论坛报告。",
+    "detail": "J. Chen, Xiao-Liang Shen, Z. Chen · HICSS 2014 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -4809,7 +4809,7 @@
     "date": "2014-01-06",
     "date_label": "2014.01.06",
     "role": "C. Zhao, H. Liu, Q. Huang, L. Liang, Xiao-Liang Shen",
-    "detail": "C. Zhao, H. Liu, Q. Huang, L. Liang, Xiao-Liang Shen · HICSS 2014 长论文 · 分论坛报告。",
+    "detail": "C. Zhao, H. Liu, Q. Huang, L. Liang, Xiao-Liang Shen · HICSS 2014 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -4893,7 +4893,7 @@
     "date": "2013-06-18",
     "date_label": "2013.06.18",
     "role": "Y. Sun, Xiao-Liang Shen, N. Wang",
-    "detail": "Y. Sun, Xiao-Liang Shen, N. Wang · PACIS 2013 长论文 · 分论坛报告。",
+    "detail": "Y. Sun, Xiao-Liang Shen, N. Wang · PACIS 2013 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "AIS 原文",
@@ -4909,7 +4909,7 @@
     "date": "2013-05-25",
     "date_label": "2013.05.25",
     "role": "S. Ma, Xiao-Liang Shen",
-    "detail": "S. Ma, Xiao-Liang Shen · WHICEB 2013 长论文 · 分论坛报告。",
+    "detail": "S. Ma, Xiao-Liang Shen · WHICEB 2013 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "武汉大学 · 论文成果",
@@ -5217,7 +5217,7 @@
     "date": "2011-01-18",
     "date_label": "2011.01.18",
     "role": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee",
-    "detail": "沈校亮、C.M.K. Cheung 与 M.K.O. Lee 合著的论文获 e-CASE & e-Tech 2011 杰出论文奖。获大会录用为长论文，并作分论坛报告。",
+    "detail": "沈校亮、C.M.K. Cheung 与 M.K.O. Lee 合著的论文获 e-CASE & e-Tech 2011 杰出论文奖。获大会录用，并作分会场报告。",
     "sources": [
       {
         "label": "武汉大学 · 论文成果",
@@ -5301,7 +5301,7 @@
     "date": "2010-01-05",
     "date_label": "2010.01.05",
     "role": "K. Zhang, M.K.O. Lee, C.M.K. Cheung, Xiao-Liang Shen, X. Jin, H. Chen",
-    "detail": "K. Zhang, M.K.O. Lee, C.M.K. Cheung, Xiao-Liang Shen, X. Jin, H. Chen · HICSS 2010 长论文 · 分论坛报告。",
+    "detail": "K. Zhang, M.K.O. Lee, C.M.K. Cheung, Xiao-Liang Shen, X. Jin, H. Chen · HICSS 2010 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -5353,7 +5353,7 @@
     "date": "2009-12-15",
     "date_label": "2009.12.15",
     "role": "Xiao-Liang Shen, M.K.O. Lee, C.M.K. Cheung, H. Chen",
-    "detail": "Xiao-Liang Shen, M.K.O. Lee, C.M.K. Cheung, H. Chen · ICIS 2009 长论文 · 分论坛报告。",
+    "detail": "Xiao-Liang Shen, M.K.O. Lee, C.M.K. Cheung, H. Chen · ICIS 2009 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "大学学术成果库",
@@ -5369,7 +5369,7 @@
     "date": "2009-11-30",
     "date_label": "2009.11.30",
     "role": "Xiao-Liang Shen, M.K.O. Lee, C.M.K. Cheung, H. Chen",
-    "detail": "Xiao-Liang Shen, M.K.O. Lee, C.M.K. Cheung, H. Chen · ICEB 2009 长论文 · 分论坛报告。",
+    "detail": "Xiao-Liang Shen, M.K.O. Lee, C.M.K. Cheung, H. Chen · ICEB 2009 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "AIS 原文",
@@ -5385,7 +5385,7 @@
     "date": "2008-01-07",
     "date_label": "2008.01.07",
     "role": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee, W. Wang",
-    "detail": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee, W. Wang · HICSS 2008 长论文 · 分论坛报告。",
+    "detail": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee, W. Wang · HICSS 2008 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -5401,7 +5401,7 @@
     "date": "2007-07-28",
     "date_label": "2007.07.28",
     "role": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee, W. Wang",
-    "detail": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee, W. Wang · ICE-B 2007 长论文 · 分论坛报告。",
+    "detail": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee, W. Wang · ICE-B 2007 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "武汉大学 · 论文成果",
@@ -5417,7 +5417,7 @@
     "date": "2007-07-04",
     "date_label": "2007.07.04",
     "role": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee, W. Wang",
-    "detail": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee, W. Wang · PACIS 2007 长论文 · 分论坛报告。",
+    "detail": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee, W. Wang · PACIS 2007 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "武汉大学 · 论文成果",
@@ -5433,7 +5433,7 @@
     "date": "2007-06-07",
     "date_label": "2007.06.07",
     "role": "C.M.K. Cheung, Xiao-Liang Shen, M.K.O. Lee, W. Wang",
-    "detail": "C.M.K. Cheung, Xiao-Liang Shen, M.K.O. Lee, W. Wang · ECIS 2007 长论文 · 分论坛报告。",
+    "detail": "C.M.K. Cheung, Xiao-Liang Shen, M.K.O. Lee, W. Wang · ECIS 2007 长论文 · 分会场报告。",
     "sources": [
       {
         "label": "大学学术成果库",
@@ -5473,7 +5473,7 @@
     "date": "2026-07-17",
     "date_label": "2026年7月17日至20日",
     "role": "",
-    "detail": "2026年7月17日至20日，2026年中国情报学年会暨情报学与情报工作发展论坛、第十六届全国情报学博士生学术论坛在江苏南京举行。沈校亮、陈序文、王晨悦合著的论文《听觉模态对多模态AIGC内容真伪辨识的独立增量效应与作用边界》获大会录用为长论文，并作分论坛报告。",
+    "detail": "2026年7月17日至20日，2026年中国情报学年会暨情报学与情报工作发展论坛、第十六届全国情报学博士生学术论坛在江苏南京举行。沈校亮、陈序文、王晨悦合著的论文《听觉模态对多模态AIGC内容真伪辨识的独立增量效应与作用边界》获大会录用，并作分会场报告。",
     "sources": [
       {
         "label": "南京大学信息管理学院 · 年会报道",
@@ -5489,7 +5489,7 @@
     "date": "2026-07-17",
     "date_label": "2026年7月17日至20日",
     "role": "",
-    "detail": "2026年7月17日至20日，2026年中国情报学年会暨情报学与情报工作发展论坛、第十六届全国情报学博士生学术论坛在江苏南京举行。沈校亮、陈序文、雷雪、刘敏健合著的论文《从零散错误到聚集型失真：中文学术论文幽灵引文的新形态》获大会录用为长论文，并作分论坛报告。",
+    "detail": "2026年7月17日至20日，2026年中国情报学年会暨情报学与情报工作发展论坛、第十六届全国情报学博士生学术论坛在江苏南京举行。沈校亮、陈序文、雷雪、刘敏健合著的论文《从零散错误到聚集型失真：中文学术论文幽灵引文的新形态》获大会录用，并作分会场报告。",
     "sources": [
       {
         "label": "南京大学信息管理学院 · 年会报道",

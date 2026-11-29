@@ -9,9 +9,10 @@ import re
 import stat
 import zipfile
 
+from archive_labels import TAGS, tag_link
 from build_facts import build_facts, load_records
 from build_links import set_link_targets
-from build_news import CONFERENCE_TYPES, HISTORY, JOURNAL_TYPES, LAST_HISTORICAL_YEAR, PAPER_TYPES, build_news
+from build_news import CONFERENCE_TYPES, HISTORY, LAST_HISTORICAL_YEAR, ORAL_ACCEPTANCE, PAPER_TYPES, build_news
 from build_research import build_research
 
 
@@ -30,7 +31,7 @@ NAME = re.compile(r'[A-Za-z0-9][A-Za-z0-9._-]{0,119}\Z')
 
 def archive_entries(path):
     source = path.read_text(encoding='utf-8')
-    matches = re.findall(r'<li\s+id="([a-z0-9-]+)"[^>]*>(.*?)</li>', source, re.S)
+    matches = re.findall(r'<li\s+[^>]*?\bid="([a-z0-9-]+)"[^>]*>(.*?)</li>', source, re.S)
     entries = dict(matches)
     if len(entries) != len(matches):
         raise ValueError(f'Duplicate archive entries in {path.name}')
@@ -51,8 +52,14 @@ def validate_archive(site):
         raise ValueError('Records missing from News: ' + ', '.join(sorted(missing_news)))
 
     research = archive_entries(site / 'research.html')
+    facts = archive_entries(site / 'facts.html')
     for row in records:
         rid = row['id']
+        label = TAGS[row['subcategory']]
+        if tag_link(label, 'facts.html', 'fact-tag') not in facts.get(f'record-{rid}', ''):
+            raise ValueError(f'Missing record tag link: {rid}')
+        if rid in news and tag_link(label, 'news.html', 'news-date-label') not in news[rid]:
+            raise ValueError(f'Use the same tag link in news and records: {rid}')
         opening = re.search(r'<li id="' + re.escape(rid) + r'"[^>]*>', news_source)
         if opening and row['date'] and row['date'][:4] <= LAST_HISTORICAL_YEAR:
             if f'data-year="{HISTORY}"' not in opening[0]:
@@ -67,10 +74,15 @@ def validate_archive(site):
         headline = re.search(r'class="entry-title"[^>]*>([^<]+)</a>', news[rid])
         if not headline or row['title'] not in unescape(headline.group(1)):
             raise ValueError(f'Include the full paper title in its news headline: {rid}')
-        if row['subcategory'] in JOURNAL_TYPES | CONFERENCE_TYPES:
-            label = '期刊论文' if row['subcategory'] in JOURNAL_TYPES else '会议论文'
-            if not re.search(r'class="news-date-label"[^>]*>' + label + r'</(?:a|small)>', news[rid]):
-                raise ValueError(f'Use the publication type as the news tag: {rid}')
+        if row['subcategory'] in CONFERENCE_TYPES:
+            if '分会导言' in row['detail']:
+                status = '论文集'
+            elif row['subcategory'] == '会议海报':
+                status = '录用为海报'
+            else:
+                status = ORAL_ACCEPTANCE
+            if not unescape(headline[1]).endswith(status):
+                raise ValueError(f'Use the standard conference news wording: {rid}')
         if row['subcategory'] == '期刊录用':
             citations = re.findall(r'《([^》]+)》', row['title'])
             paper = unescape(research[f'paper-{rid}'])
@@ -114,8 +126,8 @@ def public_files(site):
 def build():
     build_research(ROOT / 'site')
     build_news(ROOT / 'site', archive_entries(ROOT / 'site' / 'research.html'))
-    validate_archive(ROOT / 'site')
     build_facts(ROOT / 'site')
+    validate_archive(ROOT / 'site')
     files = public_files(ROOT / 'site')
     version_page_assets(files)
     set_link_targets(files)
