@@ -64,6 +64,13 @@ def validate_archive(site):
             raise ValueError(f'Missing record tag link: {rid}')
         if rid in news and tag_link(label, 'news.html', 'news-date-label') not in news[rid]:
             raise ValueError(f'Use the same tag link in news and records: {rid}')
+        if row['subcategory'] == '竞赛指导':
+            title = row['title']
+            headline = re.search(r'class="entry-title"[^>]*>([^<]+)</a>', news[rid])
+            if not title.startswith('指导') or not headline or unescape(headline[1]) != title:
+                raise ValueError(f'Use one competition guidance headline: {rid}')
+            if not re.fullmatch(r'\d{4}年\d{1,2}月(?:\d{1,2}日)?', row['date_label'] or ''):
+                raise ValueError(f'Use a plain month or date for the competition award: {rid}')
         opening = re.search(r'<li id="' + re.escape(rid) + r'"[^>]*>', news_source)
         if opening and row['date'] and row['date'][:4] <= LAST_HISTORICAL_YEAR:
             if f'data-year="{HISTORY}"' not in opening[0]:

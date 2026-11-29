@@ -18,6 +18,8 @@ DATE_LABEL = re.compile(r'<(?:a|small) class="news-date-label"[^>]*>[^<]+</(?:a|
 BASE_CATEGORY = re.compile(r'(<a\b[^>]*class="category"[^>]*>)[^<]+</a>')
 TIME = r'<time datetime="[^"]+">[^<]+</time>'
 ENTRY_DATES = re.compile(TIME + rf'(?:<br>{TIME})*')
+AWARD_ENTRY = re.compile(r'<li id="award-([a-z0-9-]+)"[^>]*>.*?</li>', re.S)
+AWARD_TITLE = re.compile(r'(<a\b[^>]*class="award-title"[^>]*>)([^<]+)(</a>)')
 
 
 def category_label(row):
@@ -116,6 +118,30 @@ def build_news(site, papers):
     path.write_text(format_entries(updated, by_id, events), encoding='utf-8')
     home = site / 'index.html'
     home.write_text(format_entries(home.read_text(encoding='utf-8'), by_id, events), encoding='utf-8')
+    sync_competition_pages(site, by_id)
+
+
+def sync_competition_pages(site, by_id):
+    def update_award(match):
+        entry = match[0]
+        row = by_id.get(match[1])
+        if not row or row['subcategory'] != '竞赛指导' or 'class="award-project-links"' in entry:
+            return entry
+        return update_award_copy(entry, row, AWARD_TITLE)
+
+    for page in ('teaching.html', 'honors.html'):
+        path = site / page
+        source = path.read_text(encoding='utf-8')
+        path.write_text(AWARD_ENTRY.sub(update_award, source), encoding='utf-8')
+
+
+def update_award_copy(entry, row, heading):
+    match = heading.search(entry)
+    if not match:
+        raise ValueError(f'Competition entry has no heading: {row["id"]}')
+    title = f'{match[1]}{escape(row["title"])}{match[3]}'
+    body = re.sub(r'^\s*<p>.*?</p>', '', entry[match.end():], count=1, flags=re.S)
+    return entry[:match.start()] + title + f'<p>{escape(row["detail"])}</p>' + body
 
 
 def format_entries(source, by_id, events):
@@ -134,6 +160,10 @@ def format_entries(source, by_id, events):
         entry = BASE_CATEGORY.sub(breadcrumb, entry, count=1)
         label = TAGS[row['subcategory']]
         entry = DATE_LABEL.sub(lambda _: tag_link(label, 'news.html', 'news-date-label'), entry, count=1)
+        if row['subcategory'] == '竞赛指导':
+            date = row['date']
+            date_html = f'<time datetime="{escape(date)}">{escape(date.replace("-", "."))}</time>'
+            return ENTRY_DATES.sub(date_html, update_award_copy(entry, row, HEADLINE), count=1)
         if row['subcategory'] not in CONFERENCE_TYPES:
             return entry
         event = events[rid]
