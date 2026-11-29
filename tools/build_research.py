@@ -8,6 +8,7 @@ from build_facts import load_records
 
 SECTION_END = '</section>'
 PAPER_LIST = re.compile(r'<li id="paper-([a-z0-9-]+)"[^>]*>.*?</li>', re.S)
+PUBLICATION_SUMMARY = re.compile(r'(<p id="publication-summary">).*?(</p>)')
 
 
 def replace_section(source, section_id, render):
@@ -33,6 +34,7 @@ def build_research(site):
 
     def publications(section):
         groups = []
+        accepted_count = 0
         for paper in PAPER_LIST.finditer(section):
             rid = paper[1]
             row = by_id.get(rid)
@@ -47,11 +49,19 @@ def build_research(site):
                 else:
                     entry = entry[:-len('</li>')] + f'<p class="source-address">{link}</p></li>'
             groups.append((row['date'], entry))
+            if row['subcategory'] == '期刊录用':
+                accepted_count += 1
         if not groups or len(groups) != section.count('<li id="paper-'):
             raise ValueError('Could not read the research publication list')
         years = sorted({date[:4] for date, _ in groups}, reverse=True)
         nav = ''.join(f'<a href="#pub-{year}">{year}</a>' for year in years)
         head = section.split('<nav class="year-links"', 1)[0]
+        summary = f'自 {years[-1]} 年至今，本页累计收录各类论文与著作 <strong>{len(groups)} 项</strong>'
+        if accepted_count:
+            summary += f'，其中 {accepted_count} 项已录用待刊'
+        head, summary_count = PUBLICATION_SUMMARY.subn(rf'\g<1>{summary}。\g<2>', head)
+        if summary_count != 1:
+            raise ValueError('Expected one publication summary above the year links')
         return (head + f'<nav class="year-links" aria-label="按年份跳转">{nav}</nav>\n'
                 + '\n'.join(group_records(groups, heading_id='pub-', list_class='publication-list')))
 
