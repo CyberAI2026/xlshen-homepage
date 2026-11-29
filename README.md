@@ -32,6 +32,8 @@
 
 ## 构建与发布
 
+教学页的竞赛汇总从 `site/teaching.html` 的“学生竞赛指导”栏目生成。收录湖北省赛或国赛等级奖时，在该奖项的 `li` 上填写 `data-competition-team`、`data-competition-level`（`hubei` 或 `national`）和 `data-competition-rank`（如 `first` 或 `special`）。同一团队的奖项使用同一个团队标识。校赛、创意创新等单项奖和指导教师奖沿用普通条目。
+
 在仓库根目录运行以下命令，生成事实页、本地完整发布包 `site.zip`、`release-parts/` 下的 8 MiB 分片及记录各分片和整包 SHA-256 的 `release.json`。
 
 ```sh
