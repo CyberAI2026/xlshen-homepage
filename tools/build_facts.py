@@ -64,11 +64,9 @@ def load_records(site):
     return records
 
 
-def record_html(row):
-    tag = tag_link(TAGS[row["subcategory"]], "facts.html", "fact-tag")
-    date_label = escape(row["date_label"] or row["date"] or "日期未载")
-    sources = []
-    for src in row["sources"]:
+def source_links(sources, css_class=""):
+    links = []
+    for src in sources:
         label = escape(src["label"])
         url = src["url"]
         external = urlsplit(url).scheme in {"http", "https"}
@@ -82,13 +80,21 @@ def record_html(row):
         tooltip = f' title="{note}"' if note else ""
         if external:
             address = escape(url, quote=True)
-            sources.append(f'<a class="external-source" href="{address}"{action}{tooltip}>'
-                           f'<span class="source-name">{label}</span><bdi class="source-url" dir="ltr">{address}</bdi></a>')
+            classes = ' '.join(filter(None, (css_class, 'external-source')))
+            links.append(f'<a class="{classes}" href="{address}"{action}{tooltip}>'
+                         f'<span class="source-name">{label}</span><bdi class="source-url" dir="ltr">{address}</bdi></a>')
         else:
-            sources.append(f'<a href="{escape(url, quote=True)}"{action}{tooltip}>{label}</a>')
+            classes = f' class="{css_class}"' if css_class else ""
+            links.append(f'<a{classes} href="{escape(url, quote=True)}"{action}{tooltip}>{label}</a>')
         if src.get("show_note"):
-            sources.append(f'<small class="citation-note">{note}</small>')
-    links = " ".join(sources)
+            links.append(f'<small class="citation-note">{note}</small>')
+    return " ".join(links)
+
+
+def record_html(row):
+    tag = tag_link(TAGS[row["subcategory"]], "facts.html", "fact-tag")
+    date_label = escape(row["date_label"] or row["date"] or "日期未载")
+    links = source_links(row["sources"])
     role = f'\n        <p class="fact-role"><span>角色</span>　{escape(row["role"])}</p>' if row["role"] else ""
     year = escape(row["date"][:4]) if row["date"] else "current"
     rid = row["id"]

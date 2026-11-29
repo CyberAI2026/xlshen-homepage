@@ -3,7 +3,7 @@ from html import escape, unescape
 import re
 
 from archive_labels import TAGS, tag_link
-from build_facts import CATEGORIES, load_records
+from build_facts import CATEGORIES, load_records, source_links
 from conference_schedule import CONFERENCE_TYPES, conference_lead, load_conference_events, news_date_html
 
 
@@ -75,6 +75,8 @@ def historical_record(row, paper, event):
         related = f'<a class="source" href="research.html#paper-{rid}">查看科研论文列表</a>'
     elif category == 'research' and kind == '研究项目':
         related = f'<a class="source" href="research.html#project-{rid}">查看科研项目</a>'
+    elif label == '学术荣誉' and any(src['url'].startswith('assets/') for src in row['sources']):
+        related = source_links(row['sources'], css_class='source')
     links = f'<p class="source-address">{related}</p>' if related else ''
     return (
         f'<li id="{rid}" data-category="{category}" data-year="{HISTORY}">'
