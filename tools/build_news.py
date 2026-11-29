@@ -28,7 +28,15 @@ def historical_record(row, paper):
     if kind in CONFERENCE_TYPES and paper:
         venue = re.search(r'<p class="paper-meta"><em>([^<]+)</em>', paper)
         if venue:
-            title = f'论文《{title}》获 {unescape(venue[1])} 录用'
+            if '分会导言' in detail:
+                title = f'分会导言《{title}》收录于 {unescape(venue[1])} 论文集'
+            else:
+                status = '录用'
+                if kind == '会议海报':
+                    status = '录用为海报'
+                elif '长论文' in detail and '分论坛报告' in detail:
+                    status = '录用为长论文，并作分论坛报告'
+                title = f'论文《{title}》获 {unescape(venue[1])} {status}'
 
     category_label = CATEGORIES[category][0]
     if label != category_label:
