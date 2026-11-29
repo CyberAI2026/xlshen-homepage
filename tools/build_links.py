@@ -1,10 +1,10 @@
 """Set the tab behavior for links in the released HTML."""
 
-from html import escape
+from html import escape, unescape
 from html.parser import HTMLParser
 from pathlib import PurePosixPath
 import re
-from urllib.parse import urlsplit
+from urllib.parse import urlencode, urlsplit
 
 
 PREVIEWABLE = {'.pdf', '.png', '.jpg', '.jpeg', '.webp', '.gif'}
@@ -24,7 +24,7 @@ class LinkTargets(HTMLParser):
             return
         attrs = dict(attrs)
         href = attrs.get('href')
-        if not href or 'skip' in (attrs.get('class') or '').split():
+        if not href or 'data-news-tag' in attrs or 'skip' in (attrs.get('class') or '').split():
             return
         if self.page == EXPERIMENT_PAGE and href.startswith('#'):
             return
@@ -52,11 +52,21 @@ class LinkTargets(HTMLParser):
         self.edits.append((offset, len(original), updated))
 
 
+def news_tag_link(match):
+    label = unescape(match[1])
+    href = 'news.html?' + urlencode({'tag': label})
+    return (f'<a class="news-date-label" data-news-tag="{escape(label, quote=True)}" '
+            f'href="{escape(href, quote=True)}">{escape(label)}</a>')
+
+
 def set_link_targets(files):
     for name, path in files.items():
         if path.suffix != '.html':
             continue
-        source = path.read_text(encoding='utf-8')
+        original = path.read_text(encoding='utf-8')
+        source = original
+        if name == 'news.html':
+            source = re.sub(r'<small class="news-date-label">([^<]+)</small>', news_tag_link, source)
         parser = LinkTargets(source, name)
         parser.feed(source)
         parser.close()
@@ -67,4 +77,6 @@ def set_link_targets(files):
                 parts.extend((source[start:offset], updated))
                 start = offset + length
             parts.append(source[start:])
-            path.write_text(''.join(parts), encoding='utf-8')
+            source = ''.join(parts)
+        if source != original:
+            path.write_text(source, encoding='utf-8')
