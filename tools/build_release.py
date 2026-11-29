@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the public homepage release. Requires Python 3.8 or newer."""
 import hashlib
-from html import unescape
+from html import escape, unescape
 import io
 import json
 from pathlib import Path
@@ -14,6 +14,7 @@ from build_facts import build_facts, load_records
 from build_links import set_link_targets
 from build_news import CONFERENCE_TYPES, HISTORY, LAST_HISTORICAL_YEAR, ORAL_ACCEPTANCE, PAPER_TYPES, build_news
 from build_research import build_research
+from conference_schedule import archive_date, conference_lead, load_conference_events, news_date_html
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -40,6 +41,9 @@ def archive_entries(path):
 
 def validate_archive(site):
     records = load_records(site)
+    events = load_conference_events()
+    if set(events) != {r['id'] for r in records if r['subcategory'] in CONFERENCE_TYPES}:
+        raise ValueError('Conference schedules must cover the current conference records')
     news_path = site / 'news.html'
     news = archive_entries(news_path)
     news_source = news_path.read_text(encoding='utf-8')
@@ -69,8 +73,12 @@ def validate_archive(site):
         if row['subcategory'] not in PAPER_TYPES:
             continue
         check_research_links(research, news, 'paper', rid)
-        if row['subcategory'] in CONFERENCE_TYPES and f'<time datetime="{row["date"]}">' not in news[rid]:
-            raise ValueError(f'Use the conference date in its news entry: {rid}')
+        if row['subcategory'] in CONFERENCE_TYPES:
+            event = events[rid]
+            if row['date'] != event['sessions'][0]['start'] or row['date_label'] != archive_date(event):
+                raise ValueError(f'Use the same conference date range in all archives: {rid}')
+            if news_date_html(event) not in news[rid] or f'<p>{escape(conference_lead(event))}' not in news[rid]:
+                raise ValueError(f'Include the conference dates and location in its news entry: {rid}')
         headline = re.search(r'class="entry-title"[^>]*>([^<]+)</a>', news[rid])
         if not headline or row['title'] not in unescape(headline.group(1)):
             raise ValueError(f'Include the full paper title in its news headline: {rid}')
