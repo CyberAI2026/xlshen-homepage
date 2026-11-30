@@ -56,8 +56,11 @@
     const prefix = 'qa-ref-' + (++turnNumber) + '-';
     citeText(output.answer, sources, box, prefix);
     if (sources.length) {
-      const detail = node('details', 'qa-suggestion');
-      detail.append(node('summary', '', '论文出处（' + sources.length + '）'));
+      const detail = node('section', 'qa-suggestion');
+      const heading = node('h3', 'qa-source-title', '论文出处（' + sources.length + '）');
+      heading.id = prefix + 'heading';
+      detail.setAttribute('aria-labelledby', heading.id);
+      detail.append(heading);
       const list = node('ol');
       for (const [i, s] of sources.entries()) {
         const li = node('li');
@@ -143,7 +146,6 @@
     const target = document.getElementById(cite.dataset.reference);
     if (!target) return;
     e.preventDefault();
-    target.closest('details').open = true;
     target.focus({preventScroll:true});
     target.scrollIntoView({block:'nearest'});
   });
