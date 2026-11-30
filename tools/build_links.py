@@ -26,7 +26,7 @@ class LinkTargets(HTMLParser):
         href = attrs.get('href')
         if not href or 'data-archive-tag' in attrs or 'skip' in (attrs.get('class') or '').split():
             return
-        if self.page == EXPERIMENT_PAGE and href.startswith('#'):
+        if href.startswith('#') and (self.page == EXPERIMENT_PAGE or attrs.get('target') == '_self'):
             return
         url = urlsplit(href)
         if url.scheme not in ('', 'http', 'https'):
