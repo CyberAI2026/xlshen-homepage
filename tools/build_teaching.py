@@ -5,6 +5,7 @@ import re
 
 from build_facts import load_records, source_links
 from build_research import PAPER_LIST, group_records, replace_section
+from competition_awards import award_alias_markup, grouped_awards
 
 
 STUDENT_RESULTS = re.compile(r'<section\b[^>]*\bid="students"[^>]*>.*?</section>', re.S)
@@ -51,16 +52,6 @@ COMPETITION_BRIEFS = {
     'teaching-market-survey-final-2026': '曾伏娥、徐晓辉、沈校亮共同指导的“薅羊毛小分队”团队获第十六届“正大杯”全国大学生市场调查与分析大赛本科组全国一等奖。',
     'huoshanbei-luojia-xinqiao-2026': '沈校亮指导的学生团队凭《珞珈心桥》获武汉大学首届“火山杯”AI智能体创新设计大赛一等奖及最佳人文奖。',
     'teaching-market-survey-hubei-2026': '沈校亮指导的“藕遇江城”团队获第十六届“正大杯”全国大学生市场调查与分析大赛本科组湖北赛区一等奖。',
-    'sanchuang-shiji-national-innovation-2025': '贺超城、沈校亮共同指导的“单击此处添加标题”团队获第十五届三创赛常规赛全国总决赛最佳创新奖。',
-    'sanchuang-shiji-national-creativity-2025': '贺超城、沈校亮共同指导的“单击此处添加标题”团队获第十五届三创赛常规赛全国总决赛最佳创意奖。',
-    'fact-9adbd6a8a7a3c1': '沈校亮与王楠共同指导的“虚假寿司”团队获第十五届三创赛商务大数据分析实战赛全国总决赛一等奖。',
-    'fact-ec293fd07ed681': '贺超城、沈校亮共同指导的“单击此处添加标题”团队获第十五届三创赛常规赛全国总决赛一等奖。',
-    'excellent-sanchuang-instructor-2025': '沈校亮因指导“虚假寿司”团队获第十五届三创赛商务大数据分析实战赛全国总决赛优秀指导教师奖。',
-    'sanchuang-shiji-national-instructor-2025': '沈校亮因指导“单击此处添加标题”团队获第十五届三创赛常规赛全国总决赛优秀指导教师奖。',
-    'sanchuang-shiji-hubei-2025': '贺超城、沈校亮共同指导的“单击此处添加标题”团队获第十五届三创赛常规赛湖北赛区特等奖。',
-    'sanchuang-byd-hubei-2025': '沈校亮与王楠共同指导的“虚假寿司”团队获第十五届三创赛商务大数据分析实战赛湖北赛区一等奖。',
-    'sanchuang-shiji-hubei-instructor-2025': '沈校亮因指导“单击此处添加标题”团队获第十五届三创赛常规赛湖北赛区最佳指导教师奖。',
-    'sanchuang-byd-hubei-instructor-2025': '沈校亮因指导“虚假寿司”团队获第十五届三创赛商务大数据分析实战赛湖北赛区优秀指导教师奖。',
     'sanchuang-silu-national-instructor-2024': '贺超城、沈校亮因指导“丝路小纵队”团队获第十四届三创赛常规赛全国总决赛优秀指导教师奖。',
     'teaching-sanchuang-national-2024': '沈校亮与贺超城共同指导的“丝路小纵队”团队获第十四届三创赛常规赛全国总决赛一等奖。',
     'teaching-sanchuang-hubei-2024': '沈校亮与贺超城共同指导的“丝路小纵队”团队获第十四届三创赛常规赛湖北赛区特等奖。',
@@ -153,17 +144,21 @@ def teaching_research(site, by_id):
 
 def teaching_activities(by_id):
     entries = []
-    competitions = tuple(rid for rid, row in by_id.items()
-                         if row['category'] == 'teaching' and row['subcategory'] == '竞赛指导')
-    for rid in (*TEACHING_ACTIVITIES, *competitions):
-        row = by_id[rid]
+    groups = grouped_awards(by_id)
+    grouped_ids = {*groups, *(rid for group in groups.values() for rid in group['aliases'])}
+    competitions = (row for rid, row in by_id.items() if rid not in grouped_ids
+                    and row['category'] == 'teaching' and row['subcategory'] == '竞赛指导')
+    activities = (by_id[rid] for rid in TEACHING_ACTIVITIES)
+    for row in (*activities, *groups.values(), *competitions):
+        rid = row['id']
         date = ACTIVITY_DATE_RANGES.get(rid, row['date_label'])
         detail = re.sub(r'^(?:\d{4}年)?\d{1,2}月\d{1,2}日(?:至(?:\d{1,2}月)?\d{1,2}日)?，',
-                        '', COMPETITION_BRIEFS.get(rid, row['detail']))
-        sources = '' if rid in competitions else source_links(row['sources'], css_class='source')
+                        '', row.get('brief', COMPETITION_BRIEFS.get(rid, row['detail'])))
+        sources = '' if row['subcategory'] == '竞赛指导' else source_links(row['sources'], css_class='source')
         link = f'<a class="source" href="news.html#{rid}">查看动态</a>'
         anchor = 'project-' + rid if rid == 'student-innovation-online-class-2022' else rid
-        entry = (f'<li id="{anchor}"><p><time datetime="{row["date"]}">{escape(date)}</time>，'
+        aliases = award_alias_markup(row.get('aliases', ()))
+        entry = (f'<li id="{anchor}">{aliases}<p><time datetime="{row["date"]}">{escape(date)}</time>，'
                  f'{escape(detail)}</p>{sources} {link}</li>')
         entries.append((row['date'], entry))
     return ('<section class="block" id="academic-records"><h2>教学与人才培养</h2>\n'

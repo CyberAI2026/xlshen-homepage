@@ -16,6 +16,7 @@ from build_news import CONFERENCE_TYPES, HISTORY, LAST_HISTORICAL_YEAR, ORAL_ACC
 from build_research import build_research
 from build_service import build_service
 from build_teaching import build_teaching
+from competition_awards import award_alias_markup, grouped_awards
 from conference_schedule import archive_date, conference_lead, load_conference_events, news_date_html
 
 
@@ -59,6 +60,11 @@ def validate_archive(site):
 
     research = archive_entries(site / 'research.html')
     facts = archive_entries(site / 'facts.html')
+    competition_groups = grouped_awards({row['id']: row for row in records})
+    competition_aliases = {rid for group in competition_groups.values() for rid in group['aliases']}
+    for lead, group in competition_groups.items():
+        if award_alias_markup(group['aliases']) not in news.get(lead, ''):
+            raise ValueError(f'Keep all competition award anchors in the grouped news item: {lead}')
     for row in records:
         rid = row['id']
         label = TAGS[row['subcategory']]
@@ -67,10 +73,11 @@ def validate_archive(site):
         if rid in news and tag_link(label, 'news.html', 'news-date-label') not in news[rid]:
             raise ValueError(f'Use the same tag link in news and records: {rid}')
         if row['subcategory'] == '竞赛指导':
-            title = row['title']
-            headline = re.search(r'class="entry-title"[^>]*>([^<]+)</a>', news[rid])
-            if not title.startswith('指导') or not headline or unescape(headline[1]) != title:
-                raise ValueError(f'Use one competition guidance headline: {rid}')
+            if rid not in competition_aliases:
+                title = competition_groups.get(rid, row)['title']
+                headline = re.search(r'class="entry-title"[^>]*>([^<]+)</a>', news.get(rid, ''))
+                if not title.startswith('指导') or not headline or unescape(headline[1]) != title:
+                    raise ValueError(f'Use one competition guidance headline: {rid}')
             if not re.fullmatch(r'\d{4}年\d{1,2}月(?:\d{1,2}日)?', row['date_label'] or ''):
                 raise ValueError(f'Use a plain month or date for the competition award: {rid}')
         opening = re.search(r'<li id="' + re.escape(rid) + r'"[^>]*>', news_source)

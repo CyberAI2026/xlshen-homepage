@@ -4,6 +4,7 @@ import re
 
 from archive_labels import TAGS, tag_link
 from build_facts import CATEGORIES, load_records, source_links
+from competition_awards import award_alias_markup, grouped_awards
 from conference_schedule import CONFERENCE_TYPES, conference_lead, load_conference_events, news_date_html
 
 
@@ -117,10 +118,37 @@ def build_news(site, papers):
     project_ids = {row['id'] for row in records
                    if row['category'] == 'research' and row['subcategory'] == '研究项目'}
     updated = link_projects(updated, project_ids)
-    path.write_text(format_entries(updated, by_id, events), encoding='utf-8')
+    updated = format_entries(updated, by_id, events)
+    path.write_text(merge_competition_news(updated, grouped_awards(by_id)), encoding='utf-8')
     home = site / 'index.html'
     home.write_text(format_entries(home.read_text(encoding='utf-8'), by_id, events), encoding='utf-8')
     sync_competition_pages(site, by_id)
+
+
+def merge_competition_news(source, groups):
+    by_member = {rid: lead for lead, group in groups.items() for rid in (lead, *group['aliases'])}
+    shown = set()
+
+    def replace(match):
+        lead = by_member.get(match[1])
+        if not lead:
+            return match[0]
+        if lead in shown:
+            return ''
+        shown.add(lead)
+        row = groups[lead]
+        date = row['date']
+        tag = tag_link(TAGS[row['subcategory']], 'news.html', 'news-date-label')
+        sources = source_links(row['sources'], css_class='source')
+        aliases = award_alias_markup(row['aliases'])
+        return (f'<li id="{lead}" data-category="teaching" data-year="{date[:4]}">'
+                f'<div>{aliases}<time datetime="{date}">{date.replace("-", ".")}</time>{tag}</div>'
+                f'<div><a class="category" href="facts.html?category=teaching">{category_label(row)}</a>'
+                f'<a class="entry-title" href="teaching.html#award-{lead}">{escape(row["title"])}</a>'
+                f'<p>{escape(row["detail"])}</p><p class="source-address">{sources} '
+                f'<a class="source" href="teaching.html#award-{lead}">查看团队奖项</a></p></div></li>')
+
+    return ENTRY.sub(replace, source)
 
 
 def sync_competition_pages(site, by_id):
