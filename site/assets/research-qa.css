@@ -271,3 +271,9 @@
     padding: .65rem .7rem;
   }
 }
+
+.research-qa h1 { margin-bottom: 1.1rem; }
+.qa-live-text { white-space: pre-wrap; }
+.qa-body-paragraph + .qa-body-paragraph { margin-top: .65rem; }
+.qa-suggestion ol { margin: .5rem 0 .2rem 1.5rem; }
+.qa-suggestion summary { cursor: pointer; }
