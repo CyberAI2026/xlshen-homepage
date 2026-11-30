@@ -596,6 +596,10 @@
       "keywords": [
         "人工智能风险",
         "AI风险",
+        "AI有哪些风险",
+        "人工智能有哪些风险",
+        "AI有什么风险",
+        "人工智能有什么风险",
         "人工智能负面影响",
         "AI负面影响",
         "AI伦理",
@@ -2330,6 +2334,69 @@
           "pages": "论文印刷页 5–11，§4.1、§5、§6.1、§6.4",
           "articleUrl": "https://xlshen.cn/research.html#paper-pub-44b0315319555b",
           "evidence": "全文核对"
+        }
+      ]
+    },
+    {
+      "id": "ai-cognitive-offloading",
+      "scope": "external",
+      "title": "为什么越用 AI 越觉得自己不会思考",
+      "phrases": [
+        "为什么越用AI越笨",
+        "AI会让人变笨吗",
+        "AI会削弱独立思考吗",
+        "AI与认知卸载",
+        "AI依赖与独立学习",
+        "does AI make us dumber",
+        "generative AI and critical thinking"
+      ],
+      "matchConcepts": [
+        [
+          "ai",
+          "cognitive-offloading"
+        ],
+        [
+          "cognitive-offloading",
+          "independent-thinking"
+        ]
+      ],
+      "definition": "当 AI 直接替你构思、解题或核验，眼前的任务可能做得更快，但自己练习这些步骤的机会变少了。于是有 AI 时答得出来，离开 AI 时却不一定能独立完成。这里的“变笨”指这类任务中的独立表现，现有证据不足以推断普遍的智力下降。",
+      "theory": "认知卸载指借助外部工具降低任务的思考负担。把重复操作交给 AI 可以腾出精力。把本来要学会的推理和判断也交给 AI，就可能减少练习。【1】",
+      "method": "Bastani 等在高中数学课上比较了三种练习方式：无 AI、可直接请求答案的 AI、以教师设计提示为主的 AI。练习之后，学生在没有 AI 的情况下参加测试。【2】",
+      "findings": [
+        "高中数学实验中，直接给答案的 AI 帮学生在练习时做得更好。撤掉 AI 后，这组学生的独立测验表现比无 AI 组差。使用分步提示的版本大幅减轻了这种负面效果。【2】",
+        "一项对 319 位知识工作者的调查发现，对生成式 AI 越有信心，受访者报告的批判性思考投入往往越少。问卷的开放回答也显示，部分思考工作转向了核验信息、整合答案和把控任务。【3】"
+      ],
+      "implications": "如果目的是学会一项技能，可以先自己尝试，再请 AI 给提示、追问或挑错。最后关掉 AI，独立解释自己的推理、核对依据，或试做一道相近的题。",
+      "limits": "数学实验考察的是特定课堂和任务。知识工作者研究依据自报，提供的是关联证据。它们适合用来判断不同使用方式的影响，不能据此认定所有 AI 使用都会降低人的能力。【2】【3】",
+      "next": "可以把练习者分成直接拿答案、只拿提示和独立练习三组，再比较无 AI 时的即时表现，以及一周后完成新任务的表现。",
+      "sources": [
+        {
+          "title": "Cognitive Offloading",
+          "authors": "Evan F. Risko, Sam J. Gilbert",
+          "year": 2016,
+          "doi": "10.1016/j.tics.2016.07.002",
+          "url": "https://doi.org/10.1016/j.tics.2016.07.002",
+          "pages": "第 676–688 页",
+          "evidence": "外部研究 · 理论综述"
+        },
+        {
+          "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+          "authors": "Hamsa Bastani 等",
+          "year": 2025,
+          "doi": "10.1073/pnas.2422633122",
+          "url": "https://doi.org/10.1073/pnas.2422633122",
+          "pages": "摘要与 Results",
+          "evidence": "外部研究 · 课堂随机实验"
+        },
+        {
+          "title": "The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers",
+          "authors": "Hao-Ping Lee 等",
+          "year": 2025,
+          "doi": "10.1145/3706598.3713778",
+          "url": "https://doi.org/10.1145/3706598.3713778",
+          "pages": "摘要及第 4 节",
+          "evidence": "外部研究 · 自报调查"
         }
       ]
     }

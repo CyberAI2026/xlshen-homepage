@@ -55,8 +55,11 @@
     ['limits', '这项研究有什么局限？'],
     ['next', '下一步还能怎么研究？'],
   ];
+  const broadConcepts = new Set(['ai']);
   const minimumConcepts = [
-    {id: 'ai', label: '人工智能', aliases: ['人工智能', 'AI', '生成式 AI', '大模型', '智能体', '机器学习', '人工智慧', 'artificial intelligence', 'generative AI', 'LLM', 'machine learning']},
+    {id: 'ai', label: '人工智能', aliases: ['人工智能', 'AI', '生成式 AI', '大模型', '智能体', '机器学习', '人工智慧', 'ChatGPT', 'artificial intelligence', 'generative AI', 'LLM', 'machine learning']},
+    {id: 'cognitive-offloading', label: '认知卸载', aliases: ['认知外包', '认知卸载', '认知卸负', '认知外卸', 'cognitive offloading', 'cognitive outsourcing']},
+    {id: 'independent-thinking', label: '独立思考与学习', aliases: ['越笨', '变笨', '越来越笨', '更笨', '不动脑', '懒得动脑', '不会思考', '懒得思考', '独立思考', '批判性思维', '思考能力', '认知能力', '过度依赖', '损害学习', '妨碍学习', '学不会', 'critical thinking', 'independent thinking', 'make us dumber', 'make people dumber', 'makes us dumber', 'harm learning', 'overreliance']},
     {id: 'cyberspace-governance', label: '网络空间治理', aliases: ['网络空间治理', '网络治理', '网络内容治理', '网络生态治理', '网络空间监管', '互联网治理', '互联网监管', '网上治理', '赛博空间治理', 'cyberspace governance', 'internet governance', 'online governance', 'governance of cyberspace'], related: ['platform-governance', 'misinformation', 'online-harms', 'data-governance', 'privacy', 'reporting']},
     {id: 'platform-governance', label: '平台治理', aliases: ['平台治理', '平台监管', '社交平台治理', '内容审核', '平台规制', 'platform governance', 'content moderation', 'online platform regulation'], related: ['cyberspace-governance', 'misinformation', 'online-harms', 'reporting', 'privacy']},
     {id: 'misinformation', label: '虚假信息与谣言', aliases: ['虚假信息', '错误信息', '不实信息', '假新闻', '谣言', '辟谣', '造谣', '虚假新闻', 'misinformation', 'disinformation', 'fake news', 'rumor', 'rumour']},
@@ -155,10 +158,12 @@
   function prepareIndexes(evidence, catalog) {
     if (prepared && prepared.evidence === evidence && prepared.catalog === catalog) return prepared;
     const concepts = getConcepts(catalog?.concepts || []);
+    const broadTerms = new Set(concepts.filter(concept => broadConcepts.has(concept.id))
+      .flatMap(concept => concept.terms.map(term => term.key)));
     const prepare = row => {
       const aliases = [row.title, row.doi, ...strings(row.keywords), ...strings(row.phrases)];
       const inferred = [...detectConcepts(aliases.filter(Boolean).join(' '), concepts).keys()];
-      return {...row, terms: termList(aliases),
+      return {...row, terms: termList(aliases).filter(term => !broadTerms.has(term.key)),
         concepts: new Set([...strings(row.concepts), ...inferred]),
         titleSearch: searchable(row.title)};
     };
@@ -174,7 +179,10 @@
       .flatMap(concept => strings(concept.related)).filter(id => !direct.has(id)));
     const terms = concepts.filter(concept => direct.has(concept.id))
       .flatMap(concept => matchingTerms(search, concept.terms));
-    return {question, direct, linked, search, terms};
+    const broadTerms = new Set(concepts.filter(concept => broadConcepts.has(concept.id))
+      .flatMap(concept => concept.terms.map(term => term.key)));
+    return {question, direct, linked, search, terms,
+      specificTerms: terms.filter(term => !broadTerms.has(term.key))};
   }
 
   function lexicalScore(terms, question) {
@@ -187,9 +195,9 @@
       const terms = lexicalScore(row.terms, query.search);
       const {key: title} = row.titleSearch;
       const exact = title.length >= 5 && query.search.key.includes(title);
-      const direct = [...row.concepts].filter(id => query.direct.has(id));
+      const direct = [...row.concepts].filter(id => query.direct.has(id) && !broadConcepts.has(id));
       const linked = [...row.concepts].filter(id => query.linked.has(id)).length;
-      const titleHits = matchingTerms(row.titleSearch, query.terms);
+      const titleHits = matchingTerms(row.titleSearch, query.specificTerms);
       const titleScore = titleHits.length ? Math.min(14, Math.max(...titleHits.map(term => term.key.length)) * 2) : 0;
       const score = terms + titleScore + (exact ? 20 : 0) +
         direct.reduce((sum, id) => sum + Math.min(5, query.direct.get(id)), 0) +
@@ -207,8 +215,10 @@
       return {row, ready, score: score + needs.length};
     }).filter(item => item.ready).sort((a, b) => b.score - a.score);
     if (ranked.length) return ranked[0].row;
-    return rows.find(row => query.direct.size > 0 && [...query.direct.keys()]
-      .every(id => strings(row.generalConcepts).includes(id)));
+    const subject = query.search.key.replace(/^(?:请问|请介绍|什么是|怎样理解|如何理解)/, '')
+      .replace(/(?:是什么|有哪些|怎么理解)$/, '');
+    return rows.find(row => query.direct.size > 0 && query.terms.some(term => term.key === subject) &&
+      [...query.direct.keys()].every(id => strings(row.generalConcepts).includes(id)));
   }
 
   function pickTopics(index, query) {
@@ -314,7 +324,7 @@
     }
     const sources = element('div', 'qa-evidence-source');
     const papers = topic.sources || [topic.source];
-    sources.append(element('p', 'qa-evidence-label', '论文出处'));
+    sources.append(element('p', 'qa-evidence-label', topic.scope === 'external' ? '外部研究出处' : '论文出处'));
     papers.forEach((paper, index) => sources.append(citation(paper, papers.length > 1 ? index + 1 : 0)));
     result.append(sources);
     return result;
@@ -326,7 +336,7 @@
 
   function pickReadings(papers, query, topics) {
     const cited = new Set(topics.flatMap(topic => topic.sources || [topic.source]).map(paperKey));
-    const ranked = rankRows(papers, query).filter(({row}) => !cited.has(paperKey(row)));
+    const ranked = rankRows(papers, query).filter(({row, direct}) => direct && !cited.has(paperKey(row)));
     const cutoff = ranked.length ? Math.max(1, ranked[0].score * 0.35) : 0;
     return ranked.filter(({score}) => score >= cutoff).slice(0, 5).map(({row}) => row);
   }
@@ -361,10 +371,10 @@
     return button;
   }
 
-  function appendTurn(role, value) {
+  function appendTurn(role, value, label) {
     const turn = element('article', 'qa-turn qa-turn--' + role);
     turn.dataset.role = role;
-    turn.append(element('p', 'qa-turn-label', role === 'user' ? '你的提问' : '文献检索回答'));
+    turn.append(element('p', 'qa-turn-label', label || (role === 'user' ? '你的提问' : '文献检索回答')));
     if (value) turn.append(element('p', 'qa-turn-text', value));
     thread.hidden = false;
     thread.append(turn);
@@ -373,9 +383,10 @@
   }
 
   function showAnswer(matches, readings, intent, fromPrevious) {
-    const answer = appendTurn('assistant');
-    const summary = fromPrevious ?
-      '延续上一条回答涉及的论文。' + summaries[intent] : summaries[intent];
+    const external = matches.some(topic => topic.scope === 'external');
+    const answer = appendTurn('assistant', '', external ? '一般学术回答' : undefined);
+    const summary = external ? '以下回答参考外部研究。当前团队资料中未找到直接检验这个问题的研究。' :
+      fromPrevious ? '延续上一条回答涉及的论文。' + summaries[intent] : summaries[intent];
     answer.append(element('p', 'qa-response-summary', summary));
     for (const topic of matches) answer.append(evidenceResult(topic, intent));
     if ((intent === 'all' || intent === 'source') && readings.length) answer.append(readingList(readings));
