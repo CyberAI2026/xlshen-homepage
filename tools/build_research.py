@@ -1,5 +1,5 @@
 """Keep publication and project groups ordered by their recorded dates."""
-from collections import defaultdict
+from collections import Counter, defaultdict
 from html import escape
 import re
 
@@ -9,6 +9,8 @@ from build_facts import load_records
 SECTION_END = '</section>'
 PAPER_LIST = re.compile(r'<li id="paper-([a-z0-9-]+)"[^>]*>.*?</li>', re.S)
 PUBLICATION_SUMMARY = re.compile(r'(<p id="publication-summary">).*?(</p>)')
+PROJECT_LEAD_ROLES = {'主持', '共同主持', '子课题负责人', '担任子课题负责人'}
+PROJECT_ROLES = PROJECT_LEAD_ROLES | {'团队带头人', '参与'}
 
 
 def replace_section(source, section_id, render):
@@ -67,17 +69,28 @@ def build_research(site):
 
     def projects(section):
         groups = []
+        roles = Counter()
         for row in by_id.values():
             if row['category'] != 'research' or row['subcategory'] != '研究项目':
                 continue
             rid = row['id']
+            role = row['role']
+            if role not in PROJECT_ROLES:
+                raise ValueError(f'Missing or unrecognized research project role for {rid}: {role}')
+            roles[role] += 1
             title = escape(row['title'])
             detail = escape(row['detail'])
             entry = (f'<li id="project-{rid}"><a class="award-title" href="facts.html#record-{rid}">{title}</a>'
                      f'<p>{detail}</p><p class="source-address">'
                      f'<a class="source" href="news.html#{rid}">查看新闻动态</a></p></li>')
             groups.append((row['date'], entry))
+        leads = sum(roles[role] for role in PROJECT_LEAD_ROLES)
+        summary = (f'<p id="research-project-summary">本页共收录科研项目 <strong>{len(groups)} 项</strong>，'
+                   f'其中主持或负责 <strong>{leads} 项</strong>（含项目负责人、子课题负责人和共同课题负责人），'
+                   f'共同担任研究团队带头人 <strong>{roles["团队带头人"]} 项</strong>，'
+                   f'参与 <strong>{roles["参与"]} 项</strong>。</p>\n')
         return (section.split('</h2>', 1)[0] + '</h2>\n'
+                + summary
                 + '\n'.join(group_records(groups, heading_id='project-year-', list_class='records sourced')))
 
     source = replace_section(source, 'papers', publications)
