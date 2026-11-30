@@ -25,7 +25,9 @@
     const requested = params.get('category');
     category = filters.some(button => button.dataset.filter === requested) ? requested : 'all';
     const requestedTag = params.get('tag');
-    tag = availableTags.has(requestedTag) ? requestedTag : '';
+    const tagAliases = {'榜单发布':'学术荣誉', '证书日期':'学术荣誉', '知识产权':'专利软著'};
+    const canonical = tagAliases[requestedTag] || requestedTag;
+    tag = availableTags.has(canonical) ? canonical : '';
     if (input) input.value = params.get('q') || '';
     if (years) {
       const year = params.get('year') || 'all';
@@ -52,7 +54,7 @@
     groups.forEach(group => { group.hidden = !group.querySelector('li[data-category]:not([hidden])'); });
     yearLinks.forEach(link => { link.hidden = !visibleYears.has(link.dataset.jumpYear); });
     filters.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === category)));
-    clearTag.hidden = tag === '';
+    if (clearTag) clearTag.hidden = tag === '';
     output.hidden = isNews && tag === '';
     const count = visible + (isNews ? ' 条动态' : ' 条记录');
     output.textContent = tag ? '「' + tag + '」 · ' + count : '显示 ' + count;
@@ -91,9 +93,9 @@
     if (input) input.value = '';
     render('pushState');
     controls.scrollIntoView({block: 'start'});
-    clearTag.focus({preventScroll: true});
+    (clearTag || controls.querySelector('[data-filter="all"]')).focus({preventScroll: true});
   }));
-  clearTag.addEventListener('click', () => {
+  clearTag?.addEventListener('click', () => {
     tag = '';
     render('pushState');
     controls.querySelector('[data-filter="all"]').focus();
