@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PAGES = {
     'about.html', 'course-lab.html', 'honors.html', 'index.html',
     'information-reception-lab.html',
-    'news.html', 'facts.html', 'research.html', 'service.html', 'teaching.html',
+    'news.html', 'facts.html', 'research.html', 'research-qa.html', 'service.html', 'teaching.html',
 }
 LAB = re.compile(r'(?:Information_Reception_Lab_V\d+(?:_\d+)*\.html|Reception_Lab_V\d+(?:_\d+)*_Student\.zip)\Z')
 PART_BYTES = 8 * 1024**2
@@ -195,7 +195,8 @@ def build():
 
 def version_page_assets(files):
     """Refresh browser cache keys for shared code and public certificates."""
-    versioned = ['assets/site.css', 'assets/archive.js', 'assets/site-search.css', 'assets/site-search.js']
+    versioned = ['assets/site.css', 'assets/archive.js', 'assets/site-search.css', 'assets/site-search.js',
+                 'assets/research-qa.css', 'assets/research-qa.js']
     versioned.extend(name for name in files
                      if Path(name).parent.as_posix() == 'assets'
                      and Path(name).suffix.lower() in {'.pdf', '.png', '.webp'})
