@@ -133,7 +133,7 @@ def update_qa_coverage(site):
     source = path.read_text(encoding='utf-8')
     coverage, count = re.subn(
         r'(<p class="qa-coverage" id="research-qa-coverage">)[^<]*(</p>)',
-        rf'\g<1>可检索 {len(papers)} 项论文与著作题录，其中 {full} 项已有全文纳入索引。回答附论文出处。\g<2>',
+        rf'\g<1>论文检索收录 {len(papers)} 项论文与著作题录，其中 {full} 项已有全文纳入索引。\g<2>',
         source,
     )
     if count != 1:
