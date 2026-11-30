@@ -58,7 +58,12 @@
   letter-spacing: .02em;
 }
 .research-qa > .lead {
-  margin: .65rem 0 1.4rem;
+  margin: .65rem 0 .5rem;
+}
+.qa-coverage {
+  margin: 0 0 1.4rem;
+  color: var(--muted);
+  font-size: .95rem;
 }
 .qa-surface {
   min-width: 0;

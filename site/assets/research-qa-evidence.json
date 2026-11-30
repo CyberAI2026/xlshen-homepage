@@ -546,6 +546,614 @@
         "articleUrl": "https://xlshen.cn/research.html#paper-pub-46905b413862bf",
         "evidence": "全文核对"
       }
+    },
+    {
+      "id": "collective-trolling",
+      "title": "匿名和社区监管怎样影响集体挑衅",
+      "keywords": [
+        "集体挑衅",
+        "集体网络挑衅",
+        "网络霸凌群体行为",
+        "群体网暴",
+        "网络骚扰",
+        "集体网络骚扰",
+        "匿名性",
+        "匿名骚扰",
+        "匿名网暴",
+        "网络去抑制",
+        "社区监管",
+        "平台监督",
+        "社群治理",
+        "collective trolling",
+        "online disinhibition",
+        "capable guardianship",
+        "SIDE"
+      ],
+      "definition": "集体挑衅指线上社群成员以群体方式加入挑衅行为。研究测量的是个人想要随群体一起参与的共同意向。",
+      "theory": "把去个体化效应的社会认同模型（SIDE）与情境行动理论结合起来，分析技术条件、个体感受与监管环境如何共同塑造行为意向。",
+      "method": "在 MTurk 筛选有相关子版块经历的 Reddit 用户，取得 377 份有效问卷。用偏最小二乘结构方程模型和自助抽样检验中介及调节效应。",
+      "findings": [
+        "感到自己匿名的人更容易报告网上表达的抑制减弱，这一感受与参与集体挑衅的共同意向相关。感到其他成员匿名的人，则更容易从群体身份出发思考自己是否会参与。两种匿名的直接效应均不显著。",
+        "缺少有效监管时，网上表达的抑制减弱与集体挑衅意向的关联更强。研究没有发现同样的调节结果适用于群体认同路径。"
+      ],
+      "implications": "可把治理干预分成减少无后果感、改变群体规范、提升监管可见性，分别研究哪一种对哪条机制有效。",
+      "limits": "样本是接触特定子版块的 Reddit 用户，结果来自同一时间点的自报意向。这项研究没有直接观测挑衅行为，也无法据此判断自动审核的因果效果。",
+      "next": "用合成评论与知情同意的模拟社区，比对处理规则与人工复核入口的可见性，观察用户是否选择加入攻击或提供反对意见，同时测量去抑制感与群体认同。",
+      "source": {
+        "title": "When Socialization Goes Wrong: Understanding the We-Intention to Participate in Collective Trolling in Virtual Communities",
+        "authors": "Yang-Jun Li, Christy M. K. Cheung, Xiao-Liang Shen, Matthew K. O. Lee",
+        "year": 2022,
+        "doi": "10.17705/1jais.00737",
+        "url": "https://doi.org/10.17705/1jais.00737",
+        "pages": "第 678–680、686–687、691–696 页，§§1、4、5、6，表 5",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-c648658694c88a",
+        "access": "已核验全文 · 实证研究"
+      }
+    },
+    {
+      "id": "ai-dark-sides",
+      "title": "人工智能的风险与治理研究议题",
+      "keywords": [
+        "人工智能风险",
+        "AI风险",
+        "人工智能负面影响",
+        "AI负面影响",
+        "AI伦理",
+        "算法公平",
+        "算法歧视",
+        "人工智能治理",
+        "AI治理",
+        "算法推荐风险",
+        "推荐算法风险",
+        "个性化风险",
+        "信息茧房",
+        "过滤气泡",
+        "人工智能的阴暗面",
+        "dark sides of AI",
+        "AI governance",
+        "filter bubble"
+      ],
+      "definition": "该特刊前言把风险讨论分到个人、组织、社会三个层面，包括个人隐私、组织采用 AI 后的工作变化，以及社会层面的数据安全和公平。",
+      "theory": "前言借用数字化风险的多层次观察框架，并用六篇特刊文章示例说明技术压力、风险分类、身份威胁、推荐多样性等不同切入点。",
+      "method": "这是《Electronic Markets》特刊前言，按应用场景和分析层次讨论风险，并介绍该期六篇研究。每篇特刊研究有各自的作者、设计与证据。",
+      "findings": [
+        "文章指出，AI 能提高数字服务的处理效率，也会使隐私风险、不合适的个性化推荐、偏见和责任分配成为治理问题。",
+        "该期部分文章分别考察短视频推荐的负面体验、个体对工作角色变化的反应、不同 AI 指引关注的风险，以及如何改善推荐多样性。"
+      ],
+      "implications": "可以先明确风险发生在谁身上、由哪个系统流程触发、能用什么结果指标观察，再选用合适的数据与研究设计。",
+      "limits": "这篇前言提出研究议程，未自行采集样本或估计风险发生率，也没有直接测量生成式 AI 用于内容治理的效果。",
+      "next": "同一平台可结合用户访谈和现场试验，对比只按点击率优化与同时优化内容多样性和纠错质量的推荐策略。比较不同人群是否出现不同的风险和收益。",
+      "source": {
+        "title": "The dark sides of AI",
+        "authors": "Xusen Cheng, Xiao Lin, Xiao-Liang Shen, Alex Zarifis, Jian Mou",
+        "year": 2022,
+        "doi": "10.1007/s12525-022-00531-5",
+        "url": "https://doi.org/10.1007/s12525-022-00531-5",
+        "pages": "公开全文 PDF 第 1–3 页，《The dark sides of AI》《Articles of the present issue》",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-bc1a16a5746d56",
+        "access": "已核验全文 · 期刊特刊前言"
+      }
+    },
+    {
+      "id": "social-media-trust",
+      "title": "社交媒体监管、平台信任和信息披露",
+      "keywords": [
+        "监管有效性",
+        "社交媒体信任",
+        "平台信任",
+        "治理信任",
+        "社交平台监管",
+        "微信信息披露",
+        "微信信任",
+        "社交媒体披露",
+        "信任转移",
+        "能力信任",
+        "品格信任",
+        "制度信任",
+        "社交媒体治理",
+        "regulatory effectiveness",
+        "trust transfer"
+      ],
+      "definition": "平台信任分为对平台能否妥善履责的信心，以及对平台是否诚实、会顾及用户的判断。对其他用户的信任是另一种信任。",
+      "theory": "研究结合制度型信任和信任转移机制，解释用户对监管有效性的判断如何与不同信任维度相联系，再考察这些信任与信息披露意向的关系。",
+      "method": "2016 年在线调查微信用户，保留 386 份有效问卷，使用偏最小二乘法分析路径，并跨性别组比较系数。",
+      "findings": [
+        "样本中，用户感到监管更有效时，通常更信任平台的能力和品格。两类平台信任都与对其他成员的信任正相关。",
+        "平台能力信任和对成员的信任与披露意向显著相关，平台品格信任的直接路径不显著。论文还报告了不同性别组的路径差异。"
+      ],
+      "implications": "在评估平台治理时，可以把用户对处理机制的信任、对平台善意的判断和对其他成员的信任分开测量。",
+      "limits": "单一中国平台的滚雪球式调查以 18–25 岁用户为主，变量为自报。结果不能用于推断披露行为的因果效应，也不能直接外推到今天的平台。",
+      "next": "在同样的处理结果下，对比展示处置依据、显示人工复核结果、仅显示通知三种界面。追踪规则可信度、信任变化及用户分享信息的选择。",
+      "source": {
+        "title": "Understanding the Trust Building Mechanisms in Social Media: Regulatory Effectiveness, Trust Transfer, and Gender Difference",
+        "authors": "Y. Sun, Y. Zhang, Xiao-Liang Shen, N. Wang, X. Zhang, Y. Wu",
+        "year": 2018,
+        "doi": "10.1108/ajim-03-2018-0072",
+        "url": "https://doi.org/10.1108/ajim-03-2018-0072",
+        "pages": "第 498、505、509–512 页，研究方法、图 2、讨论与结论",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-1aa10f3410424b",
+        "access": "已核验全文 · 实证研究"
+      }
+    },
+    {
+      "id": "elderly-digital-payment-resistance",
+      "title": "农村老年人为什么抵制数字支付",
+      "keywords": [
+        "农村老年人数字支付",
+        "老年人抵制数字支付",
+        "农村老年人",
+        "数字支付抵制",
+        "数字支付适老化",
+        "数字鸿沟",
+        "数字支付焦虑",
+        "银发支付",
+        "老年人数字服务",
+        "数字支付支持",
+        "digital payment resistance",
+        "rural elderly"
+      ],
+      "definition": "农村老年人抵制数字支付可以表现为漠不关心、消极回避或坚决拒绝。不同形式涉及不同的认知、情感和处境。",
+      "theory": "研究从心理归因入手，区分数字支付能力这一内部因素与主观规范这一社会因素，并考察认知、情感与外部情境怎样进入抵制过程。",
+      "method": "研究走访湖北、湖南 8 个村庄，与 48 位 60 岁及以上的农村老年人进行半结构化访谈，通过多级编码建立模型，再用保留的 16 份访谈检验理论饱和。",
+      "findings": [
+        "论文把支付能力和主观规范分别视为内部与社会归因，提出它们可能通过支付认知和情感连接到不同程度的抵制。",
+        "作者把数字支付风险通过人际和媒体传播的方式，以及用户能获得的实际支持，归为可能改变抵制程度的外部条件。"
+      ],
+      "implications": "适老化研究可以同步观察服务是否可用、使用者是否觉得有风险、失败后是否有可信赖的支持渠道，而不只调查有没有智能手机。",
+      "limits": "这项扎根研究给出范畴、机制与待检验命题。样本来自三县八村，需要跨地区和量化检验判断机制是否普遍、影响有多大。",
+      "next": "在若干村庄中对比线下协助、简化界面和诈骗风险提示的组合，分别记录模拟支付任务的完成、错误与以后是否愿意再用。",
+      "source": {
+        "title": "农村老年人数字支付抵制行为的心理归因及其作用机制研究",
+        "authors": "陈婷、吴江、沈校亮、陈浩东",
+        "year": 2024,
+        "doi": "10.3969/j.issn.1672-884x.2024.01.011",
+        "url": "https://doi.org/10.3969/j.issn.1672-884x.2024.01.011",
+        "pages": "第 107–109、111–116 页，§§2、3、5、6",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-362e9490950092",
+        "access": "已核验全文 · 实证研究"
+      }
+    },
+    {
+      "id": "protective-motivation-configurations",
+      "title": "保护动机如何共同影响移动健康服务采用",
+      "keywords": [
+        "保护动机",
+        "保护动机理论",
+        "组态保护动机",
+        "威胁评估",
+        "应对评估",
+        "感知严重性",
+        "感知易感性",
+        "感知脆弱性",
+        "应对效能",
+        "应对成本",
+        "移动健康服务采纳",
+        "CPMT",
+        "protection motivation",
+        "fsQCA health"
+      ],
+      "definition": "威胁评估关注问题有多严重和自己多可能受到影响，应对评估关注采取措施能否解决问题、自己能否操作以及要花多少成本。",
+      "theory": "论文把保护动机理论扩展为组态框架，以顺序、替代和互补三种关系解释为什么不同条件组合可能对应同样的采用结果。",
+      "method": "研究在中国北方与移动健康服务机构合作，调查 204 位受访者，使用模糊集定性比较分析（fsQCA）区分采纳与未采纳路径。",
+      "findings": [
+        "在样本识别的采用组态中，感知严重性和易感性可以部分替代。发现的采用路径需要至少一种威胁评估及较高的应对效能。",
+        "一些组态里，高应对效能与较高成本或较低自我效能并存，说明这些因素不宜都按独立加减分处理。未采用组态也不是采用条件的简单反面。"
+      ],
+      "implications": "如果其他线上服务同样需要用户先觉察风险再选择应对措施，可以按组态思路分别寻找不同用户的采用路径，再在新情境验证。",
+      "limits": "研究是中国移动健康服务场景的单次调查，检验的是保护动机理论的五维版本。对其他服务的适用性及时间顺序需要进一步验证。",
+      "next": "用纵向观察区分先感到威胁与后来认识到服务有效的过程，再通过随机变化风险提醒与服务支持检验可替代和互补关系。",
+      "source": {
+        "title": "Toward a Configurational Protection Motivation Theory",
+        "authors": "Yongqiang Sun, Nan Wang, Xiao-Liang Shen",
+        "year": 2020,
+        "doi": "10.24251/hicss.2020.440",
+        "url": "https://doi.org/10.24251/hicss.2020.440",
+        "pages": "第 3597、3600–3604 页，§§3、4、5.2、6.3，表 4",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-759910a5b3a3be",
+        "access": "已核验全文 · 实证研究"
+      }
+    },
+    {
+      "id": "metaverse-governance",
+      "title": "沉浸式虚拟平台的机遇与治理",
+      "keywords": [
+        "元宇宙",
+        "虚拟世界",
+        "元宇宙治理",
+        "数字化身",
+        "虚拟化身",
+        "虚拟现实治理",
+        "沉浸式空间",
+        "元宇宙风险",
+        "metaverse",
+        "avatar"
+      ],
+      "definition": "这一会议专题将元宇宙视为依靠虚拟或扩展现实技术形成的沉浸式空间，用户以化身参与社交、合作及交易。",
+      "theory": "导言从行为和技术两方面界定问题，介绍的实践者类型研究考虑社交、经济和技术等维度。另一篇文献从应对理论解释用户为何参加虚拟旅行。",
+      "method": "这是 HICSS 分会导言，介绍两篇收录论文及研究议程。第一篇使用实践者访谈归纳平台特征，第二篇采用混合方法研究虚拟旅行意向。",
+      "findings": [
+        "导言将远程协作、学习、服务的机会与隐私、信息安全、系统延迟、伦理风险并置。",
+        "导言所介绍的论文示范了两类研究问题：怎样识别沉浸式平台的特征，以及用户如何感知虚拟体验带来的威胁和机会。"
+      ],
+      "implications": "研究沉浸式空间时可以把平台独有的交互能力和已有互联网场景共同的治理问题分开，并对每类风险指定可观测指标。",
+      "limits": "导言没有自己开展实证研究。所列风险是议题，不能直接推断某类虚拟平台上的事件发生率或治理效果。",
+      "next": "选择线上课堂和虚拟展厅两个场景，对照记录化身互动、数据采集、举报与退出流程，再用事后问卷和事件日志评估治理可用性。",
+      "source": {
+        "title": "Introduction to Opportunities and challenges in the Metaverse Minitrack",
+        "authors": "Xusen Cheng, Jian Mou, Xiao-Liang Shen, Triparna de Vreede",
+        "year": 2023,
+        "doi": "10.24251/hicss.2023.069",
+        "url": "https://doi.org/10.24251/hicss.2023.069",
+        "pages": "第 542–543 页，全篇",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-44d45b958c11c4",
+        "access": "已核验全文 · 会议专题导言"
+      }
+    },
+    {
+      "id": "brand-community-voice",
+      "title": "品牌社区为什么有人主动提建议",
+      "keywords": [
+        "品牌社区建言",
+        "品牌社区发言",
+        "建言动机",
+        "品牌社区用户反馈",
+        "品牌认同",
+        "社群认同",
+        "社区认同",
+        "企业开放性",
+        "顾客导向",
+        "品牌用户建议",
+        "brand community voice",
+        "intrinsic motivation to voice"
+      ],
+      "definition": "品牌社区建言是用户自愿提出改进建议的活动。其内在动机表示用户因参与本身有趣、满意或有成就感而愿意建言。",
+      "theory": "研究区分对品牌整体的认同与对具体社区的认同。它考察用户对于企业总体重视顾客和在创新中接纳用户意见的判断如何影响这两类认同。",
+      "method": "在线调查曾在某中国手机品牌虚拟社区提交过建议的用户，获得 291 份有效问卷。使用偏最小二乘法和补充中介分析检验关系。",
+      "findings": [
+        "样本中，顾客导向和感知开放性分别与品牌认同、社区认同正相关，感知顾客导向也与感知开放性正相关。",
+        "社区认同与建言的内在动机正相关。进一步的模型分析发现，品牌认同通过社区认同与内在动机联系起来，直接路径并不显著。"
+      ],
+      "implications": "如果研究 AI 反馈工具能否改善社区建言，应同时测量用户是否感到真实意见被接纳，以及这种体验是否增强对社区的认同。",
+      "limits": "研究来自一个中国品牌社区，受访者都有提建议的经历。结果涉及自报动机，不能直接说明哪类做法会使沉默用户开始发言。",
+      "next": "比较社区公开答复建议、仅自动确认收件与无反馈的三种条件。分别估计社区认同变化、首次建议数量与后续建议质量。",
+      "source": {
+        "title": "Perceived Firm Attributes, Social Identification, and Intrinsic Motivation to Voice in Brand Virtual Communities: Differentiating Brand-General and Innovation-Specific Perceptions",
+        "authors": "Yongqiang Sun, Cailian Zhao, Xiao-Liang Shen, Nan Wang",
+        "year": 2020,
+        "doi": "10.24251/hicss.2020.506",
+        "url": "https://doi.org/10.24251/hicss.2020.506",
+        "pages": "第 4134、4138–4141 页，§§4、5、6，表 4",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-e3d993609d7e0c",
+        "access": "已核验全文 · 实证研究"
+      }
+    },
+    {
+      "id": "wiki-knowledge-integration",
+      "title": "百科协作中公平感和价值感怎样影响知识整合",
+      "keywords": [
+        "百科协作",
+        "维基协作",
+        "维基知识整合",
+        "百科知识整合",
+        "百度百科",
+        "知识整合",
+        "知识歧义",
+        "知识多义性",
+        "协作编辑公平",
+        "价值公平模型",
+        "wiki knowledge integration",
+        "perceived justice",
+        "knowledge equivocality"
+      ],
+      "definition": "知识整合涉及编辑或协调已有内容，使多方观点合成更连贯的条目。知识多义性指同一内容存在多个、甚至互相冲突的解释。",
+      "theory": "价值与公平模型从个人收益和协作规则两个方向解释编辑意愿，并用知识多义性说明在什么条件下整合更重要。",
+      "method": "对 166 位百度百科编辑者进行在线问卷调查，以偏最小二乘法检验结构模型和交互项。",
+      "findings": [
+        "编辑者感受到的价值和公平都与知识整合正相关，整合程度进一步与条目知识质量正相关。",
+        "当知识多义性较高时，价值感、公平感与整合的关联，以及整合与质量的关联更强。论文报告这些调节效应的效应量较小。"
+      ],
+      "implications": "在有争议的话题，可把编辑理由、证据出处、申诉与共识记录显式保存。用这项研究作构想起点，再单独检验这些功能对编辑质量的影响。",
+      "limits": "单一中文维基平台的问卷研究，难以判断因果关系。其他可能影响整合的因素和不同类型知识需要后续检验。",
+      "next": "按条目争议程度分层，对照是否提供版本差异和修改理由提示。利用实际编辑日志及独立质量评分，检验协作透明度的作用。",
+      "source": {
+        "title": "A value-justice model of knowledge integration in wikis: The moderating role of knowledge equivocality",
+        "authors": "N. Wang, Y. Sun, Xiao-Liang Shen, X. Zhang",
+        "year": 2018,
+        "doi": "10.1016/j.ijinfomgt.2018.07.006",
+        "url": "https://doi.org/10.1016/j.ijinfomgt.2018.07.006",
+        "pages": "第 64、67–73 页，§§3.3、4、5.2、6，表 5",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-8cb7b794518426",
+        "access": "已核验全文 · 实证研究"
+      }
+    },
+    {
+      "id": "group-critical-mass",
+      "title": "即时通信群体的共同使用意向如何形成",
+      "keywords": [
+        "感知临界人数",
+        "感知临界规模",
+        "临界规模",
+        "群体共同意向",
+        "集体意向",
+        "群体规范",
+        "小组即时通信",
+        "小组沟通",
+        "团队协作工具",
+        "社会认同",
+        "共同使用意向",
+        "perceived critical mass",
+        "collective intention",
+        "we-intention"
+      ],
+      "definition": "共同使用意向表示个人预期自己和其他成员会作为小组一起使用工具。感知临界规模表示成员觉得会使用同一工具的其他人已有足够数量。",
+      "theory": "研究结合临界规模理论与社会影响过程，将他人的期待、群体规范和社会认同作为不同机制考察。",
+      "method": "对有即时通信和小组讨论经验的学生收集 227 份可用问卷，以结构方程模型检验变量间关系。",
+      "findings": [
+        "感知临界规模与共同使用意向正相关，也通过群体规范和社会认同间接关联共同意向。",
+        "认为他人期待自己使用工具这一主观规范变量，在该模型中与共同使用意向的路径不显著。"
+      ],
+      "implications": "衡量新的线上协作工具时，可同时问个人会不会用、同伴会不会共同用，并记录哪些小组形成了共同协作规范。",
+      "limits": "便利样本来自学生小组，研究使用意向指标，没有跟踪真实群体协作日志。结论需要在组织团队和其他技术中验证。",
+      "next": "以班级或项目组为单位分批开放协作功能，记录小组的启动成员比例、后续参与的持续性和实际共同完成的任务数。",
+      "source": {
+        "title": "Perceived critical mass and collective intention in social media-supported small group communication",
+        "authors": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee",
+        "year": 2013,
+        "doi": "10.1016/j.ijinfomgt.2013.04.005",
+        "url": "https://doi.org/10.1016/j.ijinfomgt.2013.04.005",
+        "pages": "第 707、709–713 页，§§2–5，表 7、图 2",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-786e5fa7be08e9",
+        "access": "已核验全文 · 实证研究"
+      }
+    },
+    {
+      "id": "wikipedia-information-adoption",
+      "title": "学生怎样判断并采纳维基百科内容",
+      "keywords": [
+        "维基百科信息采纳",
+        "学生采纳维基百科",
+        "维基百科可信度",
+        "维基百科信息信任",
+        "网络参考资料",
+        "学生在线资料",
+        "学生信息采纳",
+        "信息有用性",
+        "百科可信度",
+        "Wikipedia information adoption",
+        "source credibility"
+      ],
+      "definition": "百科内容的有用性感知反映读者认为它能否帮助自己完成任务。对维基百科的信任反映对来源的认可。信息采纳指读者报告自己会应用相关内容。",
+      "theory": "论文在信息采纳模型基础上增加信任，检验源可信度、信息品质及其有用性感知怎样与采纳相联系。",
+      "method": "向使用过维基百科的香港大学生发放在线问卷，保留 132 份有效答复，并以偏最小二乘法和自助抽样估计模型路径。",
+      "findings": [
+        "样本中，来源可信度、完整性和呈现格式与感知有用性正相关。感知准确性和时效性的路径不显著。",
+        "感知有用性与采纳没有显著的直接路径，但有用性与信任正相关，信任进一步与采纳正相关。"
+      ],
+      "implications": "把这一思路用于 AI 问答时，可以分别测量答案是否有用、用户是否核查来源、核查后是否真的采用。AI 场景中的路径仍需另行检验。",
+      "limits": "样本较小并采用便利抽样，主要衡量香港学生的自报接受情况。结果不代表读者实际核查程度或百科内容本身的客观准确度。",
+      "next": "给不同学生看包含原文链接、仅显示文献名或无来源提示的同质回答，记录查阅原文、复述发现与识别不当推断的情况。",
+      "source": {
+        "title": "What leads students to adopt information from Wikipedia? An empirical investigation into the role of trust and information usefulness",
+        "authors": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee",
+        "year": 2013,
+        "doi": "10.1111/j.1467-8535.2012.01335.x",
+        "url": "https://doi.org/10.1111/j.1467-8535.2012.01335.x",
+        "pages": "第 502、507–508、511–514 页，研究方法、图 3 与讨论",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-8960b2ab15d69d",
+        "access": "已核验全文 · 实证研究"
+      }
+    }
+  ],
+  "syntheses": [
+    {
+      "id": "ai-cyberspace-governance",
+      "title": "人工智能对网络空间治理有什么影响",
+      "phrases": [
+        "人工智能对网络空间治理",
+        "人工智能对于现在网络空间治理",
+        "AI如何影响网络空间治理",
+        "生成式AI如何改变网络治理",
+        "用AI治理网络虚假信息",
+        "人工智能与网络平台监管",
+        "how ai affects cyberspace governance",
+        "artificial intelligence and online governance"
+      ],
+      "concepts": [
+        "ai",
+        "cyberspace-governance",
+        "platform-governance",
+        "misinformation",
+        "online-harms",
+        "reporting",
+        "privacy",
+        "data-governance",
+        "human-ai"
+      ],
+      "matchConcepts": [
+        "ai",
+        [
+          "cyberspace-governance",
+          "platform-governance",
+          "data-governance",
+          "misinformation",
+          "online-harms"
+        ]
+      ],
+      "definition": "人工智能会改变网络信息的生成、传播和处置，也可以帮助平台筛查风险和分流人工审核。判断它对治理的影响，要同时看内容是否更容易核验、平台怎样处置和纠错，以及数据由谁使用、责任怎样划分。",
+      "theory": [
+        "AI 风险可从个人、组织和社会三个层面分析。沈校亮参与撰写的《The dark sides of AI》归纳了推荐导致的信息范围缩窄、隐私和信息安全、算法公平等风险，也讨论了 AI 提高效率的可能性。【1】",
+        "内容治理可以沿信息产生、传播、接收与反应、后果四个环节考察。在线伤害治理还可以用态度矛盾理论和一般威慑理论解释，区分个人判断和平台处罚感知如何共同作用。【2】【4】",
+        "数据治理可以借用风险收益均衡和信息生态视角，同时考虑数据使用的收益、潜在损害以及政府、平台和个人的责任。【5】"
+      ],
+      "method": [
+        "健康错误信息研究系统回顾了 101 篇期刊论文，归纳信息流转阶段及可能的干预环节。【2】",
+        "微博举报研究用实际举报记录和公开发帖内容，以多项式回归和响应面分析检验自利与利他道德动机如何共同关联举报次数。【3】",
+        "人肉搜索研究针对带有惩戒目的的个人信息曝光做情境问卷，以多项式回归和响应面分析检验旁观判断与平台威慑的关系。数据要素研究用理论分析、案例和政策比较归纳风险与治理机制。【4】【5】"
+      ],
+      "findings": [
+        "健康错误信息可能在内容产生、平台传播、用户判断和行为等多个环节积累后果。该综述据此提出分阶段干预思路。【2】",
+        "微博样本中，曾公开举报的用户两类道德动机越接近，举报一般越频繁。平台判断违规时，还要考虑哪些用户会举报，以及哪些现象可能少被举报。【3】",
+        "在人肉搜索这一特定场景中，感知到较强平台威慑会减弱鲜明态度与减少旁观之间的关系。研究者指出，减少旁观既可能表现为加入曝光，也可能是帮助受害者，评价治理效果时需要分别观察。【4】",
+        "数据采集、加工、存储、流通和使用都可能同时创造价值和引入风险。风险识别应贯穿各环节，并落实到相应的责任主体。【5】"
+      ],
+      "limits": [
+        "《The dark sides of AI》是专题导言，提供风险框架。其余论文研究的是既有网络治理机制，支持提出 AI 治理假设。当前引用材料没有直接测出生成式 AI 使谣言、网暴或治理效率变化了多少。【1–5】"
+      ],
+      "implications": [
+        "内容真实性方面，可以研究生成式内容是否提高核验负担，也可以测试 AI 辅助聚合同类线索和提示原始出处的作用。初筛结果宜由人工核对，评价时同时看处置速度、误报和漏报。【1–3】",
+        "平台处置方面，可以比较算法提示、人工复核、解释与申诉等安排如何影响用户举报、纠错和求助，分开观察违规扩散与受害者能否得到帮助。【3】【4】",
+        "数据和责任方面，可以逐环节检查模型训练与治理系统调用的数据来源、处理目的、访问权限和留痕情况，再明确平台、服务提供者和人工审核者各自的责任。【1】【5】"
+      ],
+      "next": [
+        "一种可检验的设计是把同批公开内容随机分配给人工审核、AI 初筛加人工复核两组。在固定判定标准下，比较识别准确率、误伤正常内容、处置时长和申诉纠错。用内容类型或风险等级检验在哪些情况下 AI 辅助更有效。【1–5】"
+      ],
+      "sources": [
+        {
+          "id": "dark-sides-of-ai",
+          "title": "The dark sides of AI",
+          "authors": "Xusen Cheng, Xiao Lin, Xiao-Liang Shen, Alex Zarifis, Jian Mou",
+          "year": 2022,
+          "doi": "10.1007/s12525-022-00531-5",
+          "url": "https://doi.org/10.1007/s12525-022-00531-5",
+          "pages": "PDF 第 1–3 页，The dark sides of AI 与 Articles of the present issue",
+          "articleUrl": "https://xlshen.cn/research.html#paper-pub-bc1a16a5746d56",
+          "evidence": "全文核对，专题导言"
+        },
+        {
+          "id": "health-misinformation",
+          "title": "Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions",
+          "authors": "Yang-Jun Li, Jens Joachim Marga, Christy M. K. Cheung, Xiao-Liang Shen, Matthew K. O. Lee",
+          "year": 2022,
+          "doi": "10.17705/1thci.00164",
+          "url": "https://doi.org/10.17705/1thci.00164",
+          "pages": "第 119–121、125–130、135 页，图 1、图 3",
+          "articleUrl": "https://xlshen.cn/research.html#paper-pub-c4568eaed8c458",
+          "evidence": "全文核对"
+        },
+        {
+          "id": "fake-news-reporting",
+          "title": "Motivational duality and fake news reporting behavior: a polynomial regression with response surface analysis",
+          "authors": "Xiao-Liang Shen, Lin-Yao Liu, Yang-Jun Li",
+          "year": 2025,
+          "doi": "10.47989/ir30iConf47596",
+          "url": "https://doi.org/10.47989/ir30iConf47596",
+          "pages": "第 39、43–50 页，表 3、图 1–3",
+          "articleUrl": "https://xlshen.cn/research.html#paper-paper-reporting-2025",
+          "evidence": "全文核对"
+        },
+        {
+          "id": "doxing-bystanders",
+          "title": "An integrated model of ambivalence and deterrence of bystander inaction in delegitimizing doxing",
+          "authors": "Yang-Jun Li, Zhi-Zhi He, Christy M. K. Cheung, Xiao-Liang Shen, Matthew K. O. Lee",
+          "year": 2025,
+          "doi": "10.1016/j.im.2025.104118",
+          "url": "https://doi.org/10.1016/j.im.2025.104118",
+          "pages": "论文印刷页 5–11，§4.1、§5、§6.1、§6.4",
+          "articleUrl": "https://xlshen.cn/research.html#paper-pub-44b0315319555b",
+          "evidence": "全文核对"
+        },
+        {
+          "id": "data-element-governance",
+          "title": "基于价值与风险整合视角的数据要素治理困境与防范机制研究",
+          "authors": "沈校亮，钱倩文",
+          "year": 2023,
+          "doi": "10.13365/j.jirm.2023.06.017",
+          "url": "https://doi.org/10.13365/j.jirm.2023.06.017",
+          "pages": "第 18–28 页，图 2–3、案例分析及结语",
+          "articleUrl": "https://xlshen.cn/research.html#paper-paper-data-governance-2023",
+          "evidence": "全文核对"
+        }
+      ]
+    },
+    {
+      "id": "online-governance-user-participation",
+      "generalConcepts": ["cyberspace-governance", "platform-governance"],
+      "title": "用户怎样参与网络空间治理",
+      "phrases": [
+        "用户怎样参与网络空间治理",
+        "用户如何参与网络治理",
+        "用户参与平台治理",
+        "治理中的旁观者",
+        "用户在网络治理中的角色",
+        "用户举报辟谣和帮助受害者",
+        "how users participate in online governance"
+      ],
+      "concepts": [
+        "cyberspace-governance",
+        "platform-governance",
+        "misinformation",
+        "reporting",
+        "online-harms",
+        "information-literacy",
+        "fact-checking"
+      ],
+      "matchConcepts": [
+        [
+          "cyberspace-governance",
+          "platform-governance"
+        ],
+        [
+          "reporting",
+          "misinformation",
+          "online-harms"
+        ]
+      ],
+      "definition": "用户可以核验疑似谣言、向平台举报、传播辟谣信息，也可以制止违规曝光或帮助受害者。这些行为的目标、成本和触发条件有差异。",
+      "theory": [
+        "举报研究区分追求个人目标与照顾他人福祉的道德动机。辟谣分享研究用中和技术解释用户怎样为不分享找理由。态度矛盾理论和一般威慑理论可用于分析平台规则怎样与用户的道德判断相互作用。【1–3】"
+      ],
+      "method": [
+        "微博举报研究从实际举报记录和发帖语言分析动机及参与频次。辟谣分享研究用 514 份情境问卷检验个体规范的中介作用。人肉搜索研究以情境问卷与响应面分析比较不同态度组合和处罚感知。【1–3】"
+      ],
+      "findings": [
+        "曾公开举报的微博用户，两类动机越接近，举报次数通常越多。两类动机强度相近时，同时较强者比同时较弱者举报更多。【1】",
+        "较强的自我辩护与较低的辟谣分享意愿相关，较弱的道德义务感解释了部分关联。对危害及个人责任的认知与这一路径的强弱有关。【2】",
+        "在人肉搜索情境中，较强的处罚感知减弱了鲜明态度与减少旁观的关系。理解效果前，需要判断用户采取的行动是参与曝光还是帮助受害者。【3】"
+      ],
+      "limits": [
+        "三项研究测量的分别是曾举报者的参与次数、疫情情境中的分享意愿和特定曝光情境中的旁观反应。三个结果的适用范围需要各自判断。【1–3】"
+      ],
+      "implications": [
+        "平台可把举报、核验和纠错分成不同的参与路径，给每个入口明确提示，分别记录真实举报、查阅来源、辟谣转发和求助行为。设计是否有效，仍需比较实际行为再判断。【1–3】"
+      ],
+      "next": [
+        "在模拟信息流中分组测试举报入口简化、后果提醒、案例反馈。分别记录举报完成率、误报率、证据核验率、辟谣实际转发和受害者求助转接，比较哪些措施适合哪类治理行为。【1–3】"
+      ],
+      "sources": [
+        {
+          "id": "fake-news-reporting",
+          "title": "Motivational duality and fake news reporting behavior: a polynomial regression with response surface analysis",
+          "authors": "Xiao-Liang Shen, Lin-Yao Liu, Yang-Jun Li",
+          "year": 2025,
+          "doi": "10.47989/ir30iConf47596",
+          "url": "https://doi.org/10.47989/ir30iConf47596",
+          "pages": "第 39、43–50 页，表 3、图 1–3",
+          "articleUrl": "https://xlshen.cn/research.html#paper-paper-reporting-2025",
+          "evidence": "全文核对"
+        },
+        {
+          "id": "rumor-rebuttal-sharing",
+          "title": "中和技术对辟谣信息分享的抑制作用和缓解机制",
+          "authors": "沈校亮、吴忧、丁奕童、康悦",
+          "year": 2022,
+          "doi": "10.3969/j.issn.1672-0334.2022.06.005",
+          "url": "https://glkx.hit.edu.cn/__local/E/70/AF/3331F13F35969FDC8B88F37B8E0_09AEFFA9_DAAC9.pdf",
+          "pages": "第 72–74、77–80 页，表 7–9",
+          "articleUrl": "https://xlshen.cn/research.html#paper-pub-a2d2a65353b948",
+          "evidence": "全文核对"
+        },
+        {
+          "id": "doxing-bystanders",
+          "title": "An integrated model of ambivalence and deterrence of bystander inaction in delegitimizing doxing",
+          "authors": "Yang-Jun Li, Zhi-Zhi He, Christy M. K. Cheung, Xiao-Liang Shen, Matthew K. O. Lee",
+          "year": 2025,
+          "doi": "10.1016/j.im.2025.104118",
+          "url": "https://doi.org/10.1016/j.im.2025.104118",
+          "pages": "论文印刷页 5–11，§4.1、§5、§6.1、§6.4",
+          "articleUrl": "https://xlshen.cn/research.html#paper-pub-44b0315319555b",
+          "evidence": "全文核对"
+        }
+      ]
     }
   ]
 }
