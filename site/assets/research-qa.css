@@ -149,6 +149,13 @@
 .qa-thread:empty {
   display: none;
 }
+.qa-disclaimer {
+  margin: .95rem 0 0;
+  padding-top: .75rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .875rem;
+}
 .qa-thread {
   display: grid;
   gap: .75rem;
