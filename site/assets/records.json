@@ -295,7 +295,7 @@
   {
     "id": "whu-mem-open-day-2026",
     "category": "service",
-    "subcategory": "活动交流",
+    "subcategory": "社会服务",
     "date": "2026-09-19",
     "date_label": "2026年9月19日",
     "title": "在武汉大学工程管理硕士（MEM）校园开放日介绍MEM项目及招生政策",
@@ -342,7 +342,7 @@
       }
     ],
     "date_label": "2026年9月5日",
-    "subcategory": "活动交流"
+    "subcategory": "社会服务"
   },
   {
     "id": "mem-welcome-2026",
@@ -384,7 +384,7 @@
   {
     "id": "mem-national-presentation-2026",
     "category": "service",
-    "subcategory": "活动交流",
+    "subcategory": "社会服务",
     "date": "2026-07-04",
     "date_label": "2026年7月4日",
     "title": "在高校MEM项目全国宣传会上介绍武汉大学MEM项目",
@@ -416,7 +416,7 @@
   {
     "id": "mem-xian-alumni-2026",
     "category": "service",
-    "subcategory": "活动交流",
+    "subcategory": "社会服务",
     "date": "2026-07-02",
     "date_label": "2026年7月2日",
     "title": "赴武汉大学西安校友会交流MEM人才培养",
