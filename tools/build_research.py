@@ -1,4 +1,4 @@
-"""Keep publication and project groups ordered by their recorded dates."""
+"""Keep publications, projects, and awards ordered by their recorded dates."""
 from collections import Counter, defaultdict
 from html import escape
 import re
@@ -93,6 +93,22 @@ def build_research(site):
                 + summary
                 + '\n'.join(group_records(groups, heading_id='project-year-', list_class='records sourced')))
 
+    def awards(section):
+        groups = []
+        for row in by_id.values():
+            if row['category'] != 'research' or row['subcategory'] != '科研获奖':
+                continue
+            rid = row['id']
+            title = escape(row['title'])
+            detail = escape(row['detail'])
+            entry = (f'<li id="research-{rid}"><a class="award-title" href="facts.html#record-{rid}">{title}</a>'
+                     f'<p>{detail}</p><a class="source" href="news.html#{rid}">查看新闻动态</a></li>')
+            groups.append((row['date'], entry))
+        return (section.split('</h2>', 1)[0] + '</h2>\n'
+                + '\n'.join(group_records(groups, heading_id=None, list_class='records sourced'))
+                + '<p><a href="honors.html">查看荣誉与获奖</a></p>\n')
+
     source = replace_section(source, 'papers', publications)
     source = replace_section(source, 'academic-records', projects)
+    source = replace_section(source, 'research-awards', awards)
     path.write_text(source, encoding='utf-8')
