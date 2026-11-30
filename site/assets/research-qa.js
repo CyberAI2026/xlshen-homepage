@@ -2,7 +2,7 @@
   const find = id => document.getElementById('research-qa-' + id);
   const form = find('form'), input = find('question'), log = find('thread'), status = find('status');
   const empty = find('empty'), send = find('send');
-  let history = [], running = null;
+  let history = [], running = null, turnNumber = 0;
   function node(tag, css, text) {
     const el = document.createElement(tag);
     if (css) el.className = css;
@@ -21,7 +21,7 @@
     action();
     if (pinned) log.scrollTop = log.scrollHeight;
   }
-  function citeText(text, sources, container) {
+  function citeText(text, sources, container, prefix) {
     const byId = new Map(sources.map((s, i) => [s.id, {s, number: i + 1}]));
     for (const paragraph of text.trim().split(/\n\s*\n|\n/)) {
       if (!paragraph.trim()) continue;
@@ -31,8 +31,10 @@
         if (!match) p.append(document.createTextNode(part));
         else if (byId.has(match[1])) {
           const {s, number} = byId.get(match[1]);
-          const link = sourceLink(s, '〔' + number + '〕');
-          link.setAttribute('aria-label', s.title);
+          const link = node('a', 'qa-citation', '〔' + number + '〕');
+          link.href = '#' + prefix + number;
+          link.dataset.reference = prefix + number;
+          link.setAttribute('aria-label', '查看出处 ' + number + '：' + s.title);
           p.append(link);
         }
       }
@@ -40,25 +42,27 @@
     }
   }
   function sourceLink(source, label) {
+    if (!source.publisherUrl || !source.kind?.startsWith('期刊')) return node('span', '', label);
+    const url = new URL(source.publisherUrl);
+    if (url.protocol !== 'https:') return node('span', '', label);
     const a = node('a', '', label);
-    try {
-      const url = new URL(source.url || source.articleUrl, location.origin);
-      if (url.protocol === 'https:') a.href = url.href;
-    } catch { /* Keep the bibliography readable when a link is missing. */ }
+    a.href = url.href;
     a.target = '_blank';
     a.rel = 'noopener noreferrer';
     return a;
   }
   function finish(box, output, question) {
     const sources = Array.isArray(output.sources) ? output.sources : [];
-    citeText(output.answer, sources, box);
+    const prefix = 'qa-ref-' + (++turnNumber) + '-';
+    citeText(output.answer, sources, box, prefix);
     if (sources.length) {
       const detail = node('details', 'qa-suggestion');
       detail.append(node('summary', '', '论文出处（' + sources.length + '）'));
       const list = node('ol');
-      for (const s of sources) {
+      for (const [i, s] of sources.entries()) {
         const li = node('li');
-        li.append(sourceLink(s, s.title), document.createTextNode(' · ' + [s.authors, s.year, s.venue, s.pages].filter(Boolean).join(' · ')));
+        li.id = prefix + (i + 1); li.tabIndex = -1;
+        li.append(sourceLink(s, s.title), document.createTextNode(' · ' + [s.authors, s.year, s.venue, s.kind, s.version].filter(Boolean).join(' · ')));
         list.append(li);
       }
       detail.append(list); box.append(detail);
@@ -133,6 +137,16 @@
       if (running === controller) { running = null; send.disabled = false; }
     }
   }
+  log.addEventListener('click', e => {
+    const cite = e.target.closest('a[data-reference]');
+    if (!cite) return;
+    const target = document.getElementById(cite.dataset.reference);
+    if (!target) return;
+    e.preventDefault();
+    target.closest('details').open = true;
+    target.focus({preventScroll:true});
+    target.scrollIntoView({block:'nearest'});
+  });
   form.addEventListener('submit', e => { e.preventDefault(); ask(input.value); });
   document.addEventListener('click', e => {
     const button = e.target.closest('[data-qa-example],[data-qa-question]');

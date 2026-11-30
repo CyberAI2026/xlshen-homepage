@@ -128,7 +128,12 @@ def main():
     args = parser.parse_args()
     concepts = json.loads(Path(__file__).with_name('qa-concepts.json').read_text(encoding='utf-8'))
     result = build(args.manifest, args.archive, concepts, args.ocr_language_data)
-    destination = ROOT / 'site/assets/research-qa-catalog.json'
+    import argparse
+    parser = argparse.ArgumentParser(description='Build the private research index outside the public site.')
+    parser.add_argument('destination', type=Path)
+    destination = parser.parse_args().destination.resolve()
+    if (ROOT / 'site').resolve() in destination.parents:
+        parser.error('Choose a private destination outside site/')
     destination.write_text(json.dumps(result, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
     papers = result['papers']
     indexed = sum(paper['availability'] == 'full-text' for paper in papers)
