@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="基于团队研究成果，检索论文证据、核对研究发现并延伸研究问题。">
+  <meta name="description" content="用 DeepSeek 回答科研问题，结合团队公开论文查证和深入探讨。">
   <title>科研 AI 问答实验室｜沈校亮个人主页</title>
   <link rel="stylesheet" href="assets/site.css?v=8d71da213e9b">
   <link rel="stylesheet" href="assets/research-qa.css?v=30904366718d">
-  <script src="assets/research-qa.js?v=b5bba3335650" defer></script>
+  <script src="assets/research-qa.js?v=22e1dcc09924" defer></script>
   <noscript><style>.qa-empty,.qa-form{display:none}</style></noscript>
 </head>
 <body>
@@ -30,8 +30,8 @@
 <main id="main">
   <div class="wrap inner research-qa">
     <h1>科研 AI 问答实验室</h1>
-    <p class="lead">基于团队研究成果，提问、查证、延伸研究。</p>
-    <p class="qa-coverage" id="research-qa-coverage">可检索 127 项论文与著作题录，其中 59 项已有全文纳入索引。回答附论文出处。</p>
+    <p class="lead">DeepSeek 直接回答问题，有相关团队论文时附上研究发现和出处。</p>
+    <p class="qa-coverage" id="research-qa-coverage">论文检索收录 127 项论文与著作题录，其中 59 项已有全文纳入索引。</p>
     <section class="qa-surface" data-research-qa aria-labelledby="research-qa-panel">
       <h2 class="visually-hidden" id="research-qa-panel">科研问答</h2>
       <div class="qa-empty" id="research-qa-empty" data-qa-empty>
@@ -45,8 +45,8 @@
       </div>
       <div class="qa-thread" id="research-qa-thread" data-qa-log role="log" aria-label="问答记录" tabindex="0"></div>
       <form class="qa-form" id="research-qa-form" data-qa-form>
-        <label for="research-qa-question">您的研究问题</label>
-        <textarea id="research-qa-question" name="q" rows="3" maxlength="500" required aria-describedby="research-qa-usage" placeholder="输入关于研究发现、论文证据或下一步研究的问题"></textarea>
+        <label for="research-qa-question">您的问题</label>
+        <textarea id="research-qa-question" name="q" rows="3" maxlength="500" required aria-describedby="research-qa-usage" placeholder="输入您的问题，或继续追问理论、方法和研究发现"></textarea>
         <div class="qa-form-actions">
           <p id="research-qa-usage">可从理论、方法、研究发现或下一步选题继续追问。</p>
           <button class="qa-reset" id="research-qa-reset" type="button" data-qa-reset>清空对话</button>

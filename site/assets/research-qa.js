@@ -75,6 +75,8 @@
   let previous;
   let revision = 0;
   let busy = false;
+  let history = [];
+  let generation;
 
   function element(tag, className, value) {
     const node = document.createElement(tag);
@@ -413,9 +415,69 @@
     }
     answer.append(alternatives);
     const research = element('p', 'qa-evidence-source');
-    research.append(link('查看论文与著作', 'research.html#papers'));
+    research.append(link('查看论文著作', 'research.html#papers'));
     answer.append(research);
     return answer;
+  }
+
+  async function generatedAnswer(question, signal) {
+    const response = await fetch('/api/research-qa', {
+      method: 'POST',
+      credentials: 'same-origin',
+      cache: 'no-store',
+      headers: {'Content-Type': 'application/json', Accept: 'application/json'},
+      body: JSON.stringify({question, history}),
+      signal,
+    });
+    if (!response.ok || !response.headers.get('content-type')?.includes('application/json')) {
+      return {unavailable: response.status};
+    }
+    const data = await response.json();
+    if (!['general', 'paper-grounded'].includes(data.mode) ||
+        typeof data.answer !== 'string' ||
+        !Array.isArray(data.sections) || data.sections[0]?.kind !== 'general' ||
+        !data.sections.every(section => typeof section.title === 'string' && typeof section.text === 'string') ||
+        !Array.isArray(data.sources) || !data.sources.every(source => typeof source.title === 'string')) {
+      throw Error('Invalid research answer');
+    }
+    return {data};
+  }
+
+  function showGenerated(data) {
+    const block = appendTurn('assistant', '', 'AI 问答');
+    const numbers = new Map(data.sources.map((source, i) => [source.id, i + 1]));
+    const followUp = data.sections.find(section => section.kind === 'next');
+    for (const section of data.sections.filter(section => section.kind !== 'next')) {
+      const body = element('div', 'qa-evidence-field');
+      body.append(element('h3', '', section.title));
+      for (const paragraph of section.text.split(/\n+/)) {
+        if (!paragraph.trim()) continue;
+        const text = paragraph.replace(/\[(S[0-9]+)\]/g, (mark, id) =>
+          numbers.has(id) ? '【' + numbers.get(id) + '】' : mark);
+        body.append(element('p', '', text));
+      }
+      block.append(body);
+    }
+    if (data.sources.length) {
+      const sources = element('div', 'qa-evidence-sources');
+      sources.append(element('h3', '', '论文出处'));
+      data.sources.forEach((source, index) => sources.append(citation(source, index + 1)));
+      block.append(sources);
+    }
+    if (followUp) {
+      const prompts = element('div', 'qa-followups');
+      prompts.setAttribute('aria-label', '继续探讨');
+      prompts.append(promptButton(followUp.text));
+      block.append(prompts);
+    }
+    return block;
+  }
+
+  function remember(question, answer, sources = []) {
+    const titles = sources.slice(0, 3).map(source => source.title).join('；');
+    const context = titles ? '本轮引用的论文：' + titles.slice(0, 300) + '\n' : '';
+    history = [...history, {role: 'user', content: question},
+      {role: 'assistant', content: context + answer.slice(0, 750 - context.length)}].slice(-4);
   }
 
   function setBusy(value) {
@@ -437,8 +499,35 @@
     const userTurn = appendTurn('user', question);
     input.focus({preventScroll: true});
     setBusy(true);
-    status.textContent = '正在检索论文…';
+    status.textContent = '正在回答…';
+    let fallbackMessage = '';
     try {
+      if (location.protocol === 'https:' && location.hostname === 'xlshen.cn') {
+        generation = new AbortController();
+        const controller = generation;
+        const timeout = setTimeout(() => controller.abort(), 55000);
+        try {
+          const result = await generatedAnswer(question, controller.signal);
+          if (request !== revision) return;
+          if (result.data) {
+            const answer = showGenerated(result.data);
+            remember(question, result.data.answer, result.data.sources);
+            previous = undefined;
+            status.textContent = '';
+            answer.scrollIntoView({block: 'nearest'});
+            return;
+          }
+          if (result.unavailable === 429) fallbackMessage = '本次生成式问答额度已达上限，已切换到论文检索。';
+          else fallbackMessage = '生成式问答暂不可用，已切换到论文检索。';
+        } catch {
+          if (request !== revision) return;
+          fallbackMessage = '生成式问答暂不可用，已切换到论文检索。';
+        } finally {
+          clearTimeout(timeout);
+          if (request === revision) generation = undefined;
+        }
+      }
+      status.textContent = '正在检索论文…';
       const [evidence, catalog] = await Promise.allSettled([evidenceIndex(), paperIndex()]);
       if (request !== revision) return;
       if (evidence.status === 'rejected' && catalog.status === 'rejected') {
@@ -453,7 +542,8 @@
       const answer = chosen.length ? showAnswer(chosen, readings, intent, priorMatch) :
         showScope(readings, conceptLine(query, index.concepts), evidence.status === 'fulfilled');
       previous = chosen.length || readings.length ? {topics: chosen, readings} : undefined;
-      status.textContent = '';
+      remember(question, answer.textContent);
+      status.textContent = fallbackMessage;
       answer.scrollIntoView({block: 'nearest'});
     } catch {
       if (request !== revision) return;
@@ -483,6 +573,9 @@
   });
   reset?.addEventListener('click', () => {
     revision += 1;
+    generation?.abort();
+    generation = undefined;
+    history = [];
     setBusy(false);
     previous = undefined;
     thread.replaceChildren();
