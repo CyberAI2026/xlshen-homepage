@@ -34,7 +34,9 @@ def conference_copy(row, venue, event):
     detail = row['detail']
     award_note = ''
     if ' · ' in detail:
-        authors = detail.split(' · ', 1)[0].replace(',,', ',')
+        authors, *notes = detail.split(' · ')
+        authors = authors.replace(',,', ',')
+        award_note = ''.join('该论文' + note.rstrip('。') + '。' for note in notes if note.startswith('入围'))
     else:
         match = re.search(r'([^。]+)合著的论文', detail)
         if not match:
