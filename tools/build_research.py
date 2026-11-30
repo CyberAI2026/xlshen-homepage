@@ -11,6 +11,13 @@ PAPER_LIST = re.compile(r'<li id="paper-([a-z0-9-]+)"[^>]*>.*?</li>', re.S)
 PUBLICATION_SUMMARY = re.compile(r'(<p id="publication-summary">).*?(</p>)')
 PROJECT_LEAD_ROLES = {'主持', '共同主持', '子课题负责人', '担任子课题负责人'}
 PROJECT_ROLES = PROJECT_LEAD_ROLES | {'团队带头人', '参与'}
+RESEARCH_HONOR_TYPES = {'科研获奖', '榜单发布', '学术影响', '人才计划'}
+RESEARCH_HONOR_RECORDS = {
+    'cnki-top5-2025',          # 中国知网高被引学者证书
+    'fact-a8fd1a62c7dc08',    # iConference 论文奖提名
+    'fact-b14ca893e6550e',    # 爱思唯尔2022年度“中国高被引学者”
+}
+CONFERENCE_HONOR = re.compile(r'^[^。]*合著的论文获(?P<award>[^。]*奖(?:提名)?)。')
 
 
 def replace_section(source, section_id, render):
@@ -96,15 +103,22 @@ def build_research(site):
     def awards(section):
         groups = []
         for row in by_id.values():
-            if row['category'] != 'research' or row['subcategory'] != '科研获奖':
+            if row['category'] != 'research':
                 continue
             rid = row['id']
-            title = escape(row['title'])
-            detail = escape(row['detail'])
-            entry = (f'<li id="research-{rid}"><a class="award-title" href="facts.html#record-{rid}">{title}</a>'
-                     f'<p>{detail}</p><a class="source" href="news.html#{rid}">查看新闻动态</a></li>')
+            kind = row['subcategory']
+            title, detail = row['title'], row['detail']
+            if kind == '会议论文' and (honor := CONFERENCE_HONOR.match(detail)):
+                title = f'论文《{title}》获{honor["award"]}'
+                detail = honor[0]
+            elif kind not in RESEARCH_HONOR_TYPES and rid not in RESEARCH_HONOR_RECORDS:
+                continue
+            entry = (f'<li id="research-{rid}"><a class="award-title" href="facts.html#record-{rid}">'
+                     f'{escape(title)}</a><p>{escape(detail)}</p>'
+                     f'<a class="source" href="news.html#{rid}">查看新闻动态</a></li>')
             groups.append((row['date'], entry))
         return (section.split('</h2>', 1)[0] + '</h2>\n'
+                + '<p>科研成果奖与提名、学术影响力榜单及人才计划入选记录。</p>\n'
                 + '\n'.join(group_records(groups, heading_id=None, list_class='records sourced'))
                 + '<p><a href="honors.html">查看荣誉与获奖</a></p>\n')
 

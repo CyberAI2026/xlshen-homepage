@@ -14,6 +14,7 @@ from build_facts import build_facts, load_records
 from build_links import set_link_targets
 from build_news import CONFERENCE_TYPES, HISTORY, LAST_HISTORICAL_YEAR, ORAL_ACCEPTANCE, PAPER_TYPES, build_news
 from build_research import build_research
+from build_search import build_search
 from build_service import build_service
 from build_teaching import build_teaching
 from competition_awards import award_alias_markup, grouped_awards
@@ -154,6 +155,7 @@ def build():
     build_teaching(ROOT / 'site')
     build_facts(ROOT / 'site')
     validate_archive(ROOT / 'site')
+    build_search(ROOT / 'site')
     files = public_files(ROOT / 'site')
     version_page_assets(files)
     set_link_targets(files)
@@ -193,7 +195,7 @@ def build():
 
 def version_page_assets(files):
     """Refresh browser cache keys for shared code and public certificates."""
-    versioned = ['assets/site.css', 'assets/archive.js']
+    versioned = ['assets/site.css', 'assets/archive.js', 'assets/site-search.css', 'assets/site-search.js']
     versioned.extend(name for name in files
                      if Path(name).parent.as_posix() == 'assets'
                      and Path(name).suffix.lower() in {'.pdf', '.png', '.webp'})
