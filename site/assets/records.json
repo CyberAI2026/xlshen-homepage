@@ -90,7 +90,7 @@
     "date": "2026-11-22",
     "date_label": "2026年11月22日",
     "role": "课程教师",
-    "detail": "文献计量学的三大经典定律分别考察作者的发文量、论文在期刊中的分布和词频。换到信息接收者一侧，同一段时间里，每个人读了多少文章、看了多少视频？在这里，同学们可以用真实数据检验自己的猜想。",
+    "detail": "从信息生产走向信息接收，同一批阅读记录可以按两种方式观察：按文章看，哪些文章获得了多数阅读？按读者看，阅读量又集中在哪些人身上？在这里，同学们可以用真实数据比较两种分布，也可以用播放、收藏等不同指标检验自己的猜想。",
     "sources": [
       {
         "url": "https://xlshen.cn/information-reception-lab.html",
@@ -945,9 +945,9 @@
     "subcategory": "期刊工作",
     "date": "2025-10-24",
     "date_label": "2025年10月24日",
-    "title": "《Data and Information Management》被 ESCI 收录",
+    "title": "《Data and Information Management》被科睿唯安新兴来源引文索引（ESCI）收录",
     "role": "",
-    "detail": "武汉大学宣布 Data and Information Management 已被科睿唯安新兴来源引文索引（ESCI）收录，沈校亮担任该刊执行主编。",
+    "detail": "《Data and Information Management》被科睿唯安新兴来源引文索引（ESCI）收录。",
     "sources": [
       {
         "url": "https://en.whu.edu.cn/info/4551/56201.htm",

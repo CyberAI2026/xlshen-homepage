@@ -276,6 +276,6 @@
 .qa-live-text { white-space: pre-wrap; }
 .qa-body-paragraph + .qa-body-paragraph { margin-top: .65rem; }
 .qa-suggestion ol { margin: .5rem 0 .2rem 1.5rem; }
-.qa-suggestion summary { cursor: pointer; }
+.qa-source-title { margin: 0; font-size: 1rem; font-weight: 600; }
 
 .qa-suggestion li:focus { outline: 2px solid #527565; outline-offset: 3px; }
