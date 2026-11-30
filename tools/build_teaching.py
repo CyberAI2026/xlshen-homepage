@@ -36,6 +36,7 @@ TEACHING_ACTIVITIES = (
     'fact-3a5ba955552980',
     'sim-class-mentor-visit-2024',
     'sim-class-mentor-award-2024',
+    'media-shidaofengfan-2023',
     'student-innovation-online-class-2022',
     'summer-teacher-training-2022',
     'teaching-undergraduate-program',
