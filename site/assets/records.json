@@ -90,15 +90,11 @@
     "date": "2026-11-22",
     "date_label": "2026年11月22日",
     "role": "课程教师",
-    "detail": "经典的信息计量研究常从信息生产者和信息内容两个角度考察分布，例如作者的发文量和论文的被引量。如果从信息接收者的角度出发，我们能看到什么？信息接收分布实验室帮助同学们用模拟和真实数据，观察不同的人接收了哪些信息、接收了多少，并比较不同指标下呈现的分布。",
+    "detail": "文献计量学的三大经典定律分别考察作者的发文量、论文在期刊中的分布和词频。换到信息接收者一侧，同一段时间里，每个人读了多少文章、看了多少视频？在这里，同学们可以用真实数据检验自己的猜想。",
     "sources": [
       {
         "url": "https://xlshen.cn/information-reception-lab.html",
         "label": "课程实验"
-      },
-      {
-        "url": "Reception_Lab_V1_9_3_Student.zip",
-        "label": "下载学生教学包（ZIP）"
       }
     ]
   },
@@ -2975,10 +2971,10 @@
     "category": "service",
     "subcategory": "期刊工作",
     "date": "2021-09",
-    "date_label": "2016年10月至2021年9月",
+    "date_label": "2016年至2021年",
     "title": "《管理科学》管理信息系统领域副主编",
     "role": "",
-    "detail": "2016年10月至2021年9月担任《管理科学》“管理信息系统”领域副主编。",
+    "detail": "2016年至2021年担任《管理科学》“管理信息系统”领域副主编。",
     "sources": [
       {
         "url": "assets/journal-management-science-editor-certificate.pdf",
@@ -4267,7 +4263,7 @@
     "date": "2016-10",
     "date_label": "2016年10月",
     "role": "",
-    "detail": "2016年10月至2021年9月担任《管理科学》“管理信息系统”领域副主编。",
+    "detail": "2016年至2021年担任《管理科学》“管理信息系统”领域副主编。",
     "sources": [
       {
         "url": "assets/journal-management-science-editor-certificate.pdf",
