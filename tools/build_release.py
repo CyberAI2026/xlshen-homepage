@@ -125,23 +125,6 @@ def check_research_links(research, news, kind, rid):
         raise ValueError(f'Link the news entry to its research {kind}: {rid}')
 
 
-def update_qa_coverage(site):
-    catalog = json.loads((site / 'assets/research-qa-catalog.json').read_text(encoding='utf-8'))
-    papers = catalog['papers']
-    full = sum(paper['availability'] == 'full-text' for paper in papers)
-    path = site / 'research-qa.html'
-    source = path.read_text(encoding='utf-8')
-    coverage, count = re.subn(
-        r'(<p class="qa-coverage" id="research-qa-coverage">)[^<]*(</p>)',
-        rf'\g<1>论文检索收录 {len(papers)} 项论文与著作题录，其中 {full} 项已有全文纳入索引。\g<2>',
-        source,
-    )
-    if count != 1:
-        raise ValueError('Expected one research Q&A coverage statement')
-    if coverage != source:
-        path.write_text(coverage, encoding='utf-8')
-
-
 def public_files(site):
     if site.is_symlink() or not site.is_dir():
         raise ValueError('site/ must be a directory, not a symlink')
@@ -172,7 +155,6 @@ def build():
     build_teaching(ROOT / 'site')
     build_facts(ROOT / 'site')
     validate_archive(ROOT / 'site')
-    update_qa_coverage(ROOT / 'site')
     build_search(ROOT / 'site')
     files = public_files(ROOT / 'site')
     version_page_assets(files)
