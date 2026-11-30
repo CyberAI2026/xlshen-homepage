@@ -162,6 +162,7 @@ def format_entries(source, by_id, events):
         entry = BASE_CATEGORY.sub(breadcrumb, entry, count=1)
         label = TAGS[row['subcategory']]
         entry = DATE_LABEL.sub(lambda _: tag_link(label, 'news.html', 'news-date-label'), entry, count=1)
+        entry = add_public_sources(entry, row)
         if row['subcategory'] == '竞赛指导':
             date = row['date']
             date_html = f'<time datetime="{escape(date)}">{escape(date.replace("-", "."))}</time>'
@@ -198,6 +199,22 @@ def format_entries(source, by_id, events):
         return entry[:old_headline.start()] + headline + detail + body
 
     return ENTRY.sub(format_entry, source)
+
+
+def add_public_sources(entry, row):
+    existing = {unescape(url) for url in re.findall(r'\bhref="([^"]+)"', entry)}
+    sources = [src for src in row['sources']
+               if src['url'].startswith(('https://', 'http://')) and src['url'] not in existing]
+    if not sources:
+        return entry
+    links = source_links(sources, css_class='source')
+    opening = '<p class="source-address">'
+    start = entry.find(opening)
+    if start != -1:
+        end = entry.index('</p>', start)
+        return entry[:end] + ' ' + links + entry[end:]
+    end = entry.rindex('</div></li>')
+    return entry[:end] + f'{opening}{links}</p>' + entry[end:]
 
 
 def link_projects(source, project_ids):

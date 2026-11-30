@@ -65,7 +65,7 @@
   {
     "id": "rumor-verification-bilingual",
     "category": "research",
-    "subcategory": "研究传播",
+    "subcategory": "论文双语发布",
     "title": "网络谣言验证研究入选中国科协“科技期刊双语传播工程”",
     "date": "2026-11-22",
     "date_label": "2026年11月22日",
@@ -93,7 +93,7 @@
     "detail": "经典的信息计量研究常从信息生产者和信息内容两个角度考察分布，例如作者的发文量和论文的被引量。如果从信息接收者的角度出发，我们能看到什么？信息接收分布实验室帮助同学们用模拟和真实数据，观察不同的人接收了哪些信息、接收了多少，并比较不同指标下呈现的分布。",
     "sources": [
       {
-        "url": "information-reception-lab.html",
+        "url": "https://xlshen.cn/information-reception-lab.html",
         "label": "课程实验"
       },
       {
@@ -147,6 +147,10 @@
       {
         "label": "湖北赛区组委会 · 获奖名单公示",
         "url": "https://www.cmit.cn/html/tongzhigonggao/show-144-45879-1.html"
+      },
+      {
+        "label": "湖北赛区组委会 · 获奖名单附件（作品编号 355020）",
+        "url": "https://www.cmit.cn/index.php?m=formguide&c=index&a=zipdownload&file=/2026%E5%B9%B4%E6%B9%96%E5%8C%97%E8%B5%9B%E5%8C%BA%E6%95%B0%E5%AA%92%E7%AB%9E%E8%B5%9B%E8%8E%B7%E5%A5%96%E5%90%8D%E5%8D%9556.pdf&type=pdf"
       }
     ]
   },
@@ -257,7 +261,7 @@
   {
     "id": "top-scientists-2026",
     "category": "research",
-    "subcategory": "学术荣誉",
+    "subcategory": "榜单发布",
     "date": "2026-10-07",
     "date_label": "2026年10月7日",
     "title": "全球前2%科学家年度影响力榜单",
@@ -295,7 +299,7 @@
   {
     "id": "whu-mem-open-day-2026",
     "category": "service",
-    "subcategory": "社会服务",
+    "subcategory": "活动交流",
     "date": "2026-09-19",
     "date_label": "2026年9月19日",
     "title": "在武汉大学工程管理硕士（MEM）校园开放日介绍MEM项目及招生政策",
@@ -342,7 +346,7 @@
       }
     ],
     "date_label": "2026年9月5日",
-    "subcategory": "社会服务"
+    "subcategory": "活动交流"
   },
   {
     "id": "mem-welcome-2026",
@@ -384,7 +388,7 @@
   {
     "id": "mem-national-presentation-2026",
     "category": "service",
-    "subcategory": "社会服务",
+    "subcategory": "活动交流",
     "date": "2026-07-04",
     "date_label": "2026年7月4日",
     "title": "在高校MEM项目全国宣传会上介绍武汉大学MEM项目",
@@ -416,7 +420,7 @@
   {
     "id": "mem-xian-alumni-2026",
     "category": "service",
-    "subcategory": "社会服务",
+    "subcategory": "活动交流",
     "date": "2026-07-02",
     "date_label": "2026年7月2日",
     "title": "赴武汉大学西安校友会交流MEM人才培养",
@@ -571,7 +575,7 @@
       }
     ],
     "date_label": "2026年6月1日",
-    "subcategory": "期刊工作"
+    "subcategory": "活动交流"
   },
   {
     "category": "teaching",
@@ -713,7 +717,7 @@
   {
     "id": "sim-young-faculty-publishing-2026",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "活动交流",
     "date": "2026-04-02",
     "date_label": "2026年4月2日",
     "title": "主持高质量学术发表与青年教师职业发展座谈会",
@@ -768,7 +772,7 @@
     "title": "入选爱思唯尔2025年度“中国高被引学者”",
     "detail": "爱思唯尔发布2025年度“中国高被引学者”榜单，沈校亮入选管理科学与工程学科。",
     "date": "2026-01-30",
-    "subcategory": "学术荣誉",
+    "subcategory": "榜单发布",
     "category": "research",
     "role": "",
     "sources": [
@@ -862,7 +866,7 @@
   {
     "id": "cnki-top5-2025",
     "category": "research",
-    "subcategory": "学术荣誉",
+    "subcategory": "证书日期",
     "title": "入选中国知网“2025全国高被引学者TOP5%”",
     "date": "2025-12-12",
     "date_label": "2025年12月12日",
@@ -1260,7 +1264,7 @@
     "title": "入选爱思唯尔2024年度“中国高被引学者”",
     "detail": "爱思唯尔发布2024年度“中国高被引学者”榜单，沈校亮入选管理科学与工程学科。",
     "date": "2025-03-25",
-    "subcategory": "学术荣誉",
+    "subcategory": "榜单发布",
     "category": "research",
     "role": "",
     "sources": [
@@ -1289,7 +1293,7 @@
       }
     ],
     "date_label": "2025年3月23日",
-    "subcategory": "期刊工作"
+    "subcategory": "活动交流"
   },
   {
     "id": "whu-mem-committee-2025",
@@ -1805,7 +1809,7 @@
     "title": "入选爱思唯尔2023年度“中国高被引学者”",
     "detail": "爱思唯尔发布2023年度“中国高被引学者”榜单，沈校亮入选。",
     "date": "2024-03-27",
-    "subcategory": "学术荣誉",
+    "subcategory": "榜单发布",
     "category": "research",
     "role": "",
     "sources": [
@@ -2558,7 +2562,7 @@
   {
     "id": "lis-doctoral-journal-salon-2022",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "活动交流",
     "date": "2022-07-12",
     "date_label": "2022年7月12日至13日",
     "title": "在武汉大学图书馆学情报学博士生论坛介绍期刊投审稿流程",
@@ -3034,12 +3038,7 @@
     "subcategory": "研究项目",
     "title": "面向个人隐私安全的人工智能监管现状、问题及对策建议",
     "detail": "主持武汉大学国家保密学院自主科研项目，研究期为2021–2023年。",
-    "sources": [
-      {
-        "label": "原个人主页 · 研究课题",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ],
+    "sources": [],
     "role": "主持"
   },
   {
@@ -3050,12 +3049,7 @@
     "subcategory": "研究项目",
     "title": "基于流量管理的互联网生态治理（网络直播领域）",
     "detail": "主持湖北省委网络安全与信息化办公室委托课题，研究期为2021–2022年。",
-    "sources": [
-      {
-        "label": "原个人主页 · 研究课题",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ],
+    "sources": [],
     "role": "主持"
   },
   {
@@ -3275,12 +3269,7 @@
     "date_label": "2020",
     "role": "主持",
     "detail": "沈校亮主持武汉大学“人工智能问题”融通研究专项《人工智能的阴暗面：概念分类、产生原因与干预策略》。项目编号 2020AI012。研究期为 2020–2021 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-emerald-associate-editor-2020",
@@ -3519,12 +3508,7 @@
     "date_label": "2019",
     "role": "主持",
     "detail": "沈校亮主持湖北省技术创新专项软科学研究项目《湖北省健康科技产业发展路径与对策研究》。项目编号 2019ADC035。研究期为 2019–2020 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-project-71828202",
@@ -3535,12 +3519,7 @@
     "date_label": "2019",
     "role": "共同主持",
     "detail": "沈校亮共同主持国家自然科学基金海外及港澳学者合作研究基金《基于社交媒体的数字口碑传播与采纳研究》。项目编号 71828202。研究期为 2019–2020 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-project-71871168",
@@ -3551,12 +3530,7 @@
     "date_label": "2019",
     "role": "参与",
     "detail": "沈校亮参与国家自然科学基金面上项目《心理距离视角下的奖励式众筹投资者决策行为研究——基于项目文本和多媒体信息分析》。项目编号 71871168。研究期为 2019–2022 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-project-ningdong-project-management",
@@ -3567,12 +3541,7 @@
     "date_label": "2019",
     "role": "参与",
     "detail": "沈校亮参与中国神华宁煤集团咨询项目《基于宁东煤化工基地建设实践的重大项目管理理论与关键路径研究》。研究期为 2019–2020 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-emerald-reviewer-2019",
@@ -3623,10 +3592,6 @@
       {
         "label": "武汉大学 · 获奖信息",
         "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376096/list/index.htm"
-      },
-      {
-        "label": "原个人主页 · 中文简历",
-        "url": "https://xlshen.weebly.com/20013259912002739029.html"
       }
     ]
   },
@@ -3671,12 +3636,7 @@
     "date_label": "2018.10",
     "role": "沈校亮、厉洋军",
     "detail": "论文《虚拟品牌社区知识贡献意愿研究：基于动机和匹配的整合视角》在《管理评论》发表。该刊关注工商管理与管理科学研究。",
-    "sources": [
-      {
-        "label": "原个人主页 · 中文简历",
-        "url": "https://xlshen.weebly.com/20013259912002739029.html"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "pub-9de72d2fa98a3e",
@@ -3843,12 +3803,7 @@
     "date_label": "2018",
     "role": "共同主持",
     "detail": "沈校亮共同主持武汉大学自主科研项目（学科交叉类）《基于深度学习的社交金融网络数据挖掘及其在投资决策中的应用研究》。项目编号 2042018KF0224。研究期为 2018–2019 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-project-target-cascading",
@@ -3859,12 +3814,7 @@
     "date_label": "2018",
     "role": "参与",
     "detail": "沈校亮参与中国神华宁煤集团咨询项目《目标传导式绩效管理的理论创新与实践应用》。研究期为 2018–2019 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-visiting-kfas-2018",
@@ -3879,10 +3829,6 @@
       {
         "label": "武汉大学 · 教师主页",
         "url": "https://jszy.whu.edu.cn/xlshen/zh_CN/index.htm"
-      },
-      {
-        "label": "原个人主页 · 中文简历",
-        "url": "https://xlshen.weebly.com/20013259912002739029.html"
       }
     ]
   },
@@ -3895,12 +3841,7 @@
     "date_label": "2018",
     "role": "",
     "detail": "沈校亮于 2018–2021 年担任《Internet Research》副主编（Associate Editor）。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "pub-7d7cc042c6593d",
@@ -3963,12 +3904,7 @@
     "date_label": "2017",
     "role": "主持",
     "detail": "沈校亮主持湖北省教育厅人文社会科学研究项目《虚拟社区用户知识隐藏行为动因研究》。项目编号 17G002。研究期为 2017–2018 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-project-whu2016013",
@@ -3980,10 +3916,6 @@
     "role": "团队带头人",
     "detail": "沈校亮与孙永强共同担任团队带头人。项目于2016年立项，研究期为2017–2019年，项目编号 Whu2016013。",
     "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      },
       {
         "label": "武汉大学优秀学术团队荣誉证书（PDF）",
         "url": "assets/whu-excellent-research-team-2019.pdf"
@@ -3999,12 +3931,7 @@
     "date_label": "2017",
     "role": "主持",
     "detail": "沈校亮主持武汉大学海外人文社会科学研究动态追踪计划《互联网用户行为研究前沿述评》。项目编号 413000072。研究期为 2017 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-project-17yjc630157",
@@ -4015,12 +3942,7 @@
     "date_label": "2017",
     "role": "参与",
     "detail": "沈校亮参与教育部人文社会科学研究青年基金项目《技术升级情景下的用户技术抵制行为研究：基于中和技术理论的视角》。项目编号 17YJC630157。研究期为 2017–2019 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-candlelight-mentor-2017",
@@ -4031,12 +3953,7 @@
     "date_label": "2017",
     "role": "",
     "detail": "沈校亮获评武汉大学“烛光导航工程”优秀导航师。",
-    "sources": [
-      {
-        "label": "原个人主页 · 中文简历",
-        "url": "https://xlshen.weebly.com/20013259912002739029.html"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-good-teacher-2017",
@@ -4047,12 +3964,7 @@
     "date_label": "2017",
     "role": "",
     "detail": "沈校亮获评武汉大学经济与管理学院“我身边的好老师”。",
-    "sources": [
-      {
-        "label": "原个人主页 · 中文简历",
-        "url": "https://xlshen.weebly.com/20013259912002739029.html"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-wechat-microcourse",
@@ -4063,12 +3975,7 @@
     "date_label": "2017",
     "role": "",
     "detail": "沈校亮参与王恺主持的湖北省高校省级教学改革研究项目，项目编号 2016025，研究期为 2017–2020 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-whu-hss-award-first-2017",
@@ -4080,10 +3987,6 @@
     "role": "",
     "detail": "孙永强、王楠、沈校亮等合著的《基于位置的社交网络服务中的信息披露：隐私计算、收益结构与性别差异》获论文类一等奖。",
     "sources": [
-      {
-        "label": "原个人主页 · 中文简历",
-        "url": "https://xlshen.weebly.com/20013259912002739029.html"
-      },
       {
         "label": "武汉大学 · 获奖信息",
         "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376096/list/index.htm"
@@ -4100,10 +4003,6 @@
     "role": "",
     "detail": "陈君与沈校亮合著的《社会化商务下用户决策行为实证研究》获论文类二等奖。",
     "sources": [
-      {
-        "label": "原个人主页 · 中文简历",
-        "url": "https://xlshen.weebly.com/20013259912002739029.html"
-      },
       {
         "label": "武汉大学经济与管理学院 · 报道",
         "url": "https://ems.whu.edu.cn/info/1539/17541.htm"
@@ -4171,10 +4070,6 @@
       {
         "label": "武汉大学经济与管理学院 · 立项报道",
         "url": "https://ems.whu.edu.cn/info/1587/6670.htm"
-      },
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
       }
     ]
   },
@@ -4191,10 +4086,6 @@
       {
         "label": "武汉大学经济与管理学院 · 立项报道",
         "url": "https://ems.whu.edu.cn/info/1587/6661.htm"
-      },
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
       }
     ]
   },
@@ -4259,12 +4150,7 @@
     "date_label": "2016",
     "role": "沈校亮",
     "detail": "专著《虚拟社区知识共享与用户采纳行为研究》由科学出版社出版。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "pub-6bb4006ec90ed7",
@@ -4291,12 +4177,7 @@
     "date_label": "2016",
     "role": "主持",
     "detail": "沈校亮主持湖北省技术创新专项软科学研究项目《湖北省互联网创新人才培养模式与路径研究》。项目编号 2016ADC069。研究期为 2016–2017 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-project-16yjc870011",
@@ -4307,12 +4188,7 @@
     "date_label": "2016",
     "role": "参与",
     "detail": "沈校亮参与教育部人文社会科学研究青年基金项目《开放式协同编辑平台中的用户知识整合机制研究》。项目编号 16YJC870011。研究期为 2016–2018 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-ppt-competition-2016",
@@ -4323,12 +4199,7 @@
     "date_label": "2016",
     "role": "",
     "detail": "沈校亮获武汉大学首届青年教师PPT教案微赛一等奖。",
-    "sources": [
-      {
-        "label": "原个人主页 · 中文简历",
-        "url": "https://xlshen.weebly.com/20013259912002739029.html"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-college-teaching-competition-2016",
@@ -4339,12 +4210,7 @@
     "date_label": "2016",
     "role": "",
     "detail": "沈校亮获武汉大学经济与管理学院第六届青年教师教学竞赛二等奖。",
-    "sources": [
-      {
-        "label": "原个人主页 · 中文简历",
-        "url": "https://xlshen.weebly.com/20013259912002739029.html"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-undergraduate-teaching-award-2016",
@@ -4375,10 +4241,6 @@
       {
         "label": "武汉大学经济与管理学院 · 报道",
         "url": "https://ems.whu.edu.cn/info/1539/17541.htm"
-      },
-      {
-        "label": "原个人主页 · 中文简历",
-        "url": "https://xlshen.weebly.com/20013259912002739029.html"
       }
     ]
   },
@@ -4395,10 +4257,6 @@
       {
         "label": "武汉大学 · 获奖信息",
         "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376096/list/index.htm"
-      },
-      {
-        "label": "原个人主页 · 中文简历",
-        "url": "https://xlshen.weebly.com/20013259912002739029.html"
       }
     ]
   },
@@ -4443,12 +4301,7 @@
     "date_label": "2016",
     "role": "",
     "detail": "沈校亮担任第15届武汉电子商务国际会议“Social Media and Electronic Business”分会主席。",
-    "sources": [
-      {
-        "label": "原个人主页 · 中文简历",
-        "url": "https://xlshen.weebly.com/20013259912002739029.html"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-pacis-associate-editor-2016",
@@ -4459,12 +4312,7 @@
     "date_label": "2016",
     "role": "",
     "detail": "沈校亮担任第20届亚太信息系统年会“Societal Implications of ICT Use”分会副编辑。",
-    "sources": [
-      {
-        "label": "原个人主页 · 中文简历",
-        "url": "https://xlshen.weebly.com/20013259912002739029.html"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-ems-young-faculty-association",
@@ -4555,12 +4403,7 @@
     "date_label": "2015.11",
     "role": "甘文波、沈校亮",
     "detail": "论文《虚拟社区用户知识隐藏行为影响因素研究》在《情报杂志》发表。该刊关注情报学与信息资源管理研究。",
-    "sources": [
-      {
-        "label": "原个人主页 · 中文简历",
-        "url": "https://xlshen.weebly.com/20013259912002739029.html"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "pub-338a7e10da57bb",
@@ -4663,12 +4506,7 @@
     "date_label": "2015",
     "role": "主持",
     "detail": "沈校亮主持武汉大学珞珈青年人才计划科研启动项目《基于移动社交平台的消费者信息分享动因研究》。项目编号 413100001。研究期为 2015–2017 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-project-410500261",
@@ -4679,12 +4517,7 @@
     "date_label": "2015",
     "role": "主持",
     "detail": "沈校亮主持武汉大学自主科研项目（人文社会科学类）《互联网驱动下的群体协作与知识创新研究》。项目编号 410500261。研究期为 2015–2017 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-undergraduate-thesis-2015",
@@ -4695,12 +4528,7 @@
     "date_label": "2015",
     "role": "",
     "detail": "沈校亮指导的本科生学位论文获评 2015 年湖北省优秀学士学位论文。",
-    "sources": [
-      {
-        "label": "原个人主页 · 中文简历",
-        "url": "https://xlshen.weebly.com/20013259912002739029.html"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-deans-award-2015",
@@ -4729,10 +4557,6 @@
     "detail": "沈校亮等合著的《泛网时代下的情境化推荐：基于社交网络和消费价值的视角》获论文类三等奖。",
     "sources": [
       {
-        "label": "原个人主页 · 中文简历",
-        "url": "https://xlshen.weebly.com/20013259912002739029.html"
-      },
-      {
         "label": "武汉大学 · 获奖信息",
         "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376096/list/index.htm"
       }
@@ -4747,12 +4571,7 @@
     "date_label": "2015",
     "role": "",
     "detail": "沈校亮担任第36届国际信息系统年会“Exploring the Information Frontier”分会副编辑。",
-    "sources": [
-      {
-        "label": "原个人主页 · 中文简历",
-        "url": "https://xlshen.weebly.com/20013259912002739029.html"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "social-commerce-questionnaire-2015",
@@ -4915,10 +4734,6 @@
       {
         "label": "国家自然科学基金项目资料",
         "url": "https://www.zhuanzhiai.com/fund/72ee1a3030e5743100e39686ecbbd806"
-      },
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
       }
     ]
   },
@@ -4931,12 +4746,7 @@
     "date_label": "2014",
     "role": "",
     "detail": "沈校亮主持武汉大学教学改革建设项目《MOOC环境下经管类本科生培养模式再思考》，研究期为 2014–2017 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-pacis-chair-2014",
@@ -5081,10 +4891,6 @@
     "detail": "沈校亮主持教育部人文社会科学研究青年基金项目《移动社会化信息服务平台用户采纳行为研究——以移动微博和微问答为例》。项目编号 13YJC630132。",
     "sources": [
       {
-        "label": "原个人主页 · 中文简历",
-        "url": "https://xlshen.weebly.com/20013259912002739029.html"
-      },
-      {
         "label": "教育部 · 项目经费拨付名单",
         "url": "https://www.moe.gov.cn/s78/A13/tongzhi/201901/W020190109357317285592.pdf"
       }
@@ -5099,12 +4905,7 @@
     "date_label": "2013",
     "role": "担任子课题负责人",
     "detail": "沈校亮担任子课题负责人国家自然科学基金重点项目《复杂不确定性多主体多目标合作博弈与协商谈判的合作机制与合作模式》。项目编号 71231007。研究期为 2013–2017 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-teaching-paper-2013",
@@ -5171,12 +4972,7 @@
     "date_label": "2013",
     "role": "",
     "detail": "沈校亮担任第21届欧洲信息系统年会“Social Media and Society”分会副编辑。",
-    "sources": [
-      {
-        "label": "原个人主页 · 中文简历",
-        "url": "https://xlshen.weebly.com/20013259912002739029.html"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-management-science-deputy-chair",
@@ -5223,10 +5019,6 @@
       {
         "label": "武汉大学经济与管理学院 · 立项报道",
         "url": "https://ems.whu.edu.cn/info/1587/7720.htm"
-      },
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
       }
     ]
   },
@@ -5239,12 +5031,7 @@
     "date_label": "2012",
     "role": "主持",
     "detail": "沈校亮主持湖北省社会科学基金项目《基于消费价值视角的地理位置服务（LBS）用户采纳行为研究》。项目编号 2012149。研究期为 2012–2014 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-project-hubei-electricity",
@@ -5255,12 +5042,7 @@
     "date_label": "2012",
     "role": "参与",
     "detail": "沈校亮参与国家电网湖北省电力公司咨询项目《湖北省中长期（今后5–20年）经济社会发展重大变化分析预测及其对公司发展战略的影响研究》。研究期为 2012–2013 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-teaching-competition-2012",
@@ -5271,12 +5053,7 @@
     "date_label": "2012",
     "role": "",
     "detail": "沈校亮获武汉大学经济与管理学院第四届青年教师教学竞赛二等奖。",
-    "sources": [
-      {
-        "label": "原个人主页 · 中文简历",
-        "url": "https://xlshen.weebly.com/20013259912002739029.html"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-textbook-social-science-methods",
@@ -5355,12 +5132,7 @@
     "date_label": "2011",
     "role": "参与",
     "detail": "沈校亮参与国家自然科学基金青年基金项目《任务冲突与团队创新关系的分层研究——社会信息处理视角》。项目编号 71002101。研究期为 2011–2013 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "early-project-contextual-recommendation",
@@ -5371,12 +5143,7 @@
     "date_label": "2011",
     "role": "主持",
     "detail": "沈校亮主持武汉大学经济与管理学院青年教师资助项目《情境化推荐对用户接受移动点评平台的影响与作用机理研究》。研究期为 2011–2012 年。",
-    "sources": [
-      {
-        "label": "原个人主页",
-        "url": "https://xlshen.mysxl.cn/"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "pub-866ed66690d2bc",
