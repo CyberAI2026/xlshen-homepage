@@ -1,4 +1,4 @@
-"""Build the competition summary and the teaching research list."""
+"""Build the teaching page's competition summary, projects, and records."""
 from html import escape
 from html.parser import HTMLParser
 import re
@@ -28,18 +28,14 @@ TEACHING_ACTIVITIES = (
     'ai-faculty-training-2026',
     'cp-cup-experience-sharing-2026',
     'mem-assessor-training-2026',
-    'mem-teaching-ai-2026',
-    'future-teacher-care-2026',
     'teaching-national-market-research',
     'whu-weiqiao-2025',
     'sim-information-analysis-summer-school-2025',
-    'fact-3a5ba955552980',
     'sim-class-mentor-visit-2024',
     'sim-class-mentor-award-2024',
     'media-shidaofengfan-2023',
     'student-innovation-online-class-2022',
     'summer-teacher-training-2022',
-    'teaching-undergraduate-program',
     'teaching-market-research',
     'faculty-curriculum-2021',
 )
@@ -54,8 +50,8 @@ COMPETITION_BRIEFS = {
     'huoshanbei-luojia-xinqiao-2026': '沈校亮指导的学生团队凭《珞珈心桥》获武汉大学首届“火山杯”AI智能体创新设计大赛一等奖及最佳人文奖。',
     'teaching-market-survey-hubei-2026': '沈校亮指导的“藕遇江城”团队获第十六届“正大杯”全国大学生市场调查与分析大赛本科组湖北赛区一等奖。',
     'sanchuang-silu-national-instructor-2024': '贺超城、沈校亮因指导“丝路小纵队”团队获第十四届三创赛常规赛全国总决赛优秀指导教师奖。',
-    'teaching-sanchuang-national-2024': '沈校亮与贺超城共同指导的“丝路小纵队”团队获第十四届三创赛常规赛全国总决赛一等奖。',
-    'teaching-sanchuang-hubei-2024': '沈校亮与贺超城共同指导的“丝路小纵队”团队获第十四届三创赛常规赛湖北赛区特等奖。',
+    'teaching-sanchuang-national-2024': '贺超城与沈校亮共同指导的“丝路小纵队”团队获第十四届三创赛常规赛全国总决赛一等奖。',
+    'teaching-sanchuang-hubei-2024': '贺超城与沈校亮共同指导的“丝路小纵队”团队获第十四届三创赛常规赛湖北赛区特等奖。',
     'sanchuang-silu-hubei-instructor-2024': '贺超城、沈校亮因指导“丝路小纵队”团队获第十四届三创赛常规赛湖北赛区最佳指导教师奖。',
     'ziqiang-entrepreneurship-bronze-2024': '沈校亮与严炜炜共同指导的学生团队凭《舆见分明》获武汉大学第十二届“自强杯”大学生创业计划竞赛铜奖。',
     'teaching-internet-plus': '邓胜利、沈校亮共同指导的学生团队获武汉大学第九届“互联网+”大学生创新创业大赛三等奖。',
@@ -106,9 +102,28 @@ def build_teaching(site):
         raise ValueError('Expected one summary in the competition section')
     source = source[:section.start()] + rendered + source[section.end():]
     by_id = {row['id']: row for row in load_records(site)}
+    source = replace_section(source, 'teaching-projects', lambda _: teaching_projects(by_id))
     source = replace_section(source, 'teaching-research', lambda _: teaching_research(site, by_id))
     source = replace_section(source, 'academic-records', lambda _: teaching_activities(by_id))
     path.write_text(source, encoding='utf-8')
+
+
+def teaching_projects(by_id):
+    entries = []
+    for row in by_id.values():
+        if (row['category'] != 'teaching' or row['subcategory'] not in {'研究项目', '教学改革'}
+                or row['role'] == '指导教师'):
+            continue
+        rid = row['id']
+        title = escape(row['title'])
+        detail = escape(row['detail'])
+        links = source_links(row['sources'], css_class='source')
+        news_link = f'<a class="source" href="news.html#{rid}">查看新闻动态</a>'
+        entry = (f'<li id="{rid}"><a class="award-title" href="facts.html#record-{rid}">{title}</a>'
+                 f'<p>{detail}</p><p class="source-address">{" ".join(filter(None, (links, news_link)))}</p></li>')
+        entries.append((row['date'], entry))
+    return ('<section class="block" id="teaching-projects"><h2>教研教改项目</h2>\n'
+            + '\n'.join(group_records(entries, heading_id=None, list_class='records sourced')))
 
 
 def teaching_research(site, by_id):
