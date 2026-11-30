@@ -19,6 +19,7 @@ PAGES = {
     'facts.html': '成果与活动',
     'course-lab.html': '课程实验',
     'information-reception-lab.html': '信息接收分布实验室',
+    'research-qa.html': '科研 AI 问答实验室',
 }
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param',
         'source', 'track', 'wbr'}
