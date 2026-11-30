@@ -942,6 +942,1181 @@
         "articleUrl": "https://xlshen.cn/research.html#paper-pub-8960b2ab15d69d",
         "access": "已核验全文 · 实证研究"
       }
+    },
+    {
+      "id": "data-factor-ecosystem-editorial",
+      "title": "如何建设数据要素生态体系",
+      "keywords": [
+        "数据要素生态体系",
+        "数据生态协同",
+        "数据市场化流通",
+        "数据交易和授权运营",
+        "数据要素生态系统",
+        "数据要素市场建设",
+        "data factor ecosystem"
+      ],
+      "definition": "数据要素生态体系建设涉及数据获取和加工、流通和交易、利用和收益分配，以及贯穿各环节的安全治理。",
+      "theory": "用数据获取、流通和利用的全过程理解市场问题，并把参与者之间的协作与安全治理放到同一分析框架。",
+      "method": "2023 年专题前言。沈校亮梳理当时的政策背景和市场障碍，再介绍专题收录的三篇研究各自的问题和视角。",
+      "findings": "文章按数据流程归纳了供给质量、流通机制、确权和收益分配等障碍，同时提出数据滥用、隐私和合规风险。专题三篇文章分别涉及市场化流通模式、多主体协同和价值与风险平衡。",
+      "limits": "结论属于专题前言提出的分析框架和研究议程。不同流通机制及治理安排的实际效果需要更多比较与评估。",
+      "next": "比较政府数据授权运营和数据交易平台的典型案例，分别记录数据取得成本、合规流程、收益分配与应用成效。",
+      "source": {
+        "title": "“数据要素生态体系建设”专题前言",
+        "authors": "沈校亮",
+        "year": 2023,
+        "url": "https://jirm.whu.edu.cn/jwk3/xxzyglxb/CN/article/downloadArticleFile.do?id=6239&attachType=PDF",
+        "pages": "正文第 4 页，市场困境、专题文章介绍与研究议程",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-5c9fe47fca1048",
+        "evidence": "全文核对，专题前言"
+      }
+    },
+    {
+      "id": "ai-dark-sides-minitrack",
+      "title": "人工智能负面影响有哪些研究场景",
+      "keywords": [
+        "人工智能负面影响",
+        "人工智能负面效应",
+        "人工智能黑暗面",
+        "人工智能暗面专题",
+        "隐私歧视",
+        "算法公平指标",
+        "语音客服投诉",
+        "HICSS AI dark sides"
+      ],
+      "definition": "AI 负面影响可从个人、组织和社会三个层面讨论，涉及个体在内容推荐中受到的差别对待、组织服务风险以及社会层面的分配效应。",
+      "theory": "导言从个人、组织和社会分层描述 AI 风险，供选题时区分受影响的主体与所处场景。",
+      "method": "HICSS 分会场导言。Lin Xiao、沈校亮和 Xusen Cheng概述三个入选研究，分别采用隐私歧视案例、基于呼叫中心文本的分析和算法公平文献综述。",
+      "findings": "导言指出三个值得区分的问题。商业平台可能依据推断的隐私关注提供差别化保护，语音客服中的用户情绪可能关联投诉，机器学习公平性需要匹配情境的度量指标。",
+      "limits": "这一导言给出研究题目和相关论文的概括。各场景的效应、比较结果和外推范围要以被介绍的原始研究为准。",
+      "next": "固定客服任务难度，比对自动客服、人工客服和人工接管的混合方式，记录解决率、投诉原因及不同用户群体的差异。",
+      "source": {
+        "title": "Introduction to the Minitrack on The Dark Sides of AI",
+        "authors": "Lin Xiao, Xiao-Liang Shen, Xusen Cheng",
+        "year": 2022,
+        "url": "https://doi.org/10.24251/hicss.2022.603",
+        "pages": "会议论文集第 4953–4954 页，Introduction to the Minitrack",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-efcaa32c061261",
+        "evidence": "全文核对，会议专题导言",
+        "doi": "10.24251/hicss.2022.603"
+      }
+    },
+    {
+      "id": "smart-health-tolerance-continuance",
+      "title": "智能健康设备间歇使用与容忍区",
+      "keywords": [
+        "智能健康设备间歇使用",
+        "智能健康间歇持续",
+        "穿戴设备用用停停",
+        "智能健康设备为什么用用停停",
+        "容忍区理论",
+        "中性满意",
+        "zone of tolerance",
+        "intermittent continuance"
+      ],
+      "definition": "智能健康设备的间歇持续指用户在使用和暂停之间反复切换。容忍区对应理想表现和可以接受的最低表现之间的区间。",
+      "theory": "容忍区理论用理想和可接受两个参照水平衡量产品表现，有助于解释使用者为什么长期维持时停时用。",
+      "method": "依据容忍区理论，引入性能优越度、性能充分度和两种不同的满意状态。研究收集中国大陆智能健康设备使用者的 428 份有效问卷，使用偏最小二乘结构方程模型检验中介关系。",
+      "findings": "较高的性能优越度与较高的满意度相关，较高的性能充分度与较低的中性满意相关。统计分析支持满意度与中性满意分别中介两类表现差距和间歇持续意向之间的关系。",
+      "limits": "问卷针对中国大陆智能健康设备的用户，使用自报告的未来使用意向。实际暂停和恢复的轨迹还有待用设备日志核对。",
+      "next": "用短期访问日志和连续数周的体验抽样，分别识别暂停、恢复与放弃，考察实际表现跨越哪一个期望阈值时最容易转换状态。",
+      "source": {
+        "title": "Intermittent Continuance of Smart Health Devices: A Zone-of-Tolerance Perspective",
+        "authors": "Xiao-Liang Shen, Y. Yang, Y. Sun, Y.J. Li, H. Liu",
+        "year": 2020,
+        "url": "https://doi.org/10.24251/hicss.2020.409",
+        "pages": "会议论文集第 3346–3348、3350–3354 页，§2、§3、表 4–5、§5.4",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-22001be1d4c7c0",
+        "evidence": "全文核对",
+        "doi": "10.24251/hicss.2020.409"
+      }
+    },
+    {
+      "id": "adaptive-decomposition-preference-optimization",
+      "title": "偏好型多目标优化与自适应权重向量",
+      "keywords": [
+        "偏好型多目标优化",
+        "自适应权重向量",
+        "MOEA/D-AWV",
+        "自适应参数调整",
+        "帕累托前沿偏好",
+        "preference-based multi-objective optimization",
+        "adaptive weight vector"
+      ],
+      "definition": "偏好型多目标优化希望在帕累托前沿中寻找符合决策者偏好的局部方案。研究用参考点表示目标偏好，用权重向量引导算法搜索。",
+      "theory": "用多目标进化算法的分解思想把复杂问题写成多个子问题，通过权重分布体现决策者的相对偏好。",
+      "method": "在基于分解的多目标进化算法中设计自适应权重向量生成策略 AWV，并用自适应参数调整 APT 维持搜索多样性。在 23 个标准测试实例上与 5 种方法比较，并分别检验两项策略。",
+      "findings": "AWV 在测试中能使候选解向偏好区域集中。APT 在多数测试实例中有助于维持多样性。组合方法在总体比较中表现较强，较高维度的部分测试上也有竞争力，各基准和评价指标的结果存在差异。",
+      "limits": "论文评估使用标准数学基准。效果会受参考点、帕累托前沿形状和评价指标影响，在真实优化问题中的表现有待验证。",
+      "next": "选一个包含成本、质量和排放的实际决策问题，比较不同参考点和不同决策者偏好，记录解的多样性、逼近程度与最终方案接受度。",
+      "source": {
+        "title": "An adaptive weight vector guided evolutionary algorithm for preference-based multi-objective optimization",
+        "authors": "F. Wang, Y. Li, H. Zhang, T. Hu, Xiao-Liang Shen",
+        "year": 2019,
+        "url": "https://doi.org/10.1016/j.swevo.2019.06.009",
+        "pages": "第 220–223、227–232 页，§2、§4.1、§4.4、§5",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-00a0087a52d7a8",
+        "evidence": "全文核对",
+        "doi": "10.1016/j.swevo.2019.06.009"
+      }
+    },
+    {
+      "id": "technology-attractiveness-social-commerce",
+      "title": "技术吸引力如何促进社交商务参与",
+      "keywords": [
+        "社交商务参与",
+        "技术吸引力社交商务",
+        "豆瓣读书社区参与",
+        "社交商务吸引力",
+        "社交商务涉入",
+        "任务吸引力",
+        "外观吸引力",
+        "technology attractiveness social commerce engagement"
+      ],
+      "definition": "技术吸引力涉及完成任务是否有帮助、是否适合与人交流以及界面是否有吸引力。社区涉入反映参与这个社区对用户的重要程度。",
+      "theory": "把人际吸引理论的任务、社会和外观三个维度迁移到平台特征，再用关系管理视角解释从感知到持续参与的过程。",
+      "method": "结合人际吸引理论和关系管理视角，收集 376 位有豆瓣读书社交商务经历的用户问卷，用偏最小二乘法检验中介，并按个人兴趣比较路径强弱。",
+      "findings": "任务、社交和外观三类吸引力都与较高的社区涉入相关。社区涉入完全中介外观吸引力与参与之间的关系，部分中介任务和社交吸引力。兴趣较高时，社交吸引力作用更强，外观吸引力作用较弱，社区涉入与参与的关系也更强。",
+      "limits": "证据来自中国大陆兴趣导向的豆瓣读书社区和问卷数据。以购买为主的社区、其他文化环境和行为日志仍需验证。",
+      "next": "在书评社区与团购社区重复研究，随机变化评论区的社交功能与界面设计，分别观察浏览、评论和购买行为。",
+      "source": {
+        "title": "Understanding the Role of Technology Attractiveness in Promoting Social Commerce Engagement: Moderating Effect of Personal Interest",
+        "authors": "Xiao-Liang Shen, Y.J. Li, Y. Sun, Z. Chen, F. Wang",
+        "year": 2019,
+        "url": "https://doi.org/10.1016/j.im.2018.09.006",
+        "pages": "第 294、299–302、304 页，§4.3、表 5–7、§6.3",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-dc0666599cef71",
+        "evidence": "全文核对",
+        "doi": "10.1016/j.im.2018.09.006"
+      }
+    },
+    {
+      "id": "wechat-like-presence",
+      "title": "在场感怎样影响微信点赞意愿",
+      "keywords": [
+        "微信点赞",
+        "朋友圈点赞",
+        "在场感与点赞",
+        "点赞意愿",
+        "轻度社交参与",
+        "点赞与发帖差异",
+        "sense of presence like behavior",
+        "symbolic interactionism likes"
+      ],
+      "definition": "研究把点赞视为低投入的互动，表达认可、情绪或关系信号。在场感指用户即使仅浏览动态也感到自己身处与他人的社交情境。",
+      "theory": "符号互动论把点赞理解为具有社会意义的符号，在场感有助于解释这类轻量互动为什么会发生。",
+      "method": "从符号互动论构建在场感、认知价值、享乐价值、社会价值和点赞意愿模型。在 479 位微信用户问卷上，用偏最小二乘结构方程模型检验。",
+      "findings": "三类感知价值均与点赞意愿正相关。在场感与点赞意愿还有直接关联，部分关联由三类感知价值解释。",
+      "limits": "研究聚焦中国微信用户的点赞意愿。其他平台、发送表情等低投入行为以及真实点赞日志都需要单独验证。",
+      "next": "用同一内容比较不同的互动线索，随机显示好友在场提示或中性提示，记录实际点赞并区分内容认同与维持关系。",
+      "source": {
+        "title": "Just Being There Matters: Investigating the Role of Sense of Presence in Like Behaviors from the Perspective of Symbolic Interactionism",
+        "authors": "N. Wang, Y. Sun, Xiao-Liang Shen, D. Liu, X. Zhang",
+        "year": 2019,
+        "url": "https://doi.org/10.1108/intr-08-2017-0299",
+        "pages": "第 60–61、69–70、74–77 页，摘要、§4、§5.2、§6.4",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-17d8db2db4cca9",
+        "evidence": "全文核对",
+        "doi": "10.1108/intr-08-2017-0299"
+      }
+    },
+    {
+      "id": "social-attachment-envy-continuance",
+      "title": "朋友圈社交依恋、羡慕与持续使用",
+      "keywords": [
+        "朋友圈羡慕",
+        "社交依恋",
+        "社会依恋与生活满意度",
+        "社交媒体生活满意度",
+        "朋友圈持续使用意愿",
+        "社交比较与羡慕",
+        "social attachment life satisfaction sns continuance"
+      ],
+      "definition": "社交依恋指用户对平台上社会关系的情感联结。生活满意度表示用户对自身生活的整体评价，区别于单纯的产品满意度。",
+      "theory": "生活满意度视角用于超越产品评价，社会比较机制解释为什么同样的社交联结也可能带来负面情绪。",
+      "method": "以 318 位中国微信朋友圈用户的线上问卷为数据，使用偏最小二乘模型检验社会依恋、羡慕、生活满意度和持续使用意愿之间的路径。",
+      "findings": "社交依恋与生活满意度有直接正向关联，同时与更强的羡慕相关，羡慕又与较低的生活满意度相关。生活满意度较高的人通常报告更强的持续使用意愿。",
+      "limits": "一项横截面问卷，依赖中国微信朋友圈用户的自报告。生活满意度和持续使用的因果方向、正负路径的演变需要追踪。",
+      "next": "用多波次日记分开记录社交支持、向上比较和使用时长，再检验隐藏部分引发比较的内容后正负路径各怎样变化。",
+      "source": {
+        "title": "Social attachment, life satisfaction and SNS continuance: a dual-role perspective",
+        "authors": "N. Wang, Y. Sun, L. Zhan, Xiao-Liang Shen",
+        "year": 2019,
+        "url": "https://doi.org/10.1504/ijmc.2019.102080",
+        "pages": "全文稿第 7–11、13–16 页，§3、§4.3、图 3、§6.4",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-b1974980899ffb",
+        "evidence": "全文核对",
+        "doi": "10.1504/ijmc.2019.102080"
+      }
+    },
+    {
+      "id": "virtual-brand-fit-contribution",
+      "title": "虚拟品牌社区的个人匹配与知识贡献",
+      "keywords": [
+        "虚拟品牌社区知识贡献",
+        "小米社区知识贡献",
+        "互补性匹配和一致性匹配",
+        "内部动机与知识贡献",
+        "亲社会动机与品牌社区",
+        "品牌社区贡献意愿",
+        "知识分享的个人环境匹配"
+      ],
+      "definition": "互补性匹配表示用户和社区可以相互满足需求、提供所需资源。一致性匹配表示用户和社区的价值观、目标或行为规范较相近。",
+      "theory": "将个人—环境匹配理论与自我决定理论连起来解释匹配怎样转化为动机，进一步把助人动机作为边界条件。",
+      "method": "整合个人—环境匹配与自我决定动机视角，调查 480 名小米社区用户，以分步回归和 Sobel 检验评估中介，用层级回归检验亲社会动机的调节。",
+      "findings": "两类匹配都与贡献的内部和外部动机正相关。在控制其他变量后，内部动机部分中介两类匹配与贡献意愿的关系，外部动机的中介未得到支持。亲社会动机较强时，匹配与内部动机的关系较弱。",
+      "limits": "论文依据一个品牌社区的自选择问卷，指标主要是贡献意愿。参与者、产品类型和文化环境不同，效应可能变化。",
+      "next": "在不同品牌社区使用发帖和回复日志，检验新手帮助、社区准则和价值认同提示如何形成不同的贡献路径。",
+      "source": {
+        "title": "虚拟品牌社区知识贡献意愿研究：基于动机和匹配的整合视角",
+        "authors": "沈校亮、厉洋军",
+        "year": 2018,
+        "url": "https://xlshen.weebly.com/uploads/6/8/1/5/6815982/%E6%B2%88%E6%A0%A1%E4%BA%AE%EF%BC%8C%E7%AE%A1%E7%90%86%E8%AF%84%E8%AE%BA2018.%E8%99%9A%E6%8B%9F%E5%93%81%E7%89%8C%E7%A4%BE%E5%8C%BA%E7%9F%A5%E8%AF%86%E8%B4%A1%E7%8C%AE%E6%84%8F%E6%84%BF%E7%A0%94%E7%A9%B6-%E5%9F%BA%E4%BA%8E%E5%8A%A8%E6%9C%BA%E5%92%8C%E5%8C%B9%E9%85%8D%E7%9A%84%E6%95%B4%E5%90%88%E8%A7%86%E8%A7%92.pdf",
+        "pages": "第 82–83、86–91 页，研究设计、表 1、表 5–6、研究结论与讨论",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-377283b004c3bb",
+        "evidence": "全文核对"
+      }
+    },
+    {
+      "id": "omnichannel-channel-integration-fluency",
+      "title": "全渠道整合质量与跨渠道流畅感",
+      "keywords": [
+        "全渠道整合质量",
+        "全渠道服务使用",
+        "跨渠道流畅感",
+        "跨渠道衔接",
+        "线上线下渠道一致",
+        "渠道使用经验",
+        "全渠道餐饮",
+        "omnichannel channel integration fluency"
+      ],
+      "definition": "全渠道整合质量体现渠道选择范围、服务适用渠道是否清楚、信息内容是否一致以及任务流程能否衔接。流畅感体现用户跨渠道时的连续性体验。",
+      "theory": "Wixom–Todd 框架帮助区分客体质量和使用行为信念。习惯自动化与经验迁移可以分别解释不同使用经验的边界作用。",
+      "method": "以 Wixom–Todd 框架组织客体属性和行为信念，调查 401 名有中国大陆餐饮全渠道服务经验的用户，采用偏最小二乘结构方程与分层回归。",
+      "findings": "选择范围、服务透明度、内容一致和流程一致均与流畅感正相关，流畅感又与全渠道使用正相关。自身系统的既有使用经验削弱这一关联，相似外部系统的使用经验会增强这一关联。",
+      "limits": "证据来自大陆餐饮情境的单时点问卷，调节效应使用单侧检验，其他行业、文化和真实跨渠道行为仍需核对。",
+      "next": "在应用下单和到店取餐流程中随机开启跨渠道任务交接，追踪实际续接与出错，并分别考察新用户和已习惯当前系统的用户。",
+      "source": {
+        "title": "Channel integration quality, perceived fluency and omnichannel service usage: The moderating roles of internal and external usage experience",
+        "authors": "Xiao-Liang Shen, Y.J. Li, Y. Sun, N. Wang",
+        "year": 2018,
+        "url": "https://doi.org/10.1016/j.dss.2018.01.006",
+        "pages": "第 61–64、67–71 页，§2、§4.3、图 3、表 9、§6.3",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-ed849c2ef35c02",
+        "evidence": "全文核对",
+        "doi": "10.1016/j.dss.2018.01.006"
+      }
+    },
+    {
+      "id": "online-brand-community-fit-nonlinear",
+      "title": "人和品牌社区越契合，就越愿意贡献知识吗",
+      "keywords": [
+        "人境匹配",
+        "个人环境匹配",
+        "需求供给匹配",
+        "要求能力匹配",
+        "要求与能力匹配",
+        "品牌社区贡献",
+        "品牌社区承诺",
+        "知识贡献非线性",
+        "社区贡献意愿",
+        "person-environment fit",
+        "nonlinear model",
+        "needs-supplies fit",
+        "demands-abilities fit"
+      ],
+      "definition": "需求供给匹配关注社区能否满足成员需要，要求能力匹配关注成员的能力能否胜任社区要求。论文比较两类匹配与社区承诺的非线性关系。",
+      "theory": "研究把个人与环境匹配理论用于网上品牌社区，考察匹配度与承诺、承诺与贡献意向之间的增量是否随水平改变。",
+      "method": "调查小米社区用户，取得 480 份有效问卷。问卷直接测量成员自我感知的匹配度，用含二次项的回归检验曲线路径。",
+      "findings": [
+        "需求供给匹配越高，继续改善匹配对社区承诺的正向增量变小。要求能力匹配与承诺的正向增量随匹配度上升而增大。",
+        "样本中，随着社区承诺上升，承诺与知识贡献意向的正向增量也增大。"
+      ],
+      "implications": "可把满足用户需要与帮助用户发挥能力当作两种设计干预，并为不同水平的用户估计边际收益。",
+      "limits": "数据为单一社区的自报意向。模型未包含信任、忠诚等其他因素，曲线形态不能直接外推至不同社区和实际贡献行为。",
+      "next": "分批上线进阶贡献任务与基础支持，依据用户经验分层，追踪首次发帖、持续贡献及内容质量，并检验不同匹配维度的曲线效应。",
+      "source": {
+        "title": "Person-environment fit, commitment, and customer contribution in online brand community: A nonlinear model",
+        "authors": "Xiao-Liang Shen, Yang-Jun Li, Yongqiang Sun, Yujie Zhou",
+        "year": 2018,
+        "doi": "10.1016/j.jbusres.2017.12.007",
+        "url": "https://doi.org/10.1016/j.jbusres.2017.12.007",
+        "pages": "第 117、120–125 页，§§3、4、5，表 4、图 2–4",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-30b27362f2fa65",
+        "evidence": "已核验全文 · 实证研究"
+      }
+    },
+    {
+      "id": "library-big-data-innovation",
+      "title": "图书馆大数据怎样支持管理和服务创新",
+      "keywords": [
+        "图书馆大数据",
+        "图书馆服务创新",
+        "图书馆管理创新",
+        "馆藏数据",
+        "借阅记录",
+        "数字图书馆治理",
+        "目录数据",
+        "过程数据",
+        "图书馆知识服务",
+        "library big data",
+        "library management",
+        "Library Hi Tech"
+      ],
+      "definition": "前言区分目录类数据与管理、服务过程产生的数据。前者可包括书目和科研资助记录，后者可包括借阅、使用日志与交互记录。",
+      "theory": "框架把数字技术、管理安排和服务创新连成循环。新的服务提出管理需求，管理和数据能力又为服务改进提供条件。",
+      "method": "《Library Hi Tech》特刊前言提出概念框架，并介绍本期十篇收录文章，覆盖目录与过程数据的若干不同用途。",
+      "findings": [
+        "文中把潜在价值归纳到馆员、用户和服务三个方面。",
+        "所介绍的研究示例包括以文献数据追踪主题、以资助数据分析跨学科联系，以及以借阅记录支持个性化推荐。"
+      ],
+      "implications": "选择图书馆数据前，可以先明确服务目标，再决定要分析书目、日志还是用户交互资料，并为相应价值指定观测指标。",
+      "limits": "这篇前言没有自行检验框架，也不能用所介绍的个案推断推荐或大数据管理一定提高所有图书馆的服务质量。",
+      "next": "利用经批准的匿名借阅记录与审计日志，在不同分馆中比较常规目录检索与个性化推荐，对搜索成功率、资源多样性和隐私接受度进行追踪。",
+      "source": {
+        "title": "Library management and innovation in the Big Data Era",
+        "authors": "Shan Liu, Xiao-Liang Shen",
+        "year": 2018,
+        "doi": "10.1108/lht-09-2018-272",
+        "url": "https://doi.org/10.1108/lht-09-2018-272",
+        "pages": "第 374–377 页，框架、图 1 与专题论文介绍",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-29bc61ccee1358",
+        "evidence": "已核验全文 · 期刊特刊前言"
+      }
+    },
+    {
+      "id": "adaptive-particle-swarm-optimization",
+      "title": "混合粒子群算法怎样调整搜索方向",
+      "keywords": [
+        "粒子群优化",
+        "粒子群算法",
+        "群智能优化",
+        "自适应学习策略",
+        "混合粒子群",
+        "搜索方向调整",
+        "多峰优化",
+        "收敛速度",
+        "particle swarm optimization",
+        "ALPSO",
+        "multimodal optimization"
+      ],
+      "definition": "粒子群优化让多组候选解在解空间中迭代。若大家过早朝同一优解集中，可能错过其他区域的更好解。",
+      "theory": "该算法设计以探索和利用的平衡为出发点。探索扩展搜索范围，利用集中检查已发现的有潜力区域。",
+      "method": "作者设计自学习候选生成、竞争学习候选预测和基于容忍度的方向调整。在 40 个基准函数上，对比所提 ALPSO 与五种粒子群算法。",
+      "findings": [
+        "在论文的基准设置下，ALPSO 在多数案例中取得较好的收敛精度或收敛速度。",
+        "实验涵盖基本、CEC 2013 普通及组合函数。研究用复杂函数检验算法寻找更佳候选区域的能力。"
+      ],
+      "implications": "优化研究应把找到好解的速度、最终误差与维持候选多样性的能力区分开，用相同评估次数比较。",
+      "limits": "证据来自给定维数与评估预算的基准试验。论文将真实金融或调度问题的应用与参数理论分析列为后续工作。",
+      "next": "在相同计算预算下做组件消融，比较多峰与组合问题中各模块的边际贡献，再到已知约束的实际调度任务验证。",
+      "source": {
+        "title": "A Hybrid Particle Swarm Optimization Algorithm Using Adaptive Learning Strategy",
+        "authors": "Feng Wang, Heng Zhang, Kangshun Li, Zhiyi Lin, Jun Yang, Xiao-Liang Shen",
+        "year": 2018,
+        "doi": "10.1016/j.ins.2018.01.027",
+        "url": "https://doi.org/10.1016/j.ins.2018.01.027",
+        "pages": "第 162、164–170、172–176 页，§§3、4、5，算法 4",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-9c957664d4ade2",
+        "evidence": "已核验全文 · 算法与数值实验"
+      }
+    },
+    {
+      "id": "social-commerce-technology-attractiveness",
+      "title": "社交商务里的任务、社交和视觉吸引力",
+      "keywords": [
+        "技术吸引力",
+        "社交商务参与",
+        "技术外观吸引力",
+        "视觉吸引力",
+        "任务吸引力",
+        "社交吸引力",
+        "豆瓣社交商务",
+        "社交网站涉入",
+        "technology attractiveness",
+        "social commerce engagement",
+        "website involvement"
+      ],
+      "definition": "技术吸引力分成帮助完成任务、便于和他人交往、以及界面外观有吸引力三个维度。涉入反映用户感觉平台与自己有关、值得关注。",
+      "theory": "研究把人际吸引力理论延伸到平台使用，检验不同感知吸引力通过涉入促进社交商务参与的路径。",
+      "method": "调查在豆瓣有主页的用户，获 376 份有效问卷，以结构模型比较三个维度的直接路径和间接路径。",
+      "findings": [
+        "三种吸引力均与平台涉入正相关，涉入与参与正相关。",
+        "论文报告涉入部分解释社交吸引力与参与的关联，完全解释外观吸引力与参与的关联。任务吸引力保留直接路径，涉入中介未获支持。"
+      ],
+      "implications": "如果任务是查阅评论、核对价格，可以先测量任务工具是否真正降低操作成本。若目标是社区交往，可以另外关注用户对社区的涉入。",
+      "limits": "单一社交平台问卷将参与当成总体变量，尚不能分辨阅读、购买、发布评论各自的机制，也不能从统计中介断定因果。",
+      "next": "分别改变搜索工具、互动功能与界面设计，比较用户在阅读、分享和购买任务中的实际行为及涉入。",
+      "source": {
+        "title": "How to Increase Users' Social Commerce Engagement? A Technology Attractiveness Model",
+        "authors": "Xiao-Liang Shen, Yang-Jun Li, Yongqiang Sun, Zhen-Jiao Chen, Kem Z.K. Zhang, Sesia J. Zhao",
+        "year": 2017,
+        "doi": "10.24251/hicss.2017.102",
+        "url": "https://doi.org/10.24251/hicss.2017.102",
+        "pages": "第 863、866–870 页，§§4–6，表 1、图 2–3",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-3108dcff7d4ff9",
+        "evidence": "已核验全文 · 实证研究"
+      }
+    },
+    {
+      "id": "web-mobile-standardization-adaptation",
+      "title": "从网页迁移到手机服务时要一致还是要适配",
+      "keywords": [
+        "网页移动服务转换",
+        "网页迁移手机",
+        "移动端服务适配",
+        "移动服务适配",
+        "多端一致性",
+        "多端服务一致性",
+        "标准化和适配",
+        "标准化与适应",
+        "移动服务满意度",
+        "web-mobile service transition",
+        "standardization adaptation"
+      ],
+      "definition": "一致性指网页版和移动版在功能或体验上保持连贯，适配指移动版满足小屏、移动环境和使用情境的独特需要。",
+      "theory": "论文结合期望确认与愿望确认理论，把跨端连贯感和移动场景适配感作为两条通往满意度与使用意向的路径。",
+      "method": "向有大众点评网页版和移动版经验的中国用户发放问卷，得到 235 份有效答复。用偏最小二乘结构方程模型及分组路径比较分析。",
+      "findings": [
+        "问卷样本中，两种感知均与移动服务满意度正相关，满意度又与采用意向正相关。",
+        "在论文的分组比较中，男性受访者的适配路径较强，女性受访者的一致性路径较强。"
+      ],
+      "implications": "多端设计可以同时测量用户已形成的操作预期和新场景的任务要求。分组结果可作为提出差异化假设的线索。",
+      "limits": "数据来自中国单一服务和单次问卷。样本中的性别路径差异不宜外推为个人偏好规则，也未比较界面改动的因果效应。",
+      "next": "独立变化跨端流程相似度和移动端功能适配，记录真实切换任务的完成率、错误率与留存，并检验使用经验是否解释人群差异。",
+      "source": {
+        "title": "Standardization or Adaptation during the Web-Mobile Service Transition: Understanding the Moderating Role of Gender",
+        "authors": "Yongqiang Sun, Xiao-Liang Shen, Nan Wang",
+        "year": 2016,
+        "doi": "",
+        "url": "https://www.jecr.org/sites/default/files/17_3Paper5.pdf",
+        "pages": "第 266、271–275 页，§§3–6，图 2、组间检验",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-37c8e026a23e90",
+        "evidence": "已核验全文 · 实证研究"
+      }
+    },
+    {
+      "id": "brand-community-withholding-neutralization",
+      "title": "品牌社区里以理由为自己不分享知识开脱",
+      "keywords": [
+        "品牌社区知识保留",
+        "知识不分享",
+        "知识保留开脱",
+        "知识保留辩解",
+        "中和技术",
+        "亲社会动机",
+        "自我合理化",
+        "知识分享规范",
+        "neutralization perspective",
+        "knowledge withholding",
+        "pro-social motivation"
+      ],
+      "definition": "知识保留在这篇研究中指有能力贡献但主动减少贡献。中和指用理由缓解不遵守分享规范时的心理冲突。",
+      "theory": "研究用中和理论解释社区成员如何为不分享辩护，考虑帮助他人的意愿是否削弱中和与知识保留的联系。",
+      "method": "对小米社区用户在线问卷调查，得到 253 份有效答复。用偏最小二乘法比较动机、中和及交互项模型。",
+      "findings": [
+        "调查中，中和与知识保留正相关，纳入中和后模型解释度有所提高。",
+        "亲社会动机与中和的负向交互获支持。较强的亲社会动机对应较弱的中和与保留关联。"
+      ],
+      "implications": "促进知识贡献时，可以同时了解希望帮助他人的动机、对规则的理解与实际遇到的成本，避免把各种低参与现象归为一种原因。",
+      "limits": "单一品牌社区便利样本，知识保留为问卷自报，模型未包含信任等可能影响变量，结果不直接适用于开源和专业社区。",
+      "next": "在论坛自愿参与实验中，对比提示潜在受益者、提供更简单的贡献流程及两者组合，记录实际答复的发生与质量。",
+      "source": {
+        "title": "Knowledge Withholding in Online Brand Community: A Neutralization Perspective",
+        "authors": "Yongqiang Sun, Xiao-Liang Shen, Nan Wang",
+        "year": 2015,
+        "doi": "",
+        "url": "https://aisel.aisnet.org/cgi/viewcontent.cgi?article=1476&context=icis2015",
+        "pages": "会议论文第 1、9、13–15 页，表 3、表 8、图 2",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-df6f0fc265e72c",
+        "evidence": "已核验全文 · 实证研究"
+      }
+    },
+    {
+      "id": "social-commerce-trust-support",
+      "title": "社交商务中的社会支持、信任与购物分享",
+      "keywords": [
+        "社交购物",
+        "社交分享",
+        "社交商务信任",
+        "情感支持",
+        "信息支持",
+        "社区承诺",
+        "对同伴信任",
+        "豆瓣读书",
+        "社区购物意愿",
+        "social shopping",
+        "social sharing",
+        "social commerce trust"
+      ],
+      "definition": "社会支持既可表现为有用的购物信息，也可表现为他人的关心与理解。社交购物意向和分享购物经验的意向是两种结果。",
+      "theory": "结合社会支持、承诺信任与信任转移理论，研究区分对社区成员的信任和对整个社区的信任。",
+      "method": "从豆瓣读书用户获得 376 份有效问卷，使用偏最小二乘法和自助抽样分析结构路径，并检验信任转移。",
+      "findings": [
+        "信息支持与成员信任、社区信任和承诺均有关，情感支持与社区信任的直接路径不显著。",
+        "社区信任和承诺都与购物、分享意向有关。对成员的信任可与购物意向直接相关，其与分享意向的关系主要经由社区信任。"
+      ],
+      "implications": "测量社交电商设计时，可把同伴推荐带来的购物意向、愿意回馈整个社区的分享意向和相应信任对象分别记录。",
+      "limits": "单一读书社区的横截面问卷研究，不测真实购买和分享，也需要其他品类及平台机制的验证。",
+      "next": "比较只显示好友推荐与也显示社区审核记录的购物页，分别记录愿意购买、实际点击、愿意回帖与公开评价的变化。",
+      "source": {
+        "title": "Consumers' decisions in social commerce context: An empirical investigation",
+        "authors": "Jun Chen, Xiao-Liang Shen",
+        "year": 2015,
+        "doi": "10.1016/j.dss.2015.07.012",
+        "url": "https://doi.org/10.1016/j.dss.2015.07.012",
+        "pages": "第 55、58–62 页，§§4–6，图 2、表 4",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-295596230df23c",
+        "evidence": "已核验全文 · 实证研究"
+      }
+    },
+    {
+      "id": "brand-knowledge-contribution-fit",
+      "title": "以顾客为中心的品牌社区如何促进知识贡献",
+      "keywords": [
+        "顾客中心品牌社区",
+        "品牌社区知识贡献",
+        "知识共享满意度",
+        "知识贡献满意度",
+        "互补匹配",
+        "补充匹配",
+        "个人社区契合",
+        "小米社区贡献",
+        "customer-centric brand community",
+        "complementary fit",
+        "supplementary fit"
+      ],
+      "definition": "互补匹配关注成员与社区能否互相满足需求，补充匹配关注成员与社区的价值观和人际特征是否相似。",
+      "theory": "论文用个人与环境匹配理论解释为何社区成员在感到满意和投入之后更愿意分享知识。",
+      "method": "向小米社区成员发放在线问卷，取得 283 份有效答复。用偏最小二乘法检验匹配、满意度、承诺到贡献意向的路径。",
+      "findings": [
+        "样本中，互补匹配和补充匹配都与社区承诺及满意度正相关，两者进一步与知识贡献意向正相关。",
+        "作者也指出，原拟用于描述独特角色的测量未达到其统计质量要求。"
+      ],
+      "implications": "可以为新成员研究同时提供让技能有用的贡献机会和支持共同目标的参与机制。",
+      "limits": "样本主要由年轻男性构成，且只覆盖一个中国社区。不同文化、职业社群及真实贡献行为需要进一步验证。",
+      "next": "以不同队伍分别试行技能互补的任务分配和共同兴趣的入组提示，观察成员满意、承诺及随后实际贡献的差异。",
+      "source": {
+        "title": "Knowledge Contribution in Customer-Centric Brand Community: A Person-Environment-Fit Model",
+        "authors": "Xiao-Liang Shen, Yangjun Li, Yongqiang Sun",
+        "year": 2015,
+        "doi": "",
+        "url": "https://aisel.aisnet.org/cgi/viewcontent.cgi?article=1093&context=isd2014",
+        "pages": "PDF 第 1、6–9 页，§§4–5，图 2",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-338a7e10da57bb",
+        "evidence": "已核验全文 · 实证研究"
+      }
+    },
+    {
+      "id": "health-wearable-ambivalence-oscillation",
+      "title": "为什么智能健康设备会被放下又重新使用",
+      "keywords": [
+        "智能健康硬件",
+        "运动手环停用",
+        "手环重新使用",
+        "健康穿戴设备",
+        "可穿戴设备中断",
+        "间歇性中止",
+        "矛盾态度",
+        "态度不稳定",
+        "情绪波动",
+        "情绪效价",
+        "情绪唤起",
+        "intermittent discontinuance",
+        "wearable ambivalence"
+      ],
+      "definition": "间歇性中止是用户停止使用智能健康硬件一段时间后又恢复，与永久停止使用并不相同。论文从态度和情绪的波动解释这类反复过程。",
+      "theory": "模型区分矛盾态度与态度不稳定，并把情绪效价变化和唤起强度变化作为不同情绪机制。",
+      "method": "研究对智能健康硬件用户进行问卷调查，得到 428 份答复，用结构方程模型检验中介路径及样本中的组间差异。",
+      "findings": [
+        "矛盾态度与态度不稳定正相关，态度不稳定进一步与间歇性中止相关。态度不稳定只解释矛盾态度与中止关联的一部分。",
+        "研究报告，情绪效价波动通过情绪唤起波动与间歇性中止相联系。文章也报告了样本中的性别组差异。"
+      ],
+      "implications": "评价穿戴设备留存时，可以同时关注暂停和恢复的实际行为，并把使用态度不确定和使用情绪起伏分开测量。",
+      "limits": "结构方程分析基于用户问卷，结果需要实际设备日志和纵向研究进一步检验。组间差异不能用来预测单个用户的偏好。",
+      "next": "以参加者明确授权的设备日志区分规律暂停、偶发中断和持久退出，搭配短期体验抽样追踪情绪、态度及恢复使用的时间。",
+      "source": {
+        "title": "智能健康硬件用户间歇性中止行为影响因素研究",
+        "authors": "沈校亮、厉洋军",
+        "year": 2017,
+        "doi": "10.3969/j.issn.1672-0334.2017.01.003",
+        "url": "https://doi.org/10.3969/j.issn.1672-0334.2017.01.003",
+        "pages": "第 31 页摘要，研究模型与分析见正文",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-2a6ddc1b50c20c",
+        "evidence": "已核验全文 · 实证研究"
+      }
+    },
+    {
+      "id": "game-player-engagement-spending",
+      "title": "网络游戏玩家投入与付费",
+      "keywords": [
+        "网络游戏",
+        "游戏付费",
+        "游戏参与",
+        "玩家花钱",
+        "心理投入",
+        "行为投入",
+        "用户投入",
+        "游戏个性化",
+        "虚拟物品购买",
+        "online game",
+        "customer engagement",
+        "in-game spending"
+      ],
+      "definition": "心理投入是玩游戏时的活力、专注和奉献感，行为投入以游戏使用强度衡量，线上消费包括订阅和虚拟物品支出。",
+      "theory": "借鉴顾客投入研究，将使用强度和心理状态区分，并把游戏满意度、定制和玩家间互动纳入心理投入的前因。",
+      "method": "以 377 名近期玩过大型多人在线游戏的用户为样本，使用在线问卷和偏最小二乘结构方程模型（PLS-SEM）检验各路径及间接关系。",
+      "findings": "游戏满意度、定制和社交互动均与心理投入正相关。心理投入与使用强度正相关，两类投入均与支出正相关，共解释样本中 24% 的支出差异。",
+      "implications": "研究游戏付费时，可分别测量玩家在游戏中的感受、游玩强度和支出，检验不同环节如何关联，而避免用游玩时间代理全部投入。",
+      "limits": "样本集中于亚洲地区，问卷自报且部分指标较简化，支出差异的大部分未被模型解释。",
+      "next": "将游戏遥测中的使用、社交互动与真实交易记录按时间对齐，比较免费和付费商业模式下心理投入与消费的关系。",
+      "source": {
+        "title": "Promoting Sales of Online Games through Customer Engagement",
+        "authors": "Christy M.K. Cheung, Xiao-Liang Shen, Zach W.Y. Lee, Tommy K.H. Chan",
+        "year": 2015,
+        "doi": "10.1016/j.elerap.2015.03.001",
+        "url": "https://doi.org/10.1016/j.elerap.2015.03.001",
+        "pages": "第 241、243–244、245–248 页，图 2、表 6",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-f88e311943601d",
+        "evidence": "全文核对"
+      }
+    },
+    {
+      "id": "wiki-collective-intention-trust",
+      "title": "维基协作中的集体意愿与共同编辑",
+      "keywords": [
+        "百科协作",
+        "维基贡献",
+        "共同编辑",
+        "集体意愿",
+        "我们意愿",
+        "团队信任",
+        "关系承诺",
+        "众包知识生产",
+        "I-mode",
+        "we-mode",
+        "collective intention",
+        "wiki contribution"
+      ],
+      "definition": "我式集体意愿指个人为共同目标作出彼此关联的贡献，我们式集体意愿指把自己视作团队成员并打算与他人共同行动。",
+      "theory": "结合复数主体理论与承诺—信任理论，分别解释个人对群体目标的贡献意愿和基于共同承诺的行动意愿。",
+      "method": "在百度百科、互动百科开展两轮问卷，相隔约一个月收集贡献行为信息，最终使用 202 份有效回答，以偏最小二乘法检验路径。",
+      "findings": "两类集体意愿均与后续报告的贡献行为正相关，我们式意愿路径更强。团队信任和关系承诺显著关联我们式集体意愿，对我式意愿的对应路径不显著。",
+      "implications": "评价维基社区合作时，可将培养团队关系与降低个人编辑门槛视为不同机制，分开考察。",
+      "limits": "样本来自中国大陆的两个维基社区，贡献行为由参与者报告，模型解释的行为变异有限。",
+      "next": "把两轮问卷与编辑历史及共同编辑网络连接，检验团队协调功能对我们式意愿与后续实际编辑的影响。",
+      "source": {
+        "title": "Exploring online social behavior in crowdsourcing communities: A relationship management perspective",
+        "authors": "Xiao-Liang Shen, Matthew K.O. Lee, Christy M.K. Cheung",
+        "year": 2014,
+        "doi": "10.1016/j.chb.2014.08.006",
+        "url": "https://doi.org/10.1016/j.chb.2014.08.006",
+        "pages": "第 144–145、146–149 页，图 2、§5.1",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-1913c313eb2eb6",
+        "evidence": "全文核对"
+      }
+    },
+    {
+      "id": "web-mobile-operation-consistency",
+      "title": "网页到手机应用迁移时的服务一致性",
+      "keywords": [
+        "网页迁移手机",
+        "网页移动端迁移",
+        "移动服务迁移",
+        "操作一致性",
+        "系统一致性",
+        "服务一致性",
+        "信息一致性",
+        "网页端信任",
+        "web-mobile service transition",
+        "operation consistency",
+        "mobile service adoption"
+      ],
+      "definition": "区分信息、系统、服务三类对象层面的一致性，以及使用过程和操作方式层面的一致性。",
+      "theory": "以信息系统成功模型和对象信念、行为信念的框架分类，并考察原网页端信任是否改变操作一致性与移动使用意愿的关系。",
+      "method": "对 235 名移动大众点评用户开展现场问卷调查，采用 PLS-SEM 检验跨端一致性、使用意愿以及其中的调节关系。",
+      "findings": "信息、系统和服务一致性都与操作一致性正相关。操作一致性与移动使用意愿正相关，并完全或部分中介这三类一致性与意愿的关系。样本中网页信任较高，观察到网页信任与操作一致性的负向交互。",
+      "implications": "设计跨端服务时，可区分用户是否看见同样的信息服务、能否沿用原操作流程，以及原有信任是否已足以支持迁移。",
+      "limits": "使用单一点评移动服务和中国样本，网页信任多偏高，观察到的交互不足以确认作者提出的完整倒 U 边界。",
+      "next": "实验操纵来源平台的初始信任与跨端操作一致性，比较不同信任水平下的迁移选择与任务表现。",
+      "source": {
+        "title": "Understanding the role of consistency during web–mobile service transition: Dimensions and boundary conditions",
+        "authors": "Yongqiang Sun, Xiao-Liang Shen, Nan Wang",
+        "year": 2014,
+        "doi": "10.1016/j.ijinfomgt.2014.04.008",
+        "url": "https://doi.org/10.1016/j.ijinfomgt.2014.04.008",
+        "pages": "第 465–467、468–472 页，图 3–4、表 5、§6.2",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-99689e54dd80e1",
+        "evidence": "全文核对"
+      }
+    },
+    {
+      "id": "social-commerce-relational-trust",
+      "title": "社会化商务中的分享意愿与购物信任",
+      "keywords": [
+        "社会化商务",
+        "社交购物",
+        "消费经验分享",
+        "社区信任",
+        "成员信任",
+        "社区承诺",
+        "豆瓣读书",
+        "social commerce",
+        "social sharing",
+        "community commitment",
+        "trust towards members"
+      ],
+      "definition": "社会化商务中的分享意愿是交流消费经验或推荐，购物意愿是利用社区信息帮助购买。",
+      "theory": "采用承诺—信任理论与信任转移理论，区分对社区成员和对整个社区的信任。",
+      "method": "对阅读且撰写过豆瓣书评的用户收集 376 份有效问卷，用 PLS-SEM 比较购物意愿和分享意愿的路径。",
+      "findings": "社区信任和承诺均与购物和分享意愿正相关。成员信任与购物意愿存在直接关联，与分享意愿的关系由社区信任完全中介。",
+      "implications": "研究平台内的内容贡献与消费决策时，可分别测量对具体信息提供者和对平台社群的信任，观察两者能否预测不同的参与方式。",
+      "limits": "样本来自早期中国大陆的单一读书点评社区，问卷衡量的是意愿。",
+      "next": "在多个社会化商务社区采集纵向问卷与实际分享、购买日志，比较信任机制能否跨平台或商品类别复现。",
+      "source": {
+        "title": "Understanding Social Commerce Intention: A Relational View",
+        "authors": "Jun Chen, Xiao-Liang Shen, Zhen-Jiao Chen",
+        "year": 2014,
+        "doi": "10.1109/hicss.2014.227",
+        "url": "https://doi.org/10.1109/hicss.2014.227",
+        "pages": "第 1793–1795、1796–1799 页，图 2、§6.1–6.2",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-6b1f69746acda1",
+        "evidence": "全文核对"
+      }
+    },
+    {
+      "id": "supply-chain-agility-relational-capital",
+      "title": "关系资本如何通过供应链敏捷性关联企业绩效",
+      "keywords": [
+        "供应链敏捷性",
+        "关系资本",
+        "供应链绩效",
+        "需求响应",
+        "协同计划",
+        "环境复杂性",
+        "环境动态性",
+        "环境丰裕性",
+        "资源基础观",
+        "supply chain agility",
+        "relational capital",
+        "environmental contexts"
+      ],
+      "definition": "关系资本指供应链伙伴之间发展出的有价值的信任与合作关系，敏捷性包括需求响应、客户响应和协同规划。",
+      "theory": "以资源基础观解释关系资源经组织能力关联绩效，并借助权变视角区分环境丰裕性、复杂性与动态性的作用。",
+      "method": "收集中国企业管理者 155 份有效问卷。让受访者针对主要合作伙伴作答，用 PLS 和回归考察关系资本、敏捷性与绩效的路径和交互。",
+      "findings": "关系资本与敏捷性正相关，敏捷性与绩效正相关。在该模型中加入敏捷性后，关系资本与绩效的直接路径不显著。环境复杂性和动态性加强关系资本与敏捷性的关联，丰裕性削弱该关联。",
+      "implications": "评估供应链伙伴关系时，应检查双方是否形成需求识别和联合响应能力，并依据环境复杂性、变化速度和资源充足程度解读绩效。",
+      "limits": "来自少量跨行业企业的单一管理者主观报告，难以解释不同行业的差异或识别因果。",
+      "next": "收集供需双方的配对调查、交付和订单波动日志，分行业比较伙伴关系、响应速度与绩效的时序。",
+      "source": {
+        "title": "Relational Capital and Performance: Assessing the Mediating Role of Supply Chain Agility and the Moderating Role of Environmental Contexts",
+        "authors": "Zhao Cai, Hefu Liu, Qian Huang, Liang Liang, Xiao-Liang Shen",
+        "year": 2014,
+        "doi": "10.1109/hicss.2014.522",
+        "url": "https://doi.org/10.1109/hicss.2014.522",
+        "pages": "第 4229–4232、4233–4236 页，图 2、表 4–5",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-056711cba11caf",
+        "evidence": "全文核对"
+      }
+    },
+    {
+      "id": "task-needs-fit-mobile-service",
+      "title": "任务与需求匹配视角下的移动社交信息服务采纳",
+      "keywords": [
+        "任务技术匹配",
+        "需求技术匹配",
+        "任务技术适配",
+        "推式信息搜寻",
+        "拉式信息搜寻",
+        "移动微博",
+        "移动问答",
+        "社交信息服务",
+        "task-technology fit",
+        "needs-technology fit",
+        "mobile data service",
+        "push and pull"
+      ],
+      "definition": "任务—技术匹配关注系统功能能否帮助完成信息任务。需求—技术匹配关注系统能否满足用户获取知识、社交互动等需求。",
+      "theory": "扩展任务—技术匹配框架，结合推送式和主动拉取式信息搜寻，提出两类匹配与采纳的六项假设。",
+      "method": "论文提出比较新浪微博和移动位置问答服务的设计，计划通过问卷采集信息搜寻特征、用户需求和适配感知，并拟用回归和结构方程模型检验。",
+      "findings": "这篇论文给出了概念模型、六项待检验假设和调查设计，未报告样本实测结果。",
+      "implications": "设计研究时可分别操作化任务要求、用户需求和技术功能，避免把使用者的偏好与任务是否完成混为同一变量。",
+      "limits": "原文为进行中的研究，所提机制和两个平台间差异尚待实证。",
+      "next": "在同一移动问答原型中随机分配主动推送或自主索取界面，比较不同任务和用户需求下的采纳与任务完成表现。",
+      "source": {
+        "title": "Why People Adopt Social Networking-based Mobile Data Service - A Fit Perspective",
+        "authors": "Shun Ma, Xiao-Liang Shen",
+        "year": 2013,
+        "doi": "",
+        "url": "https://aisel.aisnet.org/whiceb2013/88/",
+        "pages": "第 474–479 页，图 1、§4–5",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-a9255c5af252a8",
+        "evidence": "全文核对"
+      }
+    },
+    {
+      "id": "mobile-friend-recommendations-context-value",
+      "title": "朋友推荐如何借助时间、地点和个人情境创造价值",
+      "keywords": [
+        "朋友推荐",
+        "好友推荐",
+        "情境感知推荐",
+        "情境化提供",
+        "移动点评",
+        "地理位置推荐",
+        "消费价值理论",
+        "个性化移动推荐",
+        "移动社交评论",
+        "contextual offer",
+        "consumption value",
+        "recommendations from friends"
+      ],
+      "definition": "移动社交点评的情境化提供包括位置相关性、与需求时间的匹配和个人定制。消费价值区分有用、愉悦和社会联结三个方面。",
+      "theory": "以消费价值理论检验位置、时间和个性化等情境线索如何关联实用、享乐和社会价值，以及这些价值是否关联后续使用意愿。",
+      "method": "对 218 名有移动大众点评使用经验的用户进行筛选问卷调查，采用 PLS-SEM 比较特征、价值和意愿的路径。",
+      "findings": "情境化推荐的三类线索总体关联更高的消费价值评价。实用与享乐价值显著关联移动点评使用意愿，社会价值的直接路径不显著。",
+      "implications": "设计社交推荐功能时，可将位置匹配、信息时效和个人相关性分别作为界面实验因素，再区分推荐是否实用和体验是否有趣。",
+      "limits": "来自一个移动点评平台的网页问卷，样本多为既有和较频繁使用者，因变量是后续使用意愿。",
+      "next": "随机展示不同位置精度和时效的推荐卡片，比较真实好友与陌生评价作为来源时的点击、收藏和到店行为。",
+      "source": {
+        "title": "Recommendations from Friends Anytime and Anywhere: Toward a Model of Contextual Offer and Consumption Values",
+        "authors": "Xiao-Liang Shen, Yongqiang Sun, Nan Wang",
+        "year": 2013,
+        "doi": "10.1089/cyber.2012.0215",
+        "url": "https://doi.org/10.1089/cyber.2012.0215",
+        "pages": "第 349–351、352–355 页，图 3",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-8d7892d14e31d2",
+        "evidence": "全文核对"
+      }
+    },
+    {
+      "id": "electronic-word-of-mouth-trust-transfer",
+      "title": "电子口碑从网页到手机如何转移用户信任",
+      "keywords": [
+        "电子口碑信任",
+        "网页端到手机端",
+        "功能一致性",
+        "感知共同实体",
+        "感知整体性",
+        "信任转移",
+        "移动口碑服务",
+        "mobile eWOM",
+        "trust transfer",
+        "perceived entitativity",
+        "functional consistency"
+      ],
+      "definition": "信任转移指对原网页端服务的信任关联对新移动端的信任。感知共同实体指用户认为网页与移动服务属于同一整体。",
+      "theory": "基于信任转移理论使用功能一致性和感知共同实体作为联系线索，将移动端信任作为影响采用意愿的环节。",
+      "method": "对 235 位移动电子口碑服务用户进行现场问卷调查，以偏最小二乘结构方程模型检验网页信任、跨端线索和移动使用意愿之间的关系。",
+      "findings": "网页端信任、功能一致性和感知共同实体均与移动端信任正相关。功能一致性也与感知共同实体正相关。移动端信任与使用意愿正相关。",
+      "implications": "设计跨端信任研究时，可分别检验新界面的功能延续、用户能否辨认新旧服务的关系，以及新端自身带来的信任。",
+      "limits": "基础数据来自中国单一移动点评服务，受访者的初始网页信任偏高，其他制度性保障机制考察有限。",
+      "next": "比较高风险交易与低风险点评场景，操纵跨端标识、界面一致性和第三方保障提示，观察对实际选择的影响。",
+      "source": {
+        "title": "Transition of electronic word-of-mouth services from web to mobile context: A trust transfer perspective",
+        "authors": "Nan Wang, Xiao-Liang Shen, Yongqiang Sun",
+        "year": 2013,
+        "doi": "10.1016/j.dss.2012.12.015",
+        "url": "https://doi.org/10.1016/j.dss.2012.12.015",
+        "pages": "第 1394–1397、1399–1402 页，图 2、表 5、§6.3",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-bd459192baa642",
+        "evidence": "全文核对"
+      }
+    },
+    {
+      "id": "mobile-word-of-mouth-system-information-quality",
+      "title": "移动点评里系统质量与信息质量如何影响采纳",
+      "keywords": [
+        "移动口碑采纳",
+        "移动点评应用",
+        "系统质量",
+        "信息质量",
+        "信息有用性",
+        "系统有用性",
+        "决策支持系统",
+        "泛在商务",
+        "移动口碑",
+        "ubiquitous decision support",
+        "mobile word-of-mouth",
+        "system quality",
+        "information quality"
+      ],
+      "definition": "系统质量反映网络、终端、应用整体体验。信息质量反映点评内容与位置、时间和个人需求的匹配情况。",
+      "theory": "整合信息系统成功和信息采纳的相关框架，在移动决策支持场景下区分系统与内容两个维度，并考察两种有用性感知的交叉作用。",
+      "method": "对 218 名移动大众点评用户收集问卷，使用 PLS-SEM 检验系统、信息特征和两类采纳意愿，区分采用应用与采用评论信息。",
+      "findings": "网络稳定性、终端外观和应用设计美感与系统质量正相关，网络速度和多功能性不显著。地点匹配、时效性和定制与信息质量正相关。系统有用性对应用使用意愿的关联更强，信息有用性对点评信息采纳意愿的关联更强。",
+      "implications": "评估平台功能时，可分别观察用户是否愿意打开应用和是否真正依据内容做决定，检验改进来自系统体验还是信息本身。",
+      "limits": "基于中国大陆单一服务的网页问卷，研究衡量意愿，未观察使用和信息采纳行为。",
+      "next": "在移动点评任务中分别改变界面性能和评论时效或定制程度，用点击、任务完成与选择更改衡量实际应用与信息采纳。",
+      "source": {
+        "title": "Unleash the Power of Mobile Word-of-Mouth: An Empirical Study of System and Information Characteristics in Ubiquitous Decision Making",
+        "authors": "Xiao-Liang Shen, Nan Wang, Yongqiang Sun, Li Xiang",
+        "year": 2013,
+        "doi": "10.1108/14684521311311621",
+        "url": "https://doi.org/10.1108/14684521311311621",
+        "pages": "第 42、44–49、50–54 页，图 2、研究局限",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-aec6ea426285f3",
+        "evidence": "全文核对"
+      }
+    },
+    {
+      "id": "collective-intelligence-web-collaboration",
+      "title": "认知、情感与社会认同怎样促成协作工具的共同使用意向",
+      "keywords": [
+        "集体智慧",
+        "群体采纳协作工具",
+        "协作工具的共同使用",
+        "协作技术共同采纳",
+        "预期情绪与共同使用",
+        "Web 2.0集体智慧",
+        "使用与满足",
+        "集体智力",
+        "社会娱乐",
+        "collective intelligence of Web 2.0",
+        "group adoption of collaboration technologies",
+        "anticipated emotions in group adoption"
+      ],
+      "definition": "共同使用意向是一个人认为自己的团队打算一起使用工具的程度，适用于工具价值依赖成员相互配合的情况。",
+      "theory": "以理性行为理论为起点，结合目标导向情绪、社会认同与使用和满足视角区分认知、情感和群体层面的解释。",
+      "method": "调查参加即时通信小组协作的学生，纸笔和在线问卷合计得到 482 份有效答卷。用偏最小二乘分析测量模型与结构路径。",
+      "findings": "使用态度、正负两类预期情绪和社会认同均与更强的共同使用意向相关。正向预期情绪在模型中关联最强。使用工具获得的任务完成体验和社交娱乐与态度、正向预期情绪有关。",
+      "implications": "判断协作工具能否在团队中使用，可以同时衡量成员怎么看工具、预期能否一起解决任务，以及是否认同团队。",
+      "limits": "样本集中在课堂小组，使用行为未被直接观测。作者系列论文的样本总量和调查构成相近，跨篇汇总时不宜将这些报告合计为独立样本。",
+      "next": "在不同小组中比较任务协作演示与团队认同活动，追踪一个学期内实际共用工具的频次和任务完成情况。",
+      "source": {
+        "title": "Harnessing collective intelligence of Web 2.0: group adoption and use of Internet-based collaboration technologies",
+        "authors": "Xiao-Liang Shen, M.K.O. Lee, C.M.K. Cheung",
+        "year": 2012,
+        "doi": "10.1057/kmrp.2012.30",
+        "url": "https://doi.org/10.1057/kmrp.2012.30",
+        "pages": "第 301–304 页、第 305–308 页，表 2",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-533a5b2cb5de71",
+        "evidence": "已核验全文"
+      }
+    },
+    {
+      "id": "usage-experience-social-influence-im",
+      "title": "使用经验为什么会改变即时通信的社会影响",
+      "keywords": [
+        "经验改变社会影响",
+        "使用经验的调节效应",
+        "使用经验调节共同意向",
+        "即时通信经验差异",
+        "老用户的社会认同",
+        "群体规范和社会认同",
+        "社会影响过程",
+        "usage experience moderates social influence",
+        "how social influence affects we-intention",
+        "group norm versus social identity"
+      ],
+      "definition": "在共同使用即时通信的情境里，群体规范指成员感知的内部价值和期望，社会认同指与协作小组的联结感。",
+      "theory": "以信念—愿望—意向框架结合社会影响理论，将群体规范、社会认同与主观规范区分开来，并检验使用经验是否改变作用路径。",
+      "method": "调查 482 名有 QQ 群讨论经验的学生，用偏最小二乘模型分析总体关系，再比较低经验组 188 人与高经验组 294 人。",
+      "findings": "总体样本中，愿望部分传递群体规范和社会认同与共同使用意向的关联。群体规范的关联在低经验组更强，社会认同的关联在高经验组更强。主观规范在两个经验组中都不显著。",
+      "implications": "推广新协作工具时，可以比较让新手了解小组做法与帮助熟练成员维系团队关系两类做法的作用。",
+      "limits": "经验分组主要依据报告的使用频度。学生的课堂协作意向不能直接推断实际职场使用，也不能用一次调查确定同一个人如何随时间变化。与 2007 年 ICE-B 等报告的样本数量和组别构成相近。",
+      "next": "纵向记录工作团队使用新工具的前六个月，观察随着同一个人经验增长，其投入与群体规范、社会认同的关系是否变化。",
+      "source": {
+        "title": "How Social Influence Affects We-Intention to Use Instant Messaging: The Moderating Effect of Usage Experience",
+        "authors": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee, H. Chen",
+        "year": 2011,
+        "doi": "10.1007/s10796-009-9193-9",
+        "url": "https://doi.org/10.1007/s10796-009-9193-9",
+        "pages": "第 159–160、162–166 页，表 3–4",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-6479cff0b5088e",
+        "evidence": "已核验全文"
+      }
+    },
+    {
+      "id": "gender-paths-team-im-collaboration",
+      "title": "社交网络协作的集体意向中有哪些性别分组差异",
+      "keywords": [
+        "集体意向的性别差异",
+        "社交网络团队协作性别差异",
+        "协作意向男女差异",
+        "性别调节团队协作",
+        "正负预期情绪的性别模式",
+        "gender differences in intentional social action",
+        "gender in social network-facilitated team collaboration",
+        "gender moderation of collective intention"
+      ],
+      "definition": "共同使用意向指成员打算与小组共同用即时通信工具完成协作。论文比较不同性别分组中影响这一意向的路径。",
+      "theory": "扩展理性行为理论，加入目标导向情绪和社会影响，将使用态度、预期情绪、群体规范、社会认同及主观规范纳入同一模型。",
+      "method": "采用 482 名有相关使用经验的中国大陆大学生问卷，分为女性 169 人、男性 313 人。使用偏最小二乘和组间路径比较。",
+      "findings": "在该样本中，态度、正向预期情绪和群体规范对共同使用意向的关联在男性组较强，社会认同和负向预期情绪的关联在女性组较强。主观规范在两组均未显著。",
+      "implications": "研究团队工具的采用时，可以先检验不同用户群体的测量是否可比，再比较各条影响路径。",
+      "limits": "结论限于特定学生样本、任务和当时的 QQ 群使用情境，不宜概括为不同性别的普遍特征。数据为个人层面的意向报告，样本构成与作者同一研究脉络中的多篇论文相近。",
+      "next": "在不同任务类型与多种团队构成中复现组间检验，并结合工具真实使用记录判断差异能否跨场景保留。",
+      "source": {
+        "title": "Gender Differences in Intentional Social Action: We-Intention to Engage in Social Network-Facilitated Team Collaboration",
+        "authors": "Xiao-Liang Shen, M.K.O. Lee, C.M.K. Cheung, H. Chen",
+        "year": 2010,
+        "doi": "10.1057/jit.2010.12",
+        "url": "https://doi.org/10.1057/jit.2010.12",
+        "pages": "第 152–154、160–166 页，表 4、7–8",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-439b6bfffc78b1",
+        "evidence": "已核验全文"
+      }
+    },
+    {
+      "id": "wiki-collective-commitment",
+      "title": "百科协作中共同承诺和相互约定为什么重要",
+      "keywords": [
+        "在线百科共同贡献",
+        "百科协作中的共同承诺",
+        "共同承诺与相互约定",
+        "开放百科知识贡献",
+        "百科个人贡献意向与集体意向",
+        "百度百科和互动百科",
+        "WikiProject",
+        "wiki collaboration and collective intention",
+        "joint commitment and mutual agreement",
+        "contribution I-intention and we-intention"
+      ],
+      "definition": "在开放百科专题协作中，个人贡献意向指即使其他参与者不贡献也愿意投入。集体贡献意向则指认为这组参与者有共同贡献的打算。",
+      "theory": "结合社会认知理论的后果预期和集体意向理论，引入对个人及社区的后果预期、共同承诺与相互约定。",
+      "method": "在百度百科、互动百科开展间隔四周的两轮问卷，最终保留 202 份配对答卷。第一轮测量预期、承诺、约定和意向，第二轮报告过去一个月的贡献频度与时长。用偏最小二乘估计路径。",
+      "findings": "个人后果预期和个人意向、集体意向都有关。相互约定、共同承诺和对社区的后果预期只显著关联集体意向。针对专题的自报贡献与集体意向正相关。在同一模型中，个人意向路径为负。",
+      "implications": "研究在线知识协作时可以区分个体单独编辑与成员围绕同一专题共同贡献，分别测量投入，避免把两类意向合成一个指标。",
+      "limits": "两站点的问卷结果不能直接推广到所有百科社群。贡献由个人报告，且个人意向的题项明确包含“他人不贡献”的条件，负向路径不意味着个人积极性本身有害。",
+      "next": "在多个相近专题中比较启用协作计划、明确分工、记录共同承诺的效果，并用后续公开编辑日志核验贡献变化。",
+      "source": {
+        "title": "An Investigation into Contribution I-intention and We-intention in Open Web-based Encyclopedia: Roles of Joint Commitment and Mutual Agreement",
+        "authors": "Xiao-Liang Shen, M.K.O. Lee, C.M.K. Cheung, H. Chen",
+        "year": 2009,
+        "doi": "",
+        "url": "https://aisel.aisnet.org/cgi/viewcontent.cgi?article=1198&context=icis2009",
+        "pages": "会议论文正文第 1、3–7、8–13 页，表 2、5、7，图 2",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-eb12de487e8e09",
+        "evidence": "已核验全文"
+      }
+    },
+    {
+      "id": "perceived-critical-mass-im",
+      "title": "感知关键规模如何影响团队采用即时通信",
+      "keywords": [
+        "感知关键规模",
+        "感知临界规模",
+        "临界用户规模",
+        "别人都在用所以一起用",
+        "协作工具的网络效应",
+        "感知使用人数",
+        "perceived critical mass",
+        "critical mass in instant messaging",
+        "team collaboration critical mass"
+      ],
+      "definition": "感知关键规模是成员主观判断周围有多少同伴在用这个工具。研究用这项感知解释依赖多人同步使用的即时通信。",
+      "theory": "将关键规模引入理性行为理论和社会影响框架，分析同伴普及感如何经由态度、群体规范及社会认同关联共同使用意向。",
+      "method": "针对有即时通信小组协作经验的学生调查，246 份分发问卷中收回 227 份有效答卷，以偏最小二乘估计路径及自助抽样检验。",
+      "findings": "感知关键规模在模型中与共同使用意向直接关联，路径系数约 0.26，也间接通过态度、群体规范和社会认同关联意向。主观规范的直接路径未显著。",
+      "implications": "评估团队能否转向某通讯平台时，可以同时观察实际使用者比例、成员感知的普及程度和团队内部的协作意向。",
+      "limits": "调查的是学生对普及程度的主观判断及使用意向，没有测量真正发生采用转折的使用人数阈值，也没有记录后续实际使用。",
+      "next": "分批邀请团队成员使用新协作工具，对比实际采用比例和告知普及程度分别如何改变其他成员的使用行为。",
+      "source": {
+        "title": "The Role of Perceived Critical Mass in Explaining We-Intention to Use Instant Messaging for Team Collaboration",
+        "authors": "Xiao-Liang Shen, M.K.O. Lee, C.M.K. Cheung, H. Chen",
+        "year": 2009,
+        "doi": "",
+        "url": "https://iceb.johogo.com/proceedings/2009/1060-1069.pdf",
+        "pages": "第 1060–1064、1065–1067 页，表 2、图 2",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-a20e92561031cb",
+        "evidence": "已核验全文"
+      }
+    },
+    {
+      "id": "im-experience-bdi-iceb",
+      "title": "协作即时通信中愿望中介与经验分组怎么检验",
+      "keywords": [
+        "愿望中介的经验分组",
+        "协作工具经验分组方法",
+        "群体规范社会认同愿望",
+        "共同协作意向PLS分组",
+        "低经验与高经验路径",
+        "moderating effect of experience ICE-B",
+        "experience divides norms and identity",
+        "desire mediates group norm and social identity"
+      ],
+      "definition": "论文讨论决定一起使用即时通信之前，小组成员能否形成个人愿望，以及过去使用频度是否改变规范和认同的作用。",
+      "theory": "采用信念—愿望—意向框架，将群体规范与社会认同视为经由愿望影响共同使用的不同社会过程，并将使用经验作为调节变量。",
+      "method": "合并 301 份现场问卷和 181 份线上问卷。根据自报使用频度划为低经验组 188 人、高经验组 294 人，估计偏最小二乘结构方程及组间路径差异。",
+      "findings": "愿望部分解释了群体规范和社会认同与共同使用意向的联系。低经验组的群体规范路径更强，高经验组的社会认同路径更强，整体解释约 57.5% 的意向变异。",
+      "implications": "比较新手和熟练成员时，可以在同一个模型里区分中介路径及组间差异，明确经验指标的量尺和分组依据。",
+      "limits": "频度是自报的单项测量，分组不是随机分配。与 2011 年 ISF 文章等的样本数量和分组构成一致，不能把两篇当作独立样本进行累加。",
+      "next": "使用连续经验变量和数月行为日志复核组间差异，检验用临界点切分与连续交互模型是否给出一致解释。",
+      "source": {
+        "title": "We-Intention to Use Instant Messaging for Collaborative Work: the Moderating Effect of Experience",
+        "authors": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee, W. Wang",
+        "year": 2007,
+        "doi": "10.5220/0002108802350242",
+        "url": "https://doi.org/10.5220/0002108802350242",
+        "pages": "第 235、236–238、239–242 页，图 2–4、表 3",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-289856d38c2761",
+        "evidence": "已核验全文"
+      }
+    },
+    {
+      "id": "im-gratifications-social-influence-pacis",
+      "title": "即时通信的价值感知如何关联团队规范与社会认同",
+      "keywords": [
+        "即时通信价值感知",
+        "协作工具感知收益",
+        "团队沟通的个人价值动机",
+        "即时通信使用与满足",
+        "工具感知价值与群体规范",
+        "个人动机和社会影响",
+        "value perception in instant messaging",
+        "uses and gratifications in team messaging",
+        "social influence model of instant messaging"
+      ],
+      "definition": "价值感知指成员使用即时通信工具能满足的需求。论文区分完成任务、自我发现、维持联系、社交增强和娱乐。",
+      "theory": "在社会影响框架下，将使用与满足理论用于解释个人价值动机，再用理性行为理论联系对工具的态度与共同采用意向。",
+      "method": "在线调查得到 163 份有效问卷，主要来自用即时通信完成课程协作的学生。用偏最小二乘方法估计模型。",
+      "findings": "态度、群体规范和社会认同均与共同使用意向显著关联，其中社会认同路径最强。主观规范对意向的路径未显著。个人价值感知与态度、社会影响因素均有关。",
+      "implications": "协作工具的研究可分别考虑成员感知的好处与小组中形成的规范，检验个人体验是否能经由团队过程影响共同使用。",
+      "limits": "频度和意向主要来自有即时通信经验的学生自报，一次调查不能显示实际协作行为或时间因果顺序。2007 年 ECIS 文章报告相同样本规模和人口构成，不能将两篇计作独立验证。",
+      "next": "对比不同团队工作机制，将工具的任务支持、联系维护分别进行独立操控，再追踪小组实际共同使用的变化。",
+      "source": {
+        "title": "We-intention to Use Instant Messaging for Collaboration: A Social Influence Model",
+        "authors": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee, W. Wang",
+        "year": 2007,
+        "doi": "",
+        "url": "https://aisel.aisnet.org/cgi/viewcontent.cgi?article=1054&context=pacis2007",
+        "pages": "PDF 第 2–6、8–13 页，表 2–3、图 2",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-935887a49d778e",
+        "evidence": "已核验全文"
+      }
+    },
+    {
+      "id": "goal-directed-desire-im-ecis",
+      "title": "目标导向模型如何解释即时通信协作意向",
+      "keywords": [
+        "目标导向行为模型",
+        "目标导向的协作意向",
+        "电子协作中的愿望",
+        "过去行为和知觉行为控制",
+        "即时通信协作意向与感知行为控制",
+        "群体目标和预期情绪",
+        "model of goal-directed behavior in e-collaboration",
+        "we-intention to use instant messaging for e-collaboration",
+        "past behaviour and perceived behavioural control"
+      ],
+      "definition": "研究把愿望看成促使成员使用工具实现共同目标的动机，并将共同采用意向作为待解释的结果。",
+      "theory": "扩展目标导向行为模型，加入群体规范、社会认同等不同社会影响过程，兼顾预期情绪、自我控制感和过去使用行为。",
+      "method": "从有即时通信协作经验的学生取得 163 份在线调查答卷，以偏最小二乘模型和自助抽样检验结构路径。",
+      "findings": "愿望是模型中与共同使用意向关联最强的变量。过去行为、知觉行为控制及群体规范也分别显著关联意向。两类预期情绪和社会认同主要经由愿望关联意向。",
+      "implications": "设计团队采纳研究时，可以区分成员想实现的共同目标、感到自己能否参与，以及既有使用习惯。",
+      "limits": "主要针对经验较高的学生及课程任务，没有区分任务型与情感型协作。与相近的 2007 年 PACIS 文章在样本规模及主要人口构成上相同，两个模型的结果不宜视作独立复现。",
+      "next": "在不同类型的工作团队中同时测量任务需求、关系维系和信任，并按时期记录参与行为以检验愿望的中介解释。",
+      "source": {
+        "title": "Let's Work Together! We-intention to Use Instant Messaging for E-Collaboration",
+        "authors": "C.M.K. Cheung, Xiao-Liang Shen, M.K.O. Lee, W. Wang",
+        "year": 2007,
+        "doi": "",
+        "url": "https://aisel.aisnet.org/cgi/viewcontent.cgi?article=1106&context=ecis2007",
+        "pages": "第 407、409–410、412–417 页，图 1–2",
+        "articleUrl": "https://xlshen.cn/research.html#paper-pub-095e6980addf9b",
+        "evidence": "已核验全文"
+      }
     }
   ],
   "syntheses": [
@@ -1067,7 +2242,10 @@
     },
     {
       "id": "online-governance-user-participation",
-      "generalConcepts": ["cyberspace-governance", "platform-governance"],
+      "generalConcepts": [
+        "cyberspace-governance",
+        "platform-governance"
+      ],
       "title": "用户怎样参与网络空间治理",
       "phrases": [
         "用户怎样参与网络空间治理",
