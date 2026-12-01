@@ -5,9 +5,9 @@
 <title>信息接收者分布实验室｜沈校亮 · 课程实验</title>
 <meta name="description" content="文献计量学三大定律从信息生产者和信息内容出发考察分布规律。当我们把目光转向读者，信息的接收又会呈现怎样的分布？在这里，你可以提出自己的猜想，用真实记录加以检验。">
 <link rel="stylesheet" href="assets/site.css?v=6763cd845b8e">
-<link rel="stylesheet" href="assets/receiver-lab.css?v=3db7b645041d">
-<script defer src="assets/receiver-xlsx.js?v=607f284b5762"></script><script defer src="assets/receiver-import.js?v=b8f5c4cf9e6b"></script><script defer src="assets/receiver-findings.js?v=bb9fe7c8530f"></script><script defer src="assets/receiver-followup.js?v=5a112d368ca9"></script><script defer src="assets/receiver-lab.js?v=b1b985a9dab4"></script>
-<link rel="stylesheet" href="assets/season.css?v=1d0be199f74d"></head>
+<link rel="stylesheet" href="assets/receiver-lab.css?v=54b7d1b83824">
+<script defer src="assets/receiver-xlsx.js?v=607f284b5762"></script><script defer src="assets/receiver-import.js?v=b8f5c4cf9e6b"></script><script defer src="assets/receiver-findings.js?v=bb9fe7c8530f"></script><script defer src="assets/receiver-followup.js?v=c8ea74c7089c"></script><script defer src="assets/receiver-lab.js?v=b1b985a9dab4"></script>
+<link rel="stylesheet" href="assets/season.css?v=cbbb7416cdf6"></head>
 <body><a class="skip" href="#main">跳到正文</a>
 <header class="site-head">
   <div class="wrap head">
@@ -98,7 +98,7 @@
       <option value="equal">两组一样高</option>
       <option value="lower">其余接收者更高</option>
     </select>
-    <button class="primary" type="button" data-followup="reveal" aria-controls="followup-result" aria-expanded="false" disabled>查看这两组人的后四周</button>
+    <button class="primary" type="button" data-followup="reveal" aria-controls="followup-result" aria-expanded="false" disabled>查看答案</button>
   </div>
   <div id="followup-result" data-followup="result" hidden>
     <p data-followup="threshold"></p>
@@ -127,13 +127,78 @@
 <form id="import-form"><p>事件表列名为“接收者编号、日期、资源编号、接收次数”，日期采用 YYYY-MM-DD。名单只有一列“接收者编号”。观察起点当天算第 1 天（示例记录从 2025-01-01 开始），系统据此计算两个连续的四周时段。</p><div class="actions"><button type="button" id="events-template">下载示例记录</button><button type="button" id="roster-template">下载配套名单</button></div><div class="files"><label>事件记录<input id="event-file" type="file" accept=".csv,.xlsx" required></label><label hidden id="event-sheet-label">事件工作表<select id="event-sheet"></select></label><label>完整名单（可选）<input id="roster-file" type="file" accept=".csv,.xlsx"></label><label hidden id="roster-sheet-label">名单工作表<select id="roster-sheet"></select></label><label>观察起点<input id="start-date" type="date" required value="2025-01-01"></label></div><p class="muted">仅导入事件表时，样本限于文件中出现过的人。只有文章总阅读量或视频总播放量的表，无法还原每个人的接收记录。</p><button class="primary" type="submit">按接收者汇总</button><p id="import-message" role="status"></p></form></details></section>
 <section id="challenge" class="frame block optional"><details><summary>自测：换一个场景，还会判断吗？</summary>
 <p>每题选一个判断，再看理由。可以修改答案。</p><div id="receiver-quiz" class="quiz-grid"></div></details></section>
-<section id="reading" class="tint"><div class="frame block"><h2>延伸阅读</h2><ul class="reading-list"><li><div><h3>借书最多的一小群人，借走了多少书？</h3><p class="reading-source">Yang 与 Shieh（2019） · Malaysian Journal of Library &amp; Information Science</p><p>作者按读者汇总一所市立图书馆的流通记录，约 24.7% 的读者贡献了 75.3% 的流通量。读表 1，找一找排在前两成的读者占多少，再和课程里的结果比较。</p></div><a href="https://doi.org/10.22452/mjlis.vol24no2.6" target="_blank" rel="noopener">阅读论文</a></li>
-<li><div><h3>“每人平均读了几篇”能代表多数人吗？</h3><p class="reading-source">Late 等（2019） · Journal of Documentation</p><p>芬兰学者自报近一个月的期刊文章阅读量，平均数为 19.7，中位数为 10。读表 3：如果要向别人介绍一位典型读者，你会选哪个数？</p></div><a href="https://doi.org/10.1108/JD-11-2018-0178" target="_blank" rel="noopener">阅读论文</a></li>
-<li><div><h3>打开的新闻越多，接触的主题也越多吗？</h3><p class="reading-source">Zhang、Zheng 与 Peng（2017） · Information Processing &amp; Management</p><p>作者追踪新闻应用中每位用户接触的内容，比较阅读主题的多样性。如果两个人各打开十条新闻，还要给日志添上哪一列，才能判断谁接触的主题更广？</p></div><a href="https://www.sciencedirect.com/science/article/pii/S0306457316304253" target="_blank" rel="noopener">阅读论文</a></li>
-<li><div><h3>全国有多少人一年读十本以上纸书？</h3><p class="reading-source">中国新闻出版研究院（2026） · 第二十三次全国国民阅读调查</p><p>2025 年，13.5% 的成年国民一年阅读至少十本纸书。要进一步算出这群人读了全国多少比例的书，还需要知道哪些数？</p></div><a href="https://www.chinapublish.cn/tt/202604/t20260422_217641.html" target="_blank" rel="noopener">阅读报告</a></li>
-<li><div><h3>换成特定年龄的读者，分母怎样变？</h3><p class="reading-source">2024 年上海市民阅读状况调查（2025 发布） · 上海市人民政府网站</p><p>调查中，65.32% 的老年人年阅读量达到六本及以上。这个百分比的分母是谁？如果想把它和全国调查比较，要先对齐哪些条件？</p></div><a href="https://www.shanghai.gov.cn/nw4411/20250421/7954f5496b3f4cd0a502857ec2283080.html" target="_blank" rel="noopener">阅读报告</a></li>
-<li><div><h3>哪些人更常遇见来自虚假新闻网站的内容？</h3><p class="reading-source">Grinberg 等（2019） · Science</p><p>在美国大选期间的推特研究中，1% 的研究对象占来自虚假新闻来源的潜在曝光量的 80%。内容进入时间线，与用户亲自点开一篇文章，这两种记录分别能说明什么？</p></div><a href="https://www.science.org/doi/10.1126/science.aau2706" target="_blank" rel="noopener">阅读论文</a></li>
-<li><div><h3>有过一次访问的人多，就表示访问量分布均匀吗？</h3><p class="reading-source">Moore、Dahlke 与 Hancock（2023） · Nature Human Behaviour</p><p>研究者从美国成年人的网站访问记录估计，2020 年大选期间有 26.2% 的人访问过不可信网站。把每人“访问过没有”改成“访问过几次”，可以多回答哪个问题？</p></div><a href="https://www.nature.com/articles/s41562-023-01564-2" target="_blank" rel="noopener">阅读论文</a></li></ul></div></section>
+<section id="reading" class="tint" aria-labelledby="reading-title"><div class="frame block">
+<h2 id="reading-title">延伸阅读</h2>
+<h3 class="reading-group">国际期刊论文</h3>
+<ul class="reading-list">
+<li>
+<p class="reading-source">Science · Grinberg 等，2019</p>
+<h4>少数人遇到了多少来自虚假新闻来源的内容？</h4>
+<p>研究者根据美国登记选民关注的推特账号，估算 2016 年大选期间哪些链接可能进入每个人的信息流。按潜在接触量排序，排在最前面的 1% 占这类内容全部潜在接触量的 80%。在实验里也可以给每个人的接触量排个序，用最前面一组的接触量除以全体的总量。</p>
+<a href="https://www.science.org/doi/10.1126/science.aau2706" target="_blank" rel="noopener">Fake news on Twitter during the 2016 U.S. presidential election</a>
+</li>
+<li>
+<p class="reading-source">Nature · Robertson 等，2023</p>
+<h4>同样是九成接触量，从看到搜索结果到点开链接，集中在多少人身上？</h4>
+<p>2020 年美国大选期间，Google 搜索中不可靠新闻来源的展示有 90% 集中在 25.1% 的参与者身上。从搜索结果点进这些来源的访问，也取总量的 90%，则集中在 9.8% 的参与者身上。用同一批人的记录，把接收定义为实际点开，测得的分布就更集中。</p>
+<a href="https://www.nature.com/articles/s41586-023-06078-5" target="_blank" rel="noopener">Users choose to engage with more partisan news than they are exposed to on Google Search</a>
+</li>
+<li>
+<p class="reading-source">Nature Human Behaviour · Moore、Dahlke 与 Hancock，2023</p>
+<h4>一次也没有访问的人，会怎样改变我们看到的分布？</h4>
+<p>根据 1,151 名美国成年人的网页访问记录，研究者估计，2020 年美国大选期间有 26.2% 的美国成年人访问过不可信网站。换算成每百人，约有 74 人是零次。实验若只统计打开过资料的人，就会漏掉分布中这一整组。</p>
+<a href="https://www.nature.com/articles/s41562-023-01564-2" target="_blank" rel="noopener">Exposure to untrustworthy websites in the 2020 US election</a>
+</li>
+<li>
+<p class="reading-source">Journal of the American Society for Information Science and Technology · Tenopir 等，2005</p>
+<h4>读四次论文，可能接触了几篇不同的论文？</h4>
+<p>天文学家在问卷中回忆最近一次阅读期刊论文的经历，近四分之一报告读的是以前看过的论文。实验里，每次阅读都计入次数，能看出谁读得频繁。同一个人读同一篇只算一次，能看出谁接触的论文更多。</p>
+<a href="https://doi.org/10.1002/asi.20167" target="_blank" rel="noopener">Relying on electronic journals: Reading patterns of astronomers</a>
+</li>
+<li>
+<p class="reading-source">Information Processing &amp; Management · Zhang、Zheng 与 Peng，2017</p>
+<h4>一位读者接触的新闻主题，会随时间变宽还是变窄？</h4>
+<p>研究者持续追踪一款移动新闻应用的用户，发现观察期内个人阅读的新闻主题多样性总体呈下降趋势。比较前后两个时段时，可以为每位读者同时统计读过的篇数和涉及的主题。即使篇数相近，所接触的信息范围也可能不同。</p>
+<a href="https://doi.org/10.1016/j.ipm.2017.04.009" target="_blank" rel="noopener">Structurally embedded news consumption on mobile news applications</a>
+</li>
+<li>
+<p class="reading-source">Journal of Documentation · Late 等，2019</p>
+<h4>人均近 20 次，为什么排在中间的读者只读了 10 次？</h4>
+<p>456 名芬兰高校受访者报告了过去一个月的期刊论文阅读次数。平均为 19.7 次，中位数为 10 次，超过一半的人读了 1 至 10 次。少数高频读者拉高了平均数。要描述一位典型读者，可以同时看中位数和各组人数。</p>
+<a href="https://doi.org/10.1108/JD-11-2018-0178" target="_blank" rel="noopener">Reading practices in scholarly work: from articles and books to blogs</a>
+</li>
+</ul>
+<h3 class="reading-group">中文期刊论文</h3>
+<ul class="reading-list">
+<li>
+<p class="reading-source">中国图书馆学报 · 李树青、徐侠、许敏佳，2013</p>
+<h4>从借阅排行榜，能读出一个群体的借阅份额吗？</h4>
+<p>研究者按人统计与数据库软件 FoxPro 有关的图书借阅量。前 3 位读者分别借了 27、25 和 20 册，前 20 位中有 9 人来自信管或计算机专业。表 3 让我们看到谁借得多。要算出前 20 人合计占多少，还要知道所有读者借这类书的总量。</p>
+<a href="https://www.jlis.cn/jtlsc/ch/reader/view_abstract.aspx?file_no=20130310&amp;flag=1" target="_blank" rel="noopener">基于读者借阅二分网络的图书可推荐质量测度方法及个性化图书推荐服务</a>
+</li>
+<li>
+<p class="reading-source">大学图书馆学报 · 岳修志，2011</p>
+<h4>同样能使用本校的电子资源，多少学生经常读？</h4>
+<p>在 39 所大学的 4,078 名受访学生中，600 人经常阅读本馆电子资源，2,327 人偶尔阅读，1,151 人从未阅读。三组人数描出了接收者的频率分布。要算出经常阅读的学生合计读了多少，还需要记录每个人的阅读量。</p>
+<a href="https://ccj.pku.edu.cn/Article/DownLoad?id=292866713&amp;type=ArticleFile" target="_blank" rel="noopener">当代大学生阅读问卷调查分析</a>
+</li>
+</ul>
+<h3 class="reading-group">调查报告</h3>
+<ul class="reading-list">
+<li>
+<p class="reading-source">中国新闻出版研究院，2026</p>
+<h4>一年读十本以上纸书的成年人占多少？</h4>
+<p>2025 年我国成年人平均阅读纸质图书 4.81 本，13.5% 的人读了至少 10 本。13.5% 说明这群人有多大。若要回答他们贡献了多少阅读量，还需要把这群人读的本数加起来，再除以所有人读的总本数。</p>
+<a href="https://book.cctv.cn/2026/04/20/ARTIRlfs6RNXG8JHI3OyYLVG260420.shtml" target="_blank" rel="noopener">第二十三次全国国民阅读调查主要发现</a>
+</li>
+<li>
+<p class="reading-source">上海市民阅读状况调查，2025 年发布</p>
+<h4>只看老年读者，比例的分母是谁？</h4>
+<p>2024 年上海市民阅读状况调查显示，65.32% 的受访老年人全年阅读了至少 6 本书。这个比例描述的是上海老年人。若与全国结果比较，要先选取相同的年龄范围、图书类型和阅读本数门槛。</p>
+<a href="https://www.shanghai.gov.cn/nw4411/20250421/7954f5496b3f4cd0a502857ec2283080.html" target="_blank" rel="noopener">2024 年上海市民阅读状况调查结果</a>
+</li>
+</ul>
+</div></section>
 </main><footer><div class="frame">信息接收者分布实验室　<a href="course-lab.html" target="_blank" rel="noopener">返回课程实验</a>　<a href="index.html" target="_blank" rel="noopener">返回个人主页</a></div></footer>
 <noscript>请启用 JavaScript 以计算分布、切换指标和导入记录。</noscript>
 </body></html>
