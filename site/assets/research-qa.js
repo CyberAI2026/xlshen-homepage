@@ -76,7 +76,11 @@
       button.type = 'button'; button.dataset.qaQuestion = next;
       group.append(button); box.append(group);
     }
-    const summary = output.answer.replace(/\[S\d+\]/g, '').slice(0, 560);
+    const sections = output.sections || [];
+    const plain = text => (text || '').replace(/\[S\d+\]/g, '').trim();
+    const summary = [plain(sections.find(s => s.kind === 'general')?.text || output.answer).slice(0, 360),
+      plain(sections.find(s => s.kind === 'research')?.text).slice(0, 145),
+      plain(sections.find(s => s.kind === 'outlook')?.text).slice(0, 135), next].filter(Boolean).join('\n');
     history.push({role:'user', content:question}, {role:'assistant',
       content:(summary + (sources.length ? '\n本轮引用 ' + sources.map(s=>s.title).join('；') : '')).slice(0, 830)});
     history = history.slice(-8);

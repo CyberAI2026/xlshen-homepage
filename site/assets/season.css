@@ -1,0 +1,102 @@
+/* Each palette distinguishes the page, reading surface, controls and foreground. */
+:root[data-season="spring"] {
+  --season-paper: #f1f7ed;
+  --season-surface: #fcfdf9;
+  --season-wash: #e2eedb;
+  --season-line: #c4d6bf;
+  --season-control: #789273;
+  --season-ink: #233628;
+  --season-muted: #495e4b;
+  --season-brand: #386743;
+  --season-deep: #22472e;
+  --season-accent: #596520;
+}
+:root[data-season="summer"] {
+  --season-paper: #fff4e9;
+  --season-surface: #fffdfa;
+  --season-wash: #ffe5d5;
+  --season-line: #eacabc;
+  --season-control: #b0806c;
+  --season-ink: #402b26;
+  --season-muted: #6d5146;
+  --season-brand: #ac422c;
+  --season-deep: #783626;
+  --season-accent: #95441b;
+}
+:root[data-season="autumn"] {
+  --season-paper: #f8eee3;
+  --season-surface: #fffcf7;
+  --season-wash: #efdbc3;
+  --season-line: #d9be9e;
+  --season-control: #a38164;
+  --season-ink: #392b24;
+  --season-muted: #695448;
+  --season-brand: #843922;
+  --season-deep: #5b2e23;
+  --season-accent: #885112;
+}
+:root[data-season="winter"] {
+  --season-paper: #f8fafc;
+  --season-surface: #ffffff;
+  --season-wash: #eaf0f4;
+  --season-line: #cbd6dd;
+  --season-control: #7d919e;
+  --season-ink: #25343f;
+  --season-muted: #4e616e;
+  --season-brand: #375970;
+  --season-deep: #263e4e;
+  --season-accent: #416683;
+}
+:root[data-season] {
+  --paper: var(--season-paper);
+  --white: var(--season-surface);
+  --soft: var(--season-paper);
+  --wash: var(--season-wash);
+  --tint: var(--season-wash);
+  --accent: var(--season-wash);
+  --line: var(--season-line);
+  --ink: var(--season-ink);
+  --muted: var(--season-muted);
+  --green: var(--season-brand);
+  --teal: var(--season-brand);
+  --teal-dark: var(--season-deep);
+  --navy: var(--season-deep);
+  --rust: var(--season-accent);
+  color-scheme: light;
+}
+[data-season] .picture { background: var(--wash); }
+[data-season] .button:hover { background: var(--season-deep); }
+[data-season] .button.secondary { border-color: var(--season-control); }
+[data-season] .button.secondary:hover,
+[data-season] .research-qa-entry:hover { background: var(--wash); }
+[data-season] .research-qa-entry { border-color: var(--line); }
+[data-season] :is(.record-search input, .qa-examples button, .qa-reset, .qa-followups button, .qa-form textarea) { border-color: var(--season-control); }
+[data-season] .qa-form textarea::placeholder { color: var(--muted); }
+[data-season] .qa-suggestion li:focus { outline-color: var(--rust); }
+
+[data-season-layout="receiver"] :is(.panel, .workbench, .upload, #record-form, button, .secondary) { background: var(--white); }
+[data-season-layout="receiver"] :is(input, select, textarea, button, .secondary) { border-color: var(--season-control); }
+[data-season-layout="receiver"] :is(th, .stats, button:hover, .secondary:hover) { background: var(--wash); }
+[data-season-layout="receiver"] tbody th { background: transparent; }
+[data-season-layout="receiver"] .primary { background: var(--season-brand); color: #fff; border-color: var(--season-brand); }
+[data-season-layout="receiver"] .primary:hover { background: var(--season-deep); }
+[data-season-layout="receiver"] .text-button { background: transparent; }
+[data-season-layout="receiver"] :focus-visible { outline-color: var(--rust); }
+[data-season-layout="receiver"] .side { border-color: var(--season-control); }
+[data-season-layout="receiver"] .hero-chart { background: var(--season-deep); color: #fff; }
+[data-season-layout="receiver"] .hero-chart :is(p, small) { color: var(--season-paper); }
+[data-season-layout="receiver"] .bar-rail { background: rgba(255,255,255,.2); }
+[data-season-layout="receiver"] .bar-rail span { background: var(--season-wash); }
+[data-season-layout="receiver"] #chart text { fill: var(--muted); }
+
+[data-season-layout="comparison"] body,
+[data-season-layout="comparison"] .nav { background: var(--paper); }
+[data-season-layout="comparison"] .hero { background: linear-gradient(120deg, var(--paper) 25%, var(--wash)); }
+[data-season-layout="comparison"] :is(.hero-panel, .foot) { background: var(--season-deep); }
+[data-season-layout="comparison"] :is(.section.alt, .surface, .control-panel, .chart-card, .concept, .source-card, .quiz-card, .btn.alt) { background: var(--white); border-color: var(--line); }
+[data-season-layout="comparison"] :is(.lesson-area, .qdef17, .badge, .btn.alt:hover) { background: var(--wash); }
+[data-season-layout="comparison"] .badge { border-color: var(--line); }
+[data-season-layout="comparison"] .qdef17 { border-color: var(--season-brand); }
+[data-season-layout="comparison"] :is(.hero-notes, .nav-links a) { color: var(--muted); }
+[data-season-layout="comparison"] .nav-links a:hover { color: var(--teal); }
+[data-season-layout="comparison"] .foot a { color: var(--season-paper); }
