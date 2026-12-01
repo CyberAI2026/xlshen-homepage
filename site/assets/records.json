@@ -90,7 +90,7 @@
     "date": "2026-11-22",
     "date_label": "2026年11月22日",
     "role": "课程教师",
-    "detail": "文献计量学三大定律从信息生产者和信息内容出发考察分布。把目光转向读者：一个公众号连续发文，是哪些人篇篇都看，哪些人偶尔读一篇？",
+    "detail": "文献计量学三大定律从信息生产者和信息内容出发考察分布规律。当我们把目光转向读者，信息的接收又会呈现怎样的分布？在这里，你可以提出自己的猜想，用真实记录加以检验。",
     "sources": [
       {
         "url": "https://xlshen.cn/information-reception-lab.html",
@@ -375,8 +375,8 @@
     "title": "受聘担任武汉大学国家卓越工程师学院2026级工程管理二班班主任",
     "detail": "武汉大学国家卓越工程师学院聘请沈校亮担任2026级工程管理二班班主任，聘期为2026年9月至2027年8月。",
     "role": "班主任",
-    "date": "2026-09",
-    "date_label": "2026年9月",
+    "date": "2026-09-01",
+    "date_label": "2026年9月1日",
     "sources": [
       {
         "label": "武汉大学国家卓越工程师学院2026级工程管理二班班主任聘书",
@@ -2092,8 +2092,8 @@
     "date": "2026",
     "date_label": "2026年出版",
     "title": "《Electronic Markets》专刊“Cyberspace Governance in the AI Era”",
-    "role": "客座编辑",
-    "detail": "沈校亮共同担任《Electronic Markets》专刊“Cyberspace Governance in the AI Era”客座编辑。专题论文自2024年起陆续发表，最近一篇于2026年10月出版。",
+    "role": "客座主编",
+    "detail": "沈校亮共同担任《Electronic Markets》专刊“Cyberspace Governance in the AI Era”客座主编。专题论文自2024年起陆续发表，最近一篇于2026年10月出版。",
     "sources": [
       {
         "url": "https://link.springer.com/collections/bhghgahhif",
@@ -2108,8 +2108,8 @@
     "date": "2024",
     "date_label": "2024年出版",
     "title": "《Internet Research》专刊“Opportunities and Challenges in the Metaverse”",
-    "role": "客座编辑",
-    "detail": "沈校亮共同担任《Internet Research》专刊“Opportunities and Challenges in the Metaverse”客座编辑。专刊于2024年出版，见第34卷第1期。",
+    "role": "客座主编",
+    "detail": "沈校亮共同担任《Internet Research》专刊“Opportunities and Challenges in the Metaverse”客座主编。专刊于2024年出版，见第34卷第1期。",
     "sources": [
       {
         "url": "https://www.emerald.com/intr/issue/34/1",
@@ -2156,8 +2156,8 @@
     "date": "2026",
     "date_label": "2026年出版",
     "title": "《Information Processing & Management》专刊“Understanding Human Behaviors Through Large Language Models”",
-    "role": "客座编辑",
-    "detail": "沈校亮共同担任《Information Processing & Management》专刊“Understanding Human Behaviors Through Large Language Models”客座编辑。专题论文分别收入该刊2026年的多个卷期。",
+    "role": "客座主编",
+    "detail": "沈校亮共同担任《Information Processing & Management》专刊“Understanding Human Behaviors Through Large Language Models”客座主编。专题论文分别收入该刊2026年的多个卷期。",
     "sources": [
       {
         "url": "https://www.sciencedirect.com/special-issue/305192/understanding-human-behaviors-through-large-language-models",
@@ -2448,8 +2448,8 @@
     "date": "2023-09",
     "date_label": "2023年出版",
     "title": "《Data and Information Management》专刊“Human-AI Interaction”",
-    "role": "客座编辑",
-    "detail": "沈校亮共同担任《Data and Information Management》专刊“Human-AI Interaction”客座编辑。专刊于2023年出版，见第7卷第3期。",
+    "role": "客座主编",
+    "detail": "沈校亮共同担任《Data and Information Management》专刊“Human-AI Interaction”客座主编。专刊于2023年出版，见第7卷第3期。",
     "sources": [
       {
         "url": "https://www.sciencedirect.com/journal/data-and-information-management/vol/7/issue/3",
@@ -2775,8 +2775,8 @@
     "date": "2022-03",
     "date_label": "2022年出版",
     "title": "《Electronic Markets》专刊“The Dark Sides of AI”",
-    "role": "客座编辑",
-    "detail": "沈校亮共同担任《Electronic Markets》专刊“The Dark Sides of AI”客座编辑。专刊于2022年出版，见第32卷第1期。",
+    "role": "客座主编",
+    "detail": "沈校亮共同担任《Electronic Markets》专刊“The Dark Sides of AI”客座主编。专刊于2022年出版，见第32卷第1期。",
     "sources": [
       {
         "url": "https://link.springer.com/collections/aeeeicghgc",
@@ -3096,8 +3096,8 @@
     "date": "2020-03",
     "date_label": "2020年出版",
     "title": "《Electronic Commerce Research》专刊“Electronic Commerce in Social Networks”",
-    "role": "客座编辑",
-    "detail": "沈校亮共同担任《Electronic Commerce Research》专刊“Electronic Commerce in Social Networks”客座编辑。专刊于2020年出版，见第20卷第1期。",
+    "role": "客座主编",
+    "detail": "沈校亮共同担任《Electronic Commerce Research》专刊“Electronic Commerce in Social Networks”客座主编。专刊于2020年出版，见第20卷第1期。",
     "sources": [
       {
         "url": "https://link.springer.com/journal/10660/volumes-and-issues/20-1",
@@ -3112,8 +3112,8 @@
     "date": "2021",
     "date_label": "2021年出版",
     "title": "《Information Processing & Management》专刊“Dark Side of Online Information Behavior”",
-    "role": "客座编辑",
-    "detail": "沈校亮共同担任《Information Processing & Management》专刊“Dark Side of Online Information Behavior”客座编辑。专刊于2021年出版。",
+    "role": "客座主编",
+    "detail": "沈校亮共同担任《Information Processing & Management》专刊“Dark Side of Online Information Behavior”客座主编。专刊于2021年出版。",
     "sources": [
       {
         "url": "https://www.sciencedirect.com/special-issue/10WJ3CXC7HK",
@@ -3144,8 +3144,8 @@
     "date": "2018",
     "date_label": "2018年出版",
     "title": "《Library Hi Tech》专刊“Library Management and Innovation in the Big Data Era”",
-    "role": "客座编辑",
-    "detail": "Shan Liu 与沈校亮共同担任《Library Hi Tech》专刊“Library Management and Innovation in the Big Data Era”客座编辑，专刊于2018年出版，见第36卷第3期。",
+    "role": "客座主编",
+    "detail": "沈校亮共同担任《Library Hi Tech》专刊“Library Management and Innovation in the Big Data Era”客座主编。专刊于2018年出版，见第36卷第3期。",
     "sources": [
       {
         "url": "https://www.emerald.com/lht/issue/36/3",
