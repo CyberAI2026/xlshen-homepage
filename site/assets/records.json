@@ -2966,7 +2966,7 @@
     "date_label": "2021年",
     "title": "参与香港研究资助局高级学者计划项目",
     "role": "参与",
-    "detail": "以合作研究人员身份参与香港研究资助局高级学者计划项目“Cybermobbing on Social Media”（2021–2025），项目负责人为香港浸会大学 Christy Cheung。",
+    "detail": "沈校亮参与香港研究资助局高级研究学者计划资助的社交媒体网络群体攻击研究。项目由香港浸会大学张美君教授（Christy M. K. Cheung）主持，共有三位合作研究人员：澳大利亚昆士兰大学的 Marten Risius、美国天普大学的 Jason Thatcher 教授和武汉大学的沈校亮教授。研究期为2021年至2025年。",
     "sources": [
       {
         "url": "https://business.uq.edu.au/node/17116",
@@ -2979,10 +2979,6 @@
       {
         "label": "香港浸会大学 · 正式研究周期",
         "url": "https://scholars.hkbu.edu.hk/en/projects/cybermobbing-on-social-media-the-role-of-technology-in-formation-/"
-      },
-      {
-        "label": "武汉大学教师主页 · 学术简历",
-        "url": "https://jszy.whu.edu.cn/_resources/group1/M00/00/E8/wKgCBWZalb2ATm8wAAXwbiMZ6Gc952.pdf"
       }
     ]
   },
@@ -4061,14 +4057,14 @@
     "category": "research",
     "subcategory": "科研获奖",
     "title": "合著论文获武汉大学第十四届人文社会科学研究优秀成果奖一等奖",
-    "date": "2017",
-    "date_label": "2017",
+    "date": "2017-11",
+    "date_label": "2017年11月",
     "role": "",
-    "detail": "孙永强、王楠、沈校亮等合著的《基于位置的社交网络服务中的信息披露：隐私计算、收益结构与性别差异》获论文类一等奖。",
+    "detail": "孙永强、王楠、沈校亮、张兮合著的《基于位置的社交网络服务中的信息披露：隐私计算、收益结构与性别差异》获论文类一等奖。",
     "sources": [
       {
-        "label": "武汉大学 · 获奖信息",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376096/list/index.htm"
+        "label": "武汉大学第十四届人文社会科学研究优秀成果奖一等奖获奖证书",
+        "url": "assets/whu-humanities-social-sciences-first-prize-2017.jpg"
       }
     ]
   },
@@ -4326,6 +4322,10 @@
       {
         "label": "武汉大学 · 2015–2016 学年本科优秀教学业绩奖评选公示",
         "url": "https://www.whu.edu.cn/info/5231/226664.htm"
+      },
+      {
+        "label": "人民网 · 武汉大学发450余万元奖励一线教师",
+        "url": "http://edu.people.com.cn/n1/2017/0122/c1053-29041606.html"
       }
     ]
   },
@@ -5453,15 +5453,19 @@
     "date": "2020",
     "date_label": null,
     "role": "",
-    "detail": "香港研究资助局公布首届高级研究学者计划名单。香港浸会大学 Christy M.K. Cheung 负责社交媒体网络群体攻击研究，沈校亮作为合作研究人员参与。香港浸会大学公布的正式研究周期为2021年至2025年。",
+    "detail": "社交媒体网络群体攻击研究获香港研究资助局首届高级研究学者计划资助。项目由香港浸会大学张美君教授（Christy M. K. Cheung）主持，共有三位合作研究人员：澳大利亚昆士兰大学的 Marten Risius、美国天普大学的 Jason Thatcher 教授和武汉大学的沈校亮教授。研究期为2021年至2025年。",
     "sources": [
       {
         "label": "香港教资会及研资局 · 2020 年高级研究学者计划",
         "url": "https://awards.ugc.edu.hk/sc/awardees/christy-mei-kwan-cheung-2020"
       },
       {
-        "label": "武汉大学教师主页 · 学术简历",
-        "url": "https://jszy.whu.edu.cn/_resources/group1/M00/00/E8/wKgCBWZalb2ATm8wAAXwbiMZ6Gc952.pdf"
+        "url": "https://business.uq.edu.au/node/17116",
+        "label": "昆士兰大学 · 项目团队及资助计划"
+      },
+      {
+        "label": "香港浸会大学 · 正式研究周期",
+        "url": "https://scholars.hkbu.edu.hk/en/projects/cybermobbing-on-social-media-the-role-of-technology-in-formation-/"
       },
       {
         "label": "查看科研项目",
