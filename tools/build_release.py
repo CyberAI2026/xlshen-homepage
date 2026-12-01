@@ -24,7 +24,7 @@ from conference_schedule import archive_date, conference_lead, load_conference_e
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = {
     'about.html', 'course-lab.html', 'honors.html', 'index.html',
-    'information-reception-lab.html',
+    'information-reception-lab.html', 'reception-comparison.html',
     'news.html', 'facts.html', 'research.html', 'research-qa.html', 'service.html', 'teaching.html',
 }
 LAB = re.compile(r'(?:Information_Reception_Lab_V\d+(?:_\d+)*\.html|Reception_Lab_V\d+(?:_\d+)*_Student\.zip)\Z')
@@ -148,6 +148,28 @@ def public_files(site):
     return files
 
 
+def build_offline_lab(site):
+    """Keep the existing student download usable without a web server."""
+    main = (site / 'information-reception-lab.html').read_text(encoding='utf-8')
+    main = main.replace('href="course-lab.html"', 'href="https://xlshen.cn/course-lab.html"')
+    cohort = (site / 'assets/receiver-cohort.json').read_text(encoding='utf-8')
+    main = main.replace('</body>', '<script type="application/json" id="offline-cohort">' +
+                        cohort + '</script></body>')
+    # External scripts still use defer under file://, and execution follows document order.
+    with zipfile.ZipFile(site / 'Reception_Lab_V1_9_3_Student.zip', 'w') as archive:
+        entry_name = 'Information_Reception_Lab_V1_9_3.html'
+        entries = {entry_name: main.encode('utf-8')}
+        annex = (site / 'reception-comparison.html').read_text(encoding='utf-8')
+        entries['reception-comparison.html'] = annex.replace('information-reception-lab.html', entry_name).encode('utf-8')
+        for filename in ('receiver-lab.css', 'receiver-lab.js', 'receiver-import.js', 'receiver-xlsx.js'):
+            path = 'assets/' + filename
+            entries[entry_name] = re.sub(re.escape(path.encode()) + rb'\?v=[a-z0-9]+', path.encode(), entries[entry_name])
+            entries[path] = (site / path).read_bytes()
+        for name, content in sorted(entries.items()):
+            entry = zipfile.ZipInfo(name, (1980, 1, 1, 0, 0, 0))
+            archive.writestr(entry, content, zipfile.ZIP_DEFLATED, compresslevel=9)
+
+
 def build():
     build_research(ROOT / 'site')
     build_service(ROOT / 'site')
@@ -159,6 +181,7 @@ def build():
     files = public_files(ROOT / 'site')
     version_page_assets(files)
     set_link_targets(files)
+    build_offline_lab(ROOT / 'site')
     sizes = [path.stat().st_size for path in files.values()]
     if len(files) > 512 or max(sizes) > 12 * 1024**2 or sum(sizes) > 128 * 1024**2:
         raise ValueError("Public files exceed the server file count, individual size or expanded size limit")
@@ -196,7 +219,8 @@ def build():
 def version_page_assets(files):
     """Refresh browser cache keys for shared code and public certificates."""
     versioned = ['assets/site.css', 'assets/archive.js', 'assets/site-search.css', 'assets/site-search.js',
-                 'assets/research-qa.css', 'assets/research-qa.js']
+                 'assets/research-qa.css', 'assets/research-qa.js', 'assets/receiver-lab.css',
+                 'assets/receiver-lab.js', 'assets/receiver-xlsx.js', 'assets/receiver-import.js']
     versioned.extend(name for name in files
                      if Path(name).parent.as_posix() == 'assets'
                      and Path(name).suffix.lower() in {'.pdf', '.png', '.webp'})
