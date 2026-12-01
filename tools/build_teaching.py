@@ -29,17 +29,12 @@ TEACHING_ACTIVITIES = (
     'ai-faculty-training-2026',
     'cp-cup-experience-sharing-2026',
     'mem-assessor-training-2026',
-    'teaching-national-market-research',
-    'whu-weiqiao-2025',
     'sim-information-analysis-summer-school-2025',
     'sim-class-mentor-visit-2024',
-    'sim-class-mentor-award-2024',
     'media-shidaofengfan-2023',
     'student-innovation-online-class-2022',
     'summer-teacher-training-2022',
-    'teaching-market-research',
     'faculty-curriculum-2021',
-    'early-ppt-competition-2016',
 )
 ACTIVITY_DATE_RANGES = {
     'mem-assessor-training-2026': '2026年7月3日至4日',
@@ -166,10 +161,14 @@ def teaching_activities(by_id):
     grouped_ids = {*groups, *(rid for group in groups.values() for rid in group['aliases'])}
     competitions = (row for rid, row in by_id.items() if rid not in grouped_ids
                     and row['category'] == 'teaching' and row['subcategory'] == '竞赛指导')
-    activities = (by_id[rid] for rid in TEACHING_ACTIVITIES)
+    activities = (row for row in by_id.values() if row['id'] in TEACHING_ACTIVITIES
+                  or (row['category'] == 'teaching' and row['date']
+                      and row['subcategory'] in {'教学获奖', '教学荣誉'}))
     for row in (*activities, *groups.values(), *competitions):
         rid = row['id']
         date = ACTIVITY_DATE_RANGES.get(rid, row['date_label'])
+        if re.fullmatch(r'\d{4}(?:\.\d{2}){0,2}', date):
+            date = ''.join(f'{int(part)}{unit}' for part, unit in zip(date.split('.'), '年月日'))
         detail = re.sub(r'^(?:\d{4}年)?\d{1,2}月\d{1,2}日(?:至(?:\d{1,2}月)?\d{1,2}日)?，',
                         '', row.get('brief', COMPETITION_BRIEFS.get(rid, row['detail'])))
         sources = '' if row['subcategory'] == '竞赛指导' else source_links(row['sources'], css_class='source')
