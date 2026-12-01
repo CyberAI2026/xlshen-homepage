@@ -21,54 +21,144 @@
     action();
     if (pinned) log.scrollTop = log.scrollHeight;
   }
-  function citeText(text, sources, container, prefix) {
-    const byId = new Map(sources.map((s, i) => [s.id, {s, number: i + 1}]));
+  const authorCollator = new Intl.Collator('zh-CN');
+  const initialsOnly = /^(?:[A-Za-z]\.?[\s-]*)+$/;
+  const chineseName = /^[\p{Script=Han}·\s]+$/u;
+
+  function authorsOf(byline) {
+    const names = Array.isArray(byline) ? byline : String(byline || '').split(/[,，、;；]/);
+    return names.map(name => name.trim()).filter(Boolean).map(name => {
+      if (chineseName.test(name)) return {surname: name, reference: name};
+      const parts = name.split(/\s+/);
+      if (parts.length === 1) return {surname: name, reference: name};
+      const surname = parts.pop();
+      const initials = parts.map(part => {
+        if (initialsOnly.test(part) && part.includes('.')) {
+          return part.replace(/\.([A-Za-z])/g, '. $1');
+        }
+        return part.split('-').map(word => word[0].toUpperCase() + '.').join('-');
+      }).join(' ');
+      return {surname, reference: surname + ', ' + initials};
+    });
+  }
+
+  function joinAuthors(names, references = false) {
+    if (names.length < 2) return names[0] || '';
+    if (names.length > 20) return [...names.slice(0, 19), '… ' + names.at(-1)].join(', ');
+    return names.slice(0, -1).join(', ') + (names.length === 2 && !references ? ' & ' : ', & ') + names.at(-1);
+  }
+
+  function bibliography(sources, prefix) {
+    const entries = sources.map(source => {
+      const authors = authorsOf(source.authors);
+      const year = source.kind === '期刊录用' ? 'in press' : String(source.year || 'n.d.');
+      const label = authors.length > 2
+        ? authors[0].surname + (chineseName.test(authors[0].surname) ? '等' : ' et al.')
+        : joinAuthors(authors.map(a => a.surname)) || source.title;
+      return {...source, authors, year, label, anchor: prefix + source.id};
+    });
+    entries.sort((a, b) => {
+      const authorOrder = authorCollator.compare(a.authors.map(n => n.reference).join(', '),
+        b.authors.map(n => n.reference).join(', '));
+      return authorOrder || a.year.localeCompare(b.year) || authorCollator.compare(a.title, b.title);
+    });
+    const collisions = new Map();
+    for (const entry of entries) {
+      const key = entry.label + '|' + entry.year;
+      if (!collisions.has(key)) collisions.set(key, []);
+      collisions.get(key).push(entry);
+    }
+    for (const group of collisions.values()) {
+      if (group.length < 2) continue;
+      for (const [index, entry] of group.entries()) {
+        entry.year += (entry.year === 'in press' || entry.year === 'n.d.' ? '-' : '') + String.fromCharCode(97 + index);
+      }
+    }
+    return entries;
+  }
+
+  function citeText(text, entries, container) {
+    const citationRun = /((?:\[S\d+\](?:[ \t]*[,，、;；]?[ \t]*(?=\[S\d+\]))?)+)/g;
     for (const paragraph of text.trim().split(/\n\s*\n|\n/)) {
       if (!paragraph.trim()) continue;
       const p = node('p', 'qa-body-paragraph');
-      for (const part of paragraph.split(/(\[S\d+\])/g)) {
-        const match = /^\[(S\d+)\]$/.exec(part);
-        if (!match) p.append(document.createTextNode(part));
-        else if (byId.has(match[1])) {
-          const {s, number} = byId.get(match[1]);
-          const link = node('a', 'qa-citation', '〔' + number + '〕');
-          link.href = '#' + prefix + number;
-          link.dataset.reference = prefix + number;
-          link.setAttribute('aria-label', '查看出处 ' + number + '：' + s.title);
+      for (const [index, part] of paragraph.split(citationRun).entries()) {
+        if (index % 2 === 0) {
+          p.append(document.createTextNode(part));
+          continue;
+        }
+        const ids = new Set([...part.matchAll(/\[(S\d+)\]/g)].map(match => match[1]));
+        const cited = entries.filter(entry => ids.has(entry.id));
+        if (!cited.length) continue;
+        p.append(document.createTextNode(' ('));
+        for (const [i, entry] of cited.entries()) {
+          if (i) p.append(document.createTextNode('; '));
+          const link = node('a', 'qa-citation', entry.label + ', ' + entry.year);
+          link.href = '#' + entry.anchor;
+          link.dataset.reference = entry.anchor;
+          link.setAttribute('aria-label', entry.label + ', ' + entry.year + '，查看参考文献');
           p.append(link);
         }
+        p.append(document.createTextNode(')'));
       }
       container.append(p);
     }
   }
-  function sourceLink(source, label) {
-    if (!source.publisherUrl || !source.kind?.startsWith('期刊')) return node('span', '', label);
-    const url = new URL(source.publisherUrl);
-    if (url.protocol !== 'https:') return node('span', '', label);
-    const a = node('a', '', label);
-    a.href = url.href;
-    a.target = '_blank';
-    a.rel = 'noopener noreferrer';
-    return a;
+
+  function referenceLink(value) {
+    if (!value) return null;
+    let url;
+    try { url = new URL(value, window.location.href); } catch { return null; }
+    if (url.protocol !== 'https:' || url.username || url.password) return null;
+    const link = node('a', 'qa-reference-link', url.href);
+    link.href = url.href;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    return link;
+  }
+
+  function referenceItem(entry) {
+    const item = node('li');
+    item.id = entry.anchor;
+    item.tabIndex = -1;
+    const author = joinAuthors(entry.authors.map(name => name.reference), true);
+    const period = value => /[.。?!？！]$/.test(value) ? value : value + '.';
+    const label = [author && period(author), '(' + entry.year + ').'].filter(Boolean).join(' ');
+    item.append(document.createTextNode(label + ' '));
+    const {volume, issue, location, doi, url} = entry.bibliography || {};
+    const venue = entry.venue || '';
+    const presentation = entry.kind?.startsWith('会议') && !volume && !doi;
+    if (presentation) {
+      item.append(node('em', '', entry.title),
+        document.createTextNode(entry.kind === '会议海报' ? ' [海报报告]. ' : ' [会议报告]. '));
+      if (venue) item.append(document.createTextNode(period(venue)));
+    } else {
+      item.append(document.createTextNode(period(entry.title) + ' '));
+      if (venue) {
+        item.append(node('em', '', venue + (volume ? ', ' + volume : '')));
+        if (issue) item.append(document.createTextNode('(' + issue + ')'));
+        if (location) item.append(document.createTextNode(', ' + location));
+        item.append(document.createTextNode('.'));
+      }
+    }
+    const link = referenceLink(doi ? 'https://doi.org/' + doi : entry.publisherUrl || url);
+    if (link) item.append(document.createTextNode(' '), link);
+    return item;
   }
   function finish(box, output, question) {
     const sources = Array.isArray(output.sources) ? output.sources : [];
     const prefix = 'qa-ref-' + (++turnNumber) + '-';
-    citeText(output.answer, sources, box, prefix);
-    if (sources.length) {
+    const refs = bibliography(sources, prefix);
+    citeText(output.answer, refs, box);
+    if (refs.length) {
       const detail = node('section', 'qa-suggestion');
-      const heading = node('h3', 'qa-source-title', '论文出处（' + sources.length + '）');
+      const heading = node('h3', 'qa-source-title', '参考文献（APA）');
       heading.id = prefix + 'heading';
       detail.setAttribute('aria-labelledby', heading.id);
-      detail.append(heading);
-      const list = node('ol');
-      for (const [i, s] of sources.entries()) {
-        const li = node('li');
-        li.id = prefix + (i + 1); li.tabIndex = -1;
-        li.append(sourceLink(s, s.title), document.createTextNode(' · ' + [s.authors, s.year, s.venue, s.kind, s.version].filter(Boolean).join(' · ')));
-        list.append(li);
-      }
-      detail.append(list); box.append(detail);
+      const list = node('ul', 'qa-reference-list');
+      for (const entry of refs) list.append(referenceItem(entry));
+      detail.append(heading, list);
+      box.append(detail);
     }
     const next = output.next || output.sections?.find(s => s.kind === 'next')?.text;
     if (next) {

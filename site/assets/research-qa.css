@@ -275,7 +275,17 @@
 .research-qa h1 { margin-bottom: 1.1rem; }
 .qa-live-text { white-space: pre-wrap; }
 .qa-body-paragraph + .qa-body-paragraph { margin-top: .65rem; }
-.qa-suggestion ol { margin: .5rem 0 .2rem 1.5rem; }
+.qa-reference-list {
+  list-style: none;
+  margin: .5rem 0 .2rem;
+  padding: 0;
+}
+.qa-reference-list li {
+  margin: .4rem 0;
+  padding-inline-start: 1.35em;
+  text-indent: -1.35em;
+  overflow-wrap: anywhere;
+}
 .qa-source-title { margin: 0; font-size: 1rem; font-weight: 600; }
 
 .qa-suggestion li:focus { outline: 2px solid #527565; outline-offset: 3px; }
