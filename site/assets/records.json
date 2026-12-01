@@ -369,6 +369,22 @@
     ]
   },
   {
+    "id": "mem-class-two-mentor-2026",
+    "category": "teaching",
+    "subcategory": "研究生培养",
+    "title": "受聘担任武汉大学国家卓越工程师学院2026级工程管理二班班主任",
+    "detail": "武汉大学国家卓越工程师学院聘请沈校亮担任2026级工程管理二班班主任，聘期为2026年9月至2027年8月。",
+    "role": "班主任",
+    "date": "2026-09",
+    "date_label": "2026年9月",
+    "sources": [
+      {
+        "label": "武汉大学国家卓越工程师学院2026级工程管理二班班主任聘书",
+        "url": "assets/whu-mem-class-two-appointment-2026.jpg"
+      }
+    ]
+  },
+  {
     "id": "fact-c6a2a2aec8ea99",
     "category": "service",
     "subcategory": "会议服务",
@@ -1310,12 +1326,17 @@
   {
     "id": "whu-mem-committee-2025",
     "title": "武汉大学工程管理专业学位研究生教育指导委员会成立",
-    "detail": "沈校亮自武汉大学工程管理专业学位研究生教育指导委员会成立之日（2025年3月20日）起担任副主任委员。",
+    "detail": "沈校亮自武汉大学工程管理专业学位研究生教育指导委员会成立之日（2025年3月20日）起担任副主任委员。武汉大学于2025年3月21日颁发聘书，聘期为2025年3月至2030年3月。",
     "date": "2025-03-20",
     "subcategory": "社会服务",
     "category": "service",
     "role": "副主任委员",
-    "sources": [],
+    "sources": [
+      {
+        "label": "武汉大学工程管理专业学位研究生教育指导委员会副主任委员聘书",
+        "url": "assets/whu-mem-committee-vice-chair-2025.jpg"
+      }
+    ],
     "date_label": "2025年3月20日起"
   },
   {
@@ -2839,6 +2860,10 @@
       {
         "url": "https://patentimages.storage.googleapis.com/6a/fa/bf/e371ee39d35c8a/CN109190857B.pdf",
         "label": "专利授权公告首页"
+      },
+      {
+        "label": "《一种基于多目标资源受限项目调度模型的优化算法》发明专利证书首页（PDF）",
+        "url": "assets/patent-rcpsp-2021.pdf"
       }
     ]
   },
@@ -4187,11 +4212,16 @@
     "category": "teaching",
     "subcategory": "教学获奖",
     "title": "获武汉大学首届青年教师PPT教案微赛一等奖",
-    "date": "2016",
-    "date_label": "2016",
+    "date": "2016-01",
+    "date_label": "2016年1月",
     "role": "",
     "detail": "沈校亮获武汉大学首届青年教师PPT教案微赛一等奖。",
-    "sources": []
+    "sources": [
+      {
+        "label": "武汉大学青年教师 PPT 教案微赛一等奖获奖证书（PDF）",
+        "url": "assets/whu-young-teacher-ppt-first-prize-2016.pdf"
+      }
+    ]
   },
   {
     "id": "early-college-teaching-competition-2016",
@@ -4543,14 +4573,18 @@
     "category": "research",
     "subcategory": "科研获奖",
     "title": "合著论文获武汉市第十四次社会科学优秀成果奖三等奖",
-    "date": "2015",
-    "date_label": "2015",
+    "date": "2015-04",
+    "date_label": "2015年4月",
     "role": "",
-    "detail": "沈校亮等合著的《泛网时代下的情境化推荐：基于社交网络和消费价值的视角》获论文类三等奖。",
+    "detail": "沈校亮、孙永强合著的《泛网时代下的情境化推荐：基于社交网络和消费价值的视角》获武汉市第十四次社会科学优秀成果奖三等奖。",
     "sources": [
       {
         "label": "武汉大学 · 获奖信息",
         "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376096/list/index.htm"
+      },
+      {
+        "label": "武汉市第十四次社会科学优秀成果奖三等奖获奖证书",
+        "url": "assets/wuhan-social-sciences-third-prize-2015.jpg"
       }
     ]
   },
@@ -5076,6 +5110,10 @@
       {
         "label": "武汉大学 · 论文成果",
         "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
+      },
+      {
+        "label": "e-CASE & e-Tech 2011 杰出论文奖（Distinguished Paper Award）获奖证书",
+        "url": "assets/ecase-distinguished-paper-2011.jpg"
       }
     ]
   },

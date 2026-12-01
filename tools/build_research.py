@@ -3,7 +3,7 @@ from collections import Counter, defaultdict
 from html import escape
 import re
 
-from build_facts import load_records
+from build_facts import load_records, source_links
 
 
 SECTION_END = '</section>'
@@ -113,8 +113,12 @@ def build_research(site):
                 detail = honor[0]
             elif kind not in RESEARCH_HONOR_TYPES and rid not in RESEARCH_HONOR_RECORDS:
                 continue
+            certificates = source_links([src for src in row['sources'] if src['url'].startswith('assets/')],
+                                        css_class='source')
+            if certificates:
+                certificates += ' '
             entry = (f'<li id="research-{rid}"><a class="award-title" href="facts.html#record-{rid}">'
-                     f'{escape(title)}</a><p>{escape(detail)}</p>'
+                     f'{escape(title)}</a><p>{escape(detail)}</p>{certificates}'
                      f'<a class="source" href="news.html#{rid}">查看新闻动态</a></li>')
             groups.append((row['date'], entry))
         return (section.split('</h2>', 1)[0] + '</h2>\n'
