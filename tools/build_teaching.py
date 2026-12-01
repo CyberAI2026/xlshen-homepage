@@ -34,6 +34,8 @@ TEACHING_ACTIVITIES = (
     'student-innovation-online-class-2022',
     'summer-teacher-training-2022',
     'faculty-curriculum-2021',
+    'ems-li-yangjun-research-2019',
+    'ems-undergraduate-teaching-roundtable-2013',
 )
 ACTIVITY_DATE_RANGES = {
     'mem-assessor-training-2026': '2026年7月3日至4日',
