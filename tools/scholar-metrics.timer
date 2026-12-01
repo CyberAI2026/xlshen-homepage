@@ -1,0 +1,10 @@
+[Unit]
+Description=Check the Google Scholar author profile daily
+
+[Timer]
+OnCalendar=*-*-* 07:20:00 Asia/Shanghai
+RandomizedDelaySec=25min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

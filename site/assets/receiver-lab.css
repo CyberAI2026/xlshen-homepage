@@ -4,3 +4,55 @@ h1,h2,h3{font-family:var(--serif);font-weight:650;text-wrap:balance;line-height:
 @media(max-width:720px){.nav{padding-block:10px;gap:6px}.brand{width:100%}.toolbar{grid-template-columns:1fr 1fr}.example-grid,.chart-area,.notes{grid-template-columns:1fr}.example-actions{padding:0}.side{font-size:.95rem}.stats{grid-template-columns:1fr 1fr}th,td{padding:.42em .25em}table{font-size:.92rem}.side p:last-child{margin-bottom:.4em}}@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
 
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(260px,.85fr);gap:clamp(20px,3.6vw,48px);align-items:center}.hero-chart{margin:0;background:#1c4035;color:#f8fcf5;padding:clamp(16px,2.3vw,28px);border-radius:7px}.hero-chart figcaption{font:600 1.28rem/1.5 var(--serif)}.hero-chart p,.hero-chart small{font-size:.84rem;color:#d1dfd5}.hero-chart small{display:block;margin-top:1em}.bar-row{display:grid;grid-template-columns:6em minmax(0,1fr) 4em;gap:.4em;align-items:center;margin:.4em 0;font-size:.88rem}.bar-row b{text-align:right;font-variant-numeric:tabular-nums}.bar-rail{background:#35564a;height:8px}.bar-rail span{display:block;background:#a5cea6;height:100%}.article-scope{display:flex;align-items:center;gap:.8rem;margin-bottom:.6rem}.article-scope select{width:auto}@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.hero-chart{max-width:100%;width:100%}}
+
+/* Personal homepage navigation and the receiver-centred lesson. */
+.site-head .brand{font:750 1rem/1.8 var(--sans);width:auto}
+.site-head nav{font-size:1rem}
+@media(max-width:900px){.site-head nav{gap:0 19px}}
+.lab-name{color:var(--green);font-weight:700;letter-spacing:.08em;margin:0 0 .9rem}
+.lesson-hero{background:var(--tint);border-bottom:1px solid var(--line);padding-block:clamp(30px,5vw,62px)}
+.lesson-hero .lead{color:var(--ink);max-width:35em;font-size:1.06rem;margin:.6rem 0 1.4rem}
+.lesson-hero h1{font-size:clamp(2.3rem,4.4vw,3.8rem);line-height:1.17;letter-spacing:0}
+.hero-grid{grid-template-columns:minmax(0,1.08fr) minmax(325px,1fr);gap:clamp(22px,4vw,52px)}
+.hook-figure{margin:0;padding:clamp(16px,2vw,23px);background:var(--white);border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:7px}
+.hook-figure figcaption{font:650 1.2rem/1.45 var(--serif)}
+.hook-figure p{color:var(--muted);font-size:.9rem;line-height:1.6;margin:.45em 0 .7em}
+.switcher{display:flex;gap:.45rem;flex-wrap:wrap}
+.switcher button{padding:.28em .7em;font-size:.88rem}
+[data-season-layout="receiver"] .switcher button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
+#hook-chart{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:clamp(2px,.6vw,8px);margin:1rem 0 .35rem}
+.reader-col{text-align:center;color:var(--muted);font-size:.8rem}
+.reader-height{height:70px;display:flex;flex-direction:column-reverse;align-items:center;border-bottom:1px solid var(--season-control,#94a99a)}
+.reader-height i{width:65%;max-width:20px;display:block;background:var(--teal);border-radius:2px 2px 0 0}
+.reader-height b{font-size:.76rem;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.2}
+.hook-figure .hook-caption{margin:0}
+.lesson-map{display:flex;flex-wrap:wrap;align-items:center;gap:0 clamp(.65rem,2vw,1.6rem);padding-block:.75rem;line-height:1.7}
+.lesson-map a{font-size:.93rem;text-decoration:none;border-bottom:1px solid var(--line);padding:.25rem 0}
+.lesson-map a:hover{border-color:var(--green)}
+.block{border-top:0}
+.law-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:1.3rem 0 1.6rem;gap:clamp(10px,2.5vw,28px)}
+.law-grid article{padding-top:.75rem;border-top:2px solid var(--season-control,#94a99a)}
+.law-grid p,.research-prompt p{margin:.3em 0;line-height:1.75}
+.research-prompt{max-width:55rem;border-left:3px solid var(--teal);padding:.2rem 0 .2rem 1.1rem}
+.sim-controls{display:flex;align-items:end;gap:.85rem;flex-wrap:wrap}
+.sim-display{display:grid;grid-template-columns:minmax(0,2fr) minmax(185px,1fr);gap:clamp(14px,3vw,35px);align-items:center;border-block:1px solid var(--line);padding:1rem 0;margin:1rem 0}
+#sim-chart{display:flex;align-items:flex-end;height:135px;border-bottom:1px solid var(--season-control,#94a99a);gap:1px;background:repeating-linear-gradient(to top,transparent 0,transparent calc(25% - 1px),var(--line) calc(25% - 1px),var(--line) 25%)}
+#sim-chart i{flex:1;min-width:0;background:var(--season-control,#8eaa99)}
+#sim-chart i.top-reader{background:var(--teal)}
+.sim-summary{padding:1rem;background:var(--wash);border-radius:5px}
+.sim-summary strong{display:block;color:var(--green);font:700 2.3rem/1.3 var(--serif);font-variant-numeric:tabular-nums}
+.sim-display .muted,.sim-summary p,.period-check p{margin:.4rem 0;font-size:.94rem}
+.save-note{margin:0 .5em;font-size:.9rem}
+.period-check{margin-top:1rem;padding-top:.9rem;border-top:1px solid var(--line)}
+.period-check summary{cursor:pointer;font-weight:650}
+.quiz-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.4rem}
+.quiz-grid fieldset{min-width:0;margin:0;padding:.7rem 1rem .8rem;border:1px solid var(--line);border-radius:5px}
+.quiz-grid legend{padding:0 .3rem;font-weight:650;line-height:1.5}
+.quiz-grid label{display:flex;gap:.55rem;align-items:baseline;padding:.3em 0;line-height:1.6;font-weight:400;cursor:pointer}
+.quiz-grid input{accent-color:var(--teal);flex:none}
+.quiz-grid .quiz-feedback:not(:empty){border-top:1px solid var(--line);padding-top:.6em;margin:.6em 0 0;color:var(--ink)}
+.reading-list{list-style:none;padding:0;margin:1rem 0}
+.reading-list li{display:flex;gap:1.3rem;align-items:baseline;justify-content:space-between;padding:.9rem 0;border-top:1px solid var(--line)}
+.reading-list a{flex:none}.reading-list p{margin:.25em 0;font-size:.94rem;color:var(--muted)}
+main section[id]{scroll-margin-top:12px}
+@media(max-width:760px){.hero-grid,.sim-display,.quiz-grid{grid-template-columns:minmax(0,1fr)}.law-grid{grid-template-columns:1fr;gap:.5rem}.law-grid h3{margin-bottom:.25em}.sim-controls{display:grid;grid-template-columns:1fr 1fr}.sim-controls label:first-child{grid-column:1 / -1}.sim-summary{display:grid;grid-template-columns:1fr auto;align-items:center}.sim-summary p{grid-column:1 / -1}.reading-list li{display:block}.site-head .brand{font-size:1rem}#sim-chart{height:105px}}
