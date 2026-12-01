@@ -24,6 +24,7 @@
   const authorCollator = new Intl.Collator('zh-CN');
   const initialsOnly = /^(?:[A-Za-z]\.?[\s-]*)+$/;
   const chineseName = /^[\p{Script=Han}·\s]+$/u;
+  const conferenceReferences = JSON.parse(document.getElementById('qa-conference-bibliography').textContent);
 
   function authorsOf(byline) {
     const names = Array.isArray(byline) ? byline : String(byline || '').split(/[,，、;；]/);
@@ -51,11 +52,13 @@
   function bibliography(sources, prefix) {
     const entries = sources.map(source => {
       const authors = authorsOf(source.authors);
-      const year = source.kind === '期刊录用' ? 'in press' : String(source.year || 'n.d.');
+      const recordId = source.bibliography?.url?.match(/#paper-([a-z0-9-]+)$/)?.[1];
+      const conference = conferenceReferences[recordId];
+      const year = source.kind === '期刊录用' ? 'in press' : String(conference?.year || source.year || 'n.d.');
       const label = authors.length > 2
         ? authors[0].surname + (chineseName.test(authors[0].surname) ? '等' : ' et al.')
         : joinAuthors(authors.map(a => a.surname)) || source.title;
-      return {...source, authors, year, label, anchor: prefix + source.id};
+      return {...source, authors, year, label, conference, anchor: prefix + source.id};
     });
     entries.sort((a, b) => {
       const authorOrder = authorCollator.compare(a.authors.map(n => n.reference).join(', '),
@@ -123,25 +126,48 @@
     item.tabIndex = -1;
     const author = joinAuthors(entry.authors.map(name => name.reference), true);
     const period = value => /[.。?!？！]$/.test(value) ? value : value + '.';
-    const label = [author && period(author), '(' + entry.year + ').'].filter(Boolean).join(' ');
+    const conference = entry.conference || (entry.kind?.startsWith('会议') ? {
+      type: 'presentation',
+      label: entry.kind === '会议海报' ? '墙报展示' : '会议报告',
+      venue: (entry.venue || '').split(/\s*·\s*/)[0],
+      url: entry.bibliography?.url
+    } : null);
+    const date = entry.year + (conference?.date || '');
+    const label = [author && period(author), '(' + date + ').'].filter(Boolean).join(' ');
     item.append(document.createTextNode(label + ' '));
-    const {volume, issue, location, doi, url} = entry.bibliography || {};
-    const venue = entry.venue || '';
-    const presentation = entry.kind?.startsWith('会议') && !volume && !doi;
-    if (presentation) {
+    if (conference?.type === 'presentation') {
       item.append(node('em', '', entry.title),
-        document.createTextNode(entry.kind === '会议海报' ? ' [海报报告]. ' : ' [会议报告]. '));
-      if (venue) item.append(document.createTextNode(period(venue)));
+        document.createTextNode(' [' + conference.label + ']. '));
+      const meeting = [conference.venue, conference.location].filter(Boolean).join(', ');
+      if (meeting) item.append(document.createTextNode(period(meeting)));
+    } else if (conference?.type === 'proceedings') {
+      const editors = conference.editors || [];
+      const editedBy = editors.length
+        ? joinAuthors(editors, true) + (editors.length === 1 ? ' (Ed.), ' : ' (Eds.), ') : '';
+      item.append(document.createTextNode(period(entry.title) + ' In ' + editedBy),
+        node('em', '', conference.venue));
+      if (conference.pages) {
+        item.append(document.createTextNode(' (' + (conference.pages.includes('–') ? 'pp. ' : 'p. ')
+          + conference.pages + ')'));
+      } else if (conference.article) {
+        item.append(document.createTextNode(' (Paper ' + conference.article + ')'));
+      }
+      item.append(document.createTextNode('.'));
+      if (conference.publisher) item.append(document.createTextNode(' ' + period(conference.publisher)));
     } else {
+      const {volume, issue, location, pages} = conference || entry.bibliography || {};
+      const venue = conference?.venue || entry.venue || '';
       item.append(document.createTextNode(period(entry.title) + ' '));
       if (venue) {
         item.append(node('em', '', venue + (volume ? ', ' + volume : '')));
         if (issue) item.append(document.createTextNode('(' + issue + ')'));
-        if (location) item.append(document.createTextNode(', ' + location));
+        if (pages || location) item.append(document.createTextNode(', ' + (pages || location)));
         item.append(document.createTextNode('.'));
       }
     }
-    const link = referenceLink(doi ? 'https://doi.org/' + doi : entry.publisherUrl || url);
+    const {doi, url} = entry.bibliography || {};
+    const link = referenceLink(conference ? conference.url
+      : doi ? 'https://doi.org/' + doi : entry.publisherUrl || url);
     if (link) item.append(document.createTextNode(' '), link);
     return item;
   }

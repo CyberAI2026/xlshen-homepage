@@ -111,7 +111,7 @@ def teaching_projects(by_id):
         entry = (f'<li id="{rid}"><a class="award-title" href="facts.html#record-{rid}">{title}</a>'
                  f'<p>{detail}</p><p class="source-address">{" ".join(filter(None, (links, news_link)))}</p></li>')
         entries.append((row['date'], entry))
-    return ('<section class="block" id="teaching-projects"><h2>教研教改</h2>\n'
+    return ('<section class="block" id="teaching-projects"><h2>教改项目</h2>\n'
             + '\n'.join(group_records(entries, heading_id=None, list_class='records sourced')))
 
 
