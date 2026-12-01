@@ -1,0 +1,18 @@
+[Unit]
+Description=Refresh the public xlshen.cn Google Scholar metrics snapshot
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=xlshen-scholar
+Group=xlshen-scholar
+StateDirectory=xlshen-scholar
+StateDirectoryMode=0755
+UMask=0022
+ExecStart=/usr/bin/python3 -B /opt/xlshen-scholar/scholar_metrics.py --output /var/lib/xlshen-scholar/metrics.json
+TimeoutStartSec=90
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes

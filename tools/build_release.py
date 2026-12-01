@@ -170,7 +170,8 @@ def add_season_theme(page_name, source):
 def build_offline_lab(site):
     """Keep the existing student download usable without a web server."""
     main = (site / 'information-reception-lab.html').read_text(encoding='utf-8')
-    main = main.replace('href="course-lab.html"', 'href="https://xlshen.cn/course-lab.html"')
+    for page in PAGES - {'information-reception-lab.html', 'reception-comparison.html'}:
+        main = main.replace(f'href="{page}"', f'href="https://xlshen.cn/{page}"')
     cohort = (site / 'assets/receiver-cohort.json').read_text(encoding='utf-8')
     main = main.replace('</body>', '<script type="application/json" id="offline-cohort">' +
                         cohort + '</script></body>')
@@ -180,7 +181,7 @@ def build_offline_lab(site):
         entries = {entry_name: main.encode('utf-8')}
         annex = (site / 'reception-comparison.html').read_text(encoding='utf-8')
         entries['reception-comparison.html'] = annex.replace('information-reception-lab.html', entry_name).encode('utf-8')
-        for path in ('assets/receiver-lab.css', 'assets/receiver-lab.js',
+        for path in ('assets/site.css', 'assets/receiver-lab.css', 'assets/receiver-lab.js',
                      'assets/receiver-import.js', 'assets/receiver-xlsx.js', *SEASON_ASSETS):
             entries[path] = (site / path).read_bytes()
         for html in (entry_name, 'reception-comparison.html'):
@@ -238,7 +239,7 @@ def build():
 
 def version_page_assets(files):
     """Refresh browser cache keys for shared code and public certificates."""
-    versioned = ['assets/site.css', 'assets/archive.js', 'assets/site-search.css', 'assets/site-search.js',
+    versioned = ['assets/scholar-metrics.js', 'assets/site.css', 'assets/archive.js', 'assets/site-search.css', 'assets/site-search.js',
                  'assets/research-qa.css', 'assets/research-qa.js', 'assets/receiver-lab.css',
                  'assets/receiver-lab.js', 'assets/receiver-xlsx.js', 'assets/receiver-import.js', *SEASON_ASSETS]
     versioned.extend(name for name in files
