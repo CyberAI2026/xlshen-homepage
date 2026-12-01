@@ -33,7 +33,8 @@ class LinkTargets(HTMLParser):
             return
 
         download = 'download' in attrs
-        if download and PurePosixPath(url.path).suffix.lower() not in PREVIEWABLE:
+        # An explicit filename marks a file the page offers for download.
+        if download and (attrs['download'] or PurePosixPath(url.path).suffix.lower() not in PREVIEWABLE):
             return
         rel = (attrs.get('rel') or '').split()
         if attrs.get('target') == '_blank' and 'noopener' in rel and not download:

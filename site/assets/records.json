@@ -3969,8 +3969,13 @@
     "date": "2017",
     "date_label": "2017",
     "role": "",
-    "detail": "沈校亮获评武汉大学“烛光导航工程”优秀导航师。",
-    "sources": []
+    "detail": "沈校亮获评武汉大学 2016 年“烛光导航工程”优秀导航师，荣誉证书于 2017 年 2 月颁发。",
+    "sources": [
+      {
+        "label": "武汉大学“烛光导航工程”优秀导航师荣誉证书（PDF）",
+        "url": "assets/whu-candlelight-outstanding-mentor-2017.pdf"
+      }
+    ]
   },
   {
     "id": "early-good-teacher-2017",
@@ -4232,7 +4237,12 @@
     "date_label": "2016",
     "role": "",
     "detail": "沈校亮获武汉大学经济与管理学院第六届青年教师教学竞赛二等奖。",
-    "sources": []
+    "sources": [
+      {
+        "label": "武汉大学经管学院第六届青年教师教学竞赛报道截图",
+        "url": "assets/whu-ems-teaching-competition-report-2016.png"
+      }
+    ]
   },
   {
     "id": "early-undergraduate-teaching-award-2016",
@@ -4549,8 +4559,13 @@
     "date": "2015",
     "date_label": "2015",
     "role": "",
-    "detail": "沈校亮指导的本科生学位论文获评 2015 年湖北省优秀学士学位论文。",
-    "sources": []
+    "detail": "沈校亮指导的本科生厉洋军所撰写的《基于匹配理论视角的品牌社区知识共享意愿研究》获评 2015 年湖北省优秀学士学位论文。",
+    "sources": [
+      {
+        "label": "湖北省优秀学士学位论文荣誉证书",
+        "url": "assets/hubei-outstanding-bachelor-thesis-2015.png"
+      }
+    ]
   },
   {
     "id": "early-deans-award-2015",
@@ -4562,6 +4577,10 @@
     "role": "",
     "detail": "沈校亮获武汉大学经济与管理学院教学贡献院长奖（优秀教师奖）。",
     "sources": [
+      {
+        "label": "武汉大学经管学院教学贡献院长奖荣誉证书",
+        "url": "assets/whu-ems-deans-teaching-contribution-2015.png"
+      },
       {
         "label": "武汉大学 · 获奖信息",
         "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376096/list/index.htm"
@@ -5079,7 +5098,12 @@
     "date_label": "2012",
     "role": "",
     "detail": "沈校亮获武汉大学经济与管理学院第四届青年教师教学竞赛二等奖。",
-    "sources": []
+    "sources": [
+      {
+        "label": "武汉大学经管学院青年教师教学竞赛二等奖获奖证书",
+        "url": "assets/whu-ems-young-teacher-second-prize-2012.jpg"
+      }
+    ]
   },
   {
     "id": "early-textbook-social-science-methods",
@@ -5089,10 +5113,14 @@
     "date": "2012",
     "date_label": "2012",
     "role": "",
-    "detail": "沈校亮与孙永强合作翻译 Anol Bhattacherjee 的《社会科学研究：原理、方法与实践》（第二版），中文版由全球教科书计划发布。",
+    "detail": "沈校亮与孙永强合作翻译 Anol Bhattacherjee 的《社会科学研究：原理、方法与实践》（第二版），中文版由全球教材计划发布，可免费下载。",
     "sources": [
       {
-        "label": "教材原文",
+        "label": "中文版教材全文（PDF）",
+        "url": "assets/social-science-research-chinese-2nd-edition.pdf"
+      },
+      {
+        "label": "香港开放教科书平台 · 教材发布页",
         "url": "https://www.opentextbooks.org.hk/tertiary-institutions/39696"
       }
     ]
