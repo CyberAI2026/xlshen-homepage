@@ -116,17 +116,13 @@ def build_news(site, papers):
     end = source.index(preview)
     start = source.index(section_opening) if section_opening in source else end
     updated = source[:start] + section + source[end:]
-    if f'data-jump-year="{HISTORY}"' not in updated:
-        anchor = updated.index('<a href="#news-2027"')
-        updated = (updated[:anchor] +
-                   f'<a href="#{section_id}" data-jump-year="{HISTORY}">2020及以前</a>'
-                   + updated[anchor:])
-    year_options = ''.join(
-        f'<option value="{year}">{label}</option>'
-        for year, label in re.findall(r'<a [^>]*data-jump-year="([^"\s]+)"[^>]*>([^<]+)</a>', updated)
-    )
+    years = re.findall(r'<section\b[^>]*data-news-year="([^"\s]+)"[^>]*>\s*<h2>([^<]+)</h2>', updated)
+    year_options = ['<option value="all">全部年份</option>']
+    for year, heading in years:
+        label = re.sub(r' 年$', '', heading).replace(' 年会议预告', ' 预告')
+        year_options.append(f'<option value="{year}">{label}</option>')
     updated = re.sub(r'(<select data-year-filter[^>]*>).*?(</select>)',
-                     lambda m: m[1] + '<option value="all">全部年份</option>' + year_options + m[2],
+                     lambda m: m[1] + ''.join(year_options) + m[2],
                      updated, count=1, flags=re.S)
     updated = updated.replace('href="facts.html?category=', 'href="news.html?category=')
     by_id = {row['id']: row for row in records}

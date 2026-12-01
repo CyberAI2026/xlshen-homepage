@@ -8,7 +8,6 @@
   const items = Array.from(document.querySelectorAll('.fact[data-category], .entries li[data-category]'));
   const groups = Array.from(document.querySelectorAll('.fact-group, [data-news-year]'));
   const years = controls.querySelector('[data-year-filter]');
-  const yearLinks = Array.from(document.querySelectorAll('[data-jump-year]'));
   const output = controls.querySelector('.results-status');
   const empty = document.querySelector('.no-results');
   const clearTag = controls.querySelector('[data-clear-archive-tag]');
@@ -39,20 +38,18 @@
     const query = input ? input.value.trim() : '';
     const terms = normalize(query).split(' ').filter(Boolean);
     const year = years ? years.value : 'all';
-    const visibleYears = new Set();
     let visible = 0;
     items.forEach((item, i) => {
       item.hidden = (category !== 'all' && item.dataset.category !== category) ||
         (tag !== '' && tagLinks[i]?.dataset.archiveTag !== tag) ||
         (year !== 'all' && item.dataset.year !== year) ||
         !terms.every(term => indexes[i].includes(term));
-      if (!item.hidden) { visible += 1; visibleYears.add(item.dataset.year); }
+      if (!item.hidden) visible += 1;
       const link = tagLinks[i];
       if (link?.dataset.archiveTag === tag) link.setAttribute('aria-current', 'true');
       else if (link) link.removeAttribute('aria-current');
     });
     groups.forEach(group => { group.hidden = !group.querySelector('li[data-category]:not([hidden])'); });
-    yearLinks.forEach(link => { link.hidden = !visibleYears.has(link.dataset.jumpYear); });
     filters.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === category)));
     if (clearTag) clearTag.hidden = tag === '';
     const count = visible + (isNews ? ' 条动态' : ' 条记录');
