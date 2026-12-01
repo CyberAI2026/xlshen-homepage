@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8"><script src="assets/season.js?v=5fd63d28b842"></script><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>信息接收者分布实验室｜沈校亮 · 课程实验</title>
-<meta name="description" content="文献计量学三大定律从信息生产者和信息内容出发，考察分布规律。把目光转向信息接收者，会看到怎样的分布？少数人是否接收了大量信息？用一门真实课程的记录来检验。">
+<meta name="description" content="文献计量学三大定律从信息生产者和信息内容出发考察分布。把目光转向读者：一个公众号连续发文，是哪些人篇篇都看，哪些人偶尔读一篇？">
 <link rel="stylesheet" href="assets/site.css?v=8d71da213e9b">
-<link rel="stylesheet" href="assets/receiver-lab.css?v=0e4446449f48">
-<script defer src="assets/receiver-xlsx.js?v=607f284b5762"></script><script defer src="assets/receiver-import.js?v=b8f5c4cf9e6b"></script><script defer src="assets/receiver-findings.js?v=6add771ee22a"></script><script defer src="assets/receiver-followup.js?v=5a112d368ca9"></script><script defer src="assets/receiver-lab.js?v=9361cc592669"></script>
+<link rel="stylesheet" href="assets/receiver-lab.css?v=8ee01ca4dd7c">
+<script defer src="assets/receiver-xlsx.js?v=607f284b5762"></script><script defer src="assets/receiver-import.js?v=b8f5c4cf9e6b"></script><script defer src="assets/receiver-findings.js?v=d7ac475062af"></script><script defer src="assets/receiver-followup.js?v=5a112d368ca9"></script><script defer src="assets/receiver-lab.js?v=b1b985a9dab4"></script>
 <link rel="stylesheet" href="assets/season.css?v=1d0be199f74d"></head>
 <body><a class="skip" href="#main">跳到正文</a>
 <header class="site-head">
@@ -27,41 +27,53 @@
 <main id="main">
 <section class="lesson-hero" id="home"><div class="frame hero-grid">
 <div><p class="lab-name">信息接收者分布实验室</p>
-<h1>同上一门课，<br>谁打开的资料更多？</h1>
-<p class="lead">老师把资料发给全班。有人反复打开同一份讲义，有人把十几项资料各看一次，也有人从未点开。把每位同学都算进来，全班的资料接触量有多少集中在少数人身上？</p>
-<a class="primary" href="#question">从三大定律出发</a> <a class="secondary" href="#example">开始课堂练习</a></div>
-<figure class="hook-figure"><figcaption>开课后的前四周，每人打开了多少项资料？</figcaption>
-<p>英国开放大学 · 同一门课的 1,767 名在课学生</p>
-<div class="cohort-bars" id="cohort-bars" aria-live="polite">正在读取课程记录……</div>
-<p class="hook-caption">每条横线表示这一组有多少名学生。同一人反复打开同一项资料，只算一项。</p></figure></div></section>
-<nav class="lesson-map frame" aria-label="实验室目录"><a href="#question">课堂回顾</a><a href="#example">辨认指标</a><a href="#experiment">检验猜想</a><a href="#followup">追踪同学</a><a href="#lesson">我的结论</a><a href="#reading">延伸阅读</a></nav>
+<h1>一个公众号连续发文，<br>谁会一篇篇跟着看？</h1>
+<p class="lead">一篇文章从朋友圈转过来，你也许读过就走。碰到一个喜欢的公众号，你也许会等它更新。一个月下来，有多少读者只看了一两篇？又有多少人几乎篇篇都看？</p>
+<a class="primary" href="#example">看这个公众号的读者记录</a> <a class="secondary" href="#question">回顾三大定律</a></div>
+<figure class="hook-figure"><figcaption>校园观察｜一个月的发文记录</figcaption>
+<p>公众号教学示例 · 虚构数据</p>
+<dl class="issue-totals"><div><dt>当月发文</dt><dd>5 篇</dd></div><div><dt>每篇读者</dt><dd>4 人</dd></div><div><dt>整月读者去重</dt><dd>10 人</dd></div></dl>
+<p class="hook-caption">每篇都有 4 位读者。他们的名字在五份阅读名单里重合了多少？</p></figure></div></section>
+<nav class="lesson-map frame" aria-label="实验室目录"><a href="#question">课堂回顾</a><a href="#example">找出常读者</a><a href="#experiment">用真实数据检验</a><a href="#followup">追踪同一批人</a><a href="#lesson">我的结论</a><a href="#reading">延伸阅读</a></nav>
 <section id="question" class="frame block"><h2>课堂回顾：三大定律各自在数什么？</h2>
 <div class="law-grid">
 <article><h3>洛特卡定律</h3><p>按作者数发表的论文。在同一领域，许多作者只发表过一篇论文，能持续发表许多篇的作者只占少数。</p></article>
 <article><h3>布拉德福定律</h3><p>按期刊数同一专题的论文。少数核心期刊集中了许多篇，再找同样多的论文，往往要查更多种期刊。</p></article>
 <article><h3>齐普夫定律</h3><p>按词语数出现次数。把一份文本中的词从常见到少见排列，少数词频繁出现，许多词只出现一两次。</p></article></div>
-<div class="research-prompt"><h3>换到接收者一侧，怎样数？</h3>
-<p>一份讲义有 100 次点击，可能是 100 人各点一次，也可能是 10 人各点十次。要知道接收量集中在谁身上，需要跟着人看：给定同一份班级名单和同一段时间，每人打开过多少项不同资料？再把这些人的接触量加起来，看排在前两成的人占了多少。</p></div>
+<div class="research-prompt"><h3>如果把读者排成一列，每人读了多少篇？</h3>
+<p>固定一个公众号和一个月，把当月打开过文章的人都列进来，包括从转发链接进入的读者。给每个人数一数，他打开过这个号当月发布的几篇不同文章。同一人重读一篇只记一篇，同一篇被两个人打开则分别记给两人。</p>
+<p>这样可以回答两个问题：少数人合计读了多少？下个月，常读的还是这些人吗？</p></div>
 </section>
 <section id="example" class="tint"><div class="frame block">
-<p class="step-label">练习一 · 辨认指标</p>
-<h2>点得最多的人，打开的资料种类也最多吗？</h2>
-<p>下面是同一天四位同学的记录。A、B、C 各代表一项资料。先看记录，猜一猜谁接触的资料种类最多。</p>
-<div class="example-grid"><div class="panel"><table><caption>四位同学当天依次打开的资料</caption><thead><tr><th scope="col">同学</th><th scope="col">打开记录</th></tr></thead><tbody>
-<tr><th scope="row">小林</th><td>A → A → A → A</td></tr>
-<tr><th scope="row">小周</th><td>A → B → C</td></tr>
-<tr><th scope="row">小陈</th><td>B → B</td></tr>
-<tr><th scope="row">小吴</th><td>当天没有打开记录</td></tr></tbody></table></div>
-<div class="example-actions"><fieldset class="reader-choice"><legend>谁接触得最广？</legend>
-<label><input type="radio" name="example-reader" value="小林">小林</label>
-<label><input type="radio" name="example-reader" value="小周">小周</label>
-<label><input type="radio" name="example-reader" value="小陈">小陈</label>
-<label><input type="radio" name="example-reader" value="小吴">小吴</label></fieldset>
+<p class="step-label">练习一 · 找出公众号的常读者</p>
+<h2>五篇推送，哪些名字篇篇都出现？</h2>
+<p>“校园观察”每月发五篇文章。下面每个名字代表一位实际打开过当篇文章的读者。先从第一篇往下找，再算算这些常读者贡献了多大份额。这里用“打开过”观察接触行为。</p>
+<div class="example-grid"><div class="panel"><table id="reader-month-one"><caption>第一个月 · 每篇文章的匿名读者</caption><thead><tr><th scope="col">推送</th><th scope="col">读者</th></tr></thead><tbody>
+<tr><th scope="row">食堂的夜宵</th><td>小林、小周、小陈、小许</td></tr>
+<tr><th scope="row">校园里的老树</th><td>小林、小周、小陈、小何</td></tr>
+<tr><th scope="row">图书馆闭馆后</th><td>小林、小周、小吴、小孙</td></tr>
+<tr><th scope="row">谁在清晨跑步</th><td>小林、小周、小吴、小赵</td></tr>
+<tr><th scope="row">周末看展去</th><td>小林、小周、小郑、小方</td></tr></tbody></table></div>
+<div class="example-actions"><fieldset class="reader-choice"><legend>这十位读者中，有几位每篇都看？</legend>
+<label><input type="radio" name="example-reader" value="1">1 位</label>
+<label><input type="radio" name="example-reader" value="2">2 位</label>
+<label><input type="radio" name="example-reader" value="4">4 位</label></fieldset>
 <p id="example-note" role="status"></p></div></div>
+<div class="period-check"><details id="reader-return"><summary>换一个月，还是原来的人篇篇都看吗？</summary>
+<p>第二个月同样有 5 篇推送，每篇 4 位读者。看看上个月篇篇都看的两位读者，这个月各打开了几篇。</p>
+<table id="reader-month-two"><caption>第二个月 · 每篇文章的匿名读者</caption><thead><tr><th scope="col">推送</th><th scope="col">读者</th></tr></thead><tbody>
+<tr><th scope="row">社团招新日</th><td>小林、小吴、小周、小许</td></tr>
+<tr><th scope="row">雨天的公交站</th><td>小林、小吴、小孙、小何</td></tr>
+<tr><th scope="row">教学楼的灯光</th><td>小林、小吴、小陈、小许</td></tr>
+<tr><th scope="row">毕业照的背后</th><td>小林、小吴、小孙、小赵</td></tr>
+<tr><th scope="row">操场边的市集</th><td>小林、小吴、小郑、小方</td></tr></tbody></table>
+<button type="button" id="reader-check-return">核对两个月的读者</button><p id="reader-return-note" role="status"></p></details></div>
+<div class="research-prompt reader-kelly"><h3>从常读者想到“一千个铁杆粉丝”</h3>
+<p>凯文·凯利讨论的是，愿意持续购买作品的一群人怎样支撑创作者的生计。换到公众号，可以先问一个更容易观察的问题：哪些人会长期追读同一信源？要进一步了解谁愿意付费支持，还可以把追读记录和订阅、购买记录放在一起看。 <a href="https://kk.org/thetechnium/1000-true-fans/" target="_blank" rel="noopener">阅读凯利原文</a></p></div>
 </div></section>
 <section class="frame block" id="experiment"><p class="step-label">练习二 · 检验猜想</p>
-<h2>打开资料最多的两成学生，占了全班多大的份额？</h2>
-<p class="section-lead">先猜猜点击次数和资料种类哪一项更集中，也可以估一个百分比，再跟课堂记录对照。假如每个人打开的资料一样多，前两成学生约占两成。如果接触集中在少数人身上，这个比例就会更高。有多高，让数据来回答。</p><p id="dataset-note" class="muted" aria-live="polite">正在读取课程记录……</p>
+<h2>换到一门真实课程，少数人会接触更多资料吗？</h2>
+<p class="section-lead">沿用刚才按人计数的办法，把公众号换成一门课，把推送换成课程资料。这里有一份完整的在课名单，所以零访问的学生也能计入。按每人打开的不同资料数排名，猜猜排在前两成的人占了全班资料接触量的百分之几。</p><p id="dataset-note" class="muted" aria-live="polite">正在读取课程记录……</p>
 <div class="workbench"><details class="scope-settings"><summary>更换数据、时段或统计口径</summary><div class="toolbar">
 <label>数据来源<select id="dataset"><option value="oulad">开放大学课程记录</option></select></label>
 <label>观察时段<select id="window"><option value="0">第 1–4 周</option><option value="1">第 5–8 周</option><option value="2">第 1–8 周</option></select></label>
@@ -74,7 +86,7 @@
 <p class="source"><strong>数据来源</strong>　Kuzilek、Hlosta 与 Zdrahal（2017）的开放大学学习分析数据集（OULAD），CC BY 4.0。本站将 BBB 2013J 中第 0 天已注册、至第 55 天结束仍在课的学生逐人汇总。访问日志记录平台上的点击。若要知道学生读懂了什么，可以再做一道内容理解题。<a href="https://doi.org/10.24432/C5KK69" target="_blank" rel="noopener">原始数据</a> · <a href="https://doi.org/10.1038/sdata.2017.171" target="_blank" rel="noopener">数据论文</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">许可</a></p></section>
 <section id="followup" class="frame block" aria-labelledby="followup-title">
   <p class="step-label">练习三 · 追踪同一批人</p>
-  <h2 id="followup-title">前四周打开资料较多的人，后四周还看得更多吗？</h2>
+  <h2 id="followup-title">前四周接触资料最多的那组人，后来还看得多吗？</h2>
   <p>把每位接收者在前四周打开过的不同资料数排个序，同一份资料重复打开只算一项。记住排在前面的人，看看他们后四周打开了多少项。</p>
   <p class="muted" data-followup="source">等待接收记录载入。</p>
   <div class="followup-pick">
@@ -101,8 +113,8 @@
   <p role="status" data-followup="status"></p>
 </section>
 
-<section id="lesson" class="frame block"><h2>我的实验结论</h2><div id="finding-conclusions"></div></section><section class="frame block optional" id="simulate"><details><summary>分布模拟：什么机制可能产生接收差距？</summary>
-<p class="section-lead">100 位关注者都能收到每篇推送。每篇恰好由 20 位不同的人打开。改变谁更容易打开下一篇，再看接收篇数怎样分布。</p>
+<section id="lesson" class="frame block"><h2>我的实验结论</h2><p>把两个发现连起来：接触量集中到了什么程度？持续接触同一信源的又是哪些人？</p><div id="finding-conclusions"></div></section><section class="frame block optional" id="simulate"><details><summary>分布模拟：什么机制可能产生接收差距？</summary>
+<p class="section-lead">在模拟中，100 人都有机会接触每篇文章。每篇恰好由 20 位不同的人打开。改变谁更容易打开下一篇，再看接收篇数怎样分布。</p>
 <div class="workbench"><div class="sim-controls"><label>谁更容易打开下一篇？<select id="sim-rule"><option value="equal">每个人机会相同</option><option value="interest">固定的一组读者兴趣更强</option><option value="advantage">先前打开越多，越容易再次打开</option></select></label>
 <label>总共推送多少篇？<select id="sim-posts"><option value="10">10 篇</option><option value="30" selected>30 篇</option><option value="60">60 篇</option></select></label>
 <button type="button" id="sim-reroll">换一次随机抽样</button></div>

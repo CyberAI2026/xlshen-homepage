@@ -81,3 +81,9 @@ main section[id]{scroll-margin-top:12px}
 
 .scope-settings summary{cursor:pointer;font-weight:600;color:var(--teal)}
 .scope-settings .toolbar{margin-top:.7rem}
+
+.issue-totals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;margin:1.15rem 0}
+.issue-totals dt{font-size:.9rem;color:var(--muted)}
+.issue-totals dd{margin:.1rem 0;font:650 1.65rem/1.4 var(--serif);color:var(--ink)}
+.reader-kelly{margin-top:1.6rem}
+#reader-check-return{margin:.85rem 0}
