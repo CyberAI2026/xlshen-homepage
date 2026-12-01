@@ -25,6 +25,7 @@ TEACHING_PAPER_AWARDS = {
 }
 TEACHING_ACTIVITIES = (
     'liu-linyao-phd-defence-2026',
+    'mem-class-two-mentor-2026',
     'ai-faculty-training-2026',
     'cp-cup-experience-sharing-2026',
     'mem-assessor-training-2026',
@@ -38,6 +39,7 @@ TEACHING_ACTIVITIES = (
     'summer-teacher-training-2022',
     'teaching-market-research',
     'faculty-curriculum-2021',
+    'early-ppt-competition-2016',
 )
 ACTIVITY_DATE_RANGES = {
     'mem-assessor-training-2026': '2026年7月3日至4日',
