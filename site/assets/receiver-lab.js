@@ -6,7 +6,14 @@
   const explanations = ['把一个人对各项资源的点击次数相加，反复访问也计数。','一个人当天只要访问过资源就计一天，同一天重复访问仍计一天。','按人把访问过的资源去重，同一资源在所选窗口内只计一项。'];
   const windows = ['第 1–4 周','第 5–8 周','第 1–8 周'];
   const datasets = new Map();
-  const records = [];
+  const simulations = [];
+  let exampleResult = '';
+  const savedFollowups = [];
+  const followup = window.createReceiverFollowup(el('followup'), record => {
+    if (!savedFollowups.includes(record)) savedFollowups.push(record);
+    window.ReceiverFindings.refreshNotes();
+  });
+  window.ReceiverFindings.setExtraNotes(() => [exampleResult, ...savedFollowups, ...simulations].filter(Boolean));
   const fmt = n => n.toLocaleString('zh-CN');
   const pct = x => x == null ? '—' : (100*x).toFixed(1)+'%';
   const decimal = x => x == null ? '—' : x.toFixed(3);
@@ -74,7 +81,7 @@
   function render() {
     const selected=selection(); if(!selected)return;
     const {data,w,m,active,summaries}=selected, s=summaries[m];
-    el('dataset-note').textContent=data.population+' 样本共 '+fmt(data.students.length)+' 人。';
+    el('dataset-note').textContent=data.label+' · '+windows[w]+' · '+(active?'本时段有记录者':data.denominator)+' · '+fmt(s.n)+' 人。';
     el('metric-help').textContent=explanations[m]+(active?' 分母仅含本窗口有过访问的人。':' 分母包括名单中本窗口零访问的人。');
     const stats=document.createElement('div'); stats.className='stats';
     const summariesShown=[['计入人数',fmt(s.n)+' 人'],['其中零访问',fmt(s.zeros)+' 人'],['每人中位数',s.median==null?'—':fmt(s.median)+' '+units[m]],['前 20% 的份额',pct(s.share)]];
@@ -82,29 +89,45 @@
     el('experiment-result').replaceChildren(stats);
     el('chart-desc').textContent=s.total?'纵轴为累计'+metrics[m]+'占比。橙点表示排名前 '+fmt(s.k)+' 人（总人数的 20% 向上取整），合计占 '+pct(s.share)+'。':'在当前窗口中没有可计算份额的活动。';
     draw(s);
-    showPeriodComparison(data,m);
+    followup.setData(data);
+    window.ReceiverFindings.update(selected);
     el('compare-caption').textContent=windows[w]+' · '+(active?'本时段有记录者':data.denominator)+' · '+fmt(s.n)+' 人。基尼系数越接近 1，活动越集中。';
     const body=el('compare-rows');body.replaceChildren();
     summaries.forEach((a,i)=>{const row=document.createElement('tr');addCells(row,[metrics[i],a.median==null?'—':fmt(a.median)+' '+units[i],pct(a.share),decimal(a.gini)]);body.append(row);});
-    el('capture').disabled=false;el('export').disabled=false;
   }
-  function showPeriodComparison(data, metric) {
-    const list = data.students;
-    const ordered = [...list].sort((a,b) => b[metric] - a[metric]);
-    const k = Math.ceil(ordered.length / 5);
-    const cutoff = ordered[k-1]?.[metric];
-    const high = ordered.filter(row => row[metric] >= cutoff);
-    const rest = ordered.slice(high.length);
-    const laterMedian = people => summarize(people.map(row => row[metric+3])).median;
-    const result = el('period-observation');
-    if (!rest.length) {
-      result.textContent = '按前四周的'+metrics[metric]+'分组，所有人都达到同一入组门槛，无法再比较两个组。';
-      return;
+
+  function showBreadth(students) {
+    const groups = [
+      {label:'0 项', count:0}, {label:'1–9 项', count:0},
+      {label:'10–19 项', count:0}, {label:'20 项及以上', count:0}
+    ];
+    for (const row of students) {
+      const breadth = row[2];
+      const group = breadth === 0 ? 0 : breadth < 10 ? 1 : breadth < 20 ? 2 : 3;
+      groups[group].count += 1;
     }
-    result.textContent = '按前四周的'+metrics[metric]+'排序，取前 20% 的门槛（'+fmt(cutoff)+' '+units[metric]+'），并列者一并入组。达到门槛的 '+fmt(high.length)+' 人，后四周的中位数为 '+fmt(laterMedian(high))+' '+units[metric]+'；其余 '+fmt(rest.length)+' 人为 '+fmt(laterMedian(rest))+' '+units[metric]+'。分组始终使用此数据集的全部 '+fmt(list.length)+' 人。';
+    const chart = el('cohort-bars');
+    chart.replaceChildren();
+    const largest = Math.max(...groups.map(group => group.count));
+    for (const {label, count} of groups) {
+      const item = document.createElement('div');
+      item.className = 'bar-row';
+      const name = document.createElement('span');
+      name.textContent = label;
+      const rail = document.createElement('span');
+      rail.className = 'bar-rail';
+      const bar = document.createElement('span');
+      bar.style.width = (100 * count / largest) + '%';
+      rail.append(bar);
+      const value = document.createElement('b');
+      value.textContent = fmt(count) + ' 人';
+      item.append(name, rail, value);
+      chart.append(item);
+    }
   }
 
   async function loadCohort(){
+    window.ReceiverFindings.update(selection());
     try {
       const embedded=el('offline-cohort');
       let cohort;
@@ -114,52 +137,26 @@
         if(!response.ok)throw new Error();
         cohort=await response.json();
       }
+      showBreadth(cohort.students);
       datasets.set('oulad',{students:cohort.students,label:'开放大学 BBB 2013J',denominator:'完整在课名单',population:'英国开放大学 BBB 2013J，同一批学生在前八周持续注册在课。'});
       render();
-    } catch {if(el('dataset').value==='oulad')el('dataset-note').textContent='课程数据暂未载入，请刷新页面重试，也可在下方导入自己的记录。';}
+    } catch {el('cohort-bars').textContent='课程记录暂未载入，请刷新后查看人数分布。';if(el('dataset').value==='oulad')el('dataset-note').textContent='课程数据暂未载入，请刷新页面重试，也可在下方导入自己的记录。';}
   }
 
-  const initial=[['A','A','B'],['B'],['A','C'],[]], readers=['甲','乙','丙','丁'];
-  let example;
-  function resetExample(){example=initial.map(items=>[...items]);}
-  function renderExample(message){
-    const tbody=el('example-rows');tbody.replaceChildren();
-    const scope=el('example-scope').value;
-    el('example-caption').textContent=scope==='all'?'四位读者的打开记录':'文章 A 在四位读者中的打开记录';
-    example.forEach((record,i)=>{const items=scope==='all'?record:record.filter(id=>id===scope);const r=document.createElement('tr');addCells(r,[readers[i],items.length?items.join('、'):'尚无记录',items.length,new Set(items).size]);tbody.append(r);});
-    el('example-note').textContent=message;
-  }
-  el('example-scope').addEventListener('change',()=>renderExample('接收者名单保持不变，按所选文章重新计算每位读者的活动。'));
-  resetExample();renderExample('丁在名单中，两个指标都记为 0。');
-  document.querySelectorAll('[data-example]').forEach(b=>b.addEventListener('click',()=>{
-    let message;
-    if(b.dataset.example==='repeat'){example[0].push('A');message='甲再次打开了 A，访问次数增加 1，接触篇数保持不变。';}
-    else if(b.dataset.example==='new'){const resource=['A','B','C'][example[3].length%3];example[3].push(resource);message=example[3].length===1?'丁从零访问变为有记录，名单仍有四人。':'丁打开了 '+resource+'，重复出现的篇目只计一篇。';}
-    else {resetExample();el('example-scope').value='all';message='已恢复初始记录，丁仍计入四人名单。';}
-    renderExample(message);
-  }));
+  document.querySelectorAll('input[name="example-reader"]').forEach(option => {
+    option.addEventListener('change', () => {
+      const correct = option.value === '小周';
+      const answer = correct ? '猜对了。' : '再数一数不同的字母。';
+      el('example-note').textContent = answer + '小林点了四次，打开的是同一项资料。小周点了三次，却接触了三项。小吴也是班里的一员，接触量记为零。按每人打开的不同资料数相加，全班一共是五次，小周一个人就占了三次。';
+      exampleResult = '辨认指标：我选了' + option.value + '。小林点击次数最多（4 次），小周打开的资料种类最多（3 项），小吴计入名册（0 项）。';
+      window.ReceiverFindings.refreshNotes();
+    });
+  });
   for(const id of ['dataset','window','metric','denominator'])el(id).addEventListener('change',render);
 
   function download(name,content,type='text/plain;charset=utf-8'){
     const url=URL.createObjectURL(new Blob([content],{type})),a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),5000);
   }
-  function snapshot(){
-    const selected=selection();if(!selected)return null;
-    const {data,w,m,active,summaries}=selected,s=summaries[m];
-    return data.label+'，'+windows[w]+'，'+(active?'本时段有记录者':data.denominator)+'。按每人'+metrics[m]+'排序，'+fmt(s.n)+' 人，零访问 '+fmt(s.zeros)+' 人，中位数 '+(s.median==null?'—':fmt(s.median)+units[m])+'，前 '+fmt(s.k)+' 人占 '+pct(s.share)+'，基尼系数 '+decimal(s.gini)+'。';
-  }
-  function saveObservation(text, status) {
-    if (!text) return;
-    if (records.includes(text)) {status.textContent='这组结果已经记下。'; return;}
-    records.push(text);
-    const li=document.createElement('li');
-    li.textContent=text;
-    el('captured').append(li);
-    status.textContent='已记下 '+records.length+' 组结果。';
-    el('export').disabled=false;
-  }
-  el('capture').addEventListener('click',()=>saveObservation(snapshot(),el('record-status')));
-  el('export').addEventListener('click',()=>{const s=snapshot();const results=s && !records.includes(s)?[...records,s]:records;if(!results.length)return;download('接收者分布实验记录.txt',['信息接收者分布实验室','我的预测与理由',el('hypothesis').value,'观察结果',...results,'结果与解释',el('interpretation').value].join('\n\n'));el('record-status').textContent='已导出所记各组结果和当前结果。';});
   for (const [button,key] of [['events-template','events'],['roster-template','roster']]){
     el(button).addEventListener('click',()=>download(key==='events'?'接收记录.csv':'接收者名单.csv','\ufeff'+window.ReceiverImport.templates[key],'text/csv;charset=utf-8'));
   }
@@ -187,29 +184,6 @@
     }catch(err){message.textContent=err.message||'请检查表头、日期和接收者编号。';}finally{submit.disabled=false;}
   });
   el('dataset').addEventListener('change',()=>{el('denominator').options[0].textContent=current()?.denominator||'完整名单';});
-  function hook(caseName) {
-    const even=caseName==='even';
-    const data=even ? Array(10).fill(2) : [8,8,1,1,1,1,0,0,0,0];
-    const chart=el('hook-chart');
-    chart.replaceChildren();
-    const names=Array.from('甲乙丙丁戊己庚辛壬癸');
-    data.forEach((value,i)=>{
-      const col=document.createElement('div');
-      col.className='reader-col';
-      const height=document.createElement('div');height.className='reader-height';
-      const bar=document.createElement('i');bar.style.height=(value*10)+'%';
-      const count=document.createElement('b');count.textContent=value;
-      const name=document.createElement('span');name.textContent=names[i];
-      height.append(bar,count);col.append(height,name);
-      col.setAttribute('aria-label',names[i]+'打开 '+value+' 篇');
-      chart.append(col);
-    });
-    el('hook-note').textContent=even?'每人各读 2 篇。排名前两人的接触数合计 4，占 20%。':'前两人各读 8 篇，合计 16，占 80%。同样 20 次接触，分布变了。';
-    document.querySelectorAll('[data-hook]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.hook===caseName)));
-  }
-  document.querySelectorAll('[data-hook]').forEach(b=>b.addEventListener('click',()=>hook(b.dataset.hook)));
-  hook('even');
-
   const rules = {
     equal:'每篇都让 100 人以相同权重参与抽取。',
     interest:'固定 20 人的抽取权重为 5，其余 80 人的权重为 1。这个差异从第一篇开始就存在。',
@@ -248,7 +222,11 @@
   }
   ['sim-rule','sim-posts'].forEach(id=>el(id).addEventListener('change',simulate));
   el('sim-reroll').addEventListener('click',()=>{sample++;seed=(Math.imul(seed,1664525)+1013904223)>>>0;simulate();});
-  el('sim-save').addEventListener('click',()=>saveObservation(simRecord,el('sim-saved')));
+  el('sim-save').addEventListener('click', () => {
+    if (!simulations.includes(simRecord)) simulations.push(simRecord);
+    el('sim-saved').textContent = '已收入我的实验结论。';
+    window.ReceiverFindings.refreshNotes();
+  });
   simulate();
 
   const questions = [
@@ -273,7 +251,6 @@
     });
     group.append(feedback);el('receiver-quiz').append(group);
   });
-  el('capture').disabled=true;el('export').disabled=true;
   // Bring previously shared exercise links to the corresponding receiver activity.
   const legacySections = {
     domains:'example',compare:'simulate',data:'experiment',case:'experiment',tests:'challenge',
@@ -281,7 +258,9 @@
   };
   function followOldLink(){
     const id=location.hash.slice(1);
-    if (Object.hasOwn(legacySections,id)) el(legacySections[id]).scrollIntoView();
+    const target = el(legacySections[id] || id);
+    if (target?.classList.contains('optional')) target.querySelector('details').open = true;
+    if (target && Object.hasOwn(legacySections,id)) target.scrollIntoView();
   }
   followOldLink();window.addEventListener('hashchange',followOldLink);
   loadCohort();

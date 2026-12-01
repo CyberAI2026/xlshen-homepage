@@ -17,15 +17,6 @@ h1,h2,h3{font-family:var(--serif);font-weight:650;text-wrap:balance;line-height:
 .hook-figure{margin:0;padding:clamp(16px,2vw,23px);background:var(--white);border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:7px}
 .hook-figure figcaption{font:650 1.2rem/1.45 var(--serif)}
 .hook-figure p{color:var(--muted);font-size:.9rem;line-height:1.6;margin:.45em 0 .7em}
-.switcher{display:flex;gap:.45rem;flex-wrap:wrap}
-.switcher button{padding:.28em .7em;font-size:.88rem}
-[data-season-layout="receiver"] .switcher button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
-#hook-chart{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:clamp(2px,.6vw,8px);margin:1rem 0 .35rem}
-.reader-col{text-align:center;color:var(--muted);font-size:.8rem}
-.reader-height{height:70px;display:flex;flex-direction:column-reverse;align-items:center;border-bottom:1px solid var(--season-control,#94a99a)}
-.reader-height i{width:65%;max-width:20px;display:block;background:var(--teal);border-radius:2px 2px 0 0}
-.reader-height b{font-size:.76rem;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.2}
-.hook-figure .hook-caption{margin:0}
 .lesson-map{display:flex;flex-wrap:wrap;align-items:center;gap:0 clamp(.65rem,2vw,1.6rem);padding-block:.75rem;line-height:1.7}
 .lesson-map a{font-size:.93rem;text-decoration:none;border-bottom:1px solid var(--line);padding:.25rem 0}
 .lesson-map a:hover{border-color:var(--green)}
@@ -56,3 +47,37 @@ h1,h2,h3{font-family:var(--serif);font-weight:650;text-wrap:balance;line-height:
 .reading-list a{flex:none}.reading-list p{margin:.25em 0;font-size:.94rem;color:var(--muted)}
 main section[id]{scroll-margin-top:12px}
 @media(max-width:760px){.hero-grid,.sim-display,.quiz-grid{grid-template-columns:minmax(0,1fr)}.law-grid{grid-template-columns:1fr;gap:.5rem}.law-grid h3{margin-bottom:.25em}.sim-controls{display:grid;grid-template-columns:1fr 1fr}.sim-controls label:first-child{grid-column:1 / -1}.sim-summary{display:grid;grid-template-columns:1fr auto;align-items:center}.sim-summary p{grid-column:1 / -1}.reading-list li{display:block}.site-head .brand{font-size:1rem}#sim-chart{height:105px}}
+
+.cohort-bars{margin:1rem 0 1.1rem}
+.cohort-bars .bar-row{grid-template-columns:5.7em minmax(2rem,1fr) 4em;margin:.5rem 0;gap:.7em}
+[data-season-layout="receiver"] .cohort-bars .bar-rail{height:.62rem;background:var(--wash)}
+[data-season-layout="receiver"] .cohort-bars .bar-rail span{height:100%;background:var(--green)}
+.hook-figure .hook-caption{margin:0;padding-top:.6rem;border-top:1px solid var(--line)}
+.step-label{font-size:.91rem;font-weight:700;letter-spacing:.05em;color:var(--teal);margin:0 0 .5rem}
+.reader-choice{padding:0;border:0;margin:0;display:flex;flex-wrap:wrap;gap:.45rem}
+.reader-choice legend{font-weight:650;margin-bottom:.45em}
+.reader-choice label{display:inline-flex;align-items:center;font-weight:500;border:1px solid var(--line);border-radius:4px;padding:.32em .65em;cursor:pointer;background:var(--white)}
+.reader-choice input{margin:0 .15em 0 0;accent-color:var(--teal)}
+#example-note:not(:empty),#finding-verdict:not(:empty){padding:.65em .9em;background:var(--wash);border-left:3px solid var(--green);margin:.9em 0}
+#finding-prediction{border-top:1px solid var(--line);padding-top:1em}
+#finding-prediction label{margin:.5em 0;max-width:43rem}
+#finding-prediction .actions{margin-top:.65em}
+#finding-conclusions{padding:clamp(14px,2.3vw,25px);background:var(--white);border:1px solid var(--line);border-left:3px solid var(--green);border-radius:6px}
+#finding-notes-area{margin-top:1.3rem}
+#finding-notes{padding-left:1.35em}
+#finding-notes li{margin:.45em 0}
+.followup-pick{display:grid;gap:.65em;justify-items:start;margin:1em 0}
+.followup-pick select{width:auto;max-width:100%}
+#followup-result{background:var(--white);border:1px solid var(--line);padding:clamp(13px,2.2vw,24px);border-radius:6px}
+#followup-result table{margin:1rem 0}
+.block.optional{padding-block:0}
+.optional details{padding:1em 0;border-top:1px solid var(--line)}
+.optional summary{font-weight:650;cursor:pointer}
+.optional details[open]>summary{margin-bottom:1em}
+#challenge{padding-bottom:2rem}
+.reading-list h3{margin:.15em 0;font-size:1.1rem}
+.reading-list .reading-source{margin:.2em 0;color:var(--teal);font-size:.86rem}
+@media(max-width:720px){.reader-choice label{min-height:40px}.lesson-hero .secondary{margin-top:.4em}.bar-row{gap:.35em}}
+
+.scope-settings summary{cursor:pointer;font-weight:600;color:var(--teal)}
+.scope-settings .toolbar{margin-top:.7rem}

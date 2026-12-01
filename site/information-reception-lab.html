@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8"><script src="assets/season.js?v=5fd63d28b842"></script><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>信息接收者分布实验室｜沈校亮 · 课程实验</title>
-<meta name="description" content="文献计量学三大定律从信息生产者和信息内容出发考察分布规律。把目光转向接收者，少数人是否接收了大量信息？">
+<meta name="description" content="文献计量学三大定律从信息生产者和信息内容出发，考察分布规律。把目光转向信息接收者，会看到怎样的分布？少数人是否接收了大量信息？用一门真实课程的记录来检验。">
 <link rel="stylesheet" href="assets/site.css?v=8d71da213e9b">
-<link rel="stylesheet" href="assets/receiver-lab.css?v=127dc9e4e08a">
-<script defer src="assets/receiver-xlsx.js?v=607f284b5762"></script><script defer src="assets/receiver-import.js?v=b8f5c4cf9e6b"></script><script defer src="assets/receiver-lab.js?v=fd1d33d24075"></script>
+<link rel="stylesheet" href="assets/receiver-lab.css?v=0e4446449f48">
+<script defer src="assets/receiver-xlsx.js?v=607f284b5762"></script><script defer src="assets/receiver-import.js?v=b8f5c4cf9e6b"></script><script defer src="assets/receiver-findings.js?v=6add771ee22a"></script><script defer src="assets/receiver-followup.js?v=5a112d368ca9"></script><script defer src="assets/receiver-lab.js?v=9361cc592669"></script>
 <link rel="stylesheet" href="assets/season.css?v=1d0be199f74d"></head>
 <body><a class="skip" href="#main">跳到正文</a>
 <header class="site-head">
@@ -26,25 +26,82 @@
 </header>
 <main id="main">
 <section class="lesson-hero" id="home"><div class="frame hero-grid">
-<div><p class="lab-name">信息接收者分布实验室</p><h1>同样十篇推送，<br>谁打开得更多？</h1>
-<p class="lead">一个公众号推送了十篇文章。有人篇篇点开，有人偶尔读一篇，也有人从未打开。如果把每位关注者单独列一行，接收量会集中在少数人身上吗？</p>
-<a class="primary" href="#question">从课堂上的三大定律出发</a></div>
-<figure class="hook-figure"><figcaption>同样的 20 次接触，可以怎样分布？</figcaption>
-<p>10 位关注者，每人每篇只计一次。切换两组模拟记录，看这 20 次接触分别落在谁身上。</p>
-<div class="switcher" aria-label="切换读者记录"><button type="button" data-hook="even" aria-pressed="true">每人读两篇</button><button type="button" data-hook="skew" aria-pressed="false">两人读得多</button></div>
-<div id="hook-chart" aria-label="十位关注者各自接触的篇数"></div><p class="hook-caption" id="hook-note" aria-live="polite"></p>
-</figure></div></section>
-<nav class="lesson-map frame" aria-label="实验室目录"><a href="#question">课堂回顾</a><a href="#example">界定问题</a><a href="#simulate">分布模拟</a><a href="#experiment">真实数据</a><a href="#challenge">理解自测</a><a href="#lesson">研究记录</a><a href="#reading">学习资料</a></nav>
+<div><p class="lab-name">信息接收者分布实验室</p>
+<h1>同上一门课，<br>谁打开的资料更多？</h1>
+<p class="lead">老师把资料发给全班。有人反复打开同一份讲义，有人把十几项资料各看一次，也有人从未点开。把每位同学都算进来，全班的资料接触量有多少集中在少数人身上？</p>
+<a class="primary" href="#question">从三大定律出发</a> <a class="secondary" href="#example">开始课堂练习</a></div>
+<figure class="hook-figure"><figcaption>开课后的前四周，每人打开了多少项资料？</figcaption>
+<p>英国开放大学 · 同一门课的 1,767 名在课学生</p>
+<div class="cohort-bars" id="cohort-bars" aria-live="polite">正在读取课程记录……</div>
+<p class="hook-caption">每条横线表示这一组有多少名学生。同一人反复打开同一项资料，只算一项。</p></figure></div></section>
+<nav class="lesson-map frame" aria-label="实验室目录"><a href="#question">课堂回顾</a><a href="#example">辨认指标</a><a href="#experiment">检验猜想</a><a href="#followup">追踪同学</a><a href="#lesson">我的结论</a><a href="#reading">延伸阅读</a></nav>
 <section id="question" class="frame block"><h2>课堂回顾：三大定律各自在数什么？</h2>
-<div class="law-grid"><article><h3>洛特卡定律</h3><p>把作者排成一列，数每人发表的论文。发文很少的作者很多，高产作者很少。</p></article>
-<article><h3>布拉德福定律</h3><p>选定一个专题，数每种期刊发表的相关论文。少数核心期刊集中了许多论文，凑齐下一批同等数量的论文往往要查更多期刊。</p></article>
-<article><h3>齐普夫定律</h3><p>把文本中的词按出现频率排序。少数词反复出现，大量词很少出现，排名越靠后，词频通常越低。</p></article></div>
-<div class="research-prompt"><h3>换一个观察单位：每个人接收了多少？</h3><p>固定一份接收者名单、一批可接触的信息和一段时间，数出每人打开过多少项不同内容。把人按篇数从高到低排列，排在前 20% 的人，占全部「人 × 篇」接触数的多少？两个人各读同一篇，合计两次接触。</p><p>你可以先预测一个比例。80% 是一个可以检验的猜想，实测结果也可能是 40%、60% 或其他数值。</p></div>
+<div class="law-grid">
+<article><h3>洛特卡定律</h3><p>按作者数发表的论文。在同一领域，许多作者只发表过一篇论文，能持续发表许多篇的作者只占少数。</p></article>
+<article><h3>布拉德福定律</h3><p>按期刊数同一专题的论文。少数核心期刊集中了许多篇，再找同样多的论文，往往要查更多种期刊。</p></article>
+<article><h3>齐普夫定律</h3><p>按词语数出现次数。把一份文本中的词从常见到少见排列，少数词频繁出现，许多词只出现一两次。</p></article></div>
+<div class="research-prompt"><h3>换到接收者一侧，怎样数？</h3>
+<p>一份讲义有 100 次点击，可能是 100 人各点一次，也可能是 10 人各点十次。要知道接收量集中在谁身上，需要跟着人看：给定同一份班级名单和同一段时间，每人打开过多少项不同资料？再把这些人的接触量加起来，看排在前两成的人占了多少。</p></div>
 </section>
-<section id="example" class="tint"><div class="frame block"><h2>从打开记录到每人一行</h2><p>先用四位关注者的示例确定计数方式。让甲重读，再让丁加入阅读，观察“访问次数”和“不同篇数”各自怎么变。名单里有丁，即使一次也没打开，也要给丁留一行。</p>
-<div class="example-grid"><div class="panel"><label class="article-scope">观察哪些文章<select id="example-scope"><option value="all">全部文章</option><option value="A">只看文章 A</option></select></label><table><caption id="example-caption">四位读者的打开记录</caption><thead><tr><th>读者</th><th>依次打开的文章</th><th>访问次数</th><th>不同篇数</th></tr></thead><tbody id="example-rows"></tbody></table></div><div class="example-actions"><h3>改动一条记录</h3><button data-example="repeat">让甲再打开一次 A</button><button data-example="new">让丁打开一篇文章</button><button class="text-button" data-example="reset">恢复初始记录</button><p id="example-note" role="status"></p></div></div>
+<section id="example" class="tint"><div class="frame block">
+<p class="step-label">练习一 · 辨认指标</p>
+<h2>点得最多的人，打开的资料种类也最多吗？</h2>
+<p>下面是同一天四位同学的记录。A、B、C 各代表一项资料。先看记录，猜一猜谁接触的资料种类最多。</p>
+<div class="example-grid"><div class="panel"><table><caption>四位同学当天依次打开的资料</caption><thead><tr><th scope="col">同学</th><th scope="col">打开记录</th></tr></thead><tbody>
+<tr><th scope="row">小林</th><td>A → A → A → A</td></tr>
+<tr><th scope="row">小周</th><td>A → B → C</td></tr>
+<tr><th scope="row">小陈</th><td>B → B</td></tr>
+<tr><th scope="row">小吴</th><td>当天没有打开记录</td></tr></tbody></table></div>
+<div class="example-actions"><fieldset class="reader-choice"><legend>谁接触得最广？</legend>
+<label><input type="radio" name="example-reader" value="小林">小林</label>
+<label><input type="radio" name="example-reader" value="小周">小周</label>
+<label><input type="radio" name="example-reader" value="小陈">小陈</label>
+<label><input type="radio" name="example-reader" value="小吴">小吴</label></fieldset>
+<p id="example-note" role="status"></p></div></div>
 </div></section>
-<section class="frame block" id="simulate"><h2>分布模拟：同样的推送机会，差距从哪里来？</h2>
+<section class="frame block" id="experiment"><p class="step-label">练习二 · 检验猜想</p>
+<h2>打开资料最多的两成学生，占了全班多大的份额？</h2>
+<p class="section-lead">先猜猜点击次数和资料种类哪一项更集中，也可以估一个百分比，再跟课堂记录对照。假如每个人打开的资料一样多，前两成学生约占两成。如果接触集中在少数人身上，这个比例就会更高。有多高，让数据来回答。</p><p id="dataset-note" class="muted" aria-live="polite">正在读取课程记录……</p>
+<div class="workbench"><details class="scope-settings"><summary>更换数据、时段或统计口径</summary><div class="toolbar">
+<label>数据来源<select id="dataset"><option value="oulad">开放大学课程记录</option></select></label>
+<label>观察时段<select id="window"><option value="0">第 1–4 周</option><option value="1">第 5–8 周</option><option value="2">第 1–8 周</option></select></label>
+<label>每人统计什么<select id="metric"><option value="0">访问次数</option><option value="1">活跃天数</option><option value="2" selected>不同资源数</option></select></label>
+<label>计入哪些人<select id="denominator"><option value="all">完整名单</option><option value="active">本时段有记录者</option></select></label></div></details>
+<p id="metric-help" class="method"></p><div id="finding-prediction"></div><div id="finding-evidence" hidden><div id="experiment-result" aria-live="polite" aria-atomic="true"></div>
+<div class="chart-area"><div><h3>接收活动怎样分布在人群中？</h3><p class="muted" id="chart-desc"></p><div id="chart"></div></div><div class="side"><h3>怎样读这条曲线</h3><p>把人按所选指标从高到低排序。沿横轴从左向右，纵轴显示这些人合计占全组总量的百分比。</p><p>虚线表示人人相同。实际曲线向左上方弯得越明显，接收活动就越集中。</p></div></div>
+<div class="compare"><h3>同一组人，换一个指标会怎样？</h3><table><caption id="compare-caption">当前时段的三个观察口径</caption><thead><tr><th>按人统计的指标</th><th>中位数</th><th>前 20% 份额</th><th>基尼系数</th></tr></thead><tbody id="compare-rows"></tbody></table></div>
+</div></div>
+<p class="source"><strong>数据来源</strong>　Kuzilek、Hlosta 与 Zdrahal（2017）的开放大学学习分析数据集（OULAD），CC BY 4.0。本站将 BBB 2013J 中第 0 天已注册、至第 55 天结束仍在课的学生逐人汇总。访问日志记录平台上的点击。若要知道学生读懂了什么，可以再做一道内容理解题。<a href="https://doi.org/10.24432/C5KK69" target="_blank" rel="noopener">原始数据</a> · <a href="https://doi.org/10.1038/sdata.2017.171" target="_blank" rel="noopener">数据论文</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">许可</a></p></section>
+<section id="followup" class="frame block" aria-labelledby="followup-title">
+  <p class="step-label">练习三 · 追踪同一批人</p>
+  <h2 id="followup-title">前四周打开资料较多的人，后四周还看得更多吗？</h2>
+  <p>把每位接收者在前四周打开过的不同资料数排个序，同一份资料重复打开只算一项。记住排在前面的人，看看他们后四周打开了多少项。</p>
+  <p class="muted" data-followup="source">等待接收记录载入。</p>
+  <div class="followup-pick">
+    <label for="followup-guess">把每组同学按打开的资料数排序，取中间的数（若有两个，取平均）。我预计后四周……</label>
+    <select id="followup-guess" data-followup="prediction">
+      <option value="">暂不判断</option>
+      <option value="higher">前期打开较多的人更高</option>
+      <option value="equal">两组一样高</option>
+      <option value="lower">其余接收者更高</option>
+    </select>
+    <button class="primary" type="button" data-followup="reveal" aria-controls="followup-result" aria-expanded="false" disabled>查看这两组人的后四周</button>
+  </div>
+  <div id="followup-result" data-followup="result" hidden>
+    <p data-followup="threshold"></p>
+    <table data-followup="table">
+      <caption>同一批接收者在两个时段打开的不同资料数</caption>
+      <thead><tr><th scope="col">按前四周分组</th><th scope="col">人数</th><th scope="col">前四周中位数（项）</th><th scope="col">后四周中位数（项）</th></tr></thead>
+      <tbody data-followup="rows"></tbody>
+    </table>
+    <p data-followup="finding"></p>
+    <p data-followup="meaning"></p>
+    <div class="actions"><a href="#lesson">查看我的实验结论</a></div>
+  </div>
+  <p role="status" data-followup="status"></p>
+</section>
+
+<section id="lesson" class="frame block"><h2>我的实验结论</h2><div id="finding-conclusions"></div></section><section class="frame block optional" id="simulate"><details><summary>分布模拟：什么机制可能产生接收差距？</summary>
 <p class="section-lead">100 位关注者都能收到每篇推送。每篇恰好由 20 位不同的人打开。改变谁更容易打开下一篇，再看接收篇数怎样分布。</p>
 <div class="workbench"><div class="sim-controls"><label>谁更容易打开下一篇？<select id="sim-rule"><option value="equal">每个人机会相同</option><option value="interest">固定的一组读者兴趣更强</option><option value="advantage">先前打开越多，越容易再次打开</option></select></label>
 <label>总共推送多少篇？<select id="sim-posts"><option value="10">10 篇</option><option value="30" selected>30 篇</option><option value="60">60 篇</option></select></label>
@@ -52,32 +109,18 @@
 <p id="sim-method" class="method"></p>
 <div class="sim-display"><div><h3>100 位接收者的接触篇数</h3><div id="sim-chart"></div><p class="muted">每根柱代表一人，按打开篇数从高到低排列。实色标出前 20 人。</p></div><div class="sim-summary"><span>前 20 人的份额</span><strong id="sim-share"></strong><p id="sim-note" aria-live="polite"></p></div></div>
 <button type="button" id="sim-save">记下这次模拟</button><span class="save-note" id="sim-saved" role="status"></span></div>
-<p class="source">固定推送篇数，切换规则会沿用同一组随机数。两种机制都可能产生集中的分布。若要检验马太效应，可以继续追问：在兴趣和机会相近的人中，早期一次偶然接触，会不会提高之后继续接触的概率？</p></section>
-<section class="frame block" id="experiment"><h2>一门真实课程中的接收者分布</h2><p class="section-lead">英国开放大学一门课程有 1,767 位学生在前八周持续注册在课。先看前四周每位学生打开过多少项不同资源，再切换到访问次数。读得广的人与反复来访的人，会给出怎样不同的集中程度？</p><p id="dataset-note" class="muted" aria-live="polite">正在读取课程记录……</p>
-<div class="workbench"><div class="toolbar">
-<label>数据来源<select id="dataset"><option value="oulad">开放大学课程记录</option></select></label>
-<label>观察时段<select id="window"><option value="0">第 1–4 周</option><option value="1">第 5–8 周</option><option value="2">第 1–8 周</option></select></label>
-<label>每人统计什么<select id="metric"><option value="0">访问次数</option><option value="1">活跃天数</option><option value="2" selected>不同资源数</option></select></label>
-<label>计入哪些人<select id="denominator"><option value="all">完整名单</option><option value="active">本时段有记录者</option></select></label></div>
-<p id="metric-help" class="method"></p><div id="experiment-result" aria-live="polite" aria-atomic="true"></div>
-<div class="chart-area"><div><h3>接收活动怎样分布在人群中？</h3><p class="muted" id="chart-desc"></p><div id="chart"></div></div><div class="side"><h3>怎样读这条曲线</h3><p>把人按所选指标从高到低排序。沿横轴从左向右，纵轴显示这些人合计占全组总量的百分比。</p><p>虚线表示人人相同。实际曲线向左上方弯得越明显，接收活动就越集中。</p></div></div>
-<div class="compare"><h3>同一组人，换一个指标会怎样？</h3><table><caption id="compare-caption">当前时段的三个观察口径</caption><thead><tr><th>按人统计的指标</th><th>中位数</th><th>前 20% 份额</th><th>基尼系数</th></tr></thead><tbody id="compare-rows"></tbody></table></div>
-<details class="period-check"><summary>追踪同一批人：前四周接触较多的人，后四周怎样了？</summary><p id="period-observation"></p><p>比较使用同一份名单和同一指标。接触机会、课程安排及既有兴趣都可能影响两期表现。观察到持续差距后，还可以设计怎样的比较来检验其成因？</p></details></div>
-<p class="source"><strong>数据来源</strong>　Kuzilek、Hlosta 与 Zdrahal（2017）的开放大学学习分析数据集（OULAD），CC BY 4.0。本站将 BBB 2013J 中第 0 天已注册、至第 55 天结束仍在课的学生逐人汇总。访问日志记录平台上的点击；实际阅读时长和理解程度需要另外测量。<a href="https://doi.org/10.24432/C5KK69" target="_blank" rel="noopener">原始数据</a> · <a href="https://doi.org/10.1038/sdata.2017.171" target="_blank" rel="noopener">数据论文</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">许可</a></p></section>
-<section class="tint" id="importData"><div class="frame block"><h2>用自己的接收记录复算</h2><p>准备一张记录表，每行写一个人在某日打开某项资源的次数；再附一张接收者名单，就能把零访问者也计入。请使用匿名编号，文件在当前浏览器中处理。</p>
-<details class="upload"><summary>导入 CSV 或 Excel</summary><form id="import-form"><p>事件表列名为“接收者编号、日期、资源编号、接收次数”，日期采用 YYYY-MM-DD。名单只有一列“接收者编号”。观察起点当天算第 1 天（示例记录从 2025-01-01 开始），系统据此计算两个连续的四周时段。</p><div class="actions"><button type="button" id="events-template">下载示例记录</button><button type="button" id="roster-template">下载配套名单</button></div><div class="files"><label>事件记录<input id="event-file" type="file" accept=".csv,.xlsx" required></label><label hidden id="event-sheet-label">事件工作表<select id="event-sheet"></select></label><label>完整名单（可选）<input id="roster-file" type="file" accept=".csv,.xlsx"></label><label hidden id="roster-sheet-label">名单工作表<select id="roster-sheet"></select></label><label>观察起点<input id="start-date" type="date" required value="2025-01-01"></label></div><p class="muted">仅导入事件表时，样本限于文件中出现过的人。只有文章总阅读量或视频总播放量的表，无法还原每个人的接收记录。</p><button class="primary" type="submit">按接收者汇总</button><p id="import-message" role="status"></p></form></details></div></section>
-<section id="challenge" class="frame block"><h2>理解自测：你的数据能回答哪一个问题？</h2>
-<p>每题选一个判断，再看理由。可以修改答案。</p><div id="receiver-quiz" class="quiz-grid"></div></section>
-<section id="lesson" class="frame block"><h2>把观察写成一个可检验的问题</h2><ol class="steps"><li><strong>固定名单，比较指标。</strong>先预测访问次数和不同资源数哪一个更集中，再查看比较表。反复打开同一项资源，会怎样影响两个指标？</li><li><strong>固定指标，改变窗口。</strong>分别记录前四周、后四周和八周的结果。活跃天数可以跨周相加，两个时段重复接触的资源在八周内怎样计数？</li><li><strong>改变分母，再作解释。</strong>比较完整名单和本时段有记录者。中位数或前 20% 份额变了多少？哪一组人最能回答你的问题？</li></ol>
-<form id="record-form"><div class="notes"><label>我的预测与理由<textarea id="hypothesis" rows="3" placeholder="在哪一群人、哪个时间窗口内，我预计……"></textarea></label><label>结果与解释<textarea id="interpretation" rows="3" placeholder="哪两个结果支持或改变了预测？还想换哪个群体复算？"></textarea></label></div><div class="actions"><button type="button" id="capture">记下当前结果</button><button type="button" id="export">导出实验记录</button></div><p id="record-status" role="status"></p><ol id="captured"></ol></form>
-</section>
-<section id="reading" class="tint"><div class="frame block"><h2>学习资料</h2>
-<ul class="reading-list">
-<li><div><strong>回看三大定律</strong><p>课程讲义第 4 页并列三种定律。为每一种写下观察单位，再写下本实验的观察单位。</p></div><a href="https://www.research.herts.ac.uk/ws/portalfiles/portal/14875049/2018.05.29_Kuopio_library_web.pdf#page=4" target="_blank" rel="noopener">阅读讲义</a></li>
-<li><div><strong>从课程日志认识接收者</strong><p>Kuzilek、Hlosta 与 Zdrahal（2017）介绍学生、学习资源和点击记录如何关联。可对照本实验的数据口径，检查零访问者如何进入样本。</p></div><a href="https://doi.org/10.1038/sdata.2017.171" target="_blank" rel="noopener">阅读数据论文</a></li>
-<li><div><strong>新闻网站的访问集中在哪些人身上？</strong><p>Guess、Nyhan 与 Reifler（2020）将个人浏览记录与问卷相连，观察不同人群对不可信网站的接触。比较研究中的“多少人接触过”与“每人接触多少”。</p></div><a href="https://doi.org/10.1038/s41562-020-0833-x" target="_blank" rel="noopener">阅读实证研究</a></li>
-<li><div><strong>怎样检验累积优势？</strong><p>Bol、de Vaan 与 van de Rijt（2018）跟踪资助线两侧评分接近的申请者。借鉴这一比较思路，为“早期接触会带来后续接触”设计一次检验。</p></div><a href="https://doi.org/10.1073/pnas.1719557115" target="_blank" rel="noopener">阅读研究设计</a></li>
-</ul></div></section>
-</main><footer><div class="frame">信息接收者分布实验室　·　武汉大学信息管理学院　<a href="course-lab.html" target="_blank" rel="noopener">返回课程实验</a>　<a href="index.html" target="_blank" rel="noopener">返回个人主页</a></div></footer>
+<p class="source">固定推送篇数，切换规则会沿用同一组随机数。两种机制都可能产生集中的分布。若要检验马太效应，可以继续追问：在兴趣和机会相近的人中，早期一次偶然接触，会不会提高之后继续接触的概率？</p></details></section>
+<section class="frame block optional" id="importData"><details><summary>用自己的数据复算（CSV 或 Excel）</summary><p>准备一张记录表，每行写一个人在某日打开某项资源的次数；再附一张接收者名单，就能把零访问者也计入。请使用匿名编号，文件在当前浏览器中处理。</p>
+<form id="import-form"><p>事件表列名为“接收者编号、日期、资源编号、接收次数”，日期采用 YYYY-MM-DD。名单只有一列“接收者编号”。观察起点当天算第 1 天（示例记录从 2025-01-01 开始），系统据此计算两个连续的四周时段。</p><div class="actions"><button type="button" id="events-template">下载示例记录</button><button type="button" id="roster-template">下载配套名单</button></div><div class="files"><label>事件记录<input id="event-file" type="file" accept=".csv,.xlsx" required></label><label hidden id="event-sheet-label">事件工作表<select id="event-sheet"></select></label><label>完整名单（可选）<input id="roster-file" type="file" accept=".csv,.xlsx"></label><label hidden id="roster-sheet-label">名单工作表<select id="roster-sheet"></select></label><label>观察起点<input id="start-date" type="date" required value="2025-01-01"></label></div><p class="muted">仅导入事件表时，样本限于文件中出现过的人。只有文章总阅读量或视频总播放量的表，无法还原每个人的接收记录。</p><button class="primary" type="submit">按接收者汇总</button><p id="import-message" role="status"></p></form></details></section>
+<section id="challenge" class="frame block optional"><details><summary>自测：换一个场景，还会判断吗？</summary>
+<p>每题选一个判断，再看理由。可以修改答案。</p><div id="receiver-quiz" class="quiz-grid"></div></details></section>
+<section id="reading" class="tint"><div class="frame block"><h2>延伸阅读</h2><ul class="reading-list"><li><div><h3>借书最多的一小群人，借走了多少书？</h3><p class="reading-source">Yang 与 Shieh（2019） · Malaysian Journal of Library &amp; Information Science</p><p>作者按读者汇总一所市立图书馆的流通记录，约 24.7% 的读者贡献了 75.3% 的流通量。读表 1，找一找排在前两成的读者占多少，再和课程里的结果比较。</p></div><a href="https://doi.org/10.22452/mjlis.vol24no2.6" target="_blank" rel="noopener">阅读论文</a></li>
+<li><div><h3>“每人平均读了几篇”能代表多数人吗？</h3><p class="reading-source">Late 等（2019） · Journal of Documentation</p><p>芬兰学者自报近一个月的期刊文章阅读量，平均数为 19.7，中位数为 10。读表 3：如果要向别人介绍一位典型读者，你会选哪个数？</p></div><a href="https://doi.org/10.1108/JD-11-2018-0178" target="_blank" rel="noopener">阅读论文</a></li>
+<li><div><h3>打开的新闻越多，接触的主题也越多吗？</h3><p class="reading-source">Zhang、Zheng 与 Peng（2017） · Information Processing &amp; Management</p><p>作者追踪新闻应用中每位用户接触的内容，比较阅读主题的多样性。如果两个人各打开十条新闻，还要给日志添上哪一列，才能判断谁接触的主题更广？</p></div><a href="https://www.sciencedirect.com/science/article/pii/S0306457316304253" target="_blank" rel="noopener">阅读论文</a></li>
+<li><div><h3>全国有多少人一年读十本以上纸书？</h3><p class="reading-source">中国新闻出版研究院（2026） · 第二十三次全国国民阅读调查</p><p>2025 年，13.5% 的成年国民一年阅读至少十本纸书。要进一步算出这群人读了全国多少比例的书，还需要知道哪些数？</p></div><a href="https://www.chinapublish.cn/tt/202604/t20260422_217641.html" target="_blank" rel="noopener">阅读报告</a></li>
+<li><div><h3>换成特定年龄的读者，分母怎样变？</h3><p class="reading-source">2024 年上海市民阅读状况调查（2025 发布） · 上海市人民政府网站</p><p>调查中，65.32% 的老年人年阅读量达到六本及以上。这个百分比的分母是谁？如果想把它和全国调查比较，要先对齐哪些条件？</p></div><a href="https://www.shanghai.gov.cn/nw4411/20250421/7954f5496b3f4cd0a502857ec2283080.html" target="_blank" rel="noopener">阅读报告</a></li>
+<li><div><h3>哪些人更常遇见来自虚假新闻网站的内容？</h3><p class="reading-source">Grinberg 等（2019） · Science</p><p>在美国大选期间的推特研究中，1% 的研究对象占来自虚假新闻来源的潜在曝光量的 80%。内容进入时间线，与用户亲自点开一篇文章，这两种记录分别能说明什么？</p></div><a href="https://www.science.org/doi/10.1126/science.aau2706" target="_blank" rel="noopener">阅读论文</a></li>
+<li><div><h3>有过一次访问的人多，就表示访问量分布均匀吗？</h3><p class="reading-source">Moore、Dahlke 与 Hancock（2023） · Nature Human Behaviour</p><p>研究者从美国成年人的网站访问记录估计，2020 年大选期间有 26.2% 的人访问过不可信网站。把每人“访问过没有”改成“访问过几次”，可以多回答哪个问题？</p></div><a href="https://www.nature.com/articles/s41562-023-01564-2" target="_blank" rel="noopener">阅读论文</a></li></ul></div></section>
+</main><footer><div class="frame">信息接收者分布实验室　<a href="course-lab.html" target="_blank" rel="noopener">返回课程实验</a>　<a href="index.html" target="_blank" rel="noopener">返回个人主页</a></div></footer>
 <noscript>请启用 JavaScript 以计算分布、切换指标和导入记录。</noscript>
 </body></html>
