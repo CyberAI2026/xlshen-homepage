@@ -55,9 +55,9 @@
     yearLinks.forEach(link => { link.hidden = !visibleYears.has(link.dataset.jumpYear); });
     filters.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === category)));
     if (clearTag) clearTag.hidden = tag === '';
-    output.hidden = isNews && tag === '';
     const count = visible + (isNews ? ' 条动态' : ' 条记录');
     output.textContent = tag ? '「' + tag + '」 · ' + count : '显示 ' + count;
+    output.hidden = isNews && category === 'all' && !tag && !query && year === 'all';
     if (empty) empty.hidden = visible !== 0;
     if (locationAction) {
       const url = new URL(location.href);

@@ -121,12 +121,21 @@ def build_news(site, papers):
         updated = (updated[:anchor] +
                    f'<a href="#{section_id}" data-jump-year="{HISTORY}">2020及以前</a>'
                    + updated[anchor:])
+    year_options = ''.join(
+        f'<option value="{year}">{label}</option>'
+        for year, label in re.findall(r'<a [^>]*data-jump-year="([^"\s]+)"[^>]*>([^<]+)</a>', updated)
+    )
+    updated = re.sub(r'(<select data-year-filter[^>]*>).*?(</select>)',
+                     lambda m: m[1] + '<option value="all">全部年份</option>' + year_options + m[2],
+                     updated, count=1, flags=re.S)
+    updated = updated.replace('href="facts.html?category=', 'href="news.html?category=')
     by_id = {row['id']: row for row in records}
     project_ids = {row['id'] for row in records
                    if row['category'] == 'research' and row['subcategory'] == '研究项目'}
     updated = link_projects(updated, project_ids)
     updated = format_entries(updated, by_id, events)
-    path.write_text(merge_competition_news(updated, grouped_awards(by_id)), encoding='utf-8')
+    updated = merge_competition_news(updated, grouped_awards(by_id))
+    path.write_text(updated, encoding='utf-8')
     home = site / 'index.html'
     home.write_text(format_entries(home.read_text(encoding='utf-8'), by_id, events), encoding='utf-8')
     sync_competition_pages(site, by_id)
@@ -150,7 +159,7 @@ def merge_competition_news(source, groups):
         aliases = award_alias_markup(row['aliases'])
         return (f'<li id="{lead}" data-category="teaching" data-year="{date[:4]}">'
                 f'<div>{aliases}<time datetime="{date}">{date.replace("-", ".")}</time>{tag}</div>'
-                f'<div><a class="category" href="facts.html?category=teaching">{category_label(row)}</a>'
+                f'<div><a class="category" href="news.html?category=teaching">{category_label(row)}</a>'
                 f'<a class="entry-title" href="teaching.html#award-{lead}">{escape(row["title"])}</a>'
                 f'<p>{escape(row["detail"])}</p><p class="source-address">{sources} '
                 f'<a class="source" href="teaching.html#award-{lead}">查看团队奖项</a></p></div></li>')
