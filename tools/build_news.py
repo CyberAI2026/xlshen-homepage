@@ -78,7 +78,8 @@ def historical_record(row, paper, event):
         related = f'<a class="source" href="research.html#paper-{rid}">查看科研论文列表</a>'
     elif category == 'research' and kind == '研究项目':
         related = f'<a class="source" href="research.html#project-{rid}">查看科研项目</a>'
-    elif label == '学术荣誉' and any(src['url'].startswith('assets/') for src in row['sources']):
+    elif kind == '教学获奖' or (label == '学术荣誉'
+                             and any(src['url'].startswith('assets/') for src in row['sources'])):
         related = source_links(row['sources'], css_class='source')
     certificates = [src for src in row['sources']
                     if src['url'].startswith('assets/') and f'href="{escape(src["url"])}"' not in related]
