@@ -5,6 +5,7 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord) 
   const find = key => root.querySelector('[data-followup="' + key + '"]');
   const prediction = find('prediction');
   const reveal = find('reveal');
+  const result = find('result');
   const format = number => number.toLocaleString('zh-CN');
   let data = null;
   let source = '';
@@ -34,8 +35,19 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord) 
     return later;
   }
 
-  function show() {
-    if (record || !data || !data.students.length) return;
+  function setExpanded(expanded) {
+    result.hidden = !expanded;
+    reveal.setAttribute('aria-expanded', String(expanded));
+    reveal.textContent = expanded ? '收起答案' : '查看答案';
+    if (!expanded) find('status').textContent = '';
+  }
+
+  function toggleAnswer() {
+    if (reveal.disabled) return;
+    if (record) {
+      setExpanded(result.hidden);
+      return;
+    }
     const people = data.students;
     const rank = Math.ceil(people.length / 5);
     const counts = people.map(row => row[2]).sort((a, b) => b - a);
@@ -87,8 +99,7 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord) 
     const guess = prediction.value ? '我的预测是' + prediction.selectedOptions[0].textContent + '。' : '';
     record = source + guess + '前期分组门槛为 ' + format(cutoff) +
       ' 项不同资料，并列者一并入组。' + finding;
-    find('result').hidden = false;
-    reveal.setAttribute('aria-expanded', 'true');
+    setExpanded(true);
     if (onRecord) onRecord(record);
     find('status').textContent = '前后四周的比较已加入我的实验结论。';
   }
@@ -98,9 +109,7 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord) 
     data = next;
     record = '';
     prediction.value = '';
-    find('result').hidden = true;
-    reveal.setAttribute('aria-expanded', 'false');
-    find('status').textContent = '';
+    setExpanded(false);
     const people = next && next.students;
     const valid = Array.isArray(people) && people.every(row => Array.isArray(row) &&
       [2, 5].every(i => Number.isSafeInteger(row[i]) && row[i] >= 0));
@@ -121,11 +130,9 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord) 
 
   prediction.addEventListener('change', () => {
     record = '';
-    find('result').hidden = true;
-    reveal.setAttribute('aria-expanded', 'false');
-    find('status').textContent = '';
+    setExpanded(false);
   });
-  reveal.addEventListener('click', show);
+  reveal.addEventListener('click', toggleAnswer);
   setData(null);
   return {setData, getRecord: () => record};
 };

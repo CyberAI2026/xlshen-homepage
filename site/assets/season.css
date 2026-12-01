@@ -74,12 +74,14 @@
 [data-season] .qa-form textarea::placeholder { color: var(--muted); }
 [data-season] .qa-suggestion li:focus { outline-color: var(--rust); }
 
-[data-season-layout="receiver"] :is(.panel, .workbench, .upload, #record-form, button, .secondary) { background: var(--white); }
+[data-season-layout="receiver"] #record-form,
+[data-season-layout="receiver"] :is(.panel, .workbench, .upload, button, .secondary) { background: var(--white); }
 [data-season-layout="receiver"] :is(input, select, textarea, button, .secondary) { border-color: var(--season-control); }
 [data-season-layout="receiver"] :is(th, .stats, button:hover, .secondary:hover) { background: var(--wash); }
 [data-season-layout="receiver"] tbody th { background: transparent; }
 [data-season-layout="receiver"] .primary { background: var(--season-brand); color: #fff; border-color: var(--season-brand); }
 [data-season-layout="receiver"] .primary:hover { background: var(--season-deep); }
+[data-season-layout="receiver"] button.primary:disabled { background: var(--wash); color: var(--muted); border-color: var(--season-control); opacity: 1; }
 [data-season-layout="receiver"] .text-button { background: transparent; }
 [data-season-layout="receiver"] :focus-visible { outline-color: var(--rust); }
 [data-season-layout="receiver"] .side { border-color: var(--season-control); }

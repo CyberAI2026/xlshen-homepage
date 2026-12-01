@@ -99,3 +99,30 @@ main section[id]{scroll-margin-top:12px}
 .distribution-bars i{flex:1;height:calc(var(--count) * 100% / 12);background:var(--green);border-radius:2px 2px 0 0}
 .distribution-figure p{margin:.8rem 0 0;font-size:.88rem;line-height:1.65;color:var(--muted)}
 @media(max-width:760px){.lesson-hero .hero-grid{grid-template-columns:minmax(0,1fr);gap:1.4rem}.cover-actions .secondary{margin:0}.distribution-pair{margin-top:.85rem}}
+
+#reading .reading-group {
+  margin: 1.8rem 0 .35rem;
+  font: 650 1.25rem/1.5 var(--serif);
+}
+#reading .reading-list {
+  margin: 0;
+}
+#reading .reading-list li {
+  display: block;
+  padding: 1rem 0;
+}
+#reading .reading-list h4 {
+  margin: .2rem 0;
+  font: 650 1.08rem/1.55 var(--serif);
+  color: var(--ink);
+}
+#reading .reading-list p:not(.reading-source) {
+  max-width: 58rem;
+}
+#reading .reading-list a {
+  display: inline-block;
+  margin-top: .25rem;
+  overflow-wrap: anywhere;
+  font-size: .9rem;
+  line-height: 1.5;
+}
