@@ -4055,7 +4055,7 @@
     "date": "2016-11-01",
     "date_label": "2016.11.01",
     "role": "",
-    "detail": "沈校亮在武汉大学第八届青年教师教学竞赛决赛中讲授“免费商业模式”，获三等奖。",
+    "detail": "沈校亮在武汉大学第八届青年教师教学竞赛决赛中获三等奖。",
     "sources": [
       {
         "label": "武汉大学经济与管理学院 · 报道",
@@ -4255,8 +4255,8 @@
     "detail": "沈校亮获武汉大学 2015–2016 学年首届本科优秀教学业绩奖。",
     "sources": [
       {
-        "label": "武汉大学 · 获奖信息",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376096/list/index.htm"
+        "label": "武汉大学 · 2015–2016 学年本科优秀教学业绩奖评选公示",
+        "url": "https://www.whu.edu.cn/info/5231/226664.htm"
       }
     ]
   },
@@ -4580,10 +4580,6 @@
       {
         "label": "武汉大学经管学院教学贡献院长奖荣誉证书",
         "url": "assets/whu-ems-deans-teaching-contribution-2015.png"
-      },
-      {
-        "label": "武汉大学 · 获奖信息",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376096/list/index.htm"
       }
     ]
   },
@@ -4956,15 +4952,15 @@
     "id": "early-teaching-paper-2013",
     "category": "teaching",
     "subcategory": "教学获奖",
-    "title": "获武汉大学优秀教学研究论文一等奖",
+    "title": "获武汉大学2013年度优秀教学研究论文一等奖",
     "date": "2013",
     "date_label": "2013",
     "role": "",
-    "detail": "沈校亮获武汉大学优秀教学研究论文一等奖（排名第一）。",
+    "detail": "沈校亮的论文获武汉大学2013年度优秀教学研究论文一等奖。",
     "sources": [
       {
-        "label": "武汉大学 · 获奖信息",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376096/list/index.htm"
+        "label": "武汉大学经济与管理实验教学中心 · 2013年度优秀教学研究论文名单",
+        "url": "https://emlab.whu.edu.cn/info/1056/2124.htm"
       }
     ]
   },

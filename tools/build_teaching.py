@@ -21,7 +21,7 @@ TEACHING_PAPERS = {
     'pub-21f2a01f808ceb': '研究学生使用即时通信工具开展小组项目讨论的集体意愿。',
 }
 TEACHING_PAPER_AWARDS = {
-    'pub-8960b2ab15d69d': '本论文获武汉大学2013年度优秀教学研究论文一等奖。',
+    'pub-8960b2ab15d69d': ('early-teaching-paper-2013', '本论文获武汉大学2013年度优秀教学研究论文一等奖。'),
 }
 TEACHING_ACTIVITIES = (
     'liu-linyao-phd-defence-2026',
@@ -133,10 +133,12 @@ def teaching_research(site, by_id):
         anchor = 'teaching-study-eait' if rid == 'pub-39d2a0baefd7e3' else f'teaching-study-{rid}'
         item = papers[rid].replace(f'id="paper-{rid}"', f'id="{anchor}"', 1)
         notes = f'<p>{escape(TEACHING_PAPERS[rid])}</p>'
-        if rid in TEACHING_PAPER_AWARDS:
-            notes += f'<p>{escape(TEACHING_PAPER_AWARDS[rid])}</p>'
-        item = item.replace('<p class="source-address">', notes + '<p class="source-address">', 1)
         link = f'<a class="source" href="research.html#paper-{rid}">查看科研论文条目</a>'
+        if rid in TEACHING_PAPER_AWARDS:
+            award_id, award_note = TEACHING_PAPER_AWARDS[rid]
+            notes += f'<p>{escape(award_note)}</p>'
+            link += ' ' + source_links(by_id[award_id]['sources'], css_class='source')
+        item = item.replace('<p class="source-address">', notes + '<p class="source-address">', 1)
         end = item.rindex('</p>')
         publications.append((row['date'], item[:end] + ' ' + link + item[end:]))
 
