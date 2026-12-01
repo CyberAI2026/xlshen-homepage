@@ -10,6 +10,7 @@ import stat
 import zipfile
 
 from archive_labels import TAGS, tag_link
+from build_conference_bibliography import build_conference_bibliography
 from build_facts import build_facts, load_records
 from build_links import set_link_targets
 from build_news import CONFERENCE_TYPES, HISTORY, LAST_HISTORICAL_YEAR, ORAL_ACCEPTANCE, PAPER_TYPES, build_news
@@ -198,6 +199,7 @@ def build():
     build_news(ROOT / 'site', archive_entries(ROOT / 'site' / 'research.html'))
     build_teaching(ROOT / 'site')
     build_facts(ROOT / 'site')
+    build_conference_bibliography(ROOT / 'site')
     validate_archive(ROOT / 'site')
     build_search(ROOT / 'site')
     files = public_files(ROOT / 'site')

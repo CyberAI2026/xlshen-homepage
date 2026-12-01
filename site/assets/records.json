@@ -2066,7 +2066,7 @@
     "sources": [
       {
         "label": "《情报学报》· 会议综述参考文献第48条",
-        "url": "https://qbxb.istic.ac.cn/EN/10.3772/j.issn.1000-0135.2025.03.009"
+        "url": "https://qbxb.istic.ac.cn/EN/abstract/abstract885.shtml"
       }
     ]
   },
@@ -5730,6 +5730,22 @@
       {
         "label": "武汉大学信息管理学院 · 《出版科学》获湖北省期刊发展扶持资金报道",
         "url": "https://sim.whu.edu.cn/info/2236/110472.htm"
+      }
+    ]
+  },
+  {
+    "id": "sim-he-guoxiu-peer-review-forum-2026",
+    "category": "service",
+    "subcategory": "学术讲座",
+    "title": "主持贺国秀博士“大语言模型论文评审的比较范式”讲座",
+    "date": "2026-01-08",
+    "date_label": "2026年1月8日",
+    "role": "讲座主持人",
+    "detail": "2026年1月8日，沈校亮主持武汉大学信息管理学院期刊与学术交流中心主办的“珞珈信管·前沿论坛”首期线上讲座，为“珞珈信管”系列学术活动总第五期。华东师范大学贺国秀博士以《从孤立打分到相对判断：大语言模型论文评审的比较范式》为题作报告，介绍如何让大语言模型在同一评审情境中比较论文的质量与创新性。交流环节讨论了仿真研究的效度，以及智能评审与人工评审如何协作。来自高校和科研机构的近300名师生在线参加。",
+    "sources": [
+      {
+        "label": "武汉大学信息管理学院期刊与学术交流中心 · 讲座纪要",
+        "url": "https://mp.weixin.qq.com/s/KcQggQdiY0DBKPcItIzIew"
       }
     ]
   }
