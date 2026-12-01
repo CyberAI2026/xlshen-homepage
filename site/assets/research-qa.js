@@ -4,7 +4,7 @@
   const empty = find('empty'), send = find('send');
   const usage = find('usage');
   if (usage) {
-    fetch('/api/research-qa/health').then(response => response.ok ? response.json() : null).then(service => {
+    fetch('/api/research-qa').then(response => response.ok ? response.json() : null).then(service => {
       const limit = service?.dailyQuestionLimit;
       if (Number.isSafeInteger(limit) && limit > 0) {
         usage.textContent = `同一 IP 每天最多提问 ${limit} 次，北京时间零点重置。`;
