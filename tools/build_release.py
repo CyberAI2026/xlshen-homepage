@@ -148,6 +148,25 @@ def public_files(site):
     return files
 
 
+SEASON_ASSETS = ('assets/season.js', 'assets/season.css')
+
+
+def add_season_theme(page_name, source):
+    """Run the date selection before first paint; load palette overrides last."""
+    layout = {'information-reception-lab.html': 'receiver',
+              'reception-comparison.html': 'comparison'}.get(page_name)
+    if layout and 'data-season-layout=' not in source:
+        source = source.replace('<html ', f'<html data-season-layout="{layout}" ', 1)
+    if 'src="assets/season.js' not in source:
+        charset = re.search(r'<meta\s+charset=[^>]+>', source, re.I)
+        if not charset:
+            raise ValueError(f'Missing charset declaration in {page_name}')
+        source = source[:charset.end()] + '<script src="assets/season.js"></script>' + source[charset.end():]
+    if 'href="assets/season.css' not in source:
+        source = source.replace('</head>', '<link rel="stylesheet" href="assets/season.css"></head>', 1)
+    return source
+
+
 def build_offline_lab(site):
     """Keep the existing student download usable without a web server."""
     main = (site / 'information-reception-lab.html').read_text(encoding='utf-8')
@@ -161,10 +180,11 @@ def build_offline_lab(site):
         entries = {entry_name: main.encode('utf-8')}
         annex = (site / 'reception-comparison.html').read_text(encoding='utf-8')
         entries['reception-comparison.html'] = annex.replace('information-reception-lab.html', entry_name).encode('utf-8')
-        for filename in ('receiver-lab.css', 'receiver-lab.js', 'receiver-import.js', 'receiver-xlsx.js'):
-            path = 'assets/' + filename
-            entries[entry_name] = re.sub(re.escape(path.encode()) + rb'\?v=[a-z0-9]+', path.encode(), entries[entry_name])
+        for path in ('assets/receiver-lab.css', 'assets/receiver-lab.js',
+                     'assets/receiver-import.js', 'assets/receiver-xlsx.js', *SEASON_ASSETS):
             entries[path] = (site / path).read_bytes()
+        for html in (entry_name, 'reception-comparison.html'):
+            entries[html] = re.sub(rb'(assets/[^"\s?]+)\?v=[a-z0-9]+', rb'\1', entries[html])
         for name, content in sorted(entries.items()):
             entry = zipfile.ZipInfo(name, (1980, 1, 1, 0, 0, 0))
             archive.writestr(entry, content, zipfile.ZIP_DEFLATED, compresslevel=9)
@@ -220,7 +240,7 @@ def version_page_assets(files):
     """Refresh browser cache keys for shared code and public certificates."""
     versioned = ['assets/site.css', 'assets/archive.js', 'assets/site-search.css', 'assets/site-search.js',
                  'assets/research-qa.css', 'assets/research-qa.js', 'assets/receiver-lab.css',
-                 'assets/receiver-lab.js', 'assets/receiver-xlsx.js', 'assets/receiver-import.js']
+                 'assets/receiver-lab.js', 'assets/receiver-xlsx.js', 'assets/receiver-import.js', *SEASON_ASSETS]
     versioned.extend(name for name in files
                      if Path(name).parent.as_posix() == 'assets'
                      and Path(name).suffix.lower() in {'.pdf', '.png', '.webp'})
@@ -240,7 +260,7 @@ def version_page_assets(files):
     for name in sorted(PAGES):
         page = files[name]
         source = page.read_text(encoding='utf-8')
-        updated = asset_urls.sub(with_version, source)
+        updated = asset_urls.sub(with_version, add_season_theme(name, source))
         if updated != source:
             page.write_text(updated, encoding='utf-8')
 
