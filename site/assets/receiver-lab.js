@@ -8,12 +8,13 @@
   const datasets = new Map();
   const simulations = [];
   let exampleResult = '';
+  let returningResult = '';
   const savedFollowups = [];
   const followup = window.createReceiverFollowup(el('followup'), record => {
     if (!savedFollowups.includes(record)) savedFollowups.push(record);
     window.ReceiverFindings.refreshNotes();
   });
-  window.ReceiverFindings.setExtraNotes(() => [exampleResult, ...savedFollowups, ...simulations].filter(Boolean));
+  window.ReceiverFindings.setExtraNotes(() => [exampleResult, returningResult, ...savedFollowups, ...simulations].filter(Boolean));
   const fmt = n => n.toLocaleString('zh-CN');
   const pct = x => x == null ? '—' : (100*x).toFixed(1)+'%';
   const decimal = x => x == null ? '—' : x.toFixed(3);
@@ -96,36 +97,6 @@
     summaries.forEach((a,i)=>{const row=document.createElement('tr');addCells(row,[metrics[i],a.median==null?'—':fmt(a.median)+' '+units[i],pct(a.share),decimal(a.gini)]);body.append(row);});
   }
 
-  function showBreadth(students) {
-    const groups = [
-      {label:'0 项', count:0}, {label:'1–9 项', count:0},
-      {label:'10–19 项', count:0}, {label:'20 项及以上', count:0}
-    ];
-    for (const row of students) {
-      const breadth = row[2];
-      const group = breadth === 0 ? 0 : breadth < 10 ? 1 : breadth < 20 ? 2 : 3;
-      groups[group].count += 1;
-    }
-    const chart = el('cohort-bars');
-    chart.replaceChildren();
-    const largest = Math.max(...groups.map(group => group.count));
-    for (const {label, count} of groups) {
-      const item = document.createElement('div');
-      item.className = 'bar-row';
-      const name = document.createElement('span');
-      name.textContent = label;
-      const rail = document.createElement('span');
-      rail.className = 'bar-rail';
-      const bar = document.createElement('span');
-      bar.style.width = (100 * count / largest) + '%';
-      rail.append(bar);
-      const value = document.createElement('b');
-      value.textContent = fmt(count) + ' 人';
-      item.append(name, rail, value);
-      chart.append(item);
-    }
-  }
-
   async function loadCohort(){
     window.ReceiverFindings.update(selection());
     try {
@@ -137,20 +108,46 @@
         if(!response.ok)throw new Error();
         cohort=await response.json();
       }
-      showBreadth(cohort.students);
       datasets.set('oulad',{students:cohort.students,label:'开放大学 BBB 2013J',denominator:'完整在课名单',population:'英国开放大学 BBB 2013J，同一批学生在前八周持续注册在课。'});
       render();
-    } catch {el('cohort-bars').textContent='课程记录暂未载入，请刷新后查看人数分布。';if(el('dataset').value==='oulad')el('dataset-note').textContent='课程数据暂未载入，请刷新页面重试，也可在下方导入自己的记录。';}
+    } catch {if(el('dataset').value==='oulad')el('dataset-note').textContent='课程数据暂未载入，请刷新页面重试，也可在下方导入自己的记录。';}
   }
 
+  function readersAcrossPosts(table) {
+    const posts = Array.from(table.tBodies[0].rows);
+    const counts = new Map();
+    for (const row of posts) {
+      const names = new Set(row.cells[1].textContent.trim().split('、'));
+      for (const name of names) counts.set(name, (counts.get(name) || 0) + 1);
+    }
+    const regulars = [...counts.keys()].filter(name => counts.get(name) === posts.length);
+    const total = [...counts.values()].reduce((sum, value) => sum + value, 0);
+    const share = regulars.length * posts.length / total;
+    return {counts, regulars, posts: posts.length, total, share};
+  }
+  const firstMonth = readersAcrossPosts(el('reader-month-one'));
   document.querySelectorAll('input[name="example-reader"]').forEach(option => {
     option.addEventListener('change', () => {
-      const correct = option.value === '小周';
-      const answer = correct ? '猜对了。' : '再数一数不同的字母。';
-      el('example-note').textContent = answer + '小林点了四次，打开的是同一项资料。小周点了三次，却接触了三项。小吴也是班里的一员，接触量记为零。按每人打开的不同资料数相加，全班一共是五次，小周一个人就占了三次。';
-      exampleResult = '辨认指标：我选了' + option.value + '。小林点击次数最多（4 次），小周打开的资料种类最多（3 项），小吴计入名册（0 项）。';
+      const {counts, regulars, posts, total, share} = firstMonth;
+      const occasional = [...counts.values()].filter(count => count === 1).length;
+      const lead = Number(option.value) === regulars.length ? '对。' : '沿着每份名单找一遍。';
+      exampleResult = '公众号教学示例，第一个月：' + regulars.join('和') + '各读了 ' + posts +
+        ' 篇，' + counts.size + ' 位读者中有 ' + occasional + ' 位只读了一篇。合计 ' + total +
+        ' 次阅读（按人、按篇去重），其中 ' + (regulars.length * posts) + ' 次来自这两位常读者，占 ' +
+        Math.round(100 * share) + '%。';
+      el('example-note').textContent = lead + exampleResult;
       window.ReceiverFindings.refreshNotes();
     });
+  });
+  el('reader-check-return').addEventListener('click', () => {
+    const next = readersAcrossPosts(el('reader-month-two'));
+    const former = firstMonth.regulars.map(name => name + '读了 ' + (next.counts.get(name) || 0) + ' 篇');
+    const both = next.regulars.filter(name => firstMonth.regulars.includes(name));
+    returningResult = '公众号教学示例，第二个月：' + former.join('，') + '。这个月篇篇都读的是' +
+      next.regulars.join('和') + '，合计占当月阅读的 ' + Math.round(100 * next.share) +
+      '%。两个月的份额一样，连续两个月篇篇都读的只有' + both.join('、') + '。';
+    el('reader-return-note').textContent = returningResult;
+    window.ReceiverFindings.refreshNotes();
   });
   for(const id of ['dataset','window','metric','denominator'])el(id).addEventListener('change',render);
 
@@ -230,11 +227,12 @@
   simulate();
 
   const questions = [
-    ['只有十篇推送各自的阅读总量，能回答“少数关注者是否读得更多”吗？',
-      [['能，直接把最热门的两篇加起来。','这样得到两篇文章的份额。同一总量可能来自许多人各读一篇，也可能来自少数人读了很多篇。'],
-       ['还需要按人关联的打开记录和关注者名单。','对。有了人、文章和时间，才能逐人去重，并把观察窗口内零打开的人计入。']],1],
-    ['甲打开同一篇文章十次，乙各打开十篇一次。比较接触范围，应怎样计数？',
-      [['甲 1 篇，乙 10 篇。','对。按人去重后保留十次访问背后的资源差别。'],['两人都是 10 篇。','这描述了访问频次。要比较接触范围，需要在每个人的记录中去重。']],0],
+    ['要研究一个公众号当月的实际读者，应把哪些人列进来？',
+      [['这个号的所有关注者。','关注者中有人当月没有打开，转发也会带来其他读者。关注者名单可以用于研究订阅人群。'],
+       ['当月打开过该号当月文章的人，包括从转发链接进入的人。','对。用匿名读者编号串起同一人的记录，就能数他打开过几篇。']],1],
+    ['两个公众号每篇的阅读人数一样，两个号的常读者比例会一样吗？',
+      [['要把每个号多篇文章的读者名单连起来比较。','对。同样的阅读人数，可能由同一批人持续贡献，也可能每篇都换了一批人。'],
+       ['只要每篇阅读人数一样，常读者比例就相同。','先看同一批名字是否跨篇出现。每篇的人数没有给出名单之间的重合程度。']],0],
     ['前 20% 的读者贡献了 60% 的接触数。这个结果支持哪项判断？',
       [['这个人群在该时段的接触量较集中。','对。60% 高于均匀分配下的 20%。扩大到其他人群或时间，需要另行检验。'],['已经证实接收者普遍遵循二八定律。','本次观察值为 60%。不同人群、时段和接收指标还需分别测量。']],0],
     ['一组人连续两期都读得较多。怎样进一步检验累积优势？',

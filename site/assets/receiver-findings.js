@@ -1,11 +1,6 @@
 'use strict';
 window.ReceiverFindings = (() => {
   const windows = ['第 1–4 周', '第 5–8 周', '第 1–8 周'];
-  const choices = {
-    clicks: '总点击次数更集中',
-    resources: '不同资源数更集中',
-    tie: '两项的份额相同'
-  };
   const byDataset = new WeakMap();
   const attempts = [];
   const observations = new Set();
@@ -17,19 +12,18 @@ window.ReceiverFindings = (() => {
   const el = id => document.getElementById(id);
   const fmt = n => n.toLocaleString('zh-CN');
 
-  function compare(summaries) {
-    const clicks = summaries[0], resources = summaries[2];
-    if (!clicks.n) return {text:'该时段与人群中没有接收者，两项份额均无定义。'};
-    if (!clicks.total || !resources.total) {
-      const missing = !clicks.total && !resources.total ? '两项总量都为零' :
-        (!clicks.total ? '总点击次数为零' : '不同资源数的总和为零');
-      return {text:missing+'，无法用前 20% 份额判断哪项更集中。'};
-    }
-    const c = (100 * clicks.share).toFixed(1), r = (100 * resources.share).toFixed(1);
-    const verdict = Number(c) > Number(r) ? 'clicks' : Number(c) < Number(r) ? 'resources' : 'tie';
-    const statement = verdict === 'tie' ? '两项在这个精度下相同' : choices[verdict];
-    return {verdict, text:'分别按两项指标排序，前 '+fmt(clicks.k)+' 人占总点击次数的 '+c+
-      '%，占不同资源数合计的 '+r+'%。'+statement+'。两次排名靠前的可以是不同的人。'};
+  function breadthResult(summary) {
+    if (!summary.n) return '这个时段没有符合条件的接收者。';
+    if (!summary.total) return '这组记录的资料接触量为零，前两成人的份额无定义。';
+    const baseline = 100 * summary.k / summary.n;
+    const share = 100 * summary.share;
+    const distribution = Math.abs(share - baseline) < 1e-9 ?
+      '人人接触的资料数相同。' : '这组人占的接触份额高于他们的人数占比。';
+    const interpretation = summary.k === summary.n ?
+      '样本只有一人。' : distribution;
+    return '按每人打开的不同资料数排名，前 ' + fmt(summary.k) + ' 人占人数的 ' +
+      baseline.toFixed(1) + '%，合计接触 ' + fmt(summary.cumulative[summary.k]) + ' 人项，占全部 ' +
+      fmt(summary.total) + ' 人项的 ' + share.toFixed(1) + '%。' + interpretation;
   }
 
   function contextFor(selection) {
@@ -46,27 +40,26 @@ window.ReceiverFindings = (() => {
       entry.contexts.set(key,{
         scope:entry.label+' · '+windows[w]+' · '+(active ? '本时段有记录者' : data.denominator)+
           '（'+fmt(summaries[0].n)+' 人）',
-        choice:'', reason:'', percent:'', invalidPercent:false, attempt:null
+        reason:'', percent:'', attempt:null
       });
     }
     return entry.contexts.get(key);
   }
 
   function predictionText(attempt) {
-    return '我的预测：'+choices[attempt.choice]+'。'+
-      (attempt.percent !== '' ? '按不同资源数排名，前两成人约占 '+attempt.percent+'%。' : '')+
-      (attempt.reason ? '理由：'+attempt.reason : '');
+    return '我的预测：接触不同资料最多的前两成人，占资料接触量的 '+attempt.percent+'%。'+
+      (attempt.reason ? '我的理由是'+attempt.reason+'。' : '');
   }
 
   function percentFeedback(guess, resources) {
     if (guess === '') return '';
-    if (!resources.n || !resources.total) return '本次资源数份额无定义，无法计算预测与实测的差。';
+    if (!resources.total) return '';
     const measured = 100 * resources.share;
     const difference = Number(guess) - measured;
     const gap = Math.abs(difference);
     const precision = gap < 1e-9 ? '与实测一致' :
       '比实测'+(difference > 0 ? '高' : '低')+(gap < 0.05 ? '不到 0.1' : ' '+gap.toFixed(1))+' 个百分点';
-    return '不同资源数的份额：你猜 '+guess+'%，实测 '+measured.toFixed(1)+'%，'+precision+'。';
+    return '你预测的 '+guess+'% '+precision+'。';
   }
 
   function otherNotes() {
@@ -104,16 +97,12 @@ window.ReceiverFindings = (() => {
   function showPrediction() {
     const attempt = current?.attempt;
     el('finding-evidence').hidden = !attempt;
-    el('finding-choice').disabled = !current || !!attempt;
     el('finding-reason').disabled = !current || !!attempt;
     el('finding-percent').disabled = !current || !!attempt;
-    el('finding-choice').value = current?.choice || '';
     el('finding-reason').value = current?.reason || '';
     el('finding-percent').value = current?.percent || '';
-    if (current) current.invalidPercent = !el('finding-percent').validity.valid;
-    el('finding-percent-error').textContent = current?.invalidPercent ? '请输入 0 到 100 之间的数，或留空。' : '';
+    validateGuess();
     el('finding-reveal').hidden = !!attempt;
-    el('finding-reveal').disabled = !current?.choice || current.invalidPercent;
     el('finding-restart').hidden = !attempt;
     el('finding-capture').hidden = !attempt;
     if (selected) el('finding-capture').textContent = '记下“'+['总点击次数','活跃天数','不同资源数'][selected.m]+'”这组观察';
@@ -121,12 +110,19 @@ window.ReceiverFindings = (() => {
     el('finding-verdict').textContent = attempt?.result || '';
   }
 
+  function validateGuess() {
+    const field = el('finding-percent');
+    const invalid = !field.validity.valid;
+    el('finding-percent-error').textContent = invalid && (field.value !== '' || field.validity.badInput)
+      ? '请输入 0 至 100 之间的数。' : '';
+    el('finding-reveal').disabled = !current || invalid;
+  }
+
   function reveal() {
-    if (!current?.choice || current.invalidPercent || current.attempt || !selected) return;
-    const observed = compare(selected.summaries);
-    const match = !observed.verdict ? '' : observed.verdict === current.choice ? '两项份额的大小关系符合你的预测。' : '两项份额的大小关系与你的预测不同。';
-    const attempt = {scope:current.scope, choice:current.choice, reason:current.reason.trim(),
-                     percent:current.percent, result:observed.text+match+percentFeedback(current.percent,selected.summaries[2]),
+    if (!current || current.attempt || !selected || !el('finding-percent').validity.valid) return;
+    const resources = selected.summaries[2];
+    const attempt = {scope:current.scope, reason:current.reason.trim(),
+                     percent:current.percent, result:breadthResult(resources) + percentFeedback(current.percent, resources),
                      explanation:''};
     current.attempt = attempt;
     attempts.push(attempt);
@@ -177,22 +173,14 @@ window.ReceiverFindings = (() => {
   function mount() {
     if (mounted) return;
     el('finding-prediction').innerHTML = `
-      <label>分别按总点击次数和不同资源数给人排名，前 20% 的人会在哪个指标上占更大的份额？
-        <select id="finding-choice">
-          <option value="">请选择你的预测</option>
-          <option value="clicks">总点击次数更集中</option>
-          <option value="resources">不同资源数更集中</option>
-          <option value="tie">两项的份额相同</option>
-        </select>
-      </label>
-      <label>我猜打开资料种类最多的两成人，合计占全班资料接触量的百分之几？（选填）
-        <input id="finding-percent" type="number" min="0" max="100" step="any" placeholder="0 到 100" aria-label="我预测的不同资源数份额（%）">
+      <label>你的预测：打开不同资料最多的两成人，合计占全部资料接触量的百分之几？
+        <input id="finding-percent" type="number" min="0" max="100" step="any" required placeholder="输入 0 至 100 之间的数" aria-label="我预测的资料接触份额（%）" aria-describedby="finding-percent-error">
       </label>
       <p id="finding-percent-error" role="status"></p>
-      <label>预测理由（选填）<input id="finding-reason" type="text" placeholder="你觉得反复打开同一项资源会有什么影响？"></label>
+      <label>预测理由（选填）<input id="finding-reason" type="text" placeholder="你觉得班里的接触量会接近均分，还是集中在一部分同学身上？"></label>
       <div class="actions"><button type="button" id="finding-reveal" disabled>记下预测，看结果</button>
       <button type="button" id="finding-restart" hidden>再做一次</button></div>
-      <p class="method">两项各自排名，人数均向上取整。按显示到小数点后一位的百分比比较。</p>
+      <p class="method">一个人接触一项资料，计为一人项。前两成的人数向上取整。</p>
       <p id="finding-verdict" role="status" aria-live="polite"></p>
       <button type="button" id="finding-capture" hidden>记下当前指标</button>
       <span id="finding-capture-status" role="status"></span>`;
@@ -202,21 +190,14 @@ window.ReceiverFindings = (() => {
         <label id="finding-record-select" hidden>选择要解释的一次实验<select id="finding-attempt"></select></label>
         <p id="finding-final-scope" class="method"></p>
         <p id="finding-final-prediction"></p><p id="finding-final-compare"></p>
-        <label>我的解释<textarea id="finding-explanation" rows="3" placeholder="这两个份额告诉你，这群人的接收行为有什么特点？"></textarea></label>
+        <label>我的解释<textarea id="finding-explanation" rows="3" placeholder="根据你算出的份额，接触量怎样分布在人群中？还需要哪些记录来判断谁在持续接收？"></textarea></label>
       </div>
       <div id="finding-notes-area" hidden><h3>我记下的其他观察</h3><ul id="finding-notes"></ul></div>
       <div class="actions"><button type="button" id="finding-export" disabled>导出实验结论</button></div>`;
-    el('finding-choice').addEventListener('change',event => {
-      if (current && !current.attempt) current.choice = event.target.value;
-      el('finding-reveal').disabled = !current?.choice || current.invalidPercent;
-    });
-    el('finding-percent').addEventListener('input',event => {
+    el('finding-percent').addEventListener('input', event => {
       if (!current || current.attempt) return;
-      const field = event.target;
-      current.percent = field.value;
-      current.invalidPercent = !field.validity.valid;
-      el('finding-percent-error').textContent = current.invalidPercent ? '请输入 0 到 100 之间的数，或留空。' : '';
-      el('finding-reveal').disabled = !current.choice || current.invalidPercent;
+      current.percent = event.target.value;
+      validateGuess();
     });
     el('finding-reason').addEventListener('input',event => {
       if (current && !current.attempt) current.reason = event.target.value;
@@ -224,13 +205,11 @@ window.ReceiverFindings = (() => {
     el('finding-reveal').addEventListener('click',reveal);
     el('finding-restart').addEventListener('click',() => {
       if (!current) return;
-      current.choice = '';
       current.reason = '';
       current.percent = '';
-      current.invalidPercent = false;
       current.attempt = null;
       showPrediction();
-      el('finding-choice').focus();
+      el('finding-percent').focus();
     });
     el('finding-capture').addEventListener('click',captureMetric);
     el('finding-attempt').addEventListener('change',showConclusion);
