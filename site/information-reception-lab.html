@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8"><script src="assets/season.js?v=5fd63d28b842"></script><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>信息接收者分布实验室｜沈校亮 · 课程实验</title>
-<meta name="description" content="文献计量学三大定律从信息生产者和信息内容出发考察分布。把目光转向读者：一个公众号连续发文，是哪些人篇篇都看，哪些人偶尔读一篇？">
+<meta name="description" content="文献计量学三大定律从信息生产者和信息内容出发考察分布规律。当我们把目光转向读者，信息的接收又会呈现怎样的分布？在这里，你可以提出自己的猜想，用真实记录加以检验。">
 <link rel="stylesheet" href="assets/site.css?v=8d71da213e9b">
-<link rel="stylesheet" href="assets/receiver-lab.css?v=8ee01ca4dd7c">
-<script defer src="assets/receiver-xlsx.js?v=607f284b5762"></script><script defer src="assets/receiver-import.js?v=b8f5c4cf9e6b"></script><script defer src="assets/receiver-findings.js?v=d7ac475062af"></script><script defer src="assets/receiver-followup.js?v=5a112d368ca9"></script><script defer src="assets/receiver-lab.js?v=b1b985a9dab4"></script>
+<link rel="stylesheet" href="assets/receiver-lab.css?v=3db7b645041d">
+<script defer src="assets/receiver-xlsx.js?v=607f284b5762"></script><script defer src="assets/receiver-import.js?v=b8f5c4cf9e6b"></script><script defer src="assets/receiver-findings.js?v=bb9fe7c8530f"></script><script defer src="assets/receiver-followup.js?v=5a112d368ca9"></script><script defer src="assets/receiver-lab.js?v=b1b985a9dab4"></script>
 <link rel="stylesheet" href="assets/season.css?v=1d0be199f74d"></head>
 <body><a class="skip" href="#main">跳到正文</a>
 <header class="site-head">
@@ -26,28 +26,29 @@
 </header>
 <main id="main">
 <section class="lesson-hero" id="home"><div class="frame hero-grid">
-<div><p class="lab-name">信息接收者分布实验室</p>
-<h1>一个公众号连续发文，<br>谁会一篇篇跟着看？</h1>
-<p class="lead">一篇文章从朋友圈转过来，你也许读过就走。碰到一个喜欢的公众号，你也许会等它更新。一个月下来，有多少读者只看了一两篇？又有多少人几乎篇篇都看？</p>
-<a class="primary" href="#example">看这个公众号的读者记录</a> <a class="secondary" href="#question">回顾三大定律</a></div>
-<figure class="hook-figure"><figcaption>校园观察｜一个月的发文记录</figcaption>
-<p>公众号教学示例 · 虚构数据</p>
-<dl class="issue-totals"><div><dt>当月发文</dt><dd>5 篇</dd></div><div><dt>每篇读者</dt><dd>4 人</dd></div><div><dt>整月读者去重</dt><dd>10 人</dd></div></dl>
-<p class="hook-caption">每篇都有 4 位读者。他们的名字在五份阅读名单里重合了多少？</p></figure></div></section>
+<div class="receiver-cover-copy"><p class="lab-name">信息接收者分布实验室</p>
+<h1>少数人是否接收了<br>大部分信息？</h1>
+<p class="lead">少数作者发表了许多论文。当我们把目光从作者转向读者，会看到相似的分布吗？从每个人接触过多少条不同的信息入手，考察接收量怎样分布，再看换一段时间，持续接收的又是哪些人。</p>
+<div class="cover-actions"><a class="primary" href="#question">从三大定律出发</a><a class="secondary" href="#experiment">用真实数据检验</a></div></div>
+<figure class="distribution-figure" aria-describedby="distribution-key"><figcaption>同样的接收总量，两种可能的分布</figcaption>
+<div class="distribution-pair">
+<div class="distribution-option"><h3>接收量均匀</h3><div class="distribution-bars" aria-hidden="true"><i style="--count:4"></i><i style="--count:4"></i><i style="--count:4"></i><i style="--count:4"></i><i style="--count:4"></i><i style="--count:4"></i><i style="--count:4"></i><i style="--count:4"></i></div></div>
+<div class="distribution-option"><h3>接收量集中</h3><div class="distribution-bars" aria-hidden="true"><i style="--count:12"></i><i style="--count:9"></i><i style="--count:4"></i><i style="--count:3"></i><i style="--count:1"></i><i style="--count:1"></i><i style="--count:1"></i><i style="--count:1"></i></div></div>
+</div><p id="distribution-key">每根柱代表一位接收者，柱高表示接触过多少条不同的信息。两图采用相同刻度，均为示意。</p></figure></div></section>
 <nav class="lesson-map frame" aria-label="实验室目录"><a href="#question">课堂回顾</a><a href="#example">找出常读者</a><a href="#experiment">用真实数据检验</a><a href="#followup">追踪同一批人</a><a href="#lesson">我的结论</a><a href="#reading">延伸阅读</a></nav>
 <section id="question" class="frame block"><h2>课堂回顾：三大定律各自在数什么？</h2>
 <div class="law-grid">
 <article><h3>洛特卡定律</h3><p>按作者数发表的论文。在同一领域，许多作者只发表过一篇论文，能持续发表许多篇的作者只占少数。</p></article>
 <article><h3>布拉德福定律</h3><p>按期刊数同一专题的论文。少数核心期刊集中了许多篇，再找同样多的论文，往往要查更多种期刊。</p></article>
 <article><h3>齐普夫定律</h3><p>按词语数出现次数。把一份文本中的词从常见到少见排列，少数词频繁出现，许多词只出现一两次。</p></article></div>
-<div class="research-prompt"><h3>如果把读者排成一列，每人读了多少篇？</h3>
-<p>固定一个公众号和一个月，把当月打开过文章的人都列进来，包括从转发链接进入的读者。给每个人数一数，他打开过这个号当月发布的几篇不同文章。同一人重读一篇只记一篇，同一篇被两个人打开则分别记给两人。</p>
-<p>这样可以回答两个问题：少数人合计读了多少？下个月，常读的还是这些人吗？</p></div>
+<div class="research-prompt"><h3>换到接收者一侧，怎样检验猜想？</h3>
+<p>选定一个信源和一段时间。先数每个人接触过多少条不同的信息，再把人从多到少排列。同一人多次接触同一条只记一次，两个人接触同一条则各记一次。</p>
+<p>把猜想说得具体一点：如果将接收量排在前两成的人视为“少数”，他们合计的接收量会超过总量的一半吗？换一段时间，排在前面的还是同一批人吗？</p></div>
 </section>
 <section id="example" class="tint"><div class="frame block">
 <p class="step-label">练习一 · 找出公众号的常读者</p>
 <h2>五篇推送，哪些名字篇篇都出现？</h2>
-<p>“校园观察”每月发五篇文章。下面每个名字代表一位实际打开过当篇文章的读者。先从第一篇往下找，再算算这些常读者贡献了多大份额。这里用“打开过”观察接触行为。</p>
+<p>先用一个虚构的校园公众号练习。“校园观察”这个月发了五篇文章，表中列出每篇的实际读者，包括从转发链接进入的人。沿着五份名单往下找，哪些人经常出现？他们合计读了多少篇？</p>
 <div class="example-grid"><div class="panel"><table id="reader-month-one"><caption>第一个月 · 每篇文章的匿名读者</caption><thead><tr><th scope="col">推送</th><th scope="col">读者</th></tr></thead><tbody>
 <tr><th scope="row">食堂的夜宵</th><td>小林、小周、小陈、小许</td></tr>
 <tr><th scope="row">校园里的老树</th><td>小林、小周、小陈、小何</td></tr>
@@ -113,7 +114,7 @@
   <p role="status" data-followup="status"></p>
 </section>
 
-<section id="lesson" class="frame block"><h2>我的实验结论</h2><p>把两个发现连起来：接触量集中到了什么程度？持续接触同一信源的又是哪些人？</p><div id="finding-conclusions"></div></section><section class="frame block optional" id="simulate"><details><summary>分布模拟：什么机制可能产生接收差距？</summary>
+<section id="lesson" class="frame block"><h2>我的实验结论</h2><p>回到开头的猜想。前两成人的接收份额是多少？这个比例超过一半了吗？再对照两个时段的记录，看看持续接收的又是哪些人。</p><div id="finding-conclusions"></div></section><section class="frame block optional" id="simulate"><details><summary>分布模拟：什么机制可能产生接收差距？</summary>
 <p class="section-lead">在模拟中，100 人都有机会接触每篇文章。每篇恰好由 20 位不同的人打开。改变谁更容易打开下一篇，再看接收篇数怎样分布。</p>
 <div class="workbench"><div class="sim-controls"><label>谁更容易打开下一篇？<select id="sim-rule"><option value="equal">每个人机会相同</option><option value="interest">固定的一组读者兴趣更强</option><option value="advantage">先前打开越多，越容易再次打开</option></select></label>
 <label>总共推送多少篇？<select id="sim-posts"><option value="10">10 篇</option><option value="30" selected>30 篇</option><option value="60">60 篇</option></select></label>

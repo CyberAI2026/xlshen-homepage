@@ -16,13 +16,21 @@ window.ReceiverFindings = (() => {
     if (!summary.n) return '这个时段没有符合条件的接收者。';
     if (!summary.total) return '这组记录的资料接触量为零，前两成人的份额无定义。';
     const baseline = 100 * summary.k / summary.n;
+    const topTotal = summary.cumulative[summary.k];
     const share = 100 * summary.share;
-    const distribution = Math.abs(share - baseline) < 1e-9 ?
-      '人人接触的资料数相同。' : '这组人占的接触份额高于他们的人数占比。';
-    const interpretation = summary.k === summary.n ?
-      '样本只有一人。' : distribution;
+    let interpretation;
+    if (summary.k * 2 >= summary.n) {
+      interpretation = '取整后这一组已达到总人数的一半或更多。要检验关于少数人的猜想，可以扩大样本。';
+    } else if (topTotal > summary.total - topTotal) {
+      interpretation = '在这个人群和时段，排在前面的少数人接触了大部分信息。';
+    } else if (topTotal === summary.total - topTotal) {
+      interpretation = '在这个人群和时段，两组接触的信息各占一半。';
+    } else {
+      interpretation = '在这个人群和时段，其余 ' + fmt(summary.n - summary.k) +
+        ' 人合计占 ' + (100 - share).toFixed(1) + '%，接触了大部分信息。';
+    }
     return '按每人打开的不同资料数排名，前 ' + fmt(summary.k) + ' 人占人数的 ' +
-      baseline.toFixed(1) + '%，合计接触 ' + fmt(summary.cumulative[summary.k]) + ' 人项，占全部 ' +
+      baseline.toFixed(1) + '%，合计接触 ' + fmt(topTotal) + ' 人项，占全部 ' +
       fmt(summary.total) + ' 人项的 ' + share.toFixed(1) + '%。' + interpretation;
   }
 
