@@ -75,7 +75,7 @@
     "date": "2026-11-22",
     "date_label": "2026年11月22日",
     "role": "原论文第一作者",
-    "detail": "沈校亮、吴忧、孙永强合著的《信息素养对网络谣言验证的组合效应和动态影响：基于三期混合研究的实证分析》已在“科创中国”平台双语发布。中文原文刊于《图书情报知识》2025年第5期。",
+    "detail": "截至2026年11月22日，沈校亮、吴忧、孙永强合著的《信息素养对网络谣言验证的组合效应和动态影响：基于三期混合研究的实证分析》已在“科创中国”平台双语发布。",
     "sources": [
       {
         "url": "https://castsycb.cbpt.cnki.net/#/article-detail?id=TSQC202505009",
@@ -1754,7 +1754,7 @@
     "date_label": "2024年8月20日",
     "title": "接受长江云新闻采访，谈网络信息治理与人工智能风险",
     "role": "",
-    "detail": "8月20日，长江云新闻发布对沈校亮的采访。沈校亮谈到个人信息泄露、网络谣言和网络欺凌等问题，并介绍了网络信息内容治理、网络用户行为规范和人工智能风险治理等研究方向。",
+    "detail": "2024年8月20日，长江云新闻发布对沈校亮的采访。沈校亮谈到个人信息泄露、网络谣言和网络欺凌等问题，并介绍了网络信息内容治理、网络用户行为规范和人工智能风险治理等研究方向。",
     "sources": [
       {
         "url": "https://m.hbtv.com.cn/p/4463263.html",
@@ -1830,7 +1830,7 @@
     "date_label": "2024年6月24日",
     "title": "Information Matters 介绍团队的网络辟谣研究",
     "role": "",
-    "detail": "2024年6月24日，Information Matters 发布《Can Anti-Rumor Campaigns Foster Positive Behavioral Change?》，向公众介绍团队2024年发表于《Telematics and Informatics》的研究《From whispers to warriors: Public atmosphere's role in mobilizing social media users against rumors》。文章解释积极的辟谣氛围如何促使社交媒体用户认同辟谣的价值，进而主动核验信息和反驳谣言。",
+    "detail": "2024年6月24日，Information Matters 发布《Can Anti-Rumor Campaigns Foster Positive Behavioral Change?》，向公众介绍团队2024年发表的论文《From whispers to warriors: Public atmosphere's role in mobilizing social media users against rumors》。文章解释积极的辟谣氛围如何促使社交媒体用户认同辟谣的价值，进而主动核验信息和反驳谣言。",
     "sources": [
       {
         "url": "https://informationmatters.org/2024/06/can-anti-rumor-campaigns-foster-positive-behavioral-change/",
@@ -1854,7 +1854,7 @@
     "date_label": "2024年5月20日",
     "title": "在长江云新闻谈 App 个人信息保护",
     "role": "",
-    "detail": "5月20日，长江云新闻在《App乱象大调查》系列报道中刊发沈校亮的专家建议。他提出，App 收集和使用个人信息应遵循“最小必要”原则，明确告知收集范围和使用目的，并保障用户部分授权、撤回授权等权利。",
+    "detail": "2024年5月20日，长江云新闻在《App乱象大调查》系列报道中刊发沈校亮的专家建议。他提出，App 收集和使用个人信息应遵循“最小必要”原则，明确告知收集范围和使用目的，并保障用户部分授权、撤回授权等权利。",
     "sources": [
       {
         "url": "https://m.hbtv.com.cn/p/4441149.html",
@@ -1863,6 +1863,26 @@
       {
         "url": "https://img.cjyun.org/a/10008/202407/c1a99fb74be7f5c79f6b814495db0b01.jpeg",
         "label": "长江云新闻 · 专家提醒"
+      }
+    ]
+  },
+  {
+    "id": "the-academic-online-learning-2024",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2024-04-30",
+    "date_label": "2024年4月30日",
+    "title": "The Academic 介绍团队关于在线学习生态可持续发展的研究",
+    "role": "",
+    "detail": "2024年4月30日，The Academic 发布《Strengthening resilience in the online learning ecosystem》，向公众介绍团队2023年发表的论文《Building an economically sustainable online learning ecosystem with freemium model: A sequential mixed-method approach》。文章解读了学习者在免费试听中的沉浸体验和满意度如何影响他们对付费课程的预期与购买意愿，并讨论了免费与付费相结合的模式如何支持在线学习平台的可持续运营。",
+    "sources": [
+      {
+        "label": "The Academic · 文章原文",
+        "url": "https://theacademic.com/strengthening-resilience-online-learning-ecosystem/"
+      },
+      {
+        "label": "团队论文原文 · DOI",
+        "url": "https://doi.org/10.1007/s10639-023-12347-7"
       }
     ]
   },
@@ -2695,7 +2715,7 @@
     "date_label": "2022年7月14日",
     "title": "《提升农民数字素养与技能 助力数字乡村建设》发表于新华网客户端",
     "role": "第一作者",
-    "detail": "沈校亮、陈振娇、王宁宁在新华网客户端发表文章，讨论如何结合农业生产和乡村生活的实际需求开展数字技能培训，提出加强数字农具使用、农村电商和网络安全教育。",
+    "detail": "2022年7月14日，沈校亮、陈振娇、王宁宁在新华网客户端发表文章，讨论如何结合农业生产和乡村生活的实际需求开展数字技能培训，提出加强数字农具使用、农村电商和网络安全教育。",
     "sources": [
       {
         "label": "新华网客户端 · 原文截图（存档）",
@@ -4786,7 +4806,7 @@
     "category": "research",
     "subcategory": "社会影响",
     "title": "Social Commerce Questionnaire",
-    "detail": "Jun Chen、Xiao-Liang Shen。该研究量表由美国心理学会收录于 APA PsycTests。",
+    "detail": "2015年，美国心理学会将 Jun Chen 与 Xiao-Liang Shen 开发的量表收录于 APA PsycTests。",
     "sources": [
       {
         "label": "APA PsycTests · DOI",
@@ -5865,7 +5885,7 @@
     "subcategory": "社会影响",
     "date": "2026-04-17",
     "date_label": "2026年4月17日",
-    "title": "安大略省学校心理健康机构的学生教育资源引用团队研究",
+    "title": "加拿大安大略省学校心理健康机构的学生教育资源引用团队研究",
     "role": "",
     "detail": "2026年4月17日，加拿大安大略省学校心理健康机构（School Mental Health Ontario）更新学生教育资源《Mental health misinformation on social media》，援引了团队2022年发表的综述《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》。该资源结合这项研究区分蓄意散布的虚假内容和因缺少语境而产生的误导，帮助学生识别社交媒体上的心理健康错误信息。",
     "sources": [
@@ -6002,11 +6022,11 @@
     "id": "impact-fff-franchise-omnichannel",
     "category": "research",
     "subcategory": "社会影响",
-    "date": "2022-11",
-    "date_label": "2022年11月",
+    "date": "2022-11-02",
+    "date_label": "2022年11月2日",
     "title": "法国特许经营联合会的全渠道经营报告引用团队研究",
     "role": "",
-    "detail": "2022年11月，法国特许经营联合会（FFF）的《特许经营中的全渠道战略、品牌与经营诀窍管理》援引了团队2018年发表的论文《Channel integration quality, perceived fluency and omnichannel service usage: The moderating roles of internal and external usage experience》。报告参考论文对流程一致性和内容一致性的区分，分析特许经营网络如何协调后台系统，以及不同渠道的价格、商品和服务。",
+    "detail": "2022年11月2日，法国特许经营联合会（FFF）发布《特许经营中的全渠道战略、品牌与经营诀窍管理》报告。该报告援引了团队2018年发表的论文《Channel integration quality, perceived fluency and omnichannel service usage: The moderating roles of internal and external usage experience》。报告参考论文对流程一致性和内容一致性的区分，分析特许经营网络如何协调后台系统，以及不同渠道的价格、商品和服务。",
     "sources": [
       {
         "label": "报告第一分册（正文第8–9页）",
@@ -6019,6 +6039,10 @@
       {
         "label": "法国特许经营联合会 · 四分册目录",
         "url": "https://www.franchise-fff.com/services-outils/base-documentaire-fff/"
+      },
+      {
+        "label": "法国 HAL 学术档案 · 报告发布日期",
+        "url": "https://hal.science/hal-04630988"
       }
     ],
     "cited_papers": [
@@ -6175,7 +6199,7 @@
     "date_label": "2017年5月1日",
     "title": "欧盟资助的 Ps2Share 项目在共享经济隐私报告中引用团队研究",
     "role": "",
-    "detail": "2017年5月1日，欧盟“地平线2020”资助的 Ps2Share 项目公开《共享经济中的隐私》，援引了团队2015年发表的论文《Location information disclosure in location-based social network services: Privacy calculus, benefit structure, and gender differences》。报告借助这项研究讨论共享经济平台的隐私决策，说明用户披露个人信息时会权衡隐私风险与便利等收益。",
+    "detail": "2017年5月1日，欧盟“地平线2020”资助的 Ps2Share 项目发布《共享经济中的隐私》报告。该报告援引了团队2015年发表的论文《Location information disclosure in location-based social network services: Privacy calculus, benefit structure, and gender differences》。报告借助这项研究讨论共享经济平台的隐私决策，说明用户披露个人信息时会权衡隐私风险与便利等收益。",
     "sources": [
       {
         "label": "报告全文（正文第7页）",
@@ -6204,9 +6228,9 @@
     "subcategory": "社会影响",
     "date": "2016-09-20",
     "date_label": "2016年9月20日",
-    "title": "澳大利亚国际农业研究中心的农业项目报告收录团队研究",
+    "title": "澳大利亚国际农业研究中心的农业研究报告引用团队研究",
     "role": "",
-    "detail": "澳大利亚国际农业研究中心（ACIAR）的《促进有效合作与强化惠贫价值链的社会研究》项目最终报告（2016年9月20日）在参考文献和附录书目中列入了团队2010年发表的论文《Gender Differences in Intentional Social Action: We-Intention to Engage in Social Network-Facilitated Team Collaboration》。该项目研究澳大利亚与巴基斯坦的农业发展合作，探讨如何改善农业价值链与跨团队协作。",
+    "detail": "2016年9月20日，澳大利亚国际农业研究中心（ACIAR）发布《促进有效合作与强化惠贫价值链的社会研究》报告。该报告引用了团队2010年发表的论文《Gender Differences in Intentional Social Action: We-Intention to Engage in Social Network-Facilitated Team Collaboration》，并探讨了如何改善农业价值链和跨团队协作。",
     "sources": [
       {
         "label": "报告封面（发布日期）",
