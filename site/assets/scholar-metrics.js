@@ -63,11 +63,19 @@
     date.dataset.scholarDate = '';
     date.dateTime = checked;
     date.textContent = checkedText;
-    note.replaceChildren('数据来自 Google Scholar，核对日期为 ', date, '。');
-    if (annual.at(-1)[0] === Number(checked.slice(0, 4))) {
-      note.append(checked.slice(0, 4) + ' 年数据统计至核对日。');
+    note.replaceChildren('数据来自 Google Scholar，汇总指标核对日期为 ', date, '。');
+    const latestYear = annual.at(-1)[0];
+    const chartDate = archived[latestYear];
+    if (validDate(chartDate) && annual.every(([year]) => archived[year] === chartDate)) {
+      note.append('年度柱图核对日期为 ' + dateFormat.format(new Date(chartDate + 'T00:00:00Z')) + '。');
+      return;
     }
-    if (Object.keys(archived).length) note.append('较早年份保留历史记录，柱上标明核对日期。');
+    if (latestYear === Number(checked.slice(0, 4)) && !validDate(chartDate)) {
+      note.append(latestYear + ' 年数据统计至汇总指标核对日。');
+    }
+    if (annual.some(([year]) => validDate(archived[year]))) {
+      note.append('沿用历史记录的柱标有各自的核对日期。');
+    }
   }
 
   fetch('/api/scholar-metrics', { credentials: 'omit', headers: { Accept: 'application/json' } })

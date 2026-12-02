@@ -1,8 +1,8 @@
 [Unit]
-Description=Check the Google Scholar author profile daily
+Description=Check the Google Scholar author profile weekly
 
 [Timer]
-OnCalendar=*-*-* 07:20:00 Asia/Shanghai
+OnCalendar=Mon *-*-* 07:20:00 Asia/Shanghai
 RandomizedDelaySec=25min
 Persistent=true
 
