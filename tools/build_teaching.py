@@ -42,6 +42,7 @@ TEACHING_ACTIVITIES = (
 )
 ACTIVITY_DATE_RANGES = {
     'mem-assessor-training-2026': '2026年7月3日至4日',
+    'sim-dongfang-dahua-visit-2024': '6月25日至26日',
     'summer-teacher-training-2022': '2022年7月20日至8月31日',
 }
 
