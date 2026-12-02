@@ -1784,19 +1784,23 @@
   },
   {
     "id": "sim-dongfang-dahua-visit-2024",
-    "category": "service",
-    "date": "2024-06-26",
-    "title": "带领学院师生赴湖北东方大华能源集团调研",
+    "category": "teaching",
+    "subcategory": "教学报道",
+    "date": "2024-07-02",
+    "date_label": "2024年7月2日",
+    "title": "带领本科生赴襄阳开展专业认知实践",
     "role": "带队教师",
-    "detail": "6月26日，沈校亮带领武汉大学信息管理学院50余名师生走访湖北东方大华能源集团有限公司，参观数字智能展厅，了解人工智能和大数据在能源电力领域绿色低碳发展中的应用。",
+    "detail": "武汉大学信息管理学院公众号刊发襄阳“行走的课堂”报道。6月25日至26日，沈校亮与黄永、尚锦龙共同带领信息管理与信息系统专业2021级和2022级本科生赴襄阳开展专业认知实践。师生走访湖北移动襄阳云计算中心和中国·汉江（襄阳）大数据产业园，了解云计算、人工智能和大数据在通信、智慧能源与数字服务中的应用。",
     "sources": [
+      {
+        "url": "https://mp.weixin.qq.com/s/GQePGQPhmTkr7Tih35IN8Q",
+        "label": "武汉大学信息管理学院公众号 · 实践报道"
+      },
       {
         "url": "https://mp.weixin.qq.com/s/OMLw1rBKqcLpHpzwMQ58tg",
         "label": "湖北东方大华能源集团 · 调研报道"
       }
-    ],
-    "date_label": "2024年6月26日",
-    "subcategory": "活动交流"
+    ]
   },
   {
     "id": "fact-5d5e6f1975c34e",
@@ -1815,6 +1819,26 @@
       {
         "label": "SSRN · 存档",
         "url": "https://doi.org/10.2139/ssrn.4899701"
+      }
+    ]
+  },
+  {
+    "id": "changjiangyun-app-privacy-2024",
+    "category": "research",
+    "subcategory": "研究传播",
+    "date": "2024-05-20",
+    "date_label": "2024年5月20日",
+    "title": "在长江云新闻谈 App 个人信息保护",
+    "role": "",
+    "detail": "5月20日，长江云新闻在《App乱象大调查》系列报道中刊发沈校亮的专家建议。他提出，App 收集和使用个人信息应遵循“最小必要”原则，明确告知收集范围和使用目的，并保障用户部分授权、撤回授权等权利。",
+    "sources": [
+      {
+        "url": "https://m.hbtv.com.cn/p/4441149.html",
+        "label": "长江云新闻 · 报道原文"
+      },
+      {
+        "url": "https://img.cjyun.org/a/10008/202407/c1a99fb74be7f5c79f6b814495db0b01.jpeg",
+        "label": "长江云新闻 · 专家提醒"
       }
     ]
   },
