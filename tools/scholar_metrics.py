@@ -64,7 +64,15 @@ def fetch(path, limit):
         body = response.read(limit + 1)
         if len(body) > limit:
             raise ValueError("response exceeds expected size")
-        return body.decode("utf-8")
+        charset = response.headers.get_content_charset()
+        if charset:
+            return body.decode(charset)
+        try:
+            return body.decode("utf-8-sig")
+        except UnicodeDecodeError:
+            if path == "/robots.txt":
+                raise
+            return body.decode("windows-1252")
 
 
 def integer(value):
@@ -216,7 +224,7 @@ def main():
         data = extract(source, args.as_of or today)
         save(args.output, data)
         print("Verified", data["checked"], "citations", data["total"], "h-index", data["hIndex"])
-    except (URLError, OSError, ValueError, KeyError) as error:
+    except (URLError, OSError, ValueError, LookupError) as error:
         print("Snapshot retained:", error, file=sys.stderr)
         return 1
     return 0

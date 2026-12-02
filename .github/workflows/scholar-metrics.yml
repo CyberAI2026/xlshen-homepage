@@ -9,6 +9,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/scholar-metrics.yml'
+      - 'tools/scholar_metrics.py'
 
 permissions:
   contents: read
