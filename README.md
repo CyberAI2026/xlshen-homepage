@@ -50,7 +50,7 @@ python3 tools/build_release.py
 
 ## 版本备份
 
-每次向 `main` 推送更新时，GitHub 会将该次推送的最终版本保存到 `homepage-backup/` 开头的分支。引用指标自动发布时同步创建备份。备份分支名称包含 UTC 时间、运行编号和提交短哈希，最多保留最近 50 份。可在[备份分支列表](https://github.com/CyberAI2026/xlshen-homepage/branches/all?query=homepage-backup)中打开任一版本，查看当时的网页源文件和发布包。需要下载时，打开相应备份分支，选择 **Code → Download ZIP**。
+每次向 `main` 推送更新时，GitHub 会将该次推送的最终版本保存到 `homepage-backup/` 开头的分支。引用指标自动发布时同步创建备份。GitHub 还会每小时核对一次 `main` 的近期版本，补齐遗漏的备份。备份分支名称包含 UTC 时间、运行编号和提交短哈希，最多保留最近 50 份。可在[备份分支列表](https://github.com/CyberAI2026/xlshen-homepage/branches/all?query=homepage-backup)中打开任一版本，查看当时的网页源文件和发布包。需要下载时，打开相应备份分支，选择 **Code → Download ZIP**。
 
 ## 引用指标
 

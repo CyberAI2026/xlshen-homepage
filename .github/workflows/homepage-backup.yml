@@ -3,6 +3,8 @@ name: Back up the homepage
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '58 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -19,9 +21,16 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.sha }}
+          fetch-depth: ${{ github.event_name == 'schedule' && 51 || 1 }}
           sparse-checkout: /tools/backup_homepage.sh
           sparse-checkout-cone-mode: false
       - name: Save this version and keep the latest 50 backups
         env:
           GH_TOKEN: ${{ github.token }}
-        run: bash tools/backup_homepage.sh
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [[ $EVENT_NAME == schedule ]]; then
+            bash tools/backup_homepage.sh --reconcile
+          else
+            bash tools/backup_homepage.sh
+          fi

@@ -1,32 +1,59 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-sha=$(git rev-parse --verify 'HEAD^{commit}')
-created_at=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .created_at)
-timestamp=$(date -u -d "$created_at" +%Y%m%dT%H%M%SZ)
 prefix=refs/heads/homepage-backup
-snapshot="$prefix/$timestamp-$GITHUB_RUN_ID-${sha:0:12}"
+first_snapshot=60c81345e1ca52f179a2b01d3c6f8cab4507351c
 
-# An automated publication must make both refs visible together.
-refspecs=("$sha:$snapshot")
-case "${1:-}" in
-  --publish-main) refspecs+=("$sha:refs/heads/main") ;;
-  "") ;;
-  *) echo "Unknown backup option: $1" >&2; exit 2 ;;
-esac
-git push --atomic origin "${refspecs[@]}"
+list_backups() {
+  local refs tip ref pattern
+  refs=$(git ls-remote --sort=-version:refname --heads origin "$prefix/*") || return 1
+  pattern="^$prefix/[0-9]{8}T[0-9]{6}Z-[0-9]+-([0-9a-f]{12})$"
+  while read -r tip ref; do
+    [[ $ref =~ $pattern ]] || continue
+    [[ ${tip:0:12} == "${BASH_REMATCH[1]}" ]] || continue
+    printf '%s %s\n' "$tip" "$ref"
+  done <<< "$refs"
+}
 
-# List after creation so overlapping runs also count each other's snapshots.
-refs=$(git ls-remote --sort=-version:refname --heads origin "$prefix/*")
-pattern="^$prefix/[0-9]{8}T[0-9]{6}Z-[0-9]+-([0-9a-f]{12})$"
+refspecs=()
+if [[ ${1:-} == --reconcile ]]; then
+  # Recover recent main versions even if a push event did not start a job.
+  existing=$(list_backups)
+  oldest_kept=$(awk 'NR == 50 {print $2}' <<< "$existing")
+  history=$(git log --first-parent -50 --format='%H %ct' HEAD)
+  while read -r sha epoch; do
+    [[ $sha != "$first_snapshot" ]] || break
+    if grep -q "^$sha " <<< "$existing"; then continue; fi
+    timestamp=$(date -u -d "@$epoch" +%Y%m%dT%H%M%SZ)
+    snapshot="$prefix/$timestamp-0-${sha:0:12}"
+    if [[ -n $oldest_kept && $snapshot < $oldest_kept ]]; then continue; fi
+    refspecs+=("$sha:$snapshot")
+  done <<< "$history"
+else
+  sha=$(git rev-parse --verify 'HEAD^{commit}')
+  created_at=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .created_at)
+  timestamp=$(date -u -d "$created_at" +%Y%m%dT%H%M%SZ)
+  refspecs=("$sha:$prefix/$timestamp-$GITHUB_RUN_ID-${sha:0:12}")
+  case "${1:-}" in
+    --publish-main) refspecs+=("$sha:refs/heads/main") ;;
+    "") ;;
+    *) echo "Unknown backup option: $1" >&2; exit 2 ;;
+  esac
+fi
+
+# Keep publication and its backup together if main has advanced elsewhere.
+if (( ${#refspecs[@]} > 0 )); then
+  git push --atomic origin "${refspecs[@]}"
+fi
+
+# Read again after creation so overlapping runs count each other's snapshots.
+refs=$(list_backups)
 count=0
 while read -r tip ref; do
-  [[ $ref =~ $pattern ]] || continue
-  [[ ${tip:0:12} == "${BASH_REMATCH[1]}" ]] || continue
+  [[ -n $ref ]] || continue
   ((count += 1))
   if (( count > 50 )); then
     if ! git push --force-with-lease="$ref:$tip" origin ":$ref"; then
-      # Another run may already have removed this backup.
       remaining=$(git ls-remote --heads origin "$ref")
       [[ -z $remaining ]] || exit 1
     fi
