@@ -279,8 +279,7 @@ def format_entries(source, by_id, events, *, include_certificates=False):
         body = re.sub(r'^\s*<p>.*?</p>', '', body, count=1, flags=re.S)
         url = escape(event['source'])
         if f'href="{url}"' not in body:
-            link = (f'<a class="source external-source" href="{url}"><span class="source-name">会议时间与地点</span>'
-                    f'<bdi class="source-url" dir="ltr">{url}</bdi></a>')
+            link = source_links([{'label': '会议时间与地点', 'url': event['source']}], css_class='source')
             if '<p class="source-address">' in body:
                 opening = '<p class="source-address">'
                 body = body.replace(opening, opening + link + ' ', 1)

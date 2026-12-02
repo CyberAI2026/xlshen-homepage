@@ -94,7 +94,7 @@ def source_links(sources, css_class=""):
             address = escape(url, quote=True)
             classes = ' '.join(filter(None, (css_class, 'external-source')))
             links.append(f'<a class="{classes}" href="{address}"{action}{tooltip}>'
-                         f'<span class="source-name">{label}</span><bdi class="source-url" dir="ltr">{address}</bdi></a>')
+                         f'<span class="source-name">{label}</span></a>')
         else:
             classes = f' class="{css_class}"' if css_class else ""
             links.append(f'<a{classes} href="{escape(url, quote=True)}"{action}{tooltip}>{label}</a>')
