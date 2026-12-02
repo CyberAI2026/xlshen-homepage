@@ -30,9 +30,24 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
+      - name: Verify the published snapshot builds
+        if: github.event_name == 'push'
+        run: |
+          python3 -B tools/build_release.py
+          git diff --check
+          python3 -m zipfile --test site.zip
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+
+          with ZipFile('site.zip') as release:
+              assert release.read('assets/scholar-metrics.json') == Path('tools/scholar_baseline.json').read_bytes()
+          PY
       - name: Read Google Scholar metrics once
+        if: github.event_name != 'push'
         run: timeout 90s python3 -B tools/scholar_metrics.py --output tools/scholar_baseline.json
       - name: Build and publish the verified snapshot
+        if: github.event_name != 'push'
         run: |
           if git diff --quiet -- tools/scholar_baseline.json; then
             echo 'The verified snapshot is already current.'
