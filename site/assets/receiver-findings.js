@@ -1,6 +1,5 @@
 'use strict';
 window.ReceiverFindings = (() => {
-  const windows = ['第 1–4 周', '第 5–8 周', '第 1–8 周'];
   const byDataset = new WeakMap();
   const attempts = [];
   const observations = new Set();
@@ -12,9 +11,9 @@ window.ReceiverFindings = (() => {
   const el = id => document.getElementById(id);
   const fmt = n => n.toLocaleString('zh-CN');
 
-  function breadthResult(summary) {
+  function shareResult(summary, metric) {
     if (!summary.n) return '这个时段没有符合条件的接收者。';
-    if (!summary.total) return '这组记录的资料接触量为零，前两成人的份额无定义。';
+    if (!summary.total) return '这组记录的'+metric.total+'为零，无法计算前两成的份额。';
     const baseline = 100 * summary.k / summary.n;
     const topTotal = summary.cumulative[summary.k];
     const share = 100 * summary.share;
@@ -22,20 +21,20 @@ window.ReceiverFindings = (() => {
     if (summary.k * 2 >= summary.n) {
       interpretation = '取整后这一组已达到总人数的一半或更多。要检验关于少数人的猜想，可以扩大样本。';
     } else if (topTotal > summary.total - topTotal) {
-      interpretation = '在这个人群和时段，排在前面的少数人接触了大部分信息。';
+      interpretation = '按这个指标，过半的接收活动集中在排在前面的少数人身上。';
     } else if (topTotal === summary.total - topTotal) {
-      interpretation = '在这个人群和时段，两组接触的信息各占一半。';
+      interpretation = '按这个指标，两组各占一半。';
     } else {
       interpretation = '在这个人群和时段，其余 ' + fmt(summary.n - summary.k) +
-        ' 人合计占 ' + (100 - share).toFixed(1) + '%，接触了大部分信息。';
+        ' 人合计占 ' + (100 - share).toFixed(1) + '%。';
     }
-    return '按每人打开的不同资料数排名，前 ' + fmt(summary.k) + ' 人占人数的 ' +
-      baseline.toFixed(1) + '%，合计接触 ' + fmt(topTotal) + ' 人项，占全部 ' +
-      fmt(summary.total) + ' 人项的 ' + share.toFixed(1) + '%。' + interpretation;
+    return '按每人的'+metric.label+'排名，前 '+fmt(summary.k)+' 人占人数的 '+
+      baseline.toFixed(1)+'%，合计 '+fmt(topTotal)+' '+metric.totalUnit+'，占'+metric.total+
+      '（'+fmt(summary.total)+' '+metric.totalUnit+'）的 '+share.toFixed(1)+'%。'+interpretation;
   }
 
   function contextFor(selection) {
-    const {data,w,active,summaries} = selection;
+    const {data,w,m,active,summaries,metric,windowLabel} = selection;
     let entry = byDataset.get(data);
     if (!entry) {
       nextDataset++;
@@ -43,11 +42,11 @@ window.ReceiverFindings = (() => {
       entry = {label, contexts:new Map()};
       byDataset.set(data,entry);
     }
-    const key = w+'-'+active;
+    const key = w+'-'+m+'-'+active;
     if (!entry.contexts.has(key)) {
       entry.contexts.set(key,{
-        scope:entry.label+' · '+windows[w]+' · '+(active ? '本时段有记录者' : data.denominator)+
-          '（'+fmt(summaries[0].n)+' 人）',
+        scope:entry.label+' · '+windowLabel+' · '+metric.label+' · '+(active ? '本时段有记录者' : data.denominator)+
+          '（'+fmt(summaries[m].n)+' 人）',
         reason:'', percent:'', attempt:null
       });
     }
@@ -55,14 +54,14 @@ window.ReceiverFindings = (() => {
   }
 
   function predictionText(attempt) {
-    return '我的预测：接触不同资料最多的前两成人，占资料接触量的 '+attempt.percent+'%。'+
+    return '我的预测：'+attempt.metric.leader+'的前两成人，合计占'+attempt.metric.total+'的 '+attempt.percent+'%。'+
       (attempt.reason ? '我的理由是'+attempt.reason+'。' : '');
   }
 
-  function percentFeedback(guess, resources) {
+  function percentFeedback(guess, summary) {
     if (guess === '') return '';
-    if (!resources.total) return '';
-    const measured = 100 * resources.share;
+    if (!summary.total) return '';
+    const measured = 100 * summary.share;
     const difference = Number(guess) - measured;
     const gap = Math.abs(difference);
     const precision = gap < 1e-9 ? '与实测一致' :
@@ -113,7 +112,13 @@ window.ReceiverFindings = (() => {
     el('finding-reveal').hidden = !!attempt;
     el('finding-restart').hidden = !attempt;
     el('finding-capture').hidden = !attempt;
-    if (selected) el('finding-capture').textContent = '记下“'+['总点击次数','活跃天数','不同资源数'][selected.m]+'”这组观察';
+    if (selected) {
+      const {metric,windowLabel} = selected;
+      el('finding-question').textContent = '你的预测：'+windowLabel+'，'+metric.leader+'的前两成人，合计占'+metric.total+'的百分之几？';
+      el('finding-method').textContent = (metric.shareMethod ? metric.shareMethod+' ' : '')+'前两成的人数向上取整。';
+      el('finding-reason').placeholder = '你觉得'+metric.label+'会接近均分，还是集中在一部分接收者身上？';
+      el('finding-capture').textContent = '记下“'+metric.label+'”这组观察';
+    }
     el('finding-capture-status').textContent = '';
     el('finding-verdict').textContent = attempt?.result || '';
   }
@@ -128,9 +133,10 @@ window.ReceiverFindings = (() => {
 
   function reveal() {
     if (!current || current.attempt || !selected || !el('finding-percent').validity.valid) return;
-    const resources = selected.summaries[2];
-    const attempt = {scope:current.scope, reason:current.reason.trim(),
-                     percent:current.percent, result:breadthResult(resources) + percentFeedback(current.percent, resources),
+    const {metric,m,summaries} = selected;
+    const summary = summaries[m];
+    const attempt = {scope:current.scope, metric, reason:current.reason.trim(),
+                     percent:current.percent, result:shareResult(summary, metric) + percentFeedback(current.percent, summary),
                      explanation:''};
     current.attempt = attempt;
     attempts.push(attempt);
@@ -143,16 +149,15 @@ window.ReceiverFindings = (() => {
 
   function captureMetric() {
     if (!current?.attempt || !selected) return;
-    const {m,summaries} = selected;
-    const metric = ['总点击次数','活跃天数','不同资源数'][m];
-    const unit = ['次','天','项'][m], result = summaries[m];
+    const {m,summaries,metric} = selected;
+    const {label,unit} = metric, result = summaries[m];
     const share = result.total ? '前 '+fmt(result.k)+' 人占 '+(100*result.share).toFixed(1)+'%' : '前两成份额无定义';
     const median = result.median == null ? '无中位数' : '中位数 '+fmt(result.median)+' '+unit;
     const gini = result.gini == null ? '基尼系数无定义' : '基尼系数 '+result.gini.toFixed(3);
-    const note = current.scope+'。按每人'+metric+'统计：零访问 '+fmt(result.zeros)+' 人，'+median+'，'+share+'，'+gini+'。';
+    const note = current.scope+'。零访问 '+fmt(result.zeros)+' 人，'+median+'，'+share+'，'+gini+'。';
     const exists = observations.has(note);
     observations.add(note);
-    el('finding-capture-status').textContent = exists ? '这组观察已经记下。' : '已保存“'+metric+'”这组观察。';
+    el('finding-capture-status').textContent = exists ? '这组观察已经记下。' : '已保存“'+label+'”这组观察。';
     refreshNotes();
   }
 
@@ -181,14 +186,14 @@ window.ReceiverFindings = (() => {
   function mount() {
     if (mounted) return;
     el('finding-prediction').innerHTML = `
-      <label>你的预测：打开不同资料最多的两成人，合计占全部资料接触量的百分之几？
-        <input id="finding-percent" type="number" min="0" max="100" step="any" required placeholder="输入 0 至 100 之间的数" aria-label="我预测的资料接触份额（%）" aria-describedby="finding-percent-error">
+      <label><span id="finding-question">你的预测：排名前两成人合计占总量的百分之几？</span>
+        <input id="finding-percent" type="number" min="0" max="100" step="any" required placeholder="输入 0 至 100 之间的数" aria-describedby="finding-percent-error">
       </label>
       <p id="finding-percent-error" role="status"></p>
-      <label>预测理由（选填）<input id="finding-reason" type="text" placeholder="你觉得班里的接触量会接近均分，还是集中在一部分同学身上？"></label>
+      <label>预测理由（选填）<input id="finding-reason" type="text"></label>
       <div class="actions"><button type="button" id="finding-reveal" disabled>记下预测，看结果</button>
       <button type="button" id="finding-restart" hidden>再做一次</button></div>
-      <p class="method">一个人接触一项资料，计为一人项。前两成的人数向上取整。</p>
+      <p class="method" id="finding-method"></p>
       <p id="finding-verdict" role="status" aria-live="polite"></p>
       <button type="button" id="finding-capture" hidden>记下当前指标</button>
       <span id="finding-capture-status" role="status"></span>`;

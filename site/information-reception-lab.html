@@ -6,7 +6,7 @@
 <meta name="description" content="文献计量学三大定律从信息生产者和信息内容出发考察分布规律。当我们把目光转向读者，信息的接收又会呈现怎样的分布？在这里，你可以提出自己的猜想，用真实记录加以检验。">
 <link rel="stylesheet" href="assets/site.css?v=6763cd845b8e">
 <link rel="stylesheet" href="assets/receiver-lab.css?v=32f0770f78b2">
-<script defer src="assets/receiver-xlsx.js?v=607f284b5762"></script><script defer src="assets/receiver-import.js?v=b8f5c4cf9e6b"></script><script defer src="assets/receiver-findings.js?v=bb9fe7c8530f"></script><script defer src="assets/receiver-followup.js?v=c8ea74c7089c"></script><script defer src="assets/receiver-lab.js?v=b1b985a9dab4"></script>
+<script defer src="assets/receiver-xlsx.js?v=607f284b5762"></script><script defer src="assets/receiver-import.js?v=b8f5c4cf9e6b"></script><script defer src="assets/receiver-findings.js?v=04e0b80521ea"></script><script defer src="assets/receiver-followup.js?v=7940b15f48ed"></script><script defer src="assets/receiver-lab.js?v=3f3603ade8b1"></script>
 <link rel="stylesheet" href="assets/season.css?v=cbbb7416cdf6"></head>
 <body><a class="skip" href="#main">跳到正文</a>
 <header class="site-head">
@@ -42,8 +42,8 @@
 <article><h3>布拉德福定律 <span lang="en">(Bradford's law)</span></h3><p>按期刊数同一专题的论文。少数核心期刊集中了许多篇，再找同样多的论文，往往要查更多种期刊。</p></article>
 <article><h3>齐夫定律 <span lang="en">(Zipf's law)</span></h3><p>按词语数出现次数。把一份文本中的词从常见到少见排列，少数词频繁出现，许多词只出现一两次。</p></article></div>
 <div class="research-prompt"><h3>换到接收者一侧，怎样检验猜想？</h3>
-<p>选定一个信源和一段时间。先数每个人接触过多少条不同的信息，再把人从多到少排列。同一人多次接触同一条只记一次，两个人接触同一条则各记一次。</p>
-<p>把猜想说得具体一点：如果将接收量排在前两成的人视为“少数”，他们合计的接收量会超过总量的一半吗？换一段时间，排在前面的还是同一批人吗？</p></div>
+<p>选定一个信源和一段时间。这个信源发出的大多数信息，是不是由少数人接收，而大多数人各自只接收了其中一小部分？信源可以是发表论文的期刊、推送文章的公众号、发布作品的创作者，也可以是提供资源和信息服务的图书馆。</p>
+<p>这就把课上讲的马太效应问题放到了接收者一侧：接收得多的人，之后是否仍然接收得多，甚至和其他人拉开更大的差距？我们先看一个时段内的接收活动有多集中，再换个时段追踪同一批人。</p></div>
 </section>
 <section id="example" class="tint"><div class="frame block">
 <p class="step-label">练习一 · 找出公众号的常读者</p>
@@ -69,12 +69,13 @@
 <tr><th scope="row">毕业照的背后</th><td>小林、小吴、小孙、小赵</td></tr>
 <tr><th scope="row">操场边的市集</th><td>小林、小吴、小郑、小方</td></tr></tbody></table>
 <button type="button" id="reader-check-return">核对两个月的读者</button><p id="reader-return-note" role="status"></p></details></div>
-<div class="research-prompt reader-kelly"><h3>从常读者想到“一千个铁杆粉丝”</h3>
-<p>凯文·凯利讨论的是，愿意持续购买作品的一群人怎样支撑创作者的生计。换到公众号，可以先问一个更容易观察的问题：哪些人会长期追读同一信源？要进一步了解谁愿意付费支持，还可以把追读记录和订阅、购买记录放在一起看。 <a href="https://kk.org/thetechnium/1000-true-fans/" target="_blank" rel="noopener">阅读凯利原文</a></p></div>
+<div class="research-prompt reader-kelly"><h3>理论延伸：1000铁杆粉丝理论</h3>
+<p>凯文·凯利提出，创作者可以靠少数愿意持续购买作品的铁杆粉丝维持生计，“1000”是他用来说明这一想法的估算。由此可以追问：同一个信源发布的大多数内容，是否也由一小群人持续接收？我们可以用阅读记录观察谁在持续接收，再结合付费订阅或购买记录了解谁在持续支持创作者。</p>
+<p><a href="https://kk.org/thetechnium/1000-true-fans/" target="_blank" rel="noopener">阅读凯利原文</a></p></div>
 </div></section>
 <section class="frame block" id="experiment"><p class="step-label">练习二 · 检验猜想</p>
-<h2>换到一门真实课程，少数人会接触更多资料吗？</h2>
-<p class="section-lead">沿用刚才按人计数的办法，把公众号换成一门课，把推送换成课程资料。这里有一份完整的在课名单，所以零访问的学生也能计入。按每人打开的不同资料数排名，猜猜排在前两成的人占了全班资料接触量的百分之几。</p><p id="dataset-note" class="muted" aria-live="polite">正在读取课程记录……</p>
+<h2>一门真实课程里，接收活动集中在少数人身上吗？</h2>
+<p class="section-lead">这里有一份开放大学的真实课程记录。你可以选择观察时段，按每位学生的访问次数、活跃天数或打开的不同资源数来比较。先猜猜排在前两成的人占了总量的多少，再换一个时段或指标，看看接收活动的集中程度会怎么变。</p><p id="dataset-note" class="muted" aria-live="polite">正在读取课程记录……</p>
 <div class="workbench"><details class="scope-settings"><summary>更换数据、时段或统计口径</summary><div class="toolbar">
 <label>数据来源<select id="dataset"><option value="oulad">开放大学课程记录</option></select></label>
 <label>观察时段<select id="window"><option value="0">第 1–4 周</option><option value="1">第 5–8 周</option><option value="2">第 1–8 周</option></select></label>
@@ -87,24 +88,24 @@
 <p class="source"><strong>数据来源</strong>　Kuzilek、Hlosta 与 Zdrahal（2017）的开放大学学习分析数据集（OULAD），CC BY 4.0。本站将 BBB 2013J 中第 0 天已注册、至第 55 天结束仍在课的学生逐人汇总。访问日志记录平台上的点击。若要知道学生读懂了什么，可以再做一道内容理解题。<a href="https://doi.org/10.24432/C5KK69" target="_blank" rel="noopener">原始数据</a> · <a href="https://doi.org/10.1038/sdata.2017.171" target="_blank" rel="noopener">数据论文</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">许可</a></p></section>
 <section id="followup" class="frame block" aria-labelledby="followup-title">
   <p class="step-label">练习三 · 追踪同一批人</p>
-  <h2 id="followup-title">前四周接触资料最多的那组人，后来还看得多吗？</h2>
-  <p>把每位接收者在前四周打开过的不同资料数排个序，同一份资料重复打开只算一项。记住排在前面的人，看看他们后四周打开了多少项。</p>
+  <h2 id="followup-title">换一个时段，排在前面的还是同一批人吗？</h2>
+  <p data-followup="intro">沿用练习二选择的指标，对照两个时段中同一批人的记录。</p>
   <p class="muted" data-followup="source">等待接收记录载入。</p>
   <div class="followup-pick">
-    <label for="followup-guess">把每组同学按打开的资料数排序，取中间的数（若有两个，取平均）。我预计后四周……</label>
-    <select id="followup-guess" data-followup="prediction">
+    <label for="followup-guess" data-followup="question">你预计哪个组的中位数更高？</label>
+    <select id="followup-guess" data-followup="prediction" disabled>
       <option value="">暂不判断</option>
-      <option value="higher">前期打开较多的人更高</option>
+      <option value="higher">排名靠前的一组更高</option>
       <option value="equal">两组一样高</option>
-      <option value="lower">其余接收者更高</option>
+      <option value="lower">其余接收者的中位数更高</option>
     </select>
     <button class="primary" type="button" data-followup="reveal" aria-controls="followup-result" aria-expanded="false" disabled>查看答案</button>
   </div>
   <div id="followup-result" data-followup="result" hidden>
     <p data-followup="threshold"></p>
     <table data-followup="table">
-      <caption>同一批接收者在两个时段打开的不同资料数</caption>
-      <thead><tr><th scope="col">按前四周分组</th><th scope="col">人数</th><th scope="col">前四周中位数（项）</th><th scope="col">后四周中位数（项）</th></tr></thead>
+      <caption data-followup="caption"></caption>
+      <thead><tr><th scope="col" data-followup="group-label">分组</th><th scope="col">人数</th><th scope="col" data-followup="baseline-label"></th><th scope="col" data-followup="comparison-label"></th></tr></thead>
       <tbody data-followup="rows"></tbody>
     </table>
     <p data-followup="finding"></p>
