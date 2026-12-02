@@ -24,7 +24,7 @@
     const requested = params.get('category');
     category = filters.some(button => button.dataset.filter === requested) ? requested : 'all';
     const requestedTag = params.get('tag');
-    const tagAliases = {'榜单发布':'学术荣誉', '证书日期':'学术荣誉', '知识产权':'专利软著'};
+    const tagAliases = {'榜单发布':'学术荣誉', '证书日期':'学术荣誉', '知识产权':'专利软著', '研究传播':'科学传播'};
     const canonical = tagAliases[requestedTag] || requestedTag;
     tag = availableTags.has(canonical) ? canonical : '';
     if (input) input.value = params.get('q') || '';
