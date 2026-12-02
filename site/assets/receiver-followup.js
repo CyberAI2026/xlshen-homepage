@@ -10,7 +10,6 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord =
   const saved = new Map();
   let scope = null;
   let record = '';
-  let evidence = '';
 
   function median(group, column) {
     if (!group.length) return null;
@@ -110,7 +109,6 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord =
       valueWithUnit(a) + '（' + format(higher.length) + ' 人），其余接收者为 ' + valueWithUnit(b) +
       '（' + format(others.length) + ' 人）。';
     record = [heading, guesses[prediction.value], '实测中，' + measured].filter(Boolean).join('\n');
-    evidence = '时段追踪。' + heading + '。' + measured;
     if (!saved.has(data)) saved.set(data, new Map());
     saved.get(data).set(key, record);
     setExpanded(true);
@@ -130,7 +128,6 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord =
     const source = data.label + ' · ' + roster + ' · ' + format(people.length) + ' 人。';
     scope = {data,w,m,active,people,metric,baseline,comparison,from,to,roster,key: [w,m,active].join('-')};
     record = '';
-    evidence = '';
     prediction.value = '';
     setExpanded(false);
 
@@ -157,11 +154,10 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord =
 
   prediction.addEventListener('change', () => {
     record = '';
-    evidence = '';
     setExpanded(false);
     onRecord();
   });
   reveal.addEventListener('click', toggleAnswer);
-  return {update, getEvidence: () => evidence,
+  return {update,
     getNotes: () => [...saved.values()].flatMap(notes => [...notes.values()])};
 };

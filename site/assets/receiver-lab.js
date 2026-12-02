@@ -18,17 +18,10 @@
   const current = () => datasets.get(el('dataset').value);
   let exampleResult = '';
   let returningResult = '';
-  const followup = window.createReceiverFollowup(el('followup'), () => {
-    window.ReceiverFindings.refreshNotes();
-    application.refresh();
-  });
-  const application = window.createReceiverApplication(el('application'), () => {
-    if (!current() || current() !== datasets.get('oulad')) return [];
-    return [window.ReceiverFindings.getEvidence(),followup.getEvidence()].filter(Boolean);
-  });
+  const followup = window.createReceiverFollowup(el('followup'), window.ReceiverFindings.refreshNotes);
+  window.createReceiverApplication(el('application'));
   window.ReceiverFindings.setExtraNotes(
-    () => [exampleResult,returningResult,...followup.getNotes(),...simulations].filter(Boolean),
-    application.refresh
+    () => [exampleResult,returningResult,...followup.getNotes(),...simulations].filter(Boolean)
   );
   const fmt = n => n.toLocaleString('zh-CN');
   const pct = x => x == null ? '—' : (100*x).toFixed(1)+'%';

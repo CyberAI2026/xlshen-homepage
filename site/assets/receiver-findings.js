@@ -7,7 +7,6 @@ window.ReceiverFindings = (() => {
   let current = null;
   let selected = null;
   let getExtraNotes = () => [];
-  let onObservationChange = () => {};
   let mounted = false;
   const el = id => document.getElementById(id);
   const fmt = n => n.toLocaleString('zh-CN');
@@ -22,7 +21,7 @@ window.ReceiverFindings = (() => {
     if (summary.k * 2 >= summary.n) {
       interpretation = '取整后这一组已达到总人数的一半或更多。要检验关于少数人的猜想，可以扩大样本。';
     } else if (topTotal > summary.total - topTotal) {
-      interpretation = '按这个指标，过半的接收活动集中在排在前面的少数人身上。';
+      interpretation = '按这个指标，排名靠前的少数人占了总量的一半以上。';
     } else if (topTotal === summary.total - topTotal) {
       interpretation = '按这个指标，两组各占一半。';
     } else {
@@ -122,7 +121,6 @@ window.ReceiverFindings = (() => {
     }
     el('finding-capture-status').textContent = '';
     el('finding-verdict').textContent = attempt?.result || '';
-    onObservationChange();
   }
 
   function validateGuess() {
@@ -249,17 +247,9 @@ window.ReceiverFindings = (() => {
     showPrediction();
   }
 
-  function setExtraNotes(provideNotes, onChange = () => {}) {
+  function setExtraNotes(provideNotes) {
     getExtraNotes = provideNotes;
-    onObservationChange = onChange;
     refreshNotes();
   }
-
-  function getEvidence() {
-    if (!current?.attempt || !selected) return '';
-    const {m,summaries,metric} = selected;
-    const result = summaries[m];
-    return '集中程度。'+current.scope+'。'+shareResult(result,metric);
-  }
-  return {update,setExtraNotes,refreshNotes,getEvidence};
+  return {update,setExtraNotes,refreshNotes};
 })();
