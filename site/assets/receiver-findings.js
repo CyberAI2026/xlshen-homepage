@@ -3,7 +3,6 @@ window.ReceiverFindings = (() => {
   const byDataset = new WeakMap();
   const attempts = [];
   const observations = new Set();
-  let nextDataset = 0;
   let current = null;
   let selected = null;
   let getExtraNotes = () => [];
@@ -37,9 +36,7 @@ window.ReceiverFindings = (() => {
     const {data,w,m,active,summaries,metric,windowLabel} = selection;
     let entry = byDataset.get(data);
     if (!entry) {
-      nextDataset++;
-      const label = data.label.startsWith('导入') ? '数据 '+nextDataset+' · '+data.label : data.label;
-      entry = {label, contexts:new Map()};
+      entry = {label:data.label, contexts:new Map()};
       byDataset.set(data,entry);
     }
     const key = w+'-'+m+'-'+active;

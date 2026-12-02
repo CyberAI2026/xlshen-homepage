@@ -5,8 +5,8 @@
 <title>信息接收者分布实验室｜沈校亮 · 课程实验</title>
 <meta name="description" content="文献计量学三大定律从信息生产者和信息内容出发考察分布规律。当我们把目光转向读者，信息的接收又会呈现怎样的分布？在这里，你可以提出自己的猜想，用真实记录加以检验。">
 <link rel="stylesheet" href="assets/site.css?v=6763cd845b8e">
-<link rel="stylesheet" href="assets/receiver-lab.css?v=b3b9a247b349">
-<script defer src="assets/receiver-xlsx.js?v=607f284b5762"></script><script defer src="assets/receiver-import.js?v=b8f5c4cf9e6b"></script><script defer src="assets/receiver-findings.js?v=d0d158e85c06"></script><script defer src="assets/receiver-followup.js?v=6eed09a782fd"></script><script defer src="assets/receiver-application.js?v=403e687538ab"></script><script defer src="assets/receiver-lab.js?v=373ba18f7a79"></script>
+<link rel="stylesheet" href="assets/receiver-lab.css?v=6ef8fd9a5a35">
+<script defer src="assets/receiver-findings.js?v=93fde1207abb"></script><script defer src="assets/receiver-followup.js?v=6eed09a782fd"></script><script defer src="assets/receiver-application.js?v=403e687538ab"></script><script defer src="assets/receiver-lab.js?v=c5cfc0fd37b4"></script>
 <link rel="stylesheet" href="assets/season.css?v=cbbb7416cdf6"></head>
 <body><a class="skip" href="#main">跳到正文</a>
 <header class="site-head">
@@ -28,7 +28,7 @@
 <section class="lesson-hero" id="home"><div class="frame hero-grid">
 <div class="receiver-cover-copy"><p class="lab-name">信息接收者分布实验室</p>
 <h1>少数人是否接收了<br>大部分信息？</h1>
-<p class="lead">少数作者发表了许多论文。当我们把目光从作者转向读者，会看到相似的分布吗？</p>
+<p class="lead">少数作者发表了许多论文，少数期刊集中了同一主题的大量论文，少数词语在文本中出现得特别频繁。当我们把目光从作者、期刊和词语转向信息接收者，会看到什么样的分布？</p>
 <div class="cover-actions"><a class="primary" href="#question">从三大定律出发</a><a class="secondary" href="#experiment">用真实数据检验</a></div></div>
 <figure class="distribution-figure" aria-describedby="distribution-key"><figcaption>同样的接收总量，两种可能的分布</figcaption>
 <div class="distribution-pair">
@@ -44,13 +44,13 @@
 <p class="section-lead">三大定律从不同对象出发，都观察到了集中现象。少数作者发表了较多论文，少数核心期刊集中了较多同主题论文，少数词语贡献了大量出现次数。课堂上学过的马太效应和二八法则也涉及这种集中现象。二八法则又称帕雷托法则（<span lang="en">Pareto principle</span>），讲的是少数来源贡献了大部分结果。马太效应进一步关注已有优势如何随时间累积。</p>
 <div class="research-prompt"><h3>换到信息接收者一侧，还会出现类似的分布吗？</h3>
 <p>选定一个信源和一段时间。它发布的大部分信息，是否主要由少数人接收，而大多数人各自只接收了其中一小部分？信源可以是一种期刊、一个公众号、一位创作者，也可以是一家图书馆。</p>
-<p>再换一个时段看，原先接收信息较多的人，后来仍会比其他人接收更多信息吗？信息接收的差距会维持、缩小，还是拉大？</p></div>
+<p>把时间拉长来看，原先接收信息较多的人，之后仍会比他人接收更多的信息吗？这种差距会维持、缩小，还是拉大？</p></div>
 </section>
 <section id="example" class="tint"><div class="frame block">
 <p class="step-label">练习一 · 找出公众号的常读者</p>
 <h2>五篇推送，哪些名字篇篇都出现？</h2>
 <p>先用一个虚构的校园公众号练习。“校园观察”这个月发了五篇文章，表中列出每篇的实际读者，包括从转发链接进入的人。沿着五份名单往下找，哪些人经常出现？他们合计读了多少篇？</p>
-<div class="example-grid"><div class="panel"><table id="reader-month-one"><caption>第一个月 · 每篇文章的匿名读者</caption><thead><tr><th scope="col">推送</th><th scope="col">读者</th></tr></thead><tbody>
+<div class="example-grid"><div class="panel"><table id="reader-month-one"><caption>第一个月 · 每篇文章的读者</caption><thead><tr><th scope="col">推送</th><th scope="col">读者</th></tr></thead><tbody>
 <tr><th scope="row">食堂的夜宵</th><td>小林、小周、小陈、小许</td></tr>
 <tr><th scope="row">校园里的老树</th><td>小林、小周、小陈、小何</td></tr>
 <tr><th scope="row">图书馆闭馆后</th><td>小林、小周、小吴、小孙</td></tr>
@@ -61,9 +61,10 @@
 <label><input type="radio" name="example-reader" value="2">2 位</label>
 <label><input type="radio" name="example-reader" value="4">4 位</label></fieldset>
 <p id="example-note" role="status"></p></div></div>
-<div class="period-check"><details id="reader-return" open><summary>换一个月，还是原来的人篇篇都看吗？</summary>
+<div class="period-check"><h3>换一个月，还是原来的人篇篇都看吗？</h3>
 <p>第二个月同样有 5 篇推送，每篇 4 位读者。找出上个月篇篇都看的读者，看看他们这个月各打开了几篇。</p>
-<table id="reader-month-two"><caption>第二个月 · 每篇文章的匿名读者</caption><thead><tr><th scope="col">推送</th><th scope="col">读者</th></tr></thead><tbody>
+<details id="reader-return"><summary>查看第二个月的读者情况</summary>
+<table id="reader-month-two"><caption>第二个月 · 每篇文章的读者</caption><thead><tr><th scope="col">推送</th><th scope="col">读者</th></tr></thead><tbody>
 <tr><th scope="row">社团招新日</th><td>小林、小吴、小周、小许</td></tr>
 <tr><th scope="row">雨天的公交站</th><td>小林、小吴、小孙、小何</td></tr>
 <tr><th scope="row">教学楼的灯光</th><td>小林、小吴、小陈、小许</td></tr>
@@ -77,8 +78,7 @@
 <section class="frame block" id="experiment"><p class="step-label">练习二 · 检验猜想</p>
 <h2>一门真实课程里，信息接收集中在少数人身上吗？</h2>
 <p class="section-lead">这里有一份开放大学的真实课程记录。你可以选择观察时段，按每位学生的访问次数、活跃天数或打开的不同资源数来比较。先猜猜排在前两成的人占了总量的多少，再换一个时段或指标，看看信息接收的集中程度会怎么变。</p><p id="dataset-note" class="muted" aria-live="polite">正在读取课程记录……</p>
-<div class="workbench"><details class="scope-settings" open><summary>更换数据、时段或统计口径</summary><div class="toolbar">
-<label>数据来源<select id="dataset"><option value="oulad">开放大学课程记录</option></select></label>
+<div class="workbench"><details class="scope-settings" open><summary>选择时段和统计口径</summary><div class="toolbar">
 <label>观察时段<select id="window"><option value="0">第 1–4 周</option><option value="1">第 5–8 周</option><option value="2">第 1–8 周</option></select></label>
 <label>每人统计什么<select id="metric"><option value="0">访问次数</option><option value="1">活跃天数</option><option value="2" selected>不同资源数</option></select></label>
 <label>计入哪些人<select id="denominator"><option value="all">完整名单</option><option value="active">本时段有记录者</option></select></label></div></details>
@@ -132,8 +132,6 @@
 <div class="actions"><button type="button" id="sim-save">记下这次模拟</button><a href="#lesson">去写实验结论</a><span class="save-note" id="sim-saved" role="status"></span></div></div>
 <p class="source">固定推送篇数，切换规则会沿用同一组随机数。两种机制都可能产生集中的分布。若要检验马太效应，可以继续追问：在兴趣和机会相近的人中，早期一次偶然接触，会不会提高之后继续接触的概率？</p></details></section>
 <section id="lesson" class="frame block"><h2>我的实验结论</h2><p>回到开头的猜想。前两成人的接收份额是多少？换一个时段，哪些人仍然接收得多？结合你记下的模拟结果，写下哪些机制可能产生类似的分布。</p><div id="finding-conclusions"></div></section>
-<section class="frame block optional" id="importData"><details open><summary>用自己的数据复算（CSV 或 Excel）</summary><p>准备一张记录表，每行写一个人在某日打开某项资源的次数；再附一张接收者名单，就能把零访问者也计入。请使用匿名编号，文件在当前浏览器中处理。</p>
-<form id="import-form"><p>事件表列名为“接收者编号、日期、资源编号、接收次数”，日期采用 YYYY-MM-DD。名单只有一列“接收者编号”。观察起点当天算第 1 天（示例记录从 2025-01-01 开始），系统据此计算两个连续的四周时段。</p><div class="actions"><button type="button" id="events-template">下载示例记录</button><button type="button" id="roster-template">下载配套名单</button></div><div class="files"><label>事件记录<input id="event-file" type="file" accept=".csv,.xlsx" required></label><label hidden id="event-sheet-label">事件工作表<select id="event-sheet"></select></label><label>完整名单（可选）<input id="roster-file" type="file" accept=".csv,.xlsx"></label><label hidden id="roster-sheet-label">名单工作表<select id="roster-sheet"></select></label><label>观察起点<input id="start-date" type="date" required value="2025-01-01"></label></div><p class="muted">仅导入事件表时，样本限于文件中出现过的人。只有文章总阅读量或视频总播放量的表，无法还原每个人的接收记录。</p><button class="primary" type="submit">按接收者汇总</button><p id="import-message" role="status"></p></form></details></section>
 <section id="challenge" class="frame block optional"><details open><summary>自测：换一个场景，还会判断吗？</summary>
 <p>每题选一个判断，再看理由。可以修改答案。</p><div id="receiver-quiz" class="quiz-grid"></div></details></section>
 <section id="application" class="frame block" aria-labelledby="application-title">

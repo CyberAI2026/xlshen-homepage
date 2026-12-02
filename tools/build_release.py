@@ -182,8 +182,7 @@ def build_offline_lab(site):
         entries = {entry_name: main.encode('utf-8')}
         annex = (site / 'reception-comparison.html').read_text(encoding='utf-8')
         entries['reception-comparison.html'] = annex.replace('information-reception-lab.html', entry_name).encode('utf-8')
-        for path in ('assets/site.css', 'assets/receiver-lab.css', 'assets/receiver-lab.js',
-                     'assets/receiver-import.js', 'assets/receiver-xlsx.js', 'assets/receiver-findings.js',
+        for path in ('assets/site.css', 'assets/receiver-lab.css', 'assets/receiver-lab.js', 'assets/receiver-findings.js',
                      'assets/receiver-followup.js', 'assets/receiver-application.js', *SEASON_ASSETS):
             entries[path] = (site / path).read_bytes()
         for html in (entry_name, 'reception-comparison.html'):
@@ -244,7 +243,7 @@ def version_page_assets(files):
     """Refresh browser cache keys for shared code and public certificates."""
     versioned = ['assets/scholar-metrics.js', 'assets/site.css', 'assets/archive.js', 'assets/site-search.css', 'assets/site-search.js',
                  'assets/research-qa.css', 'assets/research-qa.js', 'assets/receiver-lab.css',
-                 'assets/receiver-lab.js', 'assets/receiver-xlsx.js', 'assets/receiver-import.js',
+                 'assets/receiver-lab.js',
                  'assets/receiver-findings.js', 'assets/receiver-followup.js', 'assets/receiver-application.js', *SEASON_ASSETS]
     versioned.extend(name for name in files
                      if Path(name).parent.as_posix() == 'assets'
