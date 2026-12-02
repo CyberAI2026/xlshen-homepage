@@ -2290,6 +2290,10 @@
       {
         "label": "爱思唯尔 · 2022年度榜单发布公告",
         "url": "https://www.elsevier.com/zh-cn/about/press-releases/2022-chinese-highly-cited-researchers"
+      },
+      {
+        "label": "武汉大学人事部公众号 · 入选名单（2023年3月29日）",
+        "url": "https://mp.weixin.qq.com/s/anr5qG-coQIlgRFwV54EZQ"
       }
     ],
     "date_label": "2023年3月28日"
@@ -2664,6 +2668,22 @@
       {
         "label": "2022年暑期教师研修结业证书（PDF）",
         "url": "assets/summer-teacher-training-2022.pdf"
+      }
+    ]
+  },
+  {
+    "id": "xinhuanet-rural-digital-literacy-2022",
+    "category": "research",
+    "subcategory": "科学传播",
+    "date": "2022-07-14",
+    "date_label": "2022年7月14日",
+    "title": "《提升农民数字素养与技能 助力数字乡村建设》发表于新华网客户端",
+    "role": "第一作者",
+    "detail": "沈校亮、陈振娇、王宁宁在新华网客户端发表文章，讨论如何结合农业生产和乡村生活的实际需求开展数字技能培训，提出加强数字农具使用、农村电商和网络安全教育。",
+    "sources": [
+      {
+        "label": "新华网客户端 · 原文截图（存档）",
+        "url": "assets/xinhuanet-rural-digital-literacy-2022.png"
       }
     ]
   },
