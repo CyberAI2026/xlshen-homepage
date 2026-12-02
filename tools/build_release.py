@@ -88,6 +88,13 @@ def validate_archive(site):
                 raise ValueError(f'Place historical news under 2020及以前: {rid}')
         if row['category'] == 'research' and row['subcategory'] == '研究项目':
             check_research_links(research, news, 'project', rid)
+        if row['category'] == 'research' and row['subcategory'] == '社会影响':
+            if f'href="news.html#{rid}"' not in research.get(f'research-{rid}', ''):
+                raise ValueError(f'Missing social impact entry in Research: {rid}')
+            for paper_id in row.get('cited_papers', ()):
+                if (f'paper-{paper_id}' not in research
+                        or f'href="research.html#research-{rid}"' not in news.get(paper_id, '')):
+                    raise ValueError(f'Missing social impact link in paper news: {rid} / {paper_id}')
         if row['subcategory'] not in PAPER_TYPES:
             continue
         check_research_links(research, news, 'paper', rid)

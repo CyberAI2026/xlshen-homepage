@@ -1,4 +1,5 @@
 """Render the historical news section from reviewed public records."""
+from collections import defaultdict
 from html import escape, unescape
 import re
 
@@ -17,6 +18,7 @@ ENTRY = re.compile(r'<li id="([a-z0-9-]+)"[^>]*>.*?</li>', re.S)
 HEADLINE = re.compile(r'(<a\b[^>]*class="entry-title"[^>]*>)([^<]+)(</a>)')
 DATE_LABEL = re.compile(r'<(?:a|small) class="news-date-label"[^>]*>[^<]+</(?:a|small)>')
 BASE_CATEGORY = re.compile(r'(<a\b[^>]*class="category"[^>]*>)[^<]+</a>')
+IMPACT_LINKS = re.compile(r'<p class="source-address impact-links">.*?</p>', re.S)
 TIME = r'<time datetime="[^"]+">[^<]+</time>'
 ENTRY_DATES = re.compile(TIME + rf'(?:<br>{TIME})*')
 AWARD_ENTRY = re.compile(r'<li id="award-([a-z0-9-]+)"[^>]*>.*?</li>', re.S)
@@ -55,7 +57,7 @@ def conference_copy(row, venue, event):
             f'{lead}{authors}合著的论文《{title}》获大会{status}。{award_note}')
 
 
-def historical_record(row, paper, event):
+def render_record(row, paper, event, *, archive_year):
     rid = row['id']
     category = row['category']
     kind = row['subcategory']
@@ -74,7 +76,11 @@ def historical_record(row, paper, event):
             title, detail = conference_copy(row, unescape(venue[1]), event)
     target = f'facts.html#record-{rid}'
     related = ''
-    if paper:
+    impact = bool(row.get('cited_papers'))
+    if impact:
+        target = f'research.html#research-{rid}'
+        related = source_links(row['sources'], css_class='source')
+    elif paper:
         related = f'<a class="source" href="research.html#paper-{rid}">查看科研论文列表</a>'
     elif category == 'research' and kind == '研究项目':
         related = f'<a class="source" href="research.html#project-{rid}">查看科研项目</a>'
@@ -86,9 +92,11 @@ def historical_record(row, paper, event):
     if certificates:
         related = ' '.join(filter(None, [related, source_links(certificates, css_class='source')]))
     links = f'<p class="source-address">{related}</p>' if related else ''
+    generated = ' data-generated-impact' if impact else ''
+    displayed_date = (row['date_label'] if impact else None) or date.replace('-', '.')
     return (
-        f'<li id="{rid}" data-category="{category}" data-year="{HISTORY}">'
-        f'<div><time datetime="{date}">{date.replace("-", ".")}</time>'
+        f'<li id="{rid}" data-category="{category}" data-year="{archive_year}"{generated}>'
+        f'<div><time datetime="{date}">{escape(displayed_date)}</time>'
         f'{tag_link(label, "news.html", "news-date-label")}</div>'
         f'<div><a class="category" href="facts.html?category={category}">{escape(category_label(row))}</a>'
         f'<a class="entry-title" href="{target}">{escape(title)}</a>'
@@ -99,6 +107,7 @@ def historical_record(row, paper, event):
 def build_news(site, papers):
     path = site / 'news.html'
     source = path.read_text(encoding='utf-8')
+    source = ENTRY.sub(lambda m: '' if ' data-generated-impact>' in m[0] else m[0], source)
     section_id = f'news-{HISTORY}'
     section_opening = f'<section class="block" id="{section_id}" data-news-year="{HISTORY}">'
     preview = '<section class="block" id="news-2027"'
@@ -109,13 +118,18 @@ def build_news(site, papers):
         key=lambda row: row['date'],
         reverse=True,
     )
-    entries = '\n'.join(historical_record(row, papers.get(f'paper-{row["id"]}'), events.get(row['id']))
+    entries = '\n'.join(render_record(row, papers.get(f'paper-{row["id"]}'), events.get(row['id']),
+                                      archive_year=HISTORY)
                         for row in rows)
     section = (f'{section_opening}<h2>2020及以前</h2>'
                f'<ul class="entries">\n{entries}\n</ul></section>\n')
     end = source.index(preview)
     start = source.index(section_opening) if section_opening in source else end
     updated = source[:start] + section + source[end:]
+    by_id = {row['id']: row for row in records}
+    impacts = sorted((row for row in records if row.get('cited_papers')),
+                     key=lambda row: row['date'], reverse=True)
+    updated = merge_impact_news(updated, impacts, by_id)
     years = re.findall(r'<section\b[^>]*data-news-year="([^"\s]+)"[^>]*>\s*<h2>([^<]+)</h2>', updated)
     year_options = ['<option value="all">全部年份</option>']
     for year, heading in years:
@@ -125,16 +139,52 @@ def build_news(site, papers):
                      lambda m: m[1] + ''.join(year_options) + m[2],
                      updated, count=1, flags=re.S)
     updated = updated.replace('href="facts.html?category=', 'href="news.html?category=')
-    by_id = {row['id']: row for row in records}
     project_ids = {row['id'] for row in records
                    if row['category'] == 'research' and row['subcategory'] == '研究项目'}
     updated = link_projects(updated, project_ids)
     updated = format_entries(updated, by_id, events, include_certificates=True)
+    updated = link_impact_news(updated, impacts)
     updated = merge_competition_news(updated, grouped_awards(by_id))
     path.write_text(updated, encoding='utf-8')
     home = site / 'index.html'
     home.write_text(format_entries(home.read_text(encoding='utf-8'), by_id, events), encoding='utf-8')
     sync_competition_pages(site, by_id)
+
+
+def merge_impact_news(source, impacts, by_id):
+    for row in impacts:
+        year = row['date'][:4]
+        if year <= LAST_HISTORICAL_YEAR:
+            continue
+        opening = f'<section class="block" id="news-{year}" data-news-year="{year}">'
+        start = source.index(opening)
+        end = source.index('</section>', start)
+        section = source[start:end]
+        position = next((entry.start() for entry in ENTRY.finditer(section)
+                         if (by_id.get(entry[1], {}).get('date') or '') < row['date']),
+                        section.rindex('</ul>'))
+        entry = render_record(row, None, None, archive_year=year)
+        source = source[:start + position] + entry + source[start + position:]
+    return source
+
+
+def link_impact_news(source, impacts):
+    by_paper = defaultdict(list)
+    for row in impacts:
+        for paper_id in row['cited_papers']:
+            by_paper[paper_id].append(
+                f'<a class="source" href="research.html#research-{row["id"]}">{escape(row["title"])}</a>'
+            )
+
+    def link_paper(match):
+        links = by_paper.get(match[1])
+        if not links:
+            return match[0]
+        end = match[0].rindex('</div></li>')
+        return (match[0][:end] + '<p class="source-address impact-links">' + ' '.join(links)
+                + '</p>' + match[0][end:])
+
+    return ENTRY.sub(link_paper, IMPACT_LINKS.sub('', source))
 
 
 def merge_competition_news(source, groups):

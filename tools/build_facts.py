@@ -10,7 +10,7 @@ from archive_labels import TAGS, tag_link
 
 CATEGORIES = {
     "teaching": ("教学", "课程、教学成果与学生学科竞赛"),
-    "research": ("科研", "论文、科研项目与学术影响"),
+    "research": ("科研", "论文、科研项目与社会影响"),
     "service": ("社会服务", "期刊建设、学术组织与对外讲座"),
 }
 FIELDS = {"id", "category", "subcategory", "title", "date", "date_label", "role", "detail", "sources"}
@@ -36,7 +36,7 @@ def load_records(site):
         raise ValueError("records.json must contain public records")
     seen = set()
     for row in records:
-        if not isinstance(row, dict) or set(row) != FIELDS:
+        if not isinstance(row, dict) or not FIELDS <= set(row) <= FIELDS | {'cited_papers'}:
             raise ValueError("Only reviewed public record fields are allowed")
         rid = row["id"]
         if (not isinstance(rid, str) or not re.fullmatch(r"[a-z][a-z0-9-]{0,100}", rid)
@@ -61,6 +61,18 @@ def load_records(site):
                     or ("note" in src and (not isinstance(src["note"], str) or not src["note"].strip()))
                     or not safe_link(src["url"], site)):
                 raise ValueError(f"Invalid evidence link: {rid}")
+        if 'cited_papers' in row:
+            papers = row['cited_papers']
+            if (row['category'] != 'research' or row['subcategory'] != '社会影响'
+                    or not isinstance(papers, list) or not papers
+                    or any(not isinstance(paper, str) for paper in papers)
+                    or len(set(papers)) != len(papers) or rid in papers
+                    or not re.fullmatch(r'\d{4}(?:-\d{2}(?:-\d{2})?)?', row['date'] or '')
+                    or not row['sources']):
+                raise ValueError(f'Invalid social impact citation: {rid}')
+    for row in records:
+        if set(row.get('cited_papers', ())) - seen:
+            raise ValueError(f'Unknown cited paper in social impact record: {row["id"]}')
     return records
 
 
