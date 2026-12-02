@@ -117,12 +117,13 @@
     }
   }
 
-  function referenceLink(value) {
-    if (!value) return null;
+  function referenceTitle(title, value) {
+    const plainTitle = document.createTextNode(title);
+    if (!value) return plainTitle;
     let url;
-    try { url = new URL(value, window.location.href); } catch { return null; }
-    if (url.protocol !== 'https:' || url.username || url.password) return null;
-    const link = node('a', 'qa-reference-link', url.href);
+    try { url = new URL(value, window.location.href); } catch { return plainTitle; }
+    if (url.protocol !== 'https:' || url.username || url.password) return plainTitle;
+    const link = node('a', 'qa-reference-link', title);
     link.href = url.href;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
@@ -141,11 +142,17 @@
       venue: (entry.venue || '').split(/\s*·\s*/)[0],
       url: entry.bibliography?.url
     } : null);
+    const {doi, url} = entry.bibliography || {};
+    const title = referenceTitle(entry.title, conference ? conference.url
+      : doi ? 'https://doi.org/' + doi : entry.publisherUrl || url);
+    const punctuation = period(entry.title).slice(entry.title.length);
     const date = entry.year + (conference?.date || '');
     const label = [author && period(author), '(' + date + ').'].filter(Boolean).join(' ');
     item.append(document.createTextNode(label + ' '));
     if (conference?.type === 'presentation') {
-      item.append(node('em', '', entry.title),
+      const emphasis = node('em');
+      emphasis.append(title);
+      item.append(emphasis,
         document.createTextNode(' [' + conference.label + ']. '));
       const meeting = [conference.venue, conference.location].filter(Boolean).join(', ');
       if (meeting) item.append(document.createTextNode(period(meeting)));
@@ -153,7 +160,7 @@
       const editors = conference.editors || [];
       const editedBy = editors.length
         ? joinAuthors(editors, true) + (editors.length === 1 ? ' (Ed.), ' : ' (Eds.), ') : '';
-      item.append(document.createTextNode(period(entry.title) + ' In ' + editedBy),
+      item.append(title, document.createTextNode(punctuation + ' In ' + editedBy),
         node('em', '', conference.venue));
       if (conference.pages) {
         item.append(document.createTextNode(' (' + (conference.pages.includes('–') ? 'pp. ' : 'p. ')
@@ -166,7 +173,7 @@
     } else {
       const {volume, issue, location, pages} = conference || entry.bibliography || {};
       const venue = conference?.venue || entry.venue || '';
-      item.append(document.createTextNode(period(entry.title) + ' '));
+      item.append(title, document.createTextNode(punctuation + ' '));
       if (venue) {
         item.append(node('em', '', venue + (volume ? ', ' + volume : '')));
         if (issue) item.append(document.createTextNode('(' + issue + ')'));
@@ -174,10 +181,6 @@
         item.append(document.createTextNode('.'));
       }
     }
-    const {doi, url} = entry.bibliography || {};
-    const link = referenceLink(conference ? conference.url
-      : doi ? 'https://doi.org/' + doi : entry.publisherUrl || url);
-    if (link) item.append(document.createTextNode(' '), link);
     return item;
   }
   function finish(box, output, question) {
@@ -229,6 +232,7 @@
       followScroll(() => { live.textContent = visible; });
     }
     function event(e) {
+      if (running !== controller) return;
       if (e.type === 'error') throw new Error(e.error);
       if (e.type === 'start') status.textContent = '正在撰写回答…';
       if (e.type === 'delta') {
@@ -238,7 +242,7 @@
       if (e.type === 'done') result = e;
     }
     try {
-      const r = await fetch('/api/research-qa', {method:'POST', credentials:'same-origin',
+      const r = await fetch('/api/research-qa', {method:'POST', credentials:'same-origin', cache:'no-store',
         headers:{'Content-Type':'application/json', Accept:'application/x-ndjson'}, signal:controller.signal,
         body:JSON.stringify({question,history})});
       if (!r.ok) throw new Error((await r.json().catch(()=>({}))).error || '问答服务暂不可用，请稍后重试。');
@@ -283,9 +287,18 @@
     const button = e.target.closest('[data-qa-example],[data-qa-question]');
     if (button) ask(button.dataset.qaQuestion || button.textContent);
   });
-  find('reset').addEventListener('click', () => {
+  function clearConversation() {
     running?.abort(); running = null; history = [];
     log.replaceChildren(); log.hidden = true; empty.hidden = false;
-    input.value = ''; status.textContent = ''; send.disabled = false; input.focus();
+    input.value = ''; status.textContent = ''; send.disabled = false;
+  }
+  input.value = '';
+  window.addEventListener('pagehide', clearConversation);
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) clearConversation();
+  });
+  find('reset').addEventListener('click', () => {
+    clearConversation();
+    input.focus();
   });
 })();
