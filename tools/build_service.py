@@ -50,6 +50,8 @@ COMMISSIONED_PROJECTS = {
 
 SECTION_OVERRIDES = {
     'ami-university-journal-seminar-2026': 'editorial-work',
+    'early-emerald-associate-editor-2020': 'editorial-work',
+    'early-emerald-reviewer-2019': 'editorial-work',
     'china-intelligence-annual-conference-2025': 'conference-organization',
     'early-surrey-cooperation-platform': 'campus-service',
     **dict.fromkeys(MEM_RECORDS, 'mem-program'),
@@ -75,9 +77,10 @@ def build_service(site):
     alternate_ids = set(ALTERNATE_IDS.values())
     for row in load_records(site):
         rid = row['id']
-        if (row['category'] != 'service' and rid not in COMMISSIONED_PROJECTS) or rid in alternate_ids:
+        section = SECTION_OVERRIDES.get(rid)
+        if (row['category'] != 'service' and not section) or rid in alternate_ids:
             continue
-        section = SECTION_OVERRIDES.get(rid) or RECORD_SECTIONS.get(row['subcategory'], 'activity-exchange')
+        section = section or RECORD_SECTIONS.get(row['subcategory'], 'activity-exchange')
         sections[section].append((row['date'] or '', service_entry(row)))
 
     nav = ['<nav id="academic-records" class="actions archive-jumps" aria-label="社会服务栏目快速跳转">']
