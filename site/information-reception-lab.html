@@ -5,8 +5,8 @@
 <title>信息接收者分布实验室｜沈校亮 · 课程实验</title>
 <meta name="description" content="文献计量学三大定律从信息生产者和信息内容出发考察分布规律。当我们把目光转向读者，信息的接收又会呈现怎样的分布？在这里，你可以提出自己的猜想，用真实记录加以检验。">
 <link rel="stylesheet" href="assets/site.css?v=6763cd845b8e">
-<link rel="stylesheet" href="assets/receiver-lab.css?v=de3ad6445dea">
-<script defer src="assets/receiver-xlsx.js?v=607f284b5762"></script><script defer src="assets/receiver-import.js?v=b8f5c4cf9e6b"></script><script defer src="assets/receiver-findings.js?v=d0d158e85c06"></script><script defer src="assets/receiver-followup.js?v=6eed09a782fd"></script><script defer src="assets/receiver-application.js?v=a9dad00e6fd7"></script><script defer src="assets/receiver-lab.js?v=373ba18f7a79"></script>
+<link rel="stylesheet" href="assets/receiver-lab.css?v=b3b9a247b349">
+<script defer src="assets/receiver-xlsx.js?v=607f284b5762"></script><script defer src="assets/receiver-import.js?v=b8f5c4cf9e6b"></script><script defer src="assets/receiver-findings.js?v=d0d158e85c06"></script><script defer src="assets/receiver-followup.js?v=6eed09a782fd"></script><script defer src="assets/receiver-application.js?v=403e687538ab"></script><script defer src="assets/receiver-lab.js?v=373ba18f7a79"></script>
 <link rel="stylesheet" href="assets/season.css?v=cbbb7416cdf6"></head>
 <body><a class="skip" href="#main">跳到正文</a>
 <header class="site-head">
@@ -137,13 +137,12 @@
 <section id="challenge" class="frame block optional"><details open><summary>自测：换一个场景，还会判断吗？</summary>
 <p>每题选一个判断，再看理由。可以修改答案。</p><div id="receiver-quiz" class="quiz-grid"></div></details></section>
 <section id="application" class="frame block" aria-labelledby="application-title">
-<p class="step-label">练习四 · 与 AI 讨论运营推广方案</p>
+<p class="step-label">练习四 · AI 方案反馈</p>
 <h2 id="application-title">如果你负责校园讲座，怎样制定运营推广策略？</h2>
 <p class="section-lead">你负责运营一项校园系列讲座。团队可以从自己的报名和签到系统导出过去两个月的记录，包括场次、主题、日期、参与者编号及报名和到场情况。同一参与者在不同场次沿用同一个编号。</p>
 <p class="section-lead">写一段运营推广方案。你会分析哪些数据，预计看到怎样的参与者分布？根据可能的结果，你会怎样调整下一期讲座的宣传、报名提醒或选题？你准备用什么指标检验效果？</p>
 <div class="workbench application-workbench">
-  <p id="application-offline" hidden>请打开<a href="https://xlshen.cn/information-reception-lab.html#application" target="_blank" rel="noopener">在线应用练习</a>与 AI 交流。</p>
-  <div id="application-log" class="application-log" role="log" aria-label="运营推广方案讨论" hidden></div>
+  <p id="application-offline" hidden>请打开<a href="https://xlshen.cn/information-reception-lab.html#application" target="_blank" rel="noopener">在线应用练习</a>获取 AI 反馈。</p>
   <form id="application-form">
     <label for="application-input">我的运营推广方案</label>
     <textarea id="application-input" rows="3" maxlength="500" required placeholder="我会先分析……，预计看到……，再据此调整……。我准备用……检验效果。"></textarea>
@@ -152,6 +151,10 @@
       <span id="application-status" role="status"></span>
     </div>
   </form>
+  <article id="application-feedback" class="application-feedback" tabindex="-1" aria-labelledby="application-feedback-title" hidden>
+    <h3 id="application-feedback-title">AI 反馈</h3>
+    <p id="application-answer"></p>
+  </article>
 </div>
 </section>
 <section id="reading" class="tint" aria-labelledby="reading-title"><div class="frame block">
@@ -177,16 +180,16 @@
 <a href="https://www.nature.com/articles/s41562-023-01564-2" target="_blank" rel="noopener">Exposure to untrustworthy websites in the 2020 US election</a>
 </li>
 <li>
-<p class="reading-source">Journal of the American Society for Information Science and Technology · Tenopir 等，2005</p>
-<h4>天文学家有多常重读期刊论文？</h4>
-<p>在受访天文学家报告的最近一次期刊论文阅读经历中，近四分之一属于重读。重读的多是较早发表的论文。</p>
-<a href="https://doi.org/10.1002/asi.20167" target="_blank" rel="noopener">Relying on electronic journals: Reading patterns of astronomers</a>
+<p class="reading-source">PLOS ONE · Late 与 Ochsner，2024</p>
+<h4>一个科研数据平台，过半下载来自多少人？</h4>
+<p>2016 年 2 月至 2020 年 2 月，瑞士社会科学数据平台 FORSbase 有 2,281 人下载过数据。其中下载至少 5 次的 306 人，占下载用户的 13.4%，合计贡献了该时段 51.7% 的下载量。</p>
+<a href="https://doi.org/10.1371/journal.pone.0303190" target="_blank" rel="noopener">Re-use of research data in the social sciences. Use and users of digital data archive</a>
 </li>
 <li>
-<p class="reading-source">Information Processing &amp; Management · Zhang、Zheng 与 Peng，2017</p>
-<h4>读者接触的新闻，会越读越单一吗？</h4>
-<p>研究者分析搜狐新闻客户端的使用记录，发现观察期内，用户阅读新闻的多样性略有下降。平台上的信息越多样，用户个人的新闻阅读也往往越多样。</p>
-<a href="https://doi.org/10.1016/j.ipm.2017.04.009" target="_blank" rel="noopener">Structurally embedded news consumption on mobile news applications</a>
+<p class="reading-source">New Media &amp; Society · Kiddle 等，2026</p>
+<h4>不同读者打开新闻文章的次数差多少？</h4>
+<p>研究者分析了在荷兰招募的 179 名参与者的浏览记录，每人平均提供了 11.2 个月的数据。按人统计，75 人的新闻文章访问记录不超过 50 条，28 人超过 500 条。</p>
+<a href="https://doi.org/10.1177/14614448261445423" target="_blank" rel="noopener">Do news access pathways moderate filter bubbles? Evidence from a longitudinal analysis of data donations</a>
 </li>
 <li>
 <p class="reading-source">Journal of Documentation · Late 等，2019</p>

@@ -3,12 +3,13 @@
 window.createReceiverApplication = function createReceiverApplication(root) {
   const form = root.querySelector('#application-form');
   const input = root.querySelector('#application-input');
-  const log = root.querySelector('#application-log');
+  const feedback = root.querySelector('#application-feedback');
+  const answer = root.querySelector('#application-answer');
   const send = root.querySelector('#application-send');
   const status = root.querySelector('#application-status');
   const offline = window.location.protocol === 'file:';
-  let history = [];
   let busy = false;
+  let completed = false;
 
   if (offline) {
     root.querySelector('#application-offline').hidden = false;
@@ -17,24 +18,13 @@ window.createReceiverApplication = function createReceiverApplication(root) {
 
   function refresh() {
     if (offline) return;
-    send.disabled = busy || !input.value.trim();
-  }
-
-  function addTurn(label, body, css) {
-    const article = document.createElement('article');
-    article.className = 'application-turn ' + css;
-    const title = document.createElement('strong');
-    title.textContent = label;
-    const copy = document.createElement('p');
-    copy.textContent = body;
-    article.append(title,copy);
-    log.append(article);
+    send.disabled = busy || completed || !input.value.trim();
   }
 
   form.addEventListener('submit', async event => {
     event.preventDefault();
     const question = input.value.trim();
-    if (offline || busy || !question || question.length > input.maxLength) return;
+    if (offline || busy || completed || !question || question.length > input.maxLength) return;
     busy = true;
     input.readOnly = true;
     refresh();
@@ -45,7 +35,7 @@ window.createReceiverApplication = function createReceiverApplication(root) {
         credentials: 'same-origin',
         headers: {'Content-Type':'application/json','Accept':'application/json'},
         // An empty array selects coaching mode without attaching course observations.
-        body: JSON.stringify({question, history, receiverApplication:[]}),
+        body: JSON.stringify({question, receiverApplication:[]}),
         signal: AbortSignal.timeout(55000)
       });
       const payload = await response.json();
@@ -53,23 +43,19 @@ window.createReceiverApplication = function createReceiverApplication(root) {
       if (payload.mode !== 'receiver-application' || typeof payload.answer !== 'string' || !payload.answer.trim()) {
         throw new Error('未收到完整反馈，请重新提交。');
       }
-      log.hidden = false;
-      addTurn('我的方案', question, 'application-student');
-      const feedback = [payload.answer, payload.next].filter(Boolean).join('\n\n');
-      addTurn('AI 反馈', feedback, 'application-coach');
-      log.scrollTop = log.scrollHeight;
-      history = [...history, {role:'user',content:question}, {role:'assistant',content:feedback.slice(0,850)}].slice(-4);
-      input.value = '';
-      input.placeholder = '补充你的方案，或继续追问。';
-      send.textContent = '继续交流';
-      status.textContent = '已收到反馈。';
+      completed = true;
+      answer.textContent = payload.answer.trim();
+      feedback.hidden = false;
+      send.hidden = true;
+      status.textContent = '';
+      feedback.focus();
     } catch (error) {
       status.textContent = error.name === 'TimeoutError' || error instanceof SyntaxError || error instanceof TypeError
         ? '暂时无法获取 AI 反馈。你的方案仍在输入框中，可再次提交。'
         : error.message;
     } finally {
       busy = false;
-      input.readOnly = false;
+      input.readOnly = completed;
       refresh();
     }
   });
