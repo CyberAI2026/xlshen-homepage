@@ -80,7 +80,7 @@
 <p class="section-lead">这里有一份开放大学的真实课程记录。你可以选择观察时段，按每位学生的访问次数、活跃天数或打开的不同资源数来比较。先猜猜排在前两成的人占了总量的多少，再换一个时段或指标，看看信息接收的集中程度会怎么变。</p><p id="dataset-note" class="muted" aria-live="polite">正在读取课程记录……</p>
 <div class="workbench"><details class="scope-settings" open><summary>选择时段和统计口径</summary><div class="toolbar">
 <label>观察时段<select id="window"><option value="0">第 1–4 周</option><option value="1">第 5–8 周</option><option value="2">第 1–8 周</option></select></label>
-<label>每人统计什么<select id="metric"><option value="0">访问次数</option><option value="1">活跃天数</option><option value="2" selected>不同资源数</option></select></label>
+<label>每人统计什么<select id="metric"><option value="0" selected>访问次数</option><option value="1">活跃天数</option><option value="2">不同资源数</option></select></label>
 <label>计入哪些人<select id="denominator"><option value="all">完整名单</option><option value="active">本时段有记录者</option></select></label></div></details>
 <p id="metric-help" class="method"></p><div id="finding-prediction"></div><div id="finding-evidence" hidden><div id="experiment-result" aria-live="polite" aria-atomic="true"></div>
 <div class="chart-area"><div><h3>信息接收者如何分布？</h3><p class="muted" id="chart-desc"></p><div id="chart"></div></div><div class="side"><h3>怎样读这条曲线</h3><p>把人按所选指标从高到低排序。沿横轴从左向右，纵轴显示这些人合计占全组总量的百分比。</p><p>虚线表示人人相同。实际曲线向左上方弯得越明显，信息接收就越集中。</p></div></div>
@@ -123,7 +123,7 @@
 </section>
 
 <section class="frame block optional" id="simulate"><details open><summary>分布模拟：什么机制可能产生接收差距？</summary>
-<p class="section-lead">在模拟中，100 人都有机会接触每篇文章。每篇恰好由 20 位不同的人打开。改变谁更容易打开下一篇，再看接收篇数怎样分布。</p>
+<p class="section-lead">在模拟中，100 人都有机会接触每篇文章。每篇恰好由 20 位不同的人打开。改变谁更容易打开下一篇？</p>
 <div class="workbench"><div class="sim-controls"><label>谁更容易打开下一篇？<select id="sim-rule"><option value="equal">每个人机会相同</option><option value="interest">固定的一组读者兴趣更强</option><option value="advantage">先前打开越多，越容易再次打开</option></select></label>
 <label>总共推送多少篇？<select id="sim-posts"><option value="10">10 篇</option><option value="30" selected>30 篇</option><option value="60">60 篇</option></select></label>
 <button type="button" id="sim-reroll">换一次随机抽样</button></div>
