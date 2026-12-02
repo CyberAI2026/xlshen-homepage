@@ -218,8 +218,10 @@ def main():
         if args.html:
             source = args.html.read_text(encoding="utf-8")
         else:
+            print("Checking Google Scholar robots.txt", flush=True)
             if not robots_allows(fetch("/robots.txt", 256_000)):
                 raise ValueError("robots.txt does not permit the profile request")
+            print("Reading the public Google Scholar author profile", flush=True)
             source = fetch(PROFILE_PATH, 3_000_000)
         data = extract(source, args.as_of or today)
         save(args.output, data)
