@@ -48,6 +48,10 @@ python3 tools/build_release.py
 
 将修改的源文件、生成的事实页、`release-parts/` 全部变更和清单一并提交到 `main`。`site.zip` 供本地校验，发布器按同一提交下载清单和分片，逐片核验长度与摘要，再校验重组 ZIP 的完整摘要。发布包上限为 64 MiB，单个公开文件上限为 12 MiB，解压总量上限为 128 MiB，最多 512 个文件。武汉服务器约每十分钟检查一次，解包并验证课程文件后切换站点。发布后从正式域名打开实际变更的页面，核对日期、来源和下载链接。
 
+## 版本备份
+
+每次向 `main` 推送更新时，GitHub 会将该次推送的最终版本保存到 `homepage-backup/` 开头的分支。引用指标自动发布时同步创建备份。备份分支名称包含 UTC 时间、运行编号和提交短哈希，最多保留最近 50 份。可在[备份分支列表](https://github.com/CyberAI2026/xlshen-homepage/branches/all?query=homepage-backup)中打开任一版本，查看当时的网页源文件和发布包。
+
 ## 引用指标
 
 GitHub Actions 每周一北京时间 07:43 读取 Google Scholar 的公开档案。验证通过后，更新 `tools/scholar_baseline.json`，把数据随网站发布包提交到 `main`。科研页和个人简介从发布包中的 `assets/scholar-metrics.json` 读取指标。读取受限或数据不完整时保留原数据及核对日期。武汉服务器只接收和展示发布包。

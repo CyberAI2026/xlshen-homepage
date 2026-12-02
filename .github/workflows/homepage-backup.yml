@@ -1,0 +1,27 @@
+name: Back up the homepage
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: write
+
+jobs:
+  backup:
+    if: github.ref == 'refs/heads/main' && !github.event.deleted
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the backup script at the updated commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout: /tools/backup_homepage.sh
+          sparse-checkout-cone-mode: false
+      - name: Save this version and keep the latest 50 backups
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash tools/backup_homepage.sh
