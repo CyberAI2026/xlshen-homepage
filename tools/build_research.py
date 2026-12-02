@@ -9,6 +9,7 @@ from build_facts import load_records, source_links
 SECTION_END = '</section>'
 PAPER_LIST = re.compile(r'<li id="paper-([a-z0-9-]+)"[^>]*>.*?</li>', re.S)
 PUBLICATION_SUMMARY = re.compile(r'(<p id="publication-summary">).*?(</p>)')
+APA_TEST_DOI = re.compile(r'https://doi\.org/10\.1037/t\d+-\d+', re.I)
 PROJECT_LEAD_ROLES = {'主持', '共同主持', '子课题负责人', '担任子课题负责人'}
 PROJECT_ROLES = PROJECT_LEAD_ROLES | {'团队带头人', '参与'}
 RESEARCH_HONOR_TYPES = {'科研获奖', '榜单发布', '学术影响', '人才计划'}
@@ -130,21 +131,44 @@ def build_research(site):
 
     def social_impact(section):
         groups = []
+        measures = []
         for row in by_id.values():
             if row['category'] != 'research' or row['subcategory'] != '社会影响':
                 continue
             rid = row['id']
             sources = source_links(row['sources'], css_class='source')
+            is_measure = any(APA_TEST_DOI.fullmatch(src['url']) for src in row['sources'])
+            paper_links = ''
+            if is_measure:
+                paper_links = ''.join(
+                    f' <a class="source" href="news.html#{paper}">原论文动态</a>'
+                    for paper in row.get('cited_papers', ())
+                )
             entry = (f'<li id="research-{rid}">'
                      f'<a class="award-title" href="facts.html#record-{rid}">{escape(row["title"])}</a>'
                      f'<p>{escape(row["detail"])}</p>{sources} '
-                     f'<a class="source" href="news.html#{rid}">查看新闻动态</a></li>')
-            groups.append((row['date'], entry))
+                     f'<a class="source" href="news.html#{rid}">查看新闻动态</a>{paper_links}</li>')
+            if is_measure:
+                measures.append((row['date'], entry))
+            else:
+                groups.append((row['date'], entry))
+        measure_block = ''
+        if measures:
+            items = '\n'.join(entry for _, entry in sorted(measures, key=lambda pair: pair[0], reverse=True))
+            measure_block = ('<h3 id="research-measures">测量工具</h3>\n'
+                             '<p>以下工具收录于美国心理学会 APA PsycTests，按条目著录年份排列。</p>\n'
+                             f'<ul class="records sourced">\n{items}\n</ul>\n')
         return ('<section class="block" id="research-communication"><h2 id="social-impact">社会影响</h2>\n'
-                + '\n'.join(group_records(groups, heading_id=None, list_class='records sourced')))
+                + '\n'.join(group_records(groups, heading_id=None, list_class='records sourced'))
+                + measure_block)
 
     source = replace_section(source, 'papers', publications)
     source = replace_section(source, 'academic-records', projects)
     source = replace_section(source, 'research-awards', awards)
     source = replace_section(source, 'research-communication', social_impact)
+    social_jump = '<a class="button secondary" href="#social-impact" target="_self">社会影响</a>'
+    measure_jump = '<a class="button secondary" href="#research-measures" target="_self">测量工具</a>'
+    source = source.replace('\n  ' + measure_jump, '')
+    if 'id="research-measures"' in source:
+        source = source.replace(social_jump, social_jump + '\n  ' + measure_jump, 1)
     path.write_text(source, encoding='utf-8')

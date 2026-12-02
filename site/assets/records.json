@@ -3100,9 +3100,9 @@
     "subcategory": "研究项目",
     "date": "2021",
     "date_label": "2021年",
-    "title": "参与香港研究资助局高级学者计划项目《Cybermobbing on Social Media: The Role of Technology in Formation, Prevention, and Intervention of Online Collective Deviant Behavior》",
+    "title": "参与香港研究资助局高级研究学者计划项目《Cybermobbing on Social Media: The Role of Technology in Formation, Prevention, and Intervention of Online Collective Deviant Behavior》",
     "role": "参与",
-    "detail": "沈校亮参与香港研究资助局高级研究学者计划资助的社交媒体网络群体攻击研究。项目由香港浸会大学张美君教授（Christy M. K. Cheung）主持，共有三位合作研究人员：Marten Risius 教授（项目团队资料列其单位为澳大利亚昆士兰大学）、美国天普大学的 Jason Thatcher 教授和武汉大学的沈校亮教授。研究期为2021年至2025年。",
+    "detail": "沈校亮参与香港研究资助局高级研究学者计划资助的社交媒体网络群体攻击研究。项目由香港浸会大学张美君教授（Christy M. K. Cheung）主持，澳大利亚昆士兰大学 Marten Risius 教授、美国天普大学 Jason Thatcher 教授和武汉大学沈校亮教授为合作研究人员。研究期为2021年至2025年。",
     "sources": [
       {
         "url": "https://business.uq.edu.au/node/17116",
@@ -3674,7 +3674,7 @@
     "date": "2019",
     "date_label": "2019",
     "role": "共同主持",
-    "detail": "沈校亮共同主持国家自然科学基金海外及港澳学者合作研究基金《基于社交媒体的数字口碑传播与采纳研究》。项目编号 71828202。研究期为 2019–2020 年。",
+    "detail": "沈校亮教授与香港浸会大学 Christy Cheung 教授共同主持国家自然科学基金海外及港澳学者合作研究基金《基于社交媒体的数字口碑传播与采纳研究》。项目编号 71828202。研究期为 2019–2020 年。",
     "sources": []
   },
   {
@@ -3946,7 +3946,7 @@
     "date": "2018",
     "date_label": "2018",
     "role": "共同主持",
-    "detail": "沈校亮共同主持武汉大学自主科研项目（学科交叉类）《基于深度学习的社交金融网络数据挖掘及其在投资决策中的应用研究》。项目编号 2042018KF0224。研究期为 2018–2019 年。",
+    "detail": "沈校亮教授与武汉大学计算机学院王峰教授共同主持武汉大学自主科研项目（学科交叉类）《基于深度学习的社交金融网络数据挖掘及其在投资决策中的应用研究》。项目编号 2042018KF0224。研究期为 2018–2019 年。",
     "sources": []
   },
   {
@@ -4805,15 +4805,18 @@
     "date_label": "2015年",
     "category": "research",
     "subcategory": "社会影响",
-    "title": "Social Commerce Questionnaire",
-    "detail": "2015年，美国心理学会将 Jun Chen 与 Xiao-Liang Shen 开发的量表收录于 APA PsycTests。",
+    "title": "美国心理学会收录团队的社会化商务问卷",
+    "detail": "美国心理学会 APA PsycTests 的2015年条目收录了陈君、沈校亮开发的社会化商务问卷（Social Commerce Questionnaire）。",
     "sources": [
       {
         "label": "APA PsycTests · DOI",
         "url": "https://doi.org/10.1037/t52366-000"
       }
     ],
-    "role": ""
+    "role": "",
+    "cited_papers": [
+      "pub-295596230df23c"
+    ]
   },
   {
     "id": "early-esi-citation-contributions-2014",
@@ -5133,8 +5136,8 @@
     "title": "复杂不确定性多主体多目标合作博弈与协商谈判的合作机制与合作模式",
     "date": "2013",
     "date_label": "2013",
-    "role": "担任子课题负责人",
-    "detail": "沈校亮担任子课题负责人国家自然科学基金重点项目《复杂不确定性多主体多目标合作博弈与协商谈判的合作机制与合作模式》。项目编号 71231007。研究期为 2013–2017 年。",
+    "role": "参与",
+    "detail": "沈校亮教授参与国家自然科学基金重点项目《复杂不确定性多主体多目标合作博弈与协商谈判的合作机制与合作模式》。项目编号 71231007。研究期为 2013–2017 年。",
     "sources": []
   },
   {
@@ -5541,7 +5544,7 @@
     "date": "2020",
     "date_label": null,
     "role": "",
-    "detail": "社交媒体网络群体攻击研究《Cybermobbing on Social Media: The Role of Technology in Formation, Prevention, and Intervention of Online Collective Deviant Behavior》获香港研究资助局首届高级研究学者计划资助。项目由香港浸会大学张美君教授（Christy M. K. Cheung）主持，共有三位合作研究人员：Marten Risius 教授（项目团队资料列其单位为澳大利亚昆士兰大学）、美国天普大学的 Jason Thatcher 教授和武汉大学的沈校亮教授。研究期为2021年至2025年。",
+    "detail": "社交媒体网络群体攻击研究《Cybermobbing on Social Media: The Role of Technology in Formation, Prevention, and Intervention of Online Collective Deviant Behavior》获香港研究资助局首届高级研究学者计划资助。项目由香港浸会大学张美君教授（Christy M. K. Cheung）主持，澳大利亚昆士兰大学 Marten Risius 教授、美国天普大学 Jason Thatcher 教授和武汉大学沈校亮教授为合作研究人员。研究期为2021年至2025年。",
     "sources": [
       {
         "label": "香港教资会及研资局 · 2020 年高级研究学者计划",
@@ -6270,6 +6273,318 @@
     ],
     "cited_papers": [
       "pub-2865cfc912980e"
+    ]
+  },
+  {
+    "id": "impact-uk-go-science-misinformation-2026",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2026-05-14",
+    "date_label": "2026年5月14日",
+    "title": "英国政府科学办公室发布的错误信息证据报告收录团队研究",
+    "role": "",
+    "detail": "2026年5月14日，英国政府科学办公室发布《虚假与误导性信息：面向政策与实践的证据综述与地图》。报告将团队2022年发表的《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》纳入228篇综述与证据综合研究，供政策制定者查阅有关健康错误信息传播、危害及干预的证据。",
+    "sources": [
+      {
+        "label": "英国议会 · 政府致函确认发布机构（第2页）",
+        "url": "https://committees.parliament.uk/publications/55952/standard/pdf/#page=2"
+      },
+      {
+        "label": "英国行为研究中心 · 报告发布说明",
+        "url": "https://usher.ed.ac.uk/behavioural-research-uk-br-uk/news/false-and-misleading-information-an-evidence-summary-and-map-for"
+      },
+      {
+        "label": "报告全文（证据地图说明第9页，团队论文第109页）",
+        "url": "https://usher.ed.ac.uk/sites/default/files/2026-05/False%20and%20Misleading%20Information%3A%20An%20Evidence%20Summary%20and%20Map%20for%20Policy%20and%20Practice%20.pdf#page=109"
+      },
+      {
+        "label": "配套证据库（Coded Reviews，第38行）",
+        "url": "https://osf.io/download/ek9v3/?direct"
+      },
+      {
+        "label": "英国议会 · 政府关于该报告的书面答复",
+        "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/21062/"
+      }
+    ],
+    "cited_papers": [
+      "pub-c4568eaed8c458"
+    ]
+  },
+  {
+    "id": "impact-hkbu-doxing-2025",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2025-08",
+    "date_label": "2025年8月",
+    "title": "香港浸会大学工商管理学院向公众介绍团队关于网络“起底”的研究",
+    "role": "",
+    "detail": "2025年8月，香港浸会大学工商管理学院在《Research Espresso》第34期刊发封面专题《Viral Justice: The Moral Dilemma of Doxing》，介绍团队2024年发表的《Doxing on Social Networking Sites: An Extension of the Social Cognitive Theory of Moral Thought and Action》。文章解释了人们如何根据当事人的过错、公开个人资料可能造成的伤害以及旁人的态度，判断网络“起底”是否正当，并讨论社交平台如何在用户发帖前提示泄露隐私的风险。",
+    "sources": [
+      {
+        "label": "香港浸会大学工商管理学院 · 专题原文（文末注1）",
+        "url": "https://bus-research.hkbu.edu.hk/research-espresso-insights/2025/Viral-Justice--The-Moral-Dilemma-of-Doxing.html"
+      },
+      {
+        "label": "《Research Espresso》第34期封面（2025年8月）",
+        "url": "https://bus-research.hkbu.edu.hk/content/dam/busd-assets/research-espresso/research-espresso-34-cover.png"
+      }
+    ],
+    "cited_papers": [
+      "paper-doxing-2024"
+    ]
+  },
+  {
+    "id": "impact-byu-ballard-medical-misinformation-2024",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2024-03-15",
+    "date_label": "2024年3月15日",
+    "title": "美国杨百翰大学巴拉德社会影响中心在医疗错误信息简报中引用团队研究",
+    "role": "",
+    "detail": "2024年3月15日，美国杨百翰大学巴拉德社会影响中心（Ballard Center for Social Impact）在《Ballard Brief》发布《医疗错误信息对美国公众的影响》。简报四次引用团队2019年发表的《Health Misinformation on Social Media: A Literature Review》，说明社交媒体健康帖文可能省略重要细节，人们更容易相信朋友转发的信息，而反复接触相似观点会进一步强化原有认识。",
+    "sources": [
+      {
+        "label": "巴拉德社会影响中心 · 简报原文",
+        "url": "https://ballardbrief.byu.edu/issue-briefs/the-effects-of-medical-misinformation-on-the-american-public"
+      },
+      {
+        "label": "简报全文（PDF第6–7页，公众接触健康错误信息的途径）",
+        "url": "https://ballardbrief.byu.edu/s/Ashby_Jessica.pdf#page=6"
+      },
+      {
+        "label": "简报注释（PDF第25页，注59、61、62、65）",
+        "url": "https://ballardbrief.byu.edu/s/Ashby_Jessica.pdf#page=25"
+      }
+    ],
+    "cited_papers": [
+      "pub-02deccc97fa74d"
+    ]
+  },
+  {
+    "id": "impact-berec-communications-platforms-2021",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2021-06-15",
+    "date_label": "2021年6月15日",
+    "title": "欧洲电子通信监管机构组织在数字通信平台消费者行为报告中引用团队研究",
+    "role": "",
+    "detail": "2021年6月15日，欧洲电子通信监管机构组织（BEREC）发布《欧盟消费者对数字通信平台的看法与使用行为》。报告援引团队2017年发表的《Understanding Users' Switching Behavior of Mobile Instant Messaging Applications: An Empirical Study from the Perspective of Push-Pull-Mooring Framework》，结合其他研究分析用户更换平台的心理因素，包括新平台的趣味性如何吸引用户，以及使用原平台时的疲劳、压力和厌倦如何促使用户离开。",
+    "sources": [
+      {
+        "label": "欧洲电子通信监管机构组织 · 发布公告",
+        "url": "https://www.berec.europa.eu/sites/default/files/files/document_register_store/2021/6/Press_release_BEREC_publ_a_study_on_EU_consumer_perceptions_%26_behaviour_on_digital_platforms.pdf"
+      },
+      {
+        "label": "报告正文（第70页，脚注92）",
+        "url": "https://www.berec.europa.eu/sites/default/files/files/document_register_store/2021/6/BoR_%2821%29_89_Consumer_Behaviour_and_Digital_Platforms_Report.pdf#page=70"
+      },
+      {
+        "label": "报告参考文献（第133页）",
+        "url": "https://www.berec.europa.eu/sites/default/files/files/document_register_store/2021/6/BoR_%2821%29_89_Consumer_Behaviour_and_Digital_Platforms_Report.pdf#page=133"
+      }
+    ],
+    "cited_papers": [
+      "pub-7d7cc042c6593d"
+    ]
+  },
+  {
+    "id": "impact-hcss-defense-cooperation-2016",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2016-07-21",
+    "date_label": "2016年7月21日",
+    "title": "荷兰海牙战略研究中心在国防合作报告中引用团队的维基百科研究",
+    "role": "",
+    "detail": "2016年7月21日，荷兰海牙战略研究中心（The Hague Centre for Strategic Studies）发布《携手合作：构建新的国防合作伙伴组合》。报告引用团队2015年发表的《Knowledge Quality of Collaborative Editing in Wikipedia: An Integrative Perspective of Social Capital and Team Conflict》，以维基百科为例，说明多位编辑如何通过公开讨论页协调编辑、处理分歧，共同提高词条质量。报告结合这类开放协作案例，探讨荷兰国防部门如何拓展合作伙伴与合作方式。",
+    "sources": [
+      {
+        "label": "海牙战略研究中心 · 报告发布页",
+        "url": "https://hcss.nl/report/better-together-towards-a-new-cooperation-portfolio-for-defense/"
+      },
+      {
+        "label": "报告正文（第20页，PDF第22页）",
+        "url": "https://hcss.nl/wp-content/uploads/2016/07/HCSS_Better-Together_II.compressed.pdf#page=22"
+      },
+      {
+        "label": "报告尾注2（第137页，PDF第139页）",
+        "url": "https://hcss.nl/wp-content/uploads/2016/07/HCSS_Better-Together_II.compressed.pdf#page=139"
+      },
+      {
+        "label": "报告参考文献（第134页，PDF第136页）",
+        "url": "https://hcss.nl/wp-content/uploads/2016/07/HCSS_Better-Together_II.compressed.pdf#page=136"
+      }
+    ],
+    "cited_papers": [
+      "pub-2865cfc912980e"
+    ]
+  },
+  {
+    "id": "newsrx-service-chatbot-empathy-2024",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2024-12-17",
+    "date_label": "2024年12月17日",
+    "title": "Psychology & Psychiatry Daily 介绍团队的智能客服共情研究",
+    "role": "",
+    "detail": "2024年12月17日，NewsRx 旗下《Psychology & Psychiatry Daily》报道了团队的研究《Building harmonious human–AI relationship through empathy in frontline service encounters: underlying mechanisms and journey stage differences》。",
+    "sources": [
+      {
+        "label": "PlumX · 该条报道题名、日期与摘要（公开记录）",
+        "url": "https://plu.mx/api/v1/artifact/id/8mh-swS1cwVQXDqLXbH14E5je45DF28GFNuCQ0M_YfA/metricsEvidence/news?offset=0&size=1"
+      },
+      {
+        "label": "研究原文 · DOI",
+        "url": "https://doi.org/10.1108/ijchm-05-2024-0676"
+      }
+    ],
+    "cited_papers": [
+      "pub-1d73cbf33e96c6"
+    ]
+  },
+  {
+    "id": "newsrx-rumor-behavior-2024",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2024-10-28",
+    "date_label": "2024年10月28日",
+    "title": "Tech Daily News 再次介绍团队的网络辟谣行为分类研究",
+    "role": "",
+    "detail": "2024年10月28日，NewsRx 旗下《Tech Daily News》再次报道了团队的研究《Establishing the typology and the underlying structure of rumor-combating behaviors: a multidimensional scaling approach》。",
+    "sources": [
+      {
+        "label": "PlumX · 该条报道题名、日期与摘要（公开记录）",
+        "url": "https://plu.mx/api/v1/artifact/id/JQPQn-IzGfjTWbb8WcYg2a7FmpFBCW7spisJuVxdktY/metricsEvidence/news?offset=0&size=1"
+      },
+      {
+        "label": "研究原文 · DOI",
+        "url": "https://doi.org/10.1108/itp-01-2022-0072"
+      }
+    ],
+    "cited_papers": [
+      "pub-95c42cfb250fa9"
+    ]
+  },
+  {
+    "id": "newsrx-rumor-atmosphere-2024",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2024-06-24",
+    "date_label": "2024年6月24日",
+    "title": "Psychology & Psychiatry Daily 介绍团队关于公众辟谣氛围的研究",
+    "role": "",
+    "detail": "2024年6月24日，NewsRx 旗下《Psychology & Psychiatry Daily》报道了团队的研究《From whispers to warriors: Public atmosphere’s role in mobilizing social media users against rumors》。",
+    "sources": [
+      {
+        "label": "PlumX · 该条报道题名、日期与摘要（公开记录）",
+        "url": "https://plu.mx/api/v1/artifact/id/LrERGU0lT2LKhtzyUwlp5KVMZ4zyd001nY7irA8Nlmc/metricsEvidence/news?offset=0&size=1"
+      },
+      {
+        "label": "研究原文 · DOI",
+        "url": "https://doi.org/10.1016/j.tele.2024.102133"
+      }
+    ],
+    "cited_papers": [
+      "paper-rumor-atmosphere-2024"
+    ]
+  },
+  {
+    "id": "newsrx-freemium-learning-2024",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2024-01-10",
+    "date_label": "2024年1月10日",
+    "title": "Economics Daily Report 介绍团队关于在线课程付费意愿的研究",
+    "role": "",
+    "detail": "2024年1月10日，NewsRx 旗下《Economics Daily Report》报道了团队的研究《Building an economically sustainable online learning ecosystem with freemium model: A sequential mixed-method approach》。",
+    "sources": [
+      {
+        "label": "PlumX · 该条报道题名、日期与摘要（公开记录）",
+        "url": "https://plu.mx/api/v1/artifact/id/7Zsvgv8i02EyJCVO_0hUmL21f5VuGZB49xKuXMGwCV0/metricsEvidence/news?offset=0&size=1"
+      },
+      {
+        "label": "研究原文 · DOI",
+        "url": "https://doi.org/10.1007/s10639-023-12347-7"
+      }
+    ],
+    "cited_papers": [
+      "pub-39d2a0baefd7e3"
+    ]
+  },
+  {
+    "id": "newsrx-rumor-behavior-2022",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2022-11-07",
+    "date_label": "2022年11月7日",
+    "title": "Tech Daily News 介绍团队关于社交媒体用户辟谣行为的研究",
+    "role": "",
+    "detail": "2022年11月7日，NewsRx 旗下《Tech Daily News》报道了团队的研究《Establishing the typology and the underlying structure of rumor-combating behaviors: a multidimensional scaling approach》。",
+    "sources": [
+      {
+        "label": "PlumX · 该条报道题名、日期与摘要（公开记录）",
+        "url": "https://plu.mx/api/v1/artifact/id/JQPQn-IzGfjTWbb8WcYg2a7FmpFBCW7spisJuVxdktY/metricsEvidence/news?offset=1&size=1"
+      },
+      {
+        "label": "研究原文 · DOI",
+        "url": "https://doi.org/10.1108/itp-01-2022-0072"
+      }
+    ],
+    "cited_papers": [
+      "pub-95c42cfb250fa9"
+    ]
+  },
+  {
+    "id": "social-impact-apa-customer-revenge-model-2022",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2022",
+    "date_label": "2022年",
+    "title": "美国心理学会收录团队的顾客报复行为测量模型",
+    "role": "",
+    "detail": "美国心理学会 APA PsycTests 的 2022 年条目收录了团队论文《Beyond anger: A neutralization perspective of customer revenge》中的测量模型。该模型用于研究顾客在经历服务失误后，如何为自己的报复行为寻找理由。",
+    "sources": [
+      {
+        "label": "APA PsycTests · Neutralization Techniques and Customer Revenge Behavior--Model",
+        "url": "https://doi.org/10.1037/t88408-000"
+      },
+      {
+        "label": "APA 提交的工具登记资料（Crossref）",
+        "url": "https://api.crossref.org/v1/works/10.1037/t88408-000"
+      },
+      {
+        "label": "团队论文",
+        "url": "https://doi.org/10.1016/j.jbusres.2022.03.076"
+      }
+    ],
+    "cited_papers": [
+      "pub-e32c6a3b3627bc"
+    ]
+  },
+  {
+    "id": "social-impact-apa-network-services-model-2021",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2021",
+    "date_label": "2021年",
+    "title": "美国心理学会收录团队的社交网络服务集体使用意愿测量模型",
+    "role": "",
+    "detail": "美国心理学会 APA PsycTests 的 2021 年条目收录了团队论文《Good for use, but better for choice: A relative model of competing social networking services》中的测量模型。该模型用于研究用户如何比较不同的社交网络服务，以及哪些因素影响他们与他人共同使用某项服务的意愿。",
+    "sources": [
+      {
+        "label": "APA PsycTests · Determinants of We-Intention to Use Social Networking Services--Model",
+        "url": "https://doi.org/10.1037/t86008-000"
+      },
+      {
+        "label": "APA 提交的工具登记资料（Crossref）",
+        "url": "https://api.crossref.org/v1/works/10.1037/t86008-000"
+      },
+      {
+        "label": "团队论文",
+        "url": "https://doi.org/10.1016/j.im.2021.103448"
+      }
+    ],
+    "cited_papers": [
+      "pub-4a3f086d552afc"
     ]
   }
 ]
