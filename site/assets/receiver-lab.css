@@ -83,8 +83,8 @@ main section[id]{scroll-margin-top:12px}
 
 .scope-settings summary{cursor:pointer;font-weight:600;color:var(--teal)}
 .scope-settings .toolbar{margin-top:.7rem}
-.dataset-links{list-style:none;padding:0;margin:.35rem 0 0}
-.dataset-links li{margin:.2rem 0}
+.dataset-links{display:flex;flex-wrap:wrap;gap:.35rem 1rem;list-style:none;padding:0;margin:.35rem 0 0}
+.dataset-links li{white-space:nowrap}
 
 .application-workbench{background:var(--white)}
 .application-log{max-height:24rem;overflow:auto;padding:0 .25rem .75rem 0;margin-bottom:1rem;border-bottom:1px solid var(--line)}

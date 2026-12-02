@@ -5,7 +5,7 @@
 <title>信息接收者分布实验室｜沈校亮 · 课程实验</title>
 <meta name="description" content="文献计量学三大定律从信息生产者和信息内容出发考察分布规律。当我们把目光转向读者，信息的接收又会呈现怎样的分布？在这里，你可以提出自己的猜想，用真实记录加以检验。">
 <link rel="stylesheet" href="assets/site.css?v=6763cd845b8e">
-<link rel="stylesheet" href="assets/receiver-lab.css?v=f16b62bd677b">
+<link rel="stylesheet" href="assets/receiver-lab.css?v=1d63daa87dce">
 <script defer src="assets/receiver-xlsx.js?v=607f284b5762"></script><script defer src="assets/receiver-import.js?v=b8f5c4cf9e6b"></script><script defer src="assets/receiver-findings.js?v=142777ff5ba5"></script><script defer src="assets/receiver-followup.js?v=dae4d4e72d78"></script><script defer src="assets/receiver-application.js?v=bcc9d84e8ce5"></script><script defer src="assets/receiver-lab.js?v=9201fe74c2e1"></script>
 <link rel="stylesheet" href="assets/season.css?v=cbbb7416cdf6"></head>
 <body><a class="skip" href="#main">跳到正文</a>
@@ -28,21 +28,21 @@
 <section class="lesson-hero" id="home"><div class="frame hero-grid">
 <div class="receiver-cover-copy"><p class="lab-name">信息接收者分布实验室</p>
 <h1>少数人是否接收了<br>大部分信息？</h1>
-<p class="lead">少数作者发表了许多论文。当我们把目光从作者转向读者，会看到相似的分布吗？从每个人接触过多少条不同的信息入手，考察接收量怎样分布，再看换一段时间，持续接收的又是哪些人。</p>
+<p class="lead">少数作者发表了许多论文。当我们把目光从作者转向读者，会看到相似的分布吗？从每个人接触过多少条不同的信息入手，考察信息接收者如何分布，再换一段时间，看看持续接收的是哪些人。</p>
 <div class="cover-actions"><a class="primary" href="#question">从三大定律出发</a><a class="secondary" href="#experiment">用真实数据检验</a></div></div>
 <figure class="distribution-figure" aria-describedby="distribution-key"><figcaption>同样的接收总量，两种可能的分布</figcaption>
 <div class="distribution-pair">
 <div class="distribution-option"><h3>接收量均匀</h3><div class="distribution-bars" aria-hidden="true"><i style="--count:4"></i><i style="--count:4"></i><i style="--count:4"></i><i style="--count:4"></i><i style="--count:4"></i><i style="--count:4"></i><i style="--count:4"></i><i style="--count:4"></i></div></div>
 <div class="distribution-option"><h3>接收量集中</h3><div class="distribution-bars" aria-hidden="true"><i style="--count:12"></i><i style="--count:9"></i><i style="--count:4"></i><i style="--count:3"></i><i style="--count:1"></i><i style="--count:1"></i><i style="--count:1"></i><i style="--count:1"></i></div></div>
 </div><p id="distribution-key">每根柱代表一位接收者，柱高表示接触过多少条不同的信息。两图采用相同刻度，均为示意。</p></figure></div></section>
-<nav class="lesson-map frame" aria-label="实验室目录"><a href="#question">课堂回顾</a><a href="#example">找出常读者</a><a href="#experiment">用真实数据检验</a><a href="#followup">追踪同一批人</a><a href="#lesson">我的结论</a><a href="#application">运营应用</a><a href="#reading">延伸阅读</a></nav>
+<nav class="lesson-map frame" aria-label="实验室目录"><a href="#question">课堂回顾</a><a href="#example">找出常读者</a><a href="#experiment">用真实数据检验</a><a href="#followup">追踪同一批人</a><a href="#simulate">分布模拟</a><a href="#lesson">我的结论</a><a href="#application">运营应用</a><a href="#reading">延伸阅读</a></nav>
 <section id="question" class="frame block"><h2>课堂回顾：三大定律各自在数什么？</h2>
 <div class="law-grid">
 <article><h3>洛特卡定律 <span lang="en">(Lotka's law)</span></h3><p>按作者数发表的论文。在同一领域，许多作者只发表过一篇论文，能持续发表许多篇的作者只占少数。</p></article>
 <article><h3>布拉德福定律 <span lang="en">(Bradford's law)</span></h3><p>按期刊数同一专题的论文。少数核心期刊集中了许多篇，再找同样多的论文，往往要查更多种期刊。</p></article>
 <article><h3>齐夫定律 <span lang="en">(Zipf's law)</span></h3><p>按词语数出现次数。把一份文本中的词从常见到少见排列，少数词频繁出现，许多词只出现一两次。</p></article></div>
-<p class="section-lead">三大定律从不同对象出发，都观察到了集中现象。少数作者发表了较多论文，少数核心期刊集中了较多同主题论文，少数词语贡献了大量出现次数。二八法则用“两成占八成”来形容这种少数占大头的分布，实际比例可以不同。马太效应让我们进一步思考已有优势会怎样逐步累积。</p>
-<div class="research-prompt"><h3>换到接收者一侧，还会出现二八现象吗？</h3>
+<p class="section-lead">三大定律从不同对象出发，都观察到了集中现象。少数作者发表了较多论文，少数核心期刊集中了较多同主题论文，少数词语贡献了大量出现次数。课堂上学过的马太效应和二八法则也涉及这种集中现象。二八法则又称帕雷托法则（<span lang="en">Pareto principle</span>），讲的是少数来源贡献了大部分结果。马太效应进一步关注已有优势如何随时间累积。</p>
+<div class="research-prompt"><h3>换到信息接收者一侧，还会出现类似的分布吗？</h3>
 <p>选定一个信源和一段时间。它发布的大部分信息，是否主要由少数人接收，而大多数人各自只接收了其中一小部分？信源可以是一种期刊、一个公众号、一位创作者，也可以是一家图书馆。</p>
 <p>再换一个时段看，原先接收得多的人，后来还会接收得更多吗？接收差距会维持、缩小，还是拉大？</p></div>
 </section>
@@ -117,35 +117,36 @@
     </table>
     <p data-followup="finding"></p>
     <p data-followup="meaning"></p>
-    <div class="actions"><a href="#lesson">查看我的实验结论</a></div>
+    <div class="actions"><a href="#simulate">去做分布模拟</a></div>
   </div>
   <p role="status" data-followup="status"></p>
 </section>
 
-<section id="lesson" class="frame block"><h2>我的实验结论</h2><p>回到开头的猜想。前两成人的接收份额是多少？这个比例超过一半了吗？再对照两个时段的记录，看看持续接收的又是哪些人。</p><div id="finding-conclusions"></div></section><section class="frame block optional" id="simulate"><details open><summary>分布模拟：什么机制可能产生接收差距？</summary>
+<section class="frame block optional" id="simulate"><details open><summary>分布模拟：什么机制可能产生接收差距？</summary>
 <p class="section-lead">在模拟中，100 人都有机会接触每篇文章。每篇恰好由 20 位不同的人打开。改变谁更容易打开下一篇，再看接收篇数怎样分布。</p>
 <div class="workbench"><div class="sim-controls"><label>谁更容易打开下一篇？<select id="sim-rule"><option value="equal">每个人机会相同</option><option value="interest">固定的一组读者兴趣更强</option><option value="advantage">先前打开越多，越容易再次打开</option></select></label>
 <label>总共推送多少篇？<select id="sim-posts"><option value="10">10 篇</option><option value="30" selected>30 篇</option><option value="60">60 篇</option></select></label>
 <button type="button" id="sim-reroll">换一次随机抽样</button></div>
 <p id="sim-method" class="method"></p>
 <div class="sim-display"><div><h3>100 位接收者的接触篇数</h3><div id="sim-chart"></div><p class="muted">每根柱代表一人，按打开篇数从高到低排列。实色标出前 20 人。</p></div><div class="sim-summary"><span>前 20 人的份额</span><strong id="sim-share"></strong><p id="sim-note" aria-live="polite"></p></div></div>
-<button type="button" id="sim-save">记下这次模拟</button><span class="save-note" id="sim-saved" role="status"></span></div>
+<div class="actions"><button type="button" id="sim-save">记下这次模拟</button><a href="#lesson">去写实验结论</a><span class="save-note" id="sim-saved" role="status"></span></div></div>
 <p class="source">固定推送篇数，切换规则会沿用同一组随机数。两种机制都可能产生集中的分布。若要检验马太效应，可以继续追问：在兴趣和机会相近的人中，早期一次偶然接触，会不会提高之后继续接触的概率？</p></details></section>
+<section id="lesson" class="frame block"><h2>我的实验结论</h2><p>回到开头的猜想。前两成人的接收份额是多少？换一个时段，哪些人仍然接收得多？结合你记下的模拟结果，写下哪些机制可能产生类似的分布。</p><div id="finding-conclusions"></div></section>
 <section class="frame block optional" id="importData"><details open><summary>用自己的数据复算（CSV 或 Excel）</summary><p>准备一张记录表，每行写一个人在某日打开某项资源的次数；再附一张接收者名单，就能把零访问者也计入。请使用匿名编号，文件在当前浏览器中处理。</p>
 <form id="import-form"><p>事件表列名为“接收者编号、日期、资源编号、接收次数”，日期采用 YYYY-MM-DD。名单只有一列“接收者编号”。观察起点当天算第 1 天（示例记录从 2025-01-01 开始），系统据此计算两个连续的四周时段。</p><div class="actions"><button type="button" id="events-template">下载示例记录</button><button type="button" id="roster-template">下载配套名单</button></div><div class="files"><label>事件记录<input id="event-file" type="file" accept=".csv,.xlsx" required></label><label hidden id="event-sheet-label">事件工作表<select id="event-sheet"></select></label><label>完整名单（可选）<input id="roster-file" type="file" accept=".csv,.xlsx"></label><label hidden id="roster-sheet-label">名单工作表<select id="roster-sheet"></select></label><label>观察起点<input id="start-date" type="date" required value="2025-01-01"></label></div><p class="muted">仅导入事件表时，样本限于文件中出现过的人。只有文章总阅读量或视频总播放量的表，无法还原每个人的接收记录。</p><button class="primary" type="submit">按接收者汇总</button><p id="import-message" role="status"></p></form></details></section>
 <section id="challenge" class="frame block optional"><details open><summary>自测：换一个场景，还会判断吗？</summary>
 <p>每题选一个判断，再看理由。可以修改答案。</p><div id="receiver-quiz" class="quiz-grid"></div></details></section>
 <section id="application" class="frame block" aria-labelledby="application-title">
 <p class="step-label">练习四 · 与 AI 讨论运营方案</p>
-<h2 id="application-title">如果你负责公众号运营，会优先服务哪些读者？</h2>
-<p class="section-lead">你是“校园观察”公众号的内容运营专员。下个月只有一次额外推广机会，你需要决定把这次资源用在哪里。</p>
-<p class="section-lead">参考前面的实验，写一段给运营团队的建议。你想收集哪些数据来识别持续阅读的人？你会优先面向哪一组读者采取什么行动？推广后用什么指标判断信息传递是否更有效？</p>
+<h2 id="application-title">如果你负责校园讲座，怎样制定运营策略？</h2>
+<p class="section-lead">你负责运营一项校园系列讲座。团队可以从自己的报名和签到系统导出过去两个月的记录，包括场次、主题、日期、匿名参与者编号及报名和到场情况。同一参与者在不同场次沿用同一个匿名编号。</p>
+<p class="section-lead">参考前面的实验，写一段运营方案。你会分析哪些数据，预计看到怎样的参与者分布？根据可能的结果，你会怎样调整下一期讲座的宣传、报名提醒或选题？你准备用什么指标检验效果？</p>
 <div class="workbench application-workbench">
   <p id="application-offline" hidden>请打开<a href="https://xlshen.cn/information-reception-lab.html#application" target="_blank" rel="noopener">在线应用练习</a>与 AI 交流。</p>
   <div id="application-log" class="application-log" role="log" aria-label="运营方案讨论" hidden></div>
   <form id="application-form">
     <label for="application-input">我的运营方案</label>
-    <textarea id="application-input" rows="3" maxlength="500" required placeholder="我会先收集……，据此判断……。推广后我会比较……"></textarea>
+    <textarea id="application-input" rows="3" maxlength="500" required placeholder="我会先分析……，预计看到……，再据此调整……。我准备用……检验效果。"></textarea>
     <p id="application-evidence" class="method"></p>
     <div class="actions">
       <button class="primary" id="application-send" type="submit" disabled>提交方案</button>
