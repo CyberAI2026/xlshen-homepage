@@ -67,7 +67,7 @@ main section[id]{scroll-margin-top:12px}
 #finding-conclusions{padding:clamp(14px,2.3vw,25px);background:var(--white);border:1px solid var(--line);border-left:3px solid var(--green);border-radius:6px}
 #finding-notes-area{margin-top:1.3rem}
 #finding-notes{padding-left:1.35em}
-#finding-notes li{margin:.45em 0}
+#finding-notes li{margin:.65em 0;white-space:pre-line;overflow-wrap:anywhere}
 .followup-pick{display:grid;gap:.65em;justify-items:start;margin:1em 0}
 .followup-pick select{width:auto;max-width:100%}
 #followup-result{background:var(--white);border:1px solid var(--line);padding:clamp(13px,2.2vw,24px);border-radius:6px}
@@ -83,6 +83,17 @@ main section[id]{scroll-margin-top:12px}
 
 .scope-settings summary{cursor:pointer;font-weight:600;color:var(--teal)}
 .scope-settings .toolbar{margin-top:.7rem}
+.dataset-links{list-style:none;padding:0;margin:.35rem 0 0}
+.dataset-links li{margin:.2rem 0}
+
+.application-workbench{background:var(--white)}
+.application-log{max-height:24rem;overflow:auto;padding:0 .25rem .75rem 0;margin-bottom:1rem;border-bottom:1px solid var(--line)}
+.application-turn{border-left:3px solid var(--season-control);padding:.65rem .85rem;margin:.5rem 0;background:var(--wash);overflow-wrap:anywhere}
+.application-coach{border-left-color:var(--teal);background:var(--tint)}
+.application-turn strong{font-size:.91rem;color:var(--teal)}
+.application-turn p{margin:.25rem 0;white-space:pre-wrap}
+#application-evidence{white-space:pre-line}
+#application-form textarea{margin-top:.3rem}
 
 .reader-kelly{margin-top:1.6rem}
 #reader-check-return{margin:.85rem 0}

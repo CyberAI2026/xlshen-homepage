@@ -15,18 +15,24 @@
   const windows = ['第 1–4 周','第 5–8 周','第 1–8 周'];
   const datasets = new Map();
   const simulations = [];
+  const current = () => datasets.get(el('dataset').value);
   let exampleResult = '';
   let returningResult = '';
-  const savedFollowups = [];
-  const followup = window.createReceiverFollowup(el('followup'), record => {
-    if (!savedFollowups.includes(record)) savedFollowups.push(record);
+  const followup = window.createReceiverFollowup(el('followup'), () => {
     window.ReceiverFindings.refreshNotes();
+    application.refresh();
   });
-  window.ReceiverFindings.setExtraNotes(() => [exampleResult, returningResult, ...savedFollowups, ...simulations].filter(Boolean));
+  const application = window.createReceiverApplication(el('application'), () => {
+    if (!current() || current() !== datasets.get('oulad')) return [];
+    return [window.ReceiverFindings.getEvidence(),followup.getEvidence()].filter(Boolean);
+  });
+  window.ReceiverFindings.setExtraNotes(
+    () => [exampleResult,returningResult,...followup.getNotes(),...simulations].filter(Boolean),
+    application.refresh
+  );
   const fmt = n => n.toLocaleString('zh-CN');
   const pct = x => x == null ? '—' : (100*x).toFixed(1)+'%';
   const decimal = x => x == null ? '—' : x.toFixed(3);
-  const current = () => datasets.get(el('dataset').value);
 
   function summarize(values) {
     const v = [...values].sort((a,b)=>b-a);
