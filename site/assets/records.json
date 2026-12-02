@@ -1928,6 +1928,10 @@
     "role": "",
     "sources": [
       {
+        "url": "assets/elsevier-highly-cited-2023.png",
+        "label": "爱思唯尔2023年度中国高被引学者入选证书（PNG）"
+      },
+      {
         "url": "https://www.elsevier.cn/about/press-releases/elsevier-chinese-news-20240327/",
         "label": "爱思唯尔年度榜单发布公告"
       },
@@ -2291,6 +2295,10 @@
     "category": "research",
     "role": "",
     "sources": [
+      {
+        "url": "assets/elsevier-highly-cited-2022.png",
+        "label": "爱思唯尔2022年度中国高被引学者入选证书（PNG）"
+      },
       {
         "label": "爱思唯尔 · 2022年度榜单发布公告",
         "url": "https://www.elsevier.com/zh-cn/about/press-releases/2022-chinese-highly-cited-researchers"
@@ -3303,6 +3311,10 @@
     "detail": "孙永强、王楠、沈校亮等合著的论文《Location information disclosure in location-based social network services: Privacy calculus, benefit structure, and gender differences》获教育部青年成果奖。",
     "sources": [
       {
+        "url": "assets/moe-humanities-youth-achievement-award-2020.jpg",
+        "label": "第八届高等学校科学研究优秀成果奖（人文社会科学）青年成果奖证书（JPG）"
+      },
+      {
         "label": "教育部 · 获奖名单",
         "url": "https://www.moe.gov.cn/srcsite/A13/moe_2557/moe_2558/202012/W020201217406187677477.pdf"
       },
@@ -4230,6 +4242,10 @@
     "role": "",
     "detail": "沈校亮在武汉大学第八届青年教师教学竞赛决赛中获三等奖。",
     "sources": [
+      {
+        "url": "assets/whu-young-teacher-teaching-competition-third-prize-2016.pdf",
+        "label": "武汉大学第八届青年教师教学竞赛三等奖获奖证书（PDF）"
+      },
       {
         "label": "武汉大学经济与管理学院 · 第八届青年教师教学竞赛决赛获奖报道",
         "url": "https://ems.whu.edu.cn/info/1587/6597.htm"
