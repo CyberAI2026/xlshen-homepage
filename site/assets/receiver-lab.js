@@ -1,9 +1,17 @@
 'use strict';
 (() => {
   const el = id => document.getElementById(id);
-  const metrics = ['访问次数','活跃天数','不同资源数'];
-  const units = ['次','天','项'];
-  const explanations = ['把一个人对各项资源的点击次数相加，反复访问也计数。','一个人当天只要访问过资源就计一天，同一天重复访问仍计一天。','按人把访问过的资源去重，同一资源在所选窗口内只计一项。'];
+  const metrics = [
+    {label:'访问次数', unit:'次', leader:'访问次数最多', comparison:'也访问得更多吗',
+      method:'把一个人对各项资源的点击次数相加，反复访问也计数。',
+      total:'总访问次数', totalUnit:'次'},
+    {label:'活跃天数', unit:'天', leader:'活跃天数最多', comparison:'也活跃了更多天吗',
+      method:'一个人当天只要访问过资源就计一天，同一天重复访问仍计一天。',
+      total:'总活跃天数', totalUnit:'人天', shareMethod:'同一天有多人活跃，每人各计一天。'},
+    {label:'不同资源数', unit:'项', leader:'打开不同资源最多', comparison:'也打开了更多不同资源吗',
+      method:'按人把访问过的资源去重，同一资源在所选窗口内只计一项。',
+      total:'总资料接触量', totalUnit:'人项', shareMethod:'每人每接触一项不同的资源，计为一人项。'}
+  ];
   const windows = ['第 1–4 周','第 5–8 周','第 1–8 周'];
   const datasets = new Map();
   const simulations = [];
@@ -42,7 +50,7 @@
     const active = el('denominator').value==='active';
     const people = active ? data.students.filter(v=>v[w*3]>0) : data.students;
     const summaries = metrics.map((_, i)=>summarize(people.map(v=>v[w*3+i])));
-    return {data,w,m,active,summaries};
+    return {data,w,m,active,people,summaries,metric:metrics[m],windowLabel:windows[w],windows};
   }
   function draw(summary) {
     const box = el('chart'); box.replaceChildren();
@@ -81,20 +89,21 @@
   }
   function render() {
     const selected=selection(); if(!selected)return;
-    const {data,w,m,active,summaries}=selected, s=summaries[m];
-    el('dataset-note').textContent=data.label+' · '+windows[w]+' · '+(active?'本时段有记录者':data.denominator)+' · '+fmt(s.n)+' 人。';
-    el('metric-help').textContent=explanations[m]+(active?' 分母仅含本窗口有过访问的人。':' 分母包括名单中本窗口零访问的人。');
+    const {data,m,active,summaries,metric,windowLabel}=selected, s=summaries[m];
+    const roster=active?'本时段有记录者':data.denominator;
+    el('dataset-note').textContent=data.label+' · '+windowLabel+' · '+roster+' · '+fmt(s.n)+' 人。';
+    el('metric-help').textContent=metric.method+(active?' 只计入所选时段有过访问的人。':' 名单中零访问的人也计入排名人数。');
     const stats=document.createElement('div'); stats.className='stats';
-    const summariesShown=[['计入人数',fmt(s.n)+' 人'],['其中零访问',fmt(s.zeros)+' 人'],['每人中位数',s.median==null?'—':fmt(s.median)+' '+units[m]],['前 20% 的份额',pct(s.share)]];
+    const summariesShown=[['计入人数',fmt(s.n)+' 人'],['其中零访问',fmt(s.zeros)+' 人'],[metric.label+'中位数',s.median==null?'—':fmt(s.median)+' '+metric.unit],['前 20% 的份额',pct(s.share)]];
     summariesShown.forEach(([label,value])=>{const item=document.createElement('div'),l=document.createElement('span'),v=document.createElement('strong');l.textContent=label;v.textContent=value;item.append(l,v);stats.append(item);});
     el('experiment-result').replaceChildren(stats);
-    el('chart-desc').textContent=s.total?'纵轴为累计'+metrics[m]+'占比。橙点表示排名前 '+fmt(s.k)+' 人（总人数的 20% 向上取整），合计占 '+pct(s.share)+'。':'在当前窗口中没有可计算份额的活动。';
+    el('chart-desc').textContent=s.total?'纵轴为累计'+metric.label+'占比。橙点表示排名前 '+fmt(s.k)+' 人（总人数的 20% 向上取整），合计占 '+pct(s.share)+'。':'在当前窗口中没有可计算份额的活动。';
     draw(s);
-    followup.setData(data);
+    followup.update(selected);
     window.ReceiverFindings.update(selected);
-    el('compare-caption').textContent=windows[w]+' · '+(active?'本时段有记录者':data.denominator)+' · '+fmt(s.n)+' 人。基尼系数越接近 1，活动越集中。';
+    el('compare-caption').textContent=windowLabel+' · '+roster+' · '+fmt(s.n)+' 人。基尼系数越接近 1，活动越集中。';
     const body=el('compare-rows');body.replaceChildren();
-    summaries.forEach((a,i)=>{const row=document.createElement('tr');addCells(row,[metrics[i],a.median==null?'—':fmt(a.median)+' '+units[i],pct(a.share),decimal(a.gini)]);body.append(row);});
+    summaries.forEach((a,i)=>{const row=document.createElement('tr');const {label,unit}=metrics[i];addCells(row,[label,a.median==null?'—':fmt(a.median)+' '+unit,pct(a.share),decimal(a.gini)]);body.append(row);});
   }
 
   async function loadCohort(){
