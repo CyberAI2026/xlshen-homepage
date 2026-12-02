@@ -28,6 +28,7 @@ TEACHING_ACTIVITIES = (
     'ai-faculty-training-2026',
     'cp-cup-experience-sharing-2026',
     'mem-assessor-training-2026',
+    'hubei-life-market-research-video-2025',
     'sim-information-analysis-summer-school-2025',
     'sim-class-mentor-visit-2024',
     'sim-dongfang-dahua-visit-2024',
