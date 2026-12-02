@@ -270,6 +270,10 @@
     "detail": "入选2026年发布的全球前2%科学家年度影响力榜单，所属领域为信息系统；该版单年影响力统计基于2025年度引用数据。",
     "sources": [
       {
+        "url": "assets/shen-top-scientists-2026.pdf",
+        "label": "TopSciNet · 2026年全球前2%科学家个人入选凭证（PDF）"
+      },
+      {
         "url": "https://sim.whu.edu.cn/info/2236/117452.htm",
         "label": "武汉大学信息管理学院 · 2026年全球前2%顶尖科学家入选名单"
       },
@@ -4455,6 +4459,10 @@
     "role": "",
     "detail": "陈君与沈校亮合著的《Consumers’ decisions in social commerce context: An empirical investigation》获湖北省第十六届自然科学优秀学术论文奖二等奖。",
     "sources": [
+      {
+        "url": "assets/hubei-natural-science-paper-second-prize-2016.pdf",
+        "label": "湖北省第十六届自然科学优秀学术论文奖二等奖获奖证书（PDF）"
+      },
       {
         "label": "武汉大学经济与管理学院 · 报道",
         "url": "https://ems.whu.edu.cn/info/1539/17541.htm"
