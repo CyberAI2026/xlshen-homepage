@@ -19,7 +19,7 @@ TAG_GROUPS = {
     '教学报道': set(),
     '课程实验': set(),
     '教学资源': {'课程建设', '教材出版'},
-    '研究传播': {'人物专访'},
+    '科学传播': set(),
     '著作与其他成果': {'学术专著', '书籍章节', '学位论文', '研究工具'},
 }
 TAGS = {kind: label for label, kinds in TAG_GROUPS.items() for kind in kinds | {label}}
