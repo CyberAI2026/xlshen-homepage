@@ -202,6 +202,7 @@ def build():
     validate_archive(ROOT / 'site')
     build_search(ROOT / 'site')
     files = public_files(ROOT / 'site')
+    files['assets/scholar-metrics.json'] = ROOT / 'tools' / 'scholar_baseline.json'
     version_page_assets(files)
     set_link_targets(files)
     build_offline_lab(ROOT / 'site')

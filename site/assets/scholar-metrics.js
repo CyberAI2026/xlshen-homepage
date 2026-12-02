@@ -78,7 +78,7 @@
     }
   }
 
-  fetch('/api/scholar-metrics', { credentials: 'omit', headers: { Accept: 'application/json' } })
+  fetch('/assets/scholar-metrics.json', { cache: 'no-cache', credentials: 'omit' })
     .then(r => r.ok && r.headers.get('content-type')?.includes('application/json') ? r.json() : null)
     .then(snapshot => { if (snapshot) show(snapshot); })
     .catch(() => {}); // Static HTML always includes the last published, dated snapshot.
