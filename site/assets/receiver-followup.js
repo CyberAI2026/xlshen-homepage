@@ -1,13 +1,16 @@
+'use strict';
+
 // Each row contains the same three metrics for weeks 1–4, 5–8, and 1–8.
-window.createReceiverFollowup = function createReceiverFollowup(root, onRecord) {
-  'use strict';
+window.createReceiverFollowup = function createReceiverFollowup(root, onRecord = () => {}) {
   const find = key => root.querySelector('[data-followup="' + key + '"]');
   const prediction = find('prediction');
   const reveal = find('reveal');
   const result = find('result');
   const format = number => number.toLocaleString('zh-CN');
+  const saved = new Map();
   let scope = null;
   let record = '';
+  let evidence = '';
 
   function median(group, column) {
     if (!group.length) return null;
@@ -45,7 +48,7 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord) 
       setExpanded(result.hidden);
       return;
     }
-    const {people, metric, baseline, comparison, from, to, source} = scope;
+    const {people, metric, baseline, comparison, from, to, data, key, roster} = scope;
     const rank = Math.ceil(people.length / 5);
     const counts = people.map(row => row[baseline]).sort((a, b) => b - a);
     const cutoff = counts[rank - 1];
@@ -73,8 +76,9 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord) 
       meaning = '并列者都留在第一组，第二组为空。可以换一个时段或指标再比较。';
     } else {
       const actual = a === b ? 'equal' : a > b ? 'higher' : 'lower';
-      finding = '按' + from + '固定分组，排名靠前的 ' + format(higher.length) + ' 人在' + to + '的' +
-        metric.label + '中位数为 ' + valueWithUnit(a) + '，其余 ' + format(others.length) + ' 人为 ' + valueWithUnit(b) + '。';
+      finding = '沿用' + from + '的分组。' + to + '的' + metric.label + '中位数，前列组 ' +
+        format(higher.length) + ' 人为 ' + valueWithUnit(a) + '，其余 ' + format(others.length) +
+        ' 人为 ' + valueWithUnit(b) + '。';
       if (people.every(row => row[comparison] === 0)) {
         meaning = to + '每个人的' + metric.label + '都是 0，两组持平。';
       } else if (actual === 'equal') {
@@ -94,10 +98,23 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord) 
     }
     find('finding').textContent = finding;
     find('meaning').textContent = meaning;
-    const guess = prediction.value ? '我预测' + to + prediction.selectedOptions[0].textContent + '。' : '';
-    record = source + guess + threshold + finding;
+    const outcome = '在' + to + '的' + metric.label + '中位数';
+    const guesses = {
+      higher: '我预计，' + from + '排名靠前的一组' + outcome + '更高。',
+      equal: '我预计，两组' + outcome + '相同。',
+      lower: '我预计，其余接收者' + outcome + '更高。'
+    };
+    const heading = [data.label, '按' + from + '的' + metric.label + '分组', '对照' + to,
+      roster + '（' + format(people.length) + ' 人）'].join(' · ');
+    const measured = b === null ? finding : to + '的' + metric.label + '中位数，前列组为 ' +
+      valueWithUnit(a) + '（' + format(higher.length) + ' 人），其余接收者为 ' + valueWithUnit(b) +
+      '（' + format(others.length) + ' 人）。';
+    record = [heading, guesses[prediction.value], '实测中，' + measured].filter(Boolean).join('\n');
+    evidence = '时段追踪。' + heading + '。' + measured;
+    if (!saved.has(data)) saved.set(data, new Map());
+    saved.get(data).set(key, record);
     setExpanded(true);
-    if (onRecord) onRecord(record);
+    onRecord();
     find('status').textContent = '两个时段的比较已加入我的实验结论。';
   }
 
@@ -111,8 +128,9 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord) 
     const from = windows[first], to = windows[second];
     const roster = active ? windowLabel + '有记录者' : data.denominator;
     const source = data.label + ' · ' + roster + ' · ' + format(people.length) + ' 人。';
-    scope = {data,w,m,active,people,metric,baseline,comparison,from,to,source};
+    scope = {data,w,m,active,people,metric,baseline,comparison,from,to,roster,key: [w,m,active].join('-')};
     record = '';
+    evidence = '';
     prediction.value = '';
     setExpanded(false);
 
@@ -122,7 +140,7 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord) 
       '排名。把排名靠前的人分成一组，再到' + to + '用同一个指标比较这两组人。';
     find('question').textContent = '你预计' + to + '哪一组的' + metric.label +
       '中位数更高？（中位数是排序后居中的值，有两个居中值时取平均。）';
-    prediction.options[1].textContent = from + '排名靠前的一组中位数更高';
+    prediction.options[1].textContent = from + '排名靠前的一组更高';
     find('caption').textContent = '同一批接收者在两个时段的' + metric.label + '中位数';
     find('group-label').textContent = '按' + from + '分组';
     find('baseline-label').textContent = from + '（' + metric.unit + '）';
@@ -139,8 +157,11 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord) 
 
   prediction.addEventListener('change', () => {
     record = '';
+    evidence = '';
     setExpanded(false);
+    onRecord();
   });
   reveal.addEventListener('click', toggleAnswer);
-  return {update};
+  return {update, getEvidence: () => evidence,
+    getNotes: () => [...saved.values()].flatMap(notes => [...notes.values()])};
 };

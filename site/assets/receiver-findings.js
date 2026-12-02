@@ -7,6 +7,7 @@ window.ReceiverFindings = (() => {
   let current = null;
   let selected = null;
   let getExtraNotes = () => [];
+  let onObservationChange = () => {};
   let mounted = false;
   const el = id => document.getElementById(id);
   const fmt = n => n.toLocaleString('zh-CN');
@@ -121,6 +122,7 @@ window.ReceiverFindings = (() => {
     }
     el('finding-capture-status').textContent = '';
     el('finding-verdict').textContent = attempt?.result || '';
+    onObservationChange();
   }
 
   function validateGuess() {
@@ -151,10 +153,10 @@ window.ReceiverFindings = (() => {
     if (!current?.attempt || !selected) return;
     const {m,summaries,metric} = selected;
     const {label,unit} = metric, result = summaries[m];
-    const share = result.total ? '前 '+fmt(result.k)+' 人占 '+(100*result.share).toFixed(1)+'%' : '前两成份额无定义';
     const median = result.median == null ? '无中位数' : '中位数 '+fmt(result.median)+' '+unit;
     const gini = result.gini == null ? '基尼系数无定义' : '基尼系数 '+result.gini.toFixed(3);
-    const note = current.scope+'。零访问 '+fmt(result.zeros)+' 人，'+median+'，'+share+'，'+gini+'。';
+    const note = [current.scope, predictionText(current.attempt),
+      '实测结果。'+shareResult(result,metric)+'零访问 '+fmt(result.zeros)+' 人，'+median+'，'+gini+'。'].join('\n');
     const exists = observations.has(note);
     observations.add(note);
     el('finding-capture-status').textContent = exists ? '这组观察已经记下。' : '已保存“'+label+'”这组观察。';
@@ -247,9 +249,17 @@ window.ReceiverFindings = (() => {
     showPrediction();
   }
 
-  function setExtraNotes(provideNotes) {
+  function setExtraNotes(provideNotes, onChange = () => {}) {
     getExtraNotes = provideNotes;
+    onObservationChange = onChange;
     refreshNotes();
   }
-  return {update,setExtraNotes,refreshNotes};
+
+  function getEvidence() {
+    if (!current?.attempt || !selected) return '';
+    const {m,summaries,metric} = selected;
+    const result = summaries[m];
+    return '集中程度。'+current.scope+'。'+shareResult(result,metric);
+  }
+  return {update,setExtraNotes,refreshNotes,getEvidence};
 })();
