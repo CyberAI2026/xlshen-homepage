@@ -87,11 +87,9 @@ main section[id]{scroll-margin-top:12px}
 .dataset-links li{white-space:nowrap}
 
 .application-workbench{background:var(--white)}
-.application-log{max-height:24rem;overflow:auto;padding:0 .25rem .75rem 0;margin-bottom:1rem;border-bottom:1px solid var(--line)}
-.application-turn{border-left:3px solid var(--season-control);padding:.65rem .85rem;margin:.5rem 0;background:var(--wash);overflow-wrap:anywhere}
-.application-coach{border-left-color:var(--teal);background:var(--tint)}
-.application-turn strong{font-size:.91rem;color:var(--teal)}
-.application-turn p{margin:.25rem 0;white-space:pre-wrap}
+.application-feedback{border-left:3px solid var(--teal);padding:.65rem .85rem;margin-top:1rem;background:var(--tint);overflow-wrap:anywhere}
+.application-feedback h3{margin:0;font-size:1rem;color:var(--teal)}
+.application-feedback p{margin:.35rem 0 0;white-space:pre-wrap}
 #application-form textarea{margin-top:.3rem}
 
 .reader-kelly{margin-top:1.6rem}
