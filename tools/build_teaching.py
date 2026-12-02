@@ -35,6 +35,7 @@ TEACHING_ACTIVITIES = (
     'summer-teacher-training-2022',
     'faculty-curriculum-2021',
     'ems-li-yangjun-research-2019',
+    'ems-research-mentor-profile-2017',
     'ems-undergraduate-teaching-roundtable-2013',
 )
 ACTIVITY_DATE_RANGES = {
