@@ -1828,9 +1828,9 @@
     "subcategory": "社会影响",
     "date": "2024-06-24",
     "date_label": "2024年6月24日",
-    "title": "在 Information Matters 介绍网络辟谣研究",
+    "title": "Information Matters 介绍团队的网络辟谣研究",
     "role": "",
-    "detail": "沈校亮与吴忧在 Information Matters 发表“Can Anti-Rumor Campaigns Foster Positive Behavioral Change?”，向公众介绍两人关于社交媒体辟谣氛围与用户行为的研究。",
+    "detail": "2024年6月24日，Information Matters 发布《Can Anti-Rumor Campaigns Foster Positive Behavioral Change?》，向公众介绍团队2024年发表于《Telematics and Informatics》的研究《From whispers to warriors: Public atmosphere's role in mobilizing social media users against rumors》。文章解释积极的辟谣氛围如何促使社交媒体用户认同辟谣的价值，进而主动核验信息和反驳谣言。",
     "sources": [
       {
         "url": "https://informationmatters.org/2024/06/can-anti-rumor-campaigns-foster-positive-behavioral-change/",
@@ -1839,6 +1839,10 @@
       {
         "label": "SSRN · 存档",
         "url": "https://doi.org/10.2139/ssrn.4899701"
+      },
+      {
+        "label": "团队论文原文 · DOI",
+        "url": "https://doi.org/10.1016/j.tele.2024.102133"
       }
     ]
   },
@@ -5809,7 +5813,7 @@
     "date_label": "2026年7月27日",
     "title": "比利时佛兰德政府发布的数字包容报告引用团队研究",
     "role": "",
-    "detail": "2026年7月27日，比利时佛兰德政府公布的《通过法规促进数字包容：欧洲案例与佛兰德建议》援引了团队2018年发表于《Decision Support Systems》的论文《Channel integration quality, perceived fluency and omnichannel service usage: The moderating roles of internal and external usage experience》。报告参考这项研究指出，公共服务应保留线上和线下渠道，让公众自主选择办理方式，并提出通过法规保障公共服务可及性的建议。",
+    "detail": "2026年7月27日，比利时佛兰德政府公布的《通过法规促进数字包容：欧洲案例与佛兰德建议》援引了团队2018年发表的论文《Channel integration quality, perceived fluency and omnichannel service usage: The moderating roles of internal and external usage experience》。报告参考这项研究指出，公共服务应保留线上和线下渠道，让公众自主选择办理方式，并提出通过法规保障公共服务可及性的建议。",
     "sources": [
       {
         "label": "报告全文（正文第9页）",
@@ -5836,7 +5840,7 @@
     "date_label": "2026年6月26日",
     "title": "欧盟委员会联合研究中心在全渠道公共服务报告中引用团队研究",
     "role": "",
-    "detail": "2026年6月26日，欧盟委员会联合研究中心（Joint Research Centre, JRC）发布《从割裂走向无缝衔接：欧盟全渠道公共服务框架》，援引了团队2018年发表于《Decision Support Systems》的论文《Channel integration quality, perceived fluency and omnichannel service usage: The moderating roles of internal and external usage experience》。报告参考这项研究，将不同渠道视为相互连接的服务触点，讨论跨渠道和跨部门整合，并为欧盟公共服务提出全渠道框架和政策建议。",
+    "detail": "2026年6月26日，欧盟委员会联合研究中心（Joint Research Centre, JRC）发布《从割裂走向无缝衔接：欧盟全渠道公共服务框架》，援引了团队2018年发表的论文《Channel integration quality, perceived fluency and omnichannel service usage: The moderating roles of internal and external usage experience》。报告参考这项研究，将不同渠道视为相互连接的服务触点，讨论跨渠道和跨部门整合，并为欧盟公共服务提出全渠道框架和政策建议。",
     "sources": [
       {
         "label": "报告全文（正文第22页）",
@@ -5863,7 +5867,7 @@
     "date_label": "2026年4月17日",
     "title": "安大略省学校心理健康机构的学生教育资源引用团队研究",
     "role": "",
-    "detail": "2026年4月17日，加拿大安大略省学校心理健康机构（School Mental Health Ontario）更新学生教育资源《Mental health misinformation on social media》，援引了团队2022年的综述《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》。该资源结合这项研究区分蓄意散布的虚假内容和因缺少语境而产生的误导，帮助学生识别社交媒体上的心理健康错误信息。",
+    "detail": "2026年4月17日，加拿大安大略省学校心理健康机构（School Mental Health Ontario）更新学生教育资源《Mental health misinformation on social media》，援引了团队2022年发表的综述《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》。该资源结合这项研究区分蓄意散布的虚假内容和因缺少语境而产生的误导，帮助学生识别社交媒体上的心理健康错误信息。",
     "sources": [
       {
         "label": "School Mental Health Ontario 教育资源（正文及引文第 4 条）",
@@ -5879,37 +5883,6 @@
     ]
   },
   {
-    "id": "impact-solaris-synthetic-media-2026",
-    "category": "research",
-    "subcategory": "社会影响",
-    "date": "2026-02-10",
-    "date_label": "2026年2月10日",
-    "title": "欧盟“地平线欧洲”资助的 SOLARIS 项目在专著中引用团队研究",
-    "role": "",
-    "detail": "2026年2月10日，欧盟“地平线欧洲”资助的 SOLARIS 项目发布专著《Deepfakes, Democracy, and the Ethics of Synthetic Media: A Synthesis of the SOLARIS Project》，探讨生成式 AI 与深度伪造如何影响公众信任和民主参与。专著援引团队2024年关于信息素养与事实核查的研究《Multidimensional Information Literacy and Fact-Checking Behavior: A Person-Centered Approach Using Latent Profile Analysis》，说明如何依据受众特征识别不同群体，为分析哪些人更易受到合成媒体和虚假信息误导提供方法参考。",
-    "sources": [
-      {
-        "label": "SOLARIS 项目专著（正文第40页）",
-        "url": "https://press.um.si/index.php/ump/en/catalog/view/1089/1667/6117#page=48"
-      },
-      {
-        "label": "SOLARIS 项目专著（参考文献第56页）",
-        "url": "https://press.um.si/index.php/ump/en/catalog/view/1089/1667/6117#page=64"
-      },
-      {
-        "label": "马里博尔大学出版社出版信息",
-        "url": "https://press.um.si/index.php/ump/en/catalog/book/1089"
-      },
-      {
-        "label": "欧盟 CORDIS 项目成果页",
-        "url": "https://cordis.europa.eu/project/id/101094665/results"
-      }
-    ],
-    "cited_papers": [
-      "pub-d89f271d302221"
-    ]
-  },
-  {
     "id": "impact-onelab-community-testing",
     "category": "research",
     "subcategory": "社会影响",
@@ -5917,7 +5890,7 @@
     "date_label": "2025年9月8日",
     "title": "欧盟资助的 ONELAB 项目在社区检测指南中引用团队研究",
     "role": "",
-    "detail": "2025年9月8日，欧盟“地平线欧洲”资助的 ONELAB 项目发布《社区大规模检测公众指南》，援引了团队2019年的综述《Health Misinformation on Social Media: A Literature Review》。指南参考这项研究讨论未经核实的个人经历、同伴信息及过度简化的内容如何在社交媒体上传播健康错误信息，为组织社区检测和开展公众沟通提供参考。",
+    "detail": "2025年9月8日，欧盟“地平线欧洲”资助的 ONELAB 项目发布《社区大规模检测公众指南》，援引了团队2019年发表的综述《Health Misinformation on Social Media: A Literature Review》。指南参考这项研究讨论未经核实的个人经历、同伴信息及过度简化的内容如何在社交媒体上传播健康错误信息，为组织社区检测和开展公众沟通提供参考。",
     "sources": [
       {
         "label": "指南全文（正文第14页）",
@@ -5937,56 +5910,6 @@
     ]
   },
   {
-    "id": "impact-rasinfo-kazakhstan-2025",
-    "category": "research",
-    "subcategory": "社会影响",
-    "date": "2025",
-    "date_label": "2025年",
-    "title": "哈萨克斯坦虚假信息研究项目专著引用团队成果",
-    "role": "",
-    "detail": "2025年，哈萨克斯坦政府资助的虚假信息研究项目发布专著《哈萨克斯坦错误信息与虚假信息指标》，援引了团队在 iConference 2025 展示的研究《A meta-analysis of antecedents and consequences of misinformation credibility》。专著参考这项研究讨论内容可信度、来源信任和社会认同如何影响人们判断错误信息，并探讨怎样在哈萨克斯坦的社交媒体与大众传播场景中识别虚假信息。",
-    "sources": [
-      {
-        "label": "项目集体专著（正文第140页）",
-        "url": "https://rasinfo.kz/storage/files/docs/monografia_sultanbayeva.pdf#page=141"
-      },
-      {
-        "label": "项目集体专著（参考文献第180页）",
-        "url": "https://rasinfo.kz/storage/files/docs/monografia_sultanbayeva.pdf#page=181"
-      }
-    ],
-    "cited_papers": [
-      "pub-7703b406119335"
-    ]
-  },
-  {
-    "id": "impact-kaken-virtual-team-research-2024",
-    "category": "research",
-    "subcategory": "社会影响",
-    "date": "2024-01-30",
-    "date_label": "2024年1月30日",
-    "title": "日本科研费项目的虚拟团队结项报告引用团队研究",
-    "role": "",
-    "detail": "2024年1月30日，日本科研费数据库（KAKEN）公开虚拟团队研究项目的结项报告《Exploring the process of organizing member behavior by leaders in virtual world》，援引了团队2011年发表于《Information Systems Frontiers》的论文《How Social Influence Affects We-Intention to Use Instant Messaging: The Moderating Effect of Usage Experience》。报告以这项关于群体规范与即时通信工具使用的研究为背景，探讨如何减轻虚拟团队成员在分享信息时的认知负荷。",
-    "sources": [
-      {
-        "label": "KAKEN 结项报告（正文PDF 第2页）",
-        "url": "https://kaken.nii.ac.jp/file/KAKENHI-PROJECT-19K13813/19K13813seika.pdf#page=2"
-      },
-      {
-        "label": "KAKEN 结项报告（参考文献PDF 第4页）",
-        "url": "https://kaken.nii.ac.jp/file/KAKENHI-PROJECT-19K13813/19K13813seika.pdf#page=4"
-      },
-      {
-        "label": "KAKEN 结项报告发布页",
-        "url": "https://kaken.nii.ac.jp/report/KAKENHI-PROJECT-19K13813/19K13813seika/"
-      }
-    ],
-    "cited_papers": [
-      "pub-6479cff0b5088e"
-    ]
-  },
-  {
     "id": "impact-inspq-health-misinformation",
     "category": "research",
     "subcategory": "社会影响",
@@ -5994,7 +5917,7 @@
     "date_label": "2023年6月20日",
     "title": "魁北克国家公共卫生研究院的孕期健康报告引用团队研究",
     "role": "",
-    "detail": "2023年6月20日，加拿大魁北克国家公共卫生研究院（INSPQ）发布《妊娠期大麻使用的社会表征：一项质性研究》，两次援引了团队2022年的综述《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》。报告参考这项研究讨论社交媒体如何传播健康错误信息，以及它可能怎样使高风险行为显得寻常，并建议卫生机构通过这些渠道发布可信的预防信息。",
+    "detail": "2023年6月20日，加拿大魁北克国家公共卫生研究院（INSPQ）发布《妊娠期大麻使用的社会表征：一项质性研究》，两次援引了团队2022年发表的综述《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》。报告参考这项研究讨论社交媒体如何传播健康错误信息，以及它可能怎样使高风险行为显得寻常，并建议卫生机构通过这些渠道发布可信的预防信息。",
     "sources": [
       {
         "label": "报告全文（正文第31页）",
@@ -6025,7 +5948,7 @@
     "date_label": "2023年1–3月",
     "title": "巴西经济研究基金会的全渠道定价分析引用团队研究",
     "role": "",
-    "detail": "2023年1月至3月，巴西经济研究基金会（FIPE）在《Informações Fipe》连载关于不同销售渠道的感知价值与价格公平感的分析，三篇均援引团队2018年发表于《Decision Support Systems》的论文《Channel integration quality, perceived fluency and omnichannel service usage: The moderating roles of internal and external usage experience》。分析用这项研究说明顾客如何在渠道间切换、提出价格公平感的研究假设，并解释不同销售渠道下的实证结果。",
+    "detail": "2023年1月至3月，巴西经济研究基金会（FIPE）在《Informações Fipe》连载关于不同销售渠道的感知价值与价格公平感的分析，三篇均援引团队2018年发表的论文《Channel integration quality, perceived fluency and omnichannel service usage: The moderating roles of internal and external usage experience》。分析用这项研究说明顾客如何在渠道间切换、提出价格公平感的研究假设，并解释不同销售渠道下的实证结果。",
     "sources": [
       {
         "label": "FIPE 第 508 期报告（正文第 21 页）",
@@ -6056,7 +5979,7 @@
     "date_label": "2023年",
     "title": "意大利圣心天主教大学在健康传播简报中引用团队研究",
     "role": "",
-    "detail": "2023年，意大利圣心天主教大学发布《Health Communication Monitor》第5期，援引团队2022年发表于《AIS Transactions on Human-Computer Interaction》的综述《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》。简报参考这项研究，梳理健康错误信息的内容、传播者及其动机、传播媒介、受众影响和干预策略。",
+    "detail": "2023年，意大利圣心天主教大学发布《Health Communication Monitor》第5期，援引团队2022年发表的综述《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》。简报参考这项研究，梳理健康错误信息的内容、传播者及其动机、传播媒介、受众影响和干预策略。",
     "sources": [
       {
         "label": "《Health Communication Monitor》第5期（正文第9页）",
@@ -6083,7 +6006,7 @@
     "date_label": "2022年11月",
     "title": "法国特许经营联合会的全渠道经营报告引用团队研究",
     "role": "",
-    "detail": "2022年11月，法国特许经营联合会（FFF）的《特许经营中的全渠道战略、品牌与经营诀窍管理》援引了团队2018年发表于《Decision Support Systems》的论文《Channel integration quality, perceived fluency and omnichannel service usage: The moderating roles of internal and external usage experience》。报告参考论文对流程一致性和内容一致性的区分，分析特许经营网络如何协调后台系统，以及不同渠道的价格、商品和服务。",
+    "detail": "2022年11月，法国特许经营联合会（FFF）的《特许经营中的全渠道战略、品牌与经营诀窍管理》援引了团队2018年发表的论文《Channel integration quality, perceived fluency and omnichannel service usage: The moderating roles of internal and external usage experience》。报告参考论文对流程一致性和内容一致性的区分，分析特许经营网络如何协调后台系统，以及不同渠道的价格、商品和服务。",
     "sources": [
       {
         "label": "报告第一分册（正文第8–9页）",
@@ -6108,9 +6031,9 @@
     "subcategory": "社会影响",
     "date": "2022-10-21",
     "date_label": "2022年10月21日",
-    "title": "世界卫生组织欧洲区域办事处的健康错误信息工具包引用团队研究",
+    "title": "世界卫生组织欧洲办事处的健康错误信息工具包引用团队研究",
     "role": "",
-    "detail": "2022年10月21日，世界卫生组织欧洲区域办事处发布《应对非传染性疾病错误信息工具包》，援引了团队2019年的综述《Health Misinformation on Social Media: A Literature Review》。工具包根据这项综述指出，当时健康错误信息对个人行为的影响仍缺乏充分研究，并为公共卫生机构、媒体和社会组织梳理了应对做法。",
+    "detail": "2022年10月21日，世界卫生组织欧洲办事处发布《应对非传染性疾病错误信息工具包》，援引了团队2019年发表的综述《Health Misinformation on Social Media: A Literature Review》。工具包根据这项综述指出，当时健康错误信息对个人行为的影响仍缺乏充分研究，并为公共卫生机构、媒体和社会组织梳理了应对做法。",
     "sources": [
       {
         "label": "工具包全文（正文第8页）",
@@ -6121,7 +6044,7 @@
         "url": "https://iris.who.int/server/api/core/bitstreams/04d291fa-5b1b-42e1-ab64-47e5e6063e42/content#page=92"
       },
       {
-        "label": "世界卫生组织欧洲区域办事处 · 发布页",
+        "label": "世界卫生组织欧洲办事处 · 发布页",
         "url": "https://www.who.int/europe/publications/i/item/WHO-EURO-2022-6260-46025-66542"
       }
     ],
@@ -6137,7 +6060,7 @@
     "date_label": "2022年4月30日",
     "title": "加拿大非营利机构 missINFORMED 的健康科普引用团队研究",
     "role": "",
-    "detail": "2022年4月30日，加拿大非营利健康教育机构 missINFORMED 发布《Why Misinformation Thrives on Social Media》，援引了团队2019年在 PACIS 发表的综述《Health Misinformation on Social Media: A Literature Review》。文章面向公众介绍社交媒体上的健康错误信息如何传播，以及这种传播对公共健康的影响。",
+    "detail": "2022年4月30日，加拿大非营利健康教育机构 missINFORMED 发布《Why Misinformation Thrives on Social Media》，援引了团队2019年发表的综述《Health Misinformation on Social Media: A Literature Review》。文章面向公众介绍社交媒体上的健康错误信息如何传播，以及这种传播对公共健康的影响。",
     "sources": [
       {
         "label": "missINFORMED 科普文章（正文及引文第 4 条）",
@@ -6156,7 +6079,7 @@
     "date_label": "2022年",
     "title": "德国亚琛工业大学的工业数字化白皮书引用团队研究",
     "role": "",
-    "detail": "2022年，德国亚琛工业大学的白皮书《Future of Work in the Internet of Production: Human-centered digitalization for a socially sustainable future》援引了团队2015年发表于《Computers in Human Behavior》的论文《Location information disclosure in location-based social network services: Privacy calculus, benefit structure, and gender differences》。白皮书以位置服务为例，说明用户如何权衡信息披露的收益与隐私风险，并讨论工业数字化过程中如何保护员工数据与隐私。",
+    "detail": "2022年，德国亚琛工业大学的白皮书《Future of Work in the Internet of Production: Human-centered digitalization for a socially sustainable future》援引了团队2015年发表的论文《Location information disclosure in location-based social network services: Privacy calculus, benefit structure, and gender differences》。白皮书以位置服务为例，说明用户如何权衡信息披露的收益与隐私风险，并讨论工业数字化过程中如何保护员工数据与隐私。",
     "sources": [
       {
         "label": "工业数字化白皮书（正文第9页）",
@@ -6179,7 +6102,7 @@
     "date_label": "2021年4月",
     "title": "美国法学院入学委员会的在线备考报告引用团队研究",
     "role": "",
-    "detail": "2021年4月，美国法学院入学委员会（LSAC）发布《LSAT考生与可汗学院备考》，援引了团队2019年的论文《Understanding students' engagement in MOOCs: An integration of self-determination theory and theory of relationship quality》。报告以这项关于在线课程学习动机与参与的研究为背景，分析考生使用可汗学院官方免费备考资源与考试成绩之间的关系。",
+    "detail": "2021年4月，美国法学院入学委员会（LSAC）发布《LSAT考生与可汗学院备考》，援引了团队2019年发表的论文《Understanding students' engagement in MOOCs: An integration of self-determination theory and theory of relationship quality》。报告以这项关于在线课程学习动机与参与的研究为背景，分析考生使用可汗学院官方免费备考资源与考试成绩之间的关系。",
     "sources": [
       {
         "label": "报告全文（正文第4页）",
@@ -6195,56 +6118,6 @@
     ]
   },
   {
-    "id": "impact-swiss-mental-health-mooc-2020",
-    "category": "research",
-    "subcategory": "社会影响",
-    "date": "2020",
-    "date_label": "2020年",
-    "title": "瑞士心理健康慕课项目材料引用团队研究",
-    "role": "",
-    "detail": "2020年，瑞士格拉普协会（Association Graap）公开的健康素养奖申报材料介绍了心理健康慕课《Se rétablir, un vrai délire ?》。材料援引了团队2019年发表于《British Journal of Educational Technology》的论文《Understanding students’ engagement in MOOCs: An integration of self-determination theory and theory of relationship quality》，说明开设课程的背景。课程向公众介绍精神疾病康复，帮助减少污名。",
-    "sources": [
-      {
-        "label": "健康素养奖申报书（正文第 1 页，文献第 23 条）",
-        "url": "https://association.graap.ch/wp-content/uploads/2020/09/Prix-Competences-en-sante.pdf#page=1"
-      },
-      {
-        "label": "申报书参考文献（PDF 第 4 页）",
-        "url": "https://association.graap.ch/wp-content/uploads/2020/09/Prix-Competences-en-sante.pdf#page=4"
-      },
-      {
-        "label": "洛桑大学医院项目说明",
-        "url": "https://www.chuv.ch/fr/psychiatrie/dp-home/en-bref/liste-des-actualites-du-dp/le-mooc-sante-mentale-se-retablir-un-vrai-delire-prime"
-      }
-    ],
-    "cited_papers": [
-      "pub-c179416a2bc395"
-    ]
-  },
-  {
-    "id": "impact-iiasa-renewable-energy-yssp-2020",
-    "category": "research",
-    "subcategory": "社会影响",
-    "date": "2020",
-    "date_label": "2020年",
-    "title": "国际应用系统分析研究所青年科学家项目报告引用团队研究",
-    "role": "",
-    "detail": "2020年，国际应用系统分析研究所（IIASA）的青年科学家暑期项目收录了报告《Impact of Social Media on Perceptions and Use of Renewable Energy Sources》，其中援引了团队2013年发表于《British Journal of Educational Technology》的论文《What leads students to adopt information from Wikipedia? An empirical investigation into the role of trust and information usefulness》。报告参考团队关于信任、信息有用性和信息采纳的研究，建立模型分析社交媒体如何影响公众对可再生能源的认识和使用意向。",
-    "sources": [
-      {
-        "label": "IIASA 青年科学家项目报告（正文第4页）",
-        "url": "https://pure.iiasa.ac.at/id/eprint/17056/1/YSSP%20report%20Tahere%20Zobeidi.pdf#page=9"
-      },
-      {
-        "label": "IIASA 青年科学家项目报告（参考文献第10页）",
-        "url": "https://pure.iiasa.ac.at/id/eprint/17056/1/YSSP%20report%20Tahere%20Zobeidi.pdf#page=15"
-      }
-    ],
-    "cited_papers": [
-      "pub-8960b2ab15d69d"
-    ]
-  },
-  {
     "id": "impact-wikimedia-reader-gender-gap",
     "category": "research",
     "subcategory": "社会影响",
@@ -6252,7 +6125,7 @@
     "date_label": "2019年11月20日",
     "title": "维基媒体基金会的读者性别差距报告引用团队研究",
     "role": "",
-    "detail": "2019年11月20日，维基媒体基金会公开的《解释维基百科读者的性别差距》报告援引了团队2013年的论文《What leads students to adopt information from Wikipedia? An empirical investigation into the role of trust and information usefulness》。报告参考这项研究讨论读者如何判断信息的有用性、内容呈现如何影响阅读，并梳理有待检验的性别差距成因。",
+    "detail": "2019年11月20日，维基媒体基金会公开的《解释维基百科读者的性别差距》报告援引了团队2013年发表的论文《What leads students to adopt information from Wikipedia? An empirical investigation into the role of trust and information usefulness》。报告参考这项研究讨论读者如何判断信息的有用性、内容呈现如何影响阅读，并梳理有待检验的性别差距成因。",
     "sources": [
       {
         "label": "项目报告（结论 B、F 及引文第8条）",
@@ -6275,7 +6148,7 @@
     "date_label": "2018年6月4日",
     "title": "维基媒体基金会的读者信任项目书目收录团队研究",
     "role": "",
-    "detail": "2018年6月4日，维基媒体基金会公开的《读者为何信任维基百科》项目书目列入了团队2013年的论文《What leads students to adopt information from Wikipedia? An empirical investigation into the role of trust and information usefulness》。该项目探讨引文和内容呈现等因素如何影响读者对维基百科信息的可信度判断。",
+    "detail": "2018年6月4日，维基媒体基金会公开的《读者为何信任维基百科》项目书目列入了团队2013年发表的论文《What leads students to adopt information from Wikipedia? An empirical investigation into the role of trust and information usefulness》。该项目探讨引文和内容呈现等因素如何影响读者对维基百科信息的可信度判断。",
     "sources": [
       {
         "label": "项目书目（第6条）",
@@ -6302,7 +6175,7 @@
     "date_label": "2017年5月1日",
     "title": "欧盟资助的 Ps2Share 项目在共享经济隐私报告中引用团队研究",
     "role": "",
-    "detail": "2017年5月1日，欧盟“地平线2020”资助的 Ps2Share 项目公开《共享经济中的隐私》，援引了团队2015年的论文《Location information disclosure in location-based social network services: Privacy calculus, benefit structure, and gender differences》。报告借助这项研究讨论共享经济平台的隐私决策，说明用户披露个人信息时会权衡隐私风险与便利等收益。",
+    "detail": "2017年5月1日，欧盟“地平线2020”资助的 Ps2Share 项目公开《共享经济中的隐私》，援引了团队2015年发表的论文《Location information disclosure in location-based social network services: Privacy calculus, benefit structure, and gender differences》。报告借助这项研究讨论共享经济平台的隐私决策，说明用户披露个人信息时会权衡隐私风险与便利等收益。",
     "sources": [
       {
         "label": "报告全文（正文第7页）",
@@ -6333,7 +6206,7 @@
     "date_label": "2016年9月20日",
     "title": "澳大利亚国际农业研究中心的农业项目报告收录团队研究",
     "role": "",
-    "detail": "澳大利亚国际农业研究中心（ACIAR）的《促进有效合作与强化惠贫价值链的社会研究》项目最终报告（2016年9月20日）在参考文献和附录书目中列入了团队2010年的论文《Gender Differences in Intentional Social Action: We-Intention to Engage in Social Network-Facilitated Team Collaboration》。该项目研究澳大利亚与巴基斯坦的农业发展合作，探讨如何改善农业价值链与跨团队协作。",
+    "detail": "澳大利亚国际农业研究中心（ACIAR）的《促进有效合作与强化惠贫价值链的社会研究》项目最终报告（2016年9月20日）在参考文献和附录书目中列入了团队2010年发表的论文《Gender Differences in Intentional Social Action: We-Intention to Engage in Social Network-Facilitated Team Collaboration》。该项目研究澳大利亚与巴基斯坦的农业发展合作，探讨如何改善农业价值链与跨团队协作。",
     "sources": [
       {
         "label": "报告封面（发布日期）",
@@ -6360,7 +6233,7 @@
     "date_label": "2016年1月7日、29日",
     "title": "维基媒体研究通讯摘介团队的协作编辑研究",
     "role": "",
-    "detail": "2016年1月7日和29日，维基媒体社区平台 Diff 在两期《Wikimedia Research Newsletter》中摘介了团队2015年在 PACIS 发表的论文《Knowledge Quality of Collaborative Editing in Wikipedia: An Integrative Perspective of Social Capital and Team Conflict》。通讯向维基媒体社区介绍社会资本和任务冲突与协作编辑质量的关系，并列明论文出处。",
+    "detail": "2016年1月7日和29日，维基媒体社区平台 Diff 在两期《Wikimedia Research Newsletter》中摘介了团队2015年发表的论文《Knowledge Quality of Collaborative Editing in Wikipedia: An Integrative Perspective of Social Capital and Team Conflict》。通讯向维基媒体社区介绍社会资本和任务冲突与协作编辑质量的关系，并列明论文出处。",
     "sources": [
       {
         "label": "维基媒体研究通讯 2015 年 12 月刊（2016 年 1 月 7 日发布，引文第 7 条）",
