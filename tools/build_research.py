@@ -128,7 +128,23 @@ def build_research(site):
                 + '\n'.join(group_records(groups, heading_id=None, list_class='records sourced'))
                 + '<p><a href="honors.html">查看荣誉与获奖</a></p>\n')
 
+    def social_impact(section):
+        groups = []
+        for row in by_id.values():
+            if row['category'] != 'research' or row['subcategory'] != '社会影响':
+                continue
+            rid = row['id']
+            sources = source_links(row['sources'], css_class='source')
+            entry = (f'<li id="research-{rid}">'
+                     f'<a class="award-title" href="facts.html#record-{rid}">{escape(row["title"])}</a>'
+                     f'<p>{escape(row["detail"])}</p>{sources} '
+                     f'<a class="source" href="news.html#{rid}">查看新闻动态</a></li>')
+            groups.append((row['date'], entry))
+        return ('<section class="block" id="research-communication"><h2 id="social-impact">社会影响</h2>\n'
+                + '\n'.join(group_records(groups, heading_id=None, list_class='records sourced')))
+
     source = replace_section(source, 'papers', publications)
     source = replace_section(source, 'academic-records', projects)
     source = replace_section(source, 'research-awards', awards)
+    source = replace_section(source, 'research-communication', social_impact)
     path.write_text(source, encoding='utf-8')

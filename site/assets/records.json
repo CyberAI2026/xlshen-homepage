@@ -70,7 +70,7 @@
   {
     "id": "rumor-verification-bilingual",
     "category": "research",
-    "subcategory": "论文双语发布",
+    "subcategory": "社会影响",
     "title": "网络谣言验证研究入选中国科协“科技期刊双语传播工程”",
     "date": "2026-11-22",
     "date_label": "2026年11月22日",
@@ -1749,7 +1749,7 @@
   {
     "id": "changjiangyun-network-governance-interview-2024",
     "category": "research",
-    "subcategory": "科学传播",
+    "subcategory": "社会影响",
     "date": "2024-08-20",
     "date_label": "2024年8月20日",
     "title": "接受长江云新闻采访，谈网络信息治理与人工智能风险",
@@ -1825,7 +1825,7 @@
   {
     "id": "fact-5d5e6f1975c34e",
     "category": "research",
-    "subcategory": "科学传播",
+    "subcategory": "社会影响",
     "date": "2024-06-24",
     "date_label": "2024年6月24日",
     "title": "在 Information Matters 介绍网络辟谣研究",
@@ -1845,7 +1845,7 @@
   {
     "id": "changjiangyun-app-privacy-2024",
     "category": "research",
-    "subcategory": "科学传播",
+    "subcategory": "社会影响",
     "date": "2024-05-20",
     "date_label": "2024年5月20日",
     "title": "在长江云新闻谈 App 个人信息保护",
@@ -2686,7 +2686,7 @@
   {
     "id": "xinhuanet-rural-digital-literacy-2022",
     "category": "research",
-    "subcategory": "科学传播",
+    "subcategory": "社会影响",
     "date": "2022-07-14",
     "date_label": "2022年7月14日",
     "title": "《提升农民数字素养与技能 助力数字乡村建设》发表于新华网客户端",
@@ -3436,10 +3436,6 @@
       {
         "label": "Emerald · 获奖名单",
         "url": "https://www.emeraldgrouppublishing.com/journal/intr/internet-research-emerald-literati-awards-excellence-2015-2020"
-      },
-      {
-        "label": "武汉大学 · 获奖信息",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376096/list/index.htm"
       }
     ]
   },
@@ -3584,10 +3580,6 @@
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1002/asi.24192"
-      },
-      {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
       }
     ]
   },
@@ -3604,10 +3596,6 @@
       {
         "label": "出版原文",
         "url": "https://www.sciencedirect.com/science/article/pii/S0378720617306420"
-      },
-      {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
       }
     ]
   },
@@ -3624,10 +3612,6 @@
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1108/IntR-08-2017-0299"
-      },
-      {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
       }
     ]
   },
@@ -3704,10 +3688,6 @@
       {
         "label": "《Information Technology & People》杰出审稿人奖证书（PDF）",
         "url": "assets/emerald-information-technology-people-reviewer-2019.pdf"
-      },
-      {
-        "label": "武汉大学 · 获奖信息",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376096/list/index.htm"
       }
     ]
   },
@@ -3883,10 +3863,6 @@
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1108/IMDS-05-2017-0222"
-      },
-      {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
       }
     ]
   },
@@ -3903,10 +3879,6 @@
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1108/AJIM-03-2018-0072"
-      },
-      {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
       }
     ]
   },
@@ -3939,10 +3911,6 @@
       {
         "label": "出版原文",
         "url": "https://www.sciencedirect.com/science/article/pii/S0020025518300380"
-      },
-      {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
       }
     ]
   },
@@ -4008,10 +3976,6 @@
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1016/j.chb.2017.06.014"
-      },
-      {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
       }
     ]
   },
@@ -4301,10 +4265,6 @@
       {
         "label": "出版原文",
         "url": "https://jecr.org/index.php/node/501"
-      },
-      {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
       }
     ]
   },
@@ -4362,8 +4322,8 @@
     "detail": "章节《The Roles of Complementary and Supplementary Fit in Predicting Online Brand Community Users' Willingness to Contribute》收入《Transforming Healthcare Through Information Systems》。",
     "sources": [
       {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
+        "label": "Springer · 出版原文",
+        "url": "https://doi.org/10.1007/978-3-319-30133-4_13"
       }
     ]
   },
@@ -4649,8 +4609,8 @@
     "detail": "沈校亮、Y.J. Li 与 Y. Sun 合著的论文获第24届信息系统开发国际会议最佳论文奖。获大会录用，并作分会场报告。",
     "sources": [
       {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
+        "label": "AIS · ISD 2015 论文原文",
+        "url": "https://aisel.aisnet.org/isd2014/proceedings2015/ISDevelopment/4/"
       }
     ]
   },
@@ -4681,16 +4641,16 @@
     "detail": "Xiao-Liang Shen, S. Ma, Y. Sun · PACIS 2015 长论文 · 分会场报告。",
     "sources": [
       {
+        "label": "AIS · PACIS 2015 论文原文",
+        "url": "https://aisel.aisnet.org/pacis2015/13/"
+      },
+      {
         "label": "武汉大学经济与管理学院 · PACIS 2015 论文报告报道",
         "url": "https://ems.whu.edu.cn/info/1587/6651.htm"
       },
       {
         "label": "AIS 会议论文集",
         "url": "https://aisel.aisnet.org/pacis2015/"
-      },
-      {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
       }
     ]
   },
@@ -4705,12 +4665,12 @@
     "detail": "L. Zhan, N. Wang, Xiao-Liang Shen, Y. Sun · PACIS 2015 长论文 · 分会场报告。",
     "sources": [
       {
-        "label": "AIS 会议论文集",
-        "url": "https://aisel.aisnet.org/pacis2015/"
+        "label": "AIS · PACIS 2015 论文原文",
+        "url": "https://aisel.aisnet.org/pacis2015/171/"
       },
       {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
+        "label": "AIS 会议论文集",
+        "url": "https://aisel.aisnet.org/pacis2015/"
       }
     ]
   },
@@ -4727,10 +4687,6 @@
       {
         "label": "出版原文",
         "url": "https://www.sciencedirect.com/science/article/pii/S1567422315000125"
-      },
-      {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
       }
     ]
   },
@@ -4803,10 +4759,6 @@
         "url": "https://ems.whu.edu.cn/info/1899/22961.htm"
       },
       {
-        "label": "武汉大学 · 获奖信息",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376096/list/index.htm"
-      },
-      {
         "label": "武汉市第十四次社会科学优秀成果奖三等奖获奖证书",
         "url": "assets/wuhan-social-sciences-third-prize-2015.jpg"
       }
@@ -4828,7 +4780,7 @@
     "date": "2015",
     "date_label": "2015年",
     "category": "research",
-    "subcategory": "研究工具",
+    "subcategory": "社会影响",
     "title": "Social Commerce Questionnaire",
     "detail": "Jun Chen、Xiao-Liang Shen。该研究量表由美国心理学会收录于 APA PsycTests。",
     "sources": [
@@ -4918,12 +4870,12 @@
     "detail": "Y. Sun, N. Wang, Xiao-Liang Shen · PACIS 2014 长论文 · 分会场报告。",
     "sources": [
       {
-        "label": "论文目录",
-        "url": "https://dblp.uni-trier.de/rec/conf/pacis/SunWS14.html"
+        "label": "AIS · PACIS 2014 论文原文",
+        "url": "https://aisel.aisnet.org/pacis2014/135/"
       },
       {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
+        "label": "论文目录",
+        "url": "https://dblp.uni-trier.de/rec/conf/pacis/SunWS14.html"
       }
     ]
   },
@@ -5061,8 +5013,8 @@
     "detail": "S. Ma, Xiao-Liang Shen · WHICEB 2013 长论文 · 分会场报告。",
     "sources": [
       {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
+        "label": "AIS · WHICEB 2013 论文原文",
+        "url": "https://aisel.aisnet.org/whiceb2013/88/"
       }
     ]
   },
@@ -5127,10 +5079,6 @@
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1108/14684521311311621"
-      },
-      {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
       }
     ]
   },
@@ -5354,8 +5302,8 @@
     "detail": "沈校亮、C.M.K. Cheung 与 M.K.O. Lee 合著的论文获 e-CASE & e-Tech 2011 杰出论文奖。获大会录用，并作分会场报告。",
     "sources": [
       {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
+        "label": "香港浸会大学基金会 · 年报获奖信息（第15页）",
+        "url": "https://www18.hkbu.edu.hk/~uao/foundation/publications/annualReport/2011/eng/files/hkbuf1011.pdf#page=15"
       },
       {
         "label": "e-CASE & e-Tech 2011 杰出论文奖（Distinguished Paper Award）获奖证书",
@@ -5376,10 +5324,6 @@
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1007/s10796-009-9193-9"
-      },
-      {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
       }
     ]
   },
@@ -5450,10 +5394,6 @@
       {
         "label": "AIS 原文",
         "url": "https://aisel.aisnet.org/jit/vol25/iss2/5/"
-      },
-      {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
       }
     ]
   },
@@ -5532,8 +5472,8 @@
     "detail": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee, W. Wang · ICE-B 2007 长论文 · 分会场报告。",
     "sources": [
       {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
+        "label": "SCITEPRESS · 出版原文",
+        "url": "https://www.scitepress.org/PublishedPapers/2007/21088/"
       }
     ]
   },
@@ -5548,8 +5488,8 @@
     "detail": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee, W. Wang · PACIS 2007 长论文 · 分会场报告。",
     "sources": [
       {
-        "label": "武汉大学 · 论文成果",
-        "url": "https://jszy.whu.edu.cn/shen/en/zdylm/1376102/list/index.htm"
+        "label": "AIS · PACIS 2007 论文原文",
+        "url": "https://aisel.aisnet.org/pacis2007/105/"
       }
     ]
   },
@@ -5859,6 +5799,580 @@
         "label": "武汉大学信息管理学院期刊与学术交流中心 · 讲座纪要",
         "url": "https://mp.weixin.qq.com/s/KcQggQdiY0DBKPcItIzIew"
       }
+    ]
+  },
+  {
+    "id": "impact-vlaanderen-digital-inclusion",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2026-07-27",
+    "date_label": "2026年7月27日",
+    "title": "比利时佛兰德政府委托的数字包容报告引用团队研究",
+    "role": "",
+    "detail": "2026年7月27日，比利时佛兰德政府公开了地方行政署（Agentschap Binnenlands Bestuur, ABB）委托布鲁塞尔自由大学 imec-SMIT 研究团队撰写的《通过法规促进数字包容：欧洲案例与佛兰德建议》。报告援引团队2018年发表于《Decision Support Systems》的全渠道服务论文《Channel integration quality, perceived fluency and omnichannel service usage: The moderating roles of internal and external usage experience》，说明公共服务应保留线上及线下渠道。报告结合欧洲案例，提出如何通过法规保障公共服务可及性的建议。",
+    "sources": [
+      {
+        "label": "报告全文（正文第9页）",
+        "url": "https://assets.vlaanderen.be/image/upload/v1784882284/repositories-prd/Eindrapport_Digitale_Inclusie_Bevorderen_via_Regelgeving_2026_z36c9h.pdf#page=9"
+      },
+      {
+        "label": "报告参考文献（第47页）",
+        "url": "https://assets.vlaanderen.be/image/upload/v1784882284/repositories-prd/Eindrapport_Digitale_Inclusie_Bevorderen_via_Regelgeving_2026_z36c9h.pdf#page=48"
+      },
+      {
+        "label": "佛兰德政府 · 发布页",
+        "url": "https://www.vlaanderen.be/inclusie/nieuwsberichten/onderzoek-toont-aan-hoe-regelgeving-digitale-inclusie-kan-versterken"
+      }
+    ],
+    "cited_papers": [
+      "pub-ed849c2ef35c02"
+    ]
+  },
+  {
+    "id": "impact-jrc-omnichannel-public-services",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2026-06-26",
+    "date_label": "2026年6月26日",
+    "title": "欧盟委员会联合研究中心在全渠道公共服务报告中引用团队研究",
+    "role": "",
+    "detail": "2026年6月26日，欧盟委员会联合研究中心（European Commission, Joint Research Centre, JRC）发布《从割裂走向无缝衔接：欧盟全渠道公共服务框架》。报告援引团队发表于《Decision Support Systems》的《Channel integration quality, perceived fluency and omnichannel service usage: The moderating roles of internal and external usage experience》，将不同渠道视为相互连接的服务触点，并讨论跨渠道及跨部门整合。报告面向欧盟公共行政机构提出全渠道服务框架和政策建议。",
+    "sources": [
+      {
+        "label": "报告全文（正文第22页）",
+        "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/file-visibility/resource/2026-06/from-fragmented-to-seamless-a-framework-for-omnichannel-public-service-delivery-in-the-eu.pdf#page=24"
+      },
+      {
+        "label": "报告参考文献（第57页）",
+        "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/file-visibility/resource/2026-06/from-fragmented-to-seamless-a-framework-for-omnichannel-public-service-delivery-in-the-eu.pdf#page=59"
+      },
+      {
+        "label": "欧盟委员会联合研究中心 · 发布页",
+        "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC146640"
+      }
+    ],
+    "cited_papers": [
+      "pub-ed849c2ef35c02"
+    ]
+  },
+  {
+    "id": "impact-ontario-student-mental-health-2026",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2026-04-17",
+    "date_label": "2026年4月17日",
+    "title": "安大略省学校心理健康机构在学生教育资源中引用团队研究",
+    "role": "",
+    "detail": "2026 年 4 月 17 日，加拿大安大略省学校心理健康机构（School Mental Health Ontario）更新了学生教育资源《Mental health misinformation on social media》。该资源引用团队论文《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》，介绍错误信息及其不同表现，区分蓄意散布的虚假内容和因缺少语境而产生的误导，帮助学生识别社交媒体上的心理健康错误信息。",
+    "sources": [
+      {
+        "label": "School Mental Health Ontario 教育资源（正文及引文第 4 条）",
+        "url": "https://smho-smso.ca/mental-health-misinformation-on-social-media/"
+      },
+      {
+        "label": "安大略省教育部关于学生心理健康的政策备忘录",
+        "url": "https://www.ontario.ca/document/education-ontario-policy-and-program-direction/policyprogram-memorandum-169"
+      }
+    ],
+    "cited_papers": [
+      "pub-c4568eaed8c458"
+    ]
+  },
+  {
+    "id": "impact-solaris-synthetic-media-2026",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2026-02-10",
+    "date_label": "2026年2月10日",
+    "title": "欧盟资助的 SOLARIS 项目集体专著引用团队研究",
+    "role": "",
+    "detail": "2026 年 2 月 10 日，马里博尔大学出版社（University of Maribor Press）出版欧盟资助的 SOLARIS 项目集体专著《Deepfakes, Democracy, and the Ethics of Synthetic Media: A Synthesis of the SOLARIS Project》。该书引用团队论文《Multidimensional Information Literacy and Fact-Checking Behavior: A Person-Centered Approach Using Latent Profile Analysis》，用以论证潜在类别分析可以识别预先划分人群时难以发现的受众群体，进而讨论受众何以更易受到合成媒体和虚假信息影响。",
+    "sources": [
+      {
+        "label": "SOLARIS 项目专著（正文第40页）",
+        "url": "https://press.um.si/index.php/ump/en/catalog/view/1089/1667/6117#page=48"
+      },
+      {
+        "label": "SOLARIS 项目专著（参考文献第56页）",
+        "url": "https://press.um.si/index.php/ump/en/catalog/view/1089/1667/6117#page=64"
+      },
+      {
+        "label": "马里博尔大学出版社出版信息",
+        "url": "https://press.um.si/index.php/ump/en/catalog/book/1089"
+      },
+      {
+        "label": "欧盟 CORDIS 项目成果页",
+        "url": "https://cordis.europa.eu/project/id/101094665/results"
+      }
+    ],
+    "cited_papers": [
+      "pub-d89f271d302221"
+    ]
+  },
+  {
+    "id": "impact-onelab-community-testing",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2025-09-08",
+    "date_label": "2025年9月8日",
+    "title": "欧盟资助的 ONELAB 项目在社区检测指南中引用团队研究",
+    "role": "",
+    "detail": "2025年9月8日，欧盟“地平线欧洲”资助的 ONELAB 项目发布由国际社会学研究所（Institute of International Sociology, ISIG）牵头撰写的《社区大规模检测公众指南》。指南援引团队2019年的《Health Misinformation on Social Media: A Literature Review》，讨论社交媒体上未经核实的个人经历、同伴信息及过度简化的信息如何传播健康错误信息，为社区检测的组织与公众沟通提供背景。",
+    "sources": [
+      {
+        "label": "指南全文（正文第14页）",
+        "url": "https://onelab-project.eu/wp-content/uploads/2025/11/ONELAB-2.1.pdf#page=15"
+      },
+      {
+        "label": "指南参考文献（第51页）",
+        "url": "https://onelab-project.eu/wp-content/uploads/2025/11/ONELAB-2.1.pdf#page=52"
+      },
+      {
+        "label": "欧盟项目公开成果页",
+        "url": "https://cordis.europa.eu/project/id/101073924/results"
+      }
+    ],
+    "cited_papers": [
+      "pub-02deccc97fa74d"
+    ]
+  },
+  {
+    "id": "impact-rasinfo-kazakhstan-2025",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2025",
+    "date_label": "2025年",
+    "title": "哈萨克斯坦政府资助项目专著引用团队研究",
+    "role": "",
+    "detail": "2025 年，哈萨克斯坦阿里·法拉比国立大学出版社（Қазақ университеті）出版政府资助项目 AP19679909 的集体专著《Индикаторы некорректной информации и дезинформации в Казахстане》（《哈萨克斯坦错误信息与虚假信息指标》）。该书引用团队论文《A meta-analysis of antecedents and consequences of misinformation credibility》，讨论内容可信度、来源信任和社会认同怎样影响人们对错误信息可信度的判断。该书面向当地社交媒体和大众传播场景研究虚假信息识别方法。",
+    "sources": [
+      {
+        "label": "项目集体专著（正文第140页）",
+        "url": "https://rasinfo.kz/storage/files/docs/monografia_sultanbayeva.pdf#page=141"
+      },
+      {
+        "label": "项目集体专著（参考文献第180页）",
+        "url": "https://rasinfo.kz/storage/files/docs/monografia_sultanbayeva.pdf#page=181"
+      }
+    ],
+    "cited_papers": [
+      "pub-7703b406119335"
+    ]
+  },
+  {
+    "id": "impact-kaken-virtual-team-research-2024",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2024-01-30",
+    "date_label": "2024年1月30日",
+    "title": "日本科研费项目结项报告引用团队研究",
+    "role": "",
+    "detail": "2024 年 1 月 30 日，日本科研费数据库（KAKEN）公开了茨城大学大沼沙樹（Saki Onuma）撰写的课题 19K13813 结项报告《Exploring the process of organizing member behavior by leaders in virtual world》。报告引用团队论文《How Social Influence Affects We-Intention to Use Instant Messaging: The Moderating Effect of Usage Experience》，将其作为群体规范影响信息通信技术使用的既有研究之一，进而探讨群体规范和领导行为怎样减轻虚拟团队信息共享中的认知负荷。",
+    "sources": [
+      {
+        "label": "KAKEN 结项报告（正文PDF 第2页）",
+        "url": "https://kaken.nii.ac.jp/file/KAKENHI-PROJECT-19K13813/19K13813seika.pdf#page=2"
+      },
+      {
+        "label": "KAKEN 结项报告（参考文献PDF 第4页）",
+        "url": "https://kaken.nii.ac.jp/file/KAKENHI-PROJECT-19K13813/19K13813seika.pdf#page=4"
+      },
+      {
+        "label": "KAKEN 结项报告发布页",
+        "url": "https://kaken.nii.ac.jp/report/KAKENHI-PROJECT-19K13813/19K13813seika/"
+      }
+    ],
+    "cited_papers": [
+      "pub-6479cff0b5088e"
+    ]
+  },
+  {
+    "id": "impact-inspq-health-misinformation",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2023-06-20",
+    "date_label": "2023年6月20日",
+    "title": "魁北克国家公共卫生研究院在健康传播研究报告中引用团队研究",
+    "role": "",
+    "detail": "2023年6月20日，加拿大魁北克国家公共卫生研究院（Institut national de santé publique du Québec, INSPQ）发布《妊娠期大麻使用的社会表征：一项质性研究》。报告两次援引团队2022年的《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》，讨论社交媒体如何传播健康错误信息，以及它可能怎样助长或正常化健康风险行为，并建议卫生机构通过这些渠道提供可信的预防信息。",
+    "sources": [
+      {
+        "label": "报告全文（正文第31页）",
+        "url": "https://www.inspq.qc.ca/sites/default/files/2023-06/3336-representation-sociale-consommation-cannabis-grossesse.pdf#page=38"
+      },
+      {
+        "label": "报告全文（正文第33页）",
+        "url": "https://www.inspq.qc.ca/sites/default/files/2023-06/3336-representation-sociale-consommation-cannabis-grossesse.pdf#page=40"
+      },
+      {
+        "label": "报告参考文献（第39页）",
+        "url": "https://www.inspq.qc.ca/sites/default/files/2023-06/3336-representation-sociale-consommation-cannabis-grossesse.pdf#page=46"
+      },
+      {
+        "label": "魁北克国家公共卫生研究院 · 发布页",
+        "url": "https://www.inspq.qc.ca/publications/3336"
+      }
+    ],
+    "cited_papers": [
+      "pub-c4568eaed8c458"
+    ]
+  },
+  {
+    "id": "impact-fipe-omnichannel-2023",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2023-03",
+    "date_label": "2023年1–3月",
+    "title": "巴西经济研究基金会在定价分析中引用团队研究",
+    "role": "",
+    "detail": "2023 年 1 至 3 月，巴西经济研究基金会（Fundação Instituto de Pesquisas Econômicas，FIPE）在《Informações Fipe》第 508 至 510 期连载《Analisando Valor Percebido e Justiça de Preço em Diferentes Canais de Venda》。三篇分析均引用团队论文《Channel integration quality, perceived fluency and omnichannel service usage: The moderating roles of internal and external usage experience》，用以说明全渠道购物的切换体验、提出价格公平感的假设并解释实证结果。连载比较了顾客在纯线上、多渠道和全渠道销售情境中的感知价值与价格公平感。",
+    "sources": [
+      {
+        "label": "FIPE 第 508 期报告（正文第 21 页）",
+        "url": "https://downloads.fipe.org.br/publicacoes/bif/bif508.pdf#page=21"
+      },
+      {
+        "label": "FIPE 第 509 期报告（正文第 19 页）",
+        "url": "https://downloads.fipe.org.br/publicacoes/bif/bif509.pdf#page=19"
+      },
+      {
+        "label": "FIPE 第510期报告（正文第57页）",
+        "url": "https://downloads.fipe.org.br/publicacoes/bif/bif510.pdf#page=57"
+      },
+      {
+        "label": "FIPE 第510期报告（参考文献第59页）",
+        "url": "https://downloads.fipe.org.br/publicacoes/bif/bif510.pdf#page=59"
+      }
+    ],
+    "cited_papers": [
+      "pub-ed849c2ef35c02"
+    ]
+  },
+  {
+    "id": "impact-almed-altems-health-monitor-2023",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2023",
+    "date_label": "2023年",
+    "title": "意大利圣心天主教大学在健康传播简报中引用团队研究",
+    "role": "",
+    "detail": "意大利圣心天主教大学（Università Cattolica del Sacro Cuore）下属 ALMED 与 ALTEMS 的《Health Communication Monitor》第 5 期（PDF 文件日期为 2023 年）介绍健康错误信息研究。简报引用团队论文《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》，梳理信息内容、传播者及动机、媒介、干预策略和受众影响。简报面向健康传播研究人员、从业者和政策制定者。",
+    "sources": [
+      {
+        "label": "《Health Communication Monitor》第5期（正文第9页）",
+        "url": "https://almed.unicatt.it/content/dam/siti-web/altescuole/almed/it/ricerca/Archivio/Healt%20Communication/NL/pdf/almed-HCM5.pdf#page=9"
+      },
+      {
+        "label": "《Health Communication Monitor》第5期（参考文献第19页）",
+        "url": "https://almed.unicatt.it/content/dam/siti-web/altescuole/almed/it/ricerca/Archivio/Healt%20Communication/NL/pdf/almed-HCM5.pdf#page=19"
+      },
+      {
+        "label": "Health Communication Monitor 项目主页",
+        "url": "https://almed.unicatt.it/ricerca-e-progetti/health-communication/health-ommunication-monitor.html"
+      }
+    ],
+    "cited_papers": [
+      "pub-c4568eaed8c458"
+    ]
+  },
+  {
+    "id": "impact-fff-franchise-omnichannel",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2022-11",
+    "date_label": "2022年11月",
+    "title": "法国特许经营联合会委托的全渠道经营报告引用团队研究",
+    "role": "",
+    "detail": "2022年11月，法国特许经营联合会（Fédération Française de la Franchise, FFF）委托研究报告《特许经营中的全渠道战略、品牌与经营诀窍管理》发布。报告援引团队2018年的《Channel integration quality, perceived fluency and omnichannel service usage: The moderating roles of internal and external usage experience》，以渠道整合的流程一致性和内容一致性为参照，讨论企业后台系统协同与面向顾客的价格、商品和服务协调。报告为特许经营网络研究全渠道转型提供行业分析。",
+    "sources": [
+      {
+        "label": "报告第一分册（正文第8–9页）",
+        "url": "https://www.franchise-fff.com/wp-content/uploads/2023/03/2022-strategies-omnicanales-marque-et-gestion-des-savoir-faire-en-franchise-partie1.pdf#page=8"
+      },
+      {
+        "label": "报告参考文献（第54页）",
+        "url": "https://www.franchise-fff.com/wp-content/uploads/2023/03/2022-strategies-omnicanales-marque-et-gestion-des-savoir-faire-en-franchise-partie1.pdf#page=54"
+      },
+      {
+        "label": "法国特许经营联合会 · 四分册目录",
+        "url": "https://www.franchise-fff.com/services-outils/base-documentaire-fff/"
+      }
+    ],
+    "cited_papers": [
+      "pub-ed849c2ef35c02"
+    ]
+  },
+  {
+    "id": "impact-who-europe-health-misinformation",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2022-10-21",
+    "date_label": "2022年10月21日",
+    "title": "世界卫生组织欧洲区域办事处在健康错误信息工具包中引用团队研究",
+    "role": "",
+    "detail": "2022年10月21日，世界卫生组织欧洲区域办事处（WHO Regional Office for Europe）发布《应对非传染性疾病错误信息工具包》。工具包援引团队2019年的《Health Misinformation on Social Media: A Literature Review》，指出当时关于健康错误信息如何影响个体行为的研究仍然有限。工具包面向公共卫生机构、媒体与社会组织，梳理应对非传染性疾病错误信息的做法。",
+    "sources": [
+      {
+        "label": "工具包全文（正文第8页）",
+        "url": "https://iris.who.int/server/api/core/bitstreams/04d291fa-5b1b-42e1-ab64-47e5e6063e42/content#page=18"
+      },
+      {
+        "label": "工具包参考文献（第82页，第55条）",
+        "url": "https://iris.who.int/server/api/core/bitstreams/04d291fa-5b1b-42e1-ab64-47e5e6063e42/content#page=92"
+      },
+      {
+        "label": "世界卫生组织欧洲区域办事处 · 发布页",
+        "url": "https://www.who.int/europe/publications/i/item/WHO-EURO-2022-6260-46025-66542"
+      }
+    ],
+    "cited_papers": [
+      "pub-02deccc97fa74d"
+    ]
+  },
+  {
+    "id": "impact-missinformed-health-literacy-2022",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2022-04-30",
+    "date_label": "2022年4月30日",
+    "title": "加拿大非营利机构 missINFORMED 在健康科普中引用团队研究",
+    "role": "",
+    "detail": "2022 年 4 月 30 日，加拿大非营利健康教育机构 missINFORMED 发布《Why Misinformation Thrives on Social Media》。文章引用团队论文《Health Misinformation on Social Media: A Literature Review》，介绍研究人员对社交媒体健康错误信息的关注及其公共健康背景，帮助公众理解错误信息如何传播及其影响。",
+    "sources": [
+      {
+        "label": "missINFORMED 科普文章（正文及引文第 4 条）",
+        "url": "https://missinformed.ca/why-misinformation-thrives-on-social-media/"
+      }
+    ],
+    "cited_papers": [
+      "pub-02deccc97fa74d"
+    ]
+  },
+  {
+    "id": "impact-rwth-work-white-paper-2022",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2022",
+    "date_label": "2022年",
+    "title": "亚琛工业大学研究团队在工业数字化白皮书中引用团队研究",
+    "role": "",
+    "detail": "2022 年，德国亚琛工业大学（RWTH Aachen University）研究团队发布白皮书《Future of Work in the Internet of Production: Human-centered digitalization for a socially sustainable future》。白皮书引用团队论文《Location information disclosure in location-based social network services: Privacy calculus, benefit structure, and gender differences》，将位置服务列为用户权衡信息披露收益和隐私风险的实证场景之一。白皮书以此类证据讨论如何在工业数字化中保护员工数据与隐私。",
+    "sources": [
+      {
+        "label": "工业数字化白皮书（正文第9页）",
+        "url": "https://publications.rwth-aachen.de/record/847471/files/847471.pdf#page=9"
+      },
+      {
+        "label": "工业数字化白皮书（参考文献第30页）",
+        "url": "https://publications.rwth-aachen.de/record/847471/files/847471.pdf#page=30"
+      }
+    ],
+    "cited_papers": [
+      "pub-46905b413862bf"
+    ]
+  },
+  {
+    "id": "impact-lsac-online-exam-preparation",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2021-04",
+    "date_label": "2021年4月",
+    "title": "美国法学院入学委员会在在线备考评估报告中引用团队研究",
+    "role": "",
+    "detail": "2021年4月，美国法学院入学委员会（Law School Admission Council, LSAC）发布《LSAT考生与可汗学院备考》。报告援引团队2019年的《Understanding students’ engagement in MOOCs: An integration of self-determination theory and theory of relationship quality》，以在线开放课程如何维持学习动机与参与为背景，分析考生使用可汗学院免费官方备考资源与考试成绩之间的关系。",
+    "sources": [
+      {
+        "label": "报告全文（正文第4页）",
+        "url": "https://www.lsac.org/sites/default/files/research/LSAT-Test-Taker-Khan-Preparation_RR-21-01_full-report.pdf#page=5"
+      },
+      {
+        "label": "报告参考文献（第20页）",
+        "url": "https://www.lsac.org/sites/default/files/research/LSAT-Test-Taker-Khan-Preparation_RR-21-01_full-report.pdf#page=21"
+      }
+    ],
+    "cited_papers": [
+      "pub-c179416a2bc395"
+    ]
+  },
+  {
+    "id": "impact-swiss-mental-health-mooc-2020",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2020",
+    "date_label": "2020年",
+    "title": "瑞士心理健康慕课项目在公开申报材料中引用团队研究",
+    "role": "",
+    "detail": "瑞士格拉普协会（Association Graap）公开的 2020 年健康素养奖申报材料介绍了慕课《Se rétablir, un vrai délire ?》。材料在说明开设课程的背景时引用团队论文《Understanding students’ engagement in MOOCs: An integration of self-determination theory and theory of relationship quality》。课程由瑞士洛桑大学医院（CHUV）精神科等机构合作开发，面向公众普及精神疾病康复知识，减少污名。",
+    "sources": [
+      {
+        "label": "健康素养奖申报书（正文第 1 页，文献第 23 条）",
+        "url": "https://association.graap.ch/wp-content/uploads/2020/09/Prix-Competences-en-sante.pdf#page=1"
+      },
+      {
+        "label": "申报书参考文献（PDF 第 4 页）",
+        "url": "https://association.graap.ch/wp-content/uploads/2020/09/Prix-Competences-en-sante.pdf#page=4"
+      },
+      {
+        "label": "洛桑大学医院项目说明",
+        "url": "https://www.chuv.ch/fr/psychiatrie/dp-home/en-bref/liste-des-actualites-du-dp/le-mooc-sante-mentale-se-retablir-un-vrai-delire-prime"
+      }
+    ],
+    "cited_papers": [
+      "pub-c179416a2bc395"
+    ]
+  },
+  {
+    "id": "impact-iiasa-renewable-energy-yssp-2020",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2020",
+    "date_label": "2020年",
+    "title": "国际应用系统分析研究所青年科学家项目报告引用团队研究",
+    "role": "",
+    "detail": "2020 年，国际应用系统分析研究所（International Institute for Applied Systems Analysis，IIASA）青年科学家暑期项目收录了 Tahereh Zobeidi 的报告《Impact of Social Media on Perceptions and Use of Renewable Energy Sources》。报告引用团队论文《What leads students to adopt information from Wikipedia? An empirical investigation into the role of trust and information usefulness》，参考其中关于信任、信息有用性和信息采纳之间关系的研究，构建分析社交媒体如何影响可再生能源认知和使用意向的模型。",
+    "sources": [
+      {
+        "label": "IIASA 青年科学家项目报告（正文第4页）",
+        "url": "https://pure.iiasa.ac.at/id/eprint/17056/1/YSSP%20report%20Tahere%20Zobeidi.pdf#page=9"
+      },
+      {
+        "label": "IIASA 青年科学家项目报告（参考文献第10页）",
+        "url": "https://pure.iiasa.ac.at/id/eprint/17056/1/YSSP%20report%20Tahere%20Zobeidi.pdf#page=15"
+      }
+    ],
+    "cited_papers": [
+      "pub-8960b2ab15d69d"
+    ]
+  },
+  {
+    "id": "impact-wikimedia-reader-gender-gap",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2019-11-20",
+    "date_label": "2019年11月20日",
+    "title": "维基媒体基金会研究团队在读者性别差距报告中引用团队研究",
+    "role": "",
+    "detail": "2019年11月20日，维基媒体基金会（Wikimedia Foundation）研究团队公开的《解释维基百科读者的性别差距》项目报告援引团队2013年的《What leads students to adopt information from Wikipedia? An empirical investigation into the role of trust and information usefulness》。报告在结论 B、F 讨论不同读者如何判断维基百科信息的有用性，以及信息呈现对阅读行为的影响，梳理有待检验的读者性别差距成因。",
+    "sources": [
+      {
+        "label": "项目报告（结论 B、F 及引文第8条）",
+        "url": "https://meta.wikimedia.org/wiki/Research:Explaining_the_Wikipedia_reader_gender_gap#Key_findings"
+      },
+      {
+        "label": "项目网页 · 2019年11月20日公开版本",
+        "url": "https://meta.wikimedia.org/w/index.php?oldid=19575208&title=Research:Explaining_the_Wikipedia_reader_gender_gap"
+      }
+    ],
+    "cited_papers": [
+      "pub-8960b2ab15d69d"
+    ]
+  },
+  {
+    "id": "impact-wikimedia-reader-trust",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2018-06-04",
+    "date_label": "2018年6月4日",
+    "title": "维基媒体基金会与德雷塞尔大学的读者信任项目书目列入团队研究",
+    "role": "",
+    "detail": "2018年6月4日，维基媒体基金会（Wikimedia Foundation）与德雷塞尔大学（Drexel University）合作开展的《读者为何信任维基百科》项目，在公开书目第6条列入团队2013年的《What leads students to adopt information from Wikipedia? An empirical investigation into the role of trust and information usefulness》。项目探讨引文、内容呈现等因素如何影响读者对维基百科信息的可信度判断。",
+    "sources": [
+      {
+        "label": "项目书目（第6条）",
+        "url": "https://meta.wikimedia.org/wiki/Research:Why_readers_trust_Wikipedia/Bibliography"
+      },
+      {
+        "label": "书目 · 2018年6月4日公开版本",
+        "url": "https://meta.wikimedia.org/w/index.php?oldid=18103785&title=Research:Why_readers_trust_Wikipedia/Bibliography"
+      },
+      {
+        "label": "维基媒体基金会 · 项目页",
+        "url": "https://meta.wikimedia.org/wiki/Research:Why_readers_trust_Wikipedia"
+      }
+    ],
+    "cited_papers": [
+      "pub-8960b2ab15d69d"
+    ]
+  },
+  {
+    "id": "impact-ps2share-sharing-economy-privacy",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2017-05-01",
+    "date_label": "2017年5月1日",
+    "title": "欧盟资助的 Ps2Share 项目在共享经济隐私报告中引用团队研究",
+    "role": "",
+    "detail": "2017年5月1日，欧盟“地平线2020”资助、挪威商学院（BI Norwegian Business School）协调的 Ps2Share 项目公开《共享经济中的隐私》报告。报告援引团队2015年的《Location information disclosure in location-based social network services: Privacy calculus, benefit structure, and gender differences》，说明用户决定是否在社交网络披露信息时，会权衡隐私风险与便利等收益。报告以此讨论共享经济中平台用户的隐私决策。",
+    "sources": [
+      {
+        "label": "报告全文（正文第7页）",
+        "url": "https://www.bi.no/globalassets/forskning/h2020/privacy-working-paper.pdf#page=8"
+      },
+      {
+        "label": "报告参考文献（第17页）",
+        "url": "https://www.bi.no/globalassets/forskning/h2020/privacy-working-paper.pdf#page=18"
+      },
+      {
+        "label": "报告公开日期 · SSRN",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2960942"
+      },
+      {
+        "label": "欧盟项目公开成果页",
+        "url": "https://cordis.europa.eu/project/id/732117/results"
+      }
+    ],
+    "cited_papers": [
+      "pub-46905b413862bf"
+    ]
+  },
+  {
+    "id": "impact-aciar-agriculture-collaboration",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2016-09-20",
+    "date_label": "2016年9月20日",
+    "title": "澳大利亚国际农业研究中心的农业项目报告书目列入团队研究",
+    "role": "",
+    "detail": "澳大利亚国际农业研究中心（Australian Centre for International Agricultural Research, ACIAR）的《促进有效合作与强化惠贫价值链的社会研究》项目最终报告在封面上标明发布日期为2016年9月20日。报告在参考文献及附录书目中列入团队2010年的《Gender Differences in Intentional Social Action: We-Intention to Engage in Social Network-Facilitated Team Collaboration》。项目面向澳大利亚与巴基斯坦农业发展合作，研究如何改善农业价值链与跨团队协作。",
+    "sources": [
+      {
+        "label": "报告封面（发布日期）",
+        "url": "https://www.aciar.gov.au/sites/default/files/2021-12/asem-2010-003_final_report.pdf#page=1"
+      },
+      {
+        "label": "报告参考文献（第55页）",
+        "url": "https://www.aciar.gov.au/sites/default/files/2021-12/asem-2010-003_final_report.pdf#page=55"
+      },
+      {
+        "label": "报告附录参考文献（第150页）",
+        "url": "https://www.aciar.gov.au/sites/default/files/2021-12/asem-2010-003_final_report.pdf#page=150"
+      }
+    ],
+    "cited_papers": [
+      "pub-439b6bfffc78b1"
+    ]
+  },
+  {
+    "id": "impact-wikimedia-newsletter-collaboration-2016",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2016-01-29",
+    "date_label": "2016年1月7日、29日",
+    "title": "维基媒体研究通讯摘介团队的协作编辑研究",
+    "role": "",
+    "detail": "2016 年 1 月 7 日和 29 日，维基媒体社区平台 Diff 发布两期《Wikimedia Research Newsletter》。两期通讯均摘介团队论文《Knowledge Quality of Collaborative Editing in Wikipedia: An Integrative Perspective of Social Capital and Team Conflict》的摘要并列明出处，向维基媒体社区介绍社会资本、任务冲突与协作编辑质量之间关系的研究。",
+    "sources": [
+      {
+        "label": "维基媒体研究通讯 2015 年 12 月刊（2016 年 1 月 7 日发布，引文第 7 条）",
+        "url": "https://diff.wikimedia.org/2016/01/07/research-newsletter-december-2015/"
+      },
+      {
+        "label": "维基媒体研究通讯 2016 年 1 月刊（引文第 16 条）",
+        "url": "https://diff.wikimedia.org/2016/01/29/research-newsletter-january-2016/"
+      }
+    ],
+    "cited_papers": [
+      "pub-2865cfc912980e"
     ]
   }
 ]
