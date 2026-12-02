@@ -13,9 +13,8 @@
       total:'总资料接触量', totalUnit:'人项', shareMethod:'每人每接触一项不同的资源，计为一人项。'}
   ];
   const windows = ['第 1–4 周','第 5–8 周','第 1–8 周'];
-  const datasets = new Map();
   const simulations = [];
-  const current = () => datasets.get(el('dataset').value);
+  let courseData = null;
   let exampleResult = '';
   let returningResult = '';
   const followup = window.createReceiverFollowup(el('followup'), window.ReceiverFindings.refreshNotes);
@@ -43,7 +42,7 @@
       share:total ? cumulative[k]/total : null, gini:total ? rankSum/(n*total) : null};
   }
   function selection() {
-    const data = current();
+    const data = courseData;
     if (!data) return null;
     const w = Number(el('window').value), m = Number(el('metric').value);
     const active = el('denominator').value==='active';
@@ -116,9 +115,9 @@
         if(!response.ok)throw new Error();
         cohort=await response.json();
       }
-      datasets.set('oulad',{students:cohort.students,label:'开放大学 BBB 2013J',denominator:'完整在课名单',population:'英国开放大学 BBB 2013J，同一批学生在前八周持续注册在课。'});
+      courseData = {students:cohort.students,label:'开放大学 BBB 2013J',denominator:'完整在课名单'};
       render();
-    } catch {if(el('dataset').value==='oulad')el('dataset-note').textContent='课程数据暂未载入，请刷新页面重试，也可在下方导入自己的记录。';}
+    } catch {el('dataset-note').textContent='课程数据暂未载入，请刷新页面重试。';}
   }
 
   function readersAcrossPosts(table) {
@@ -157,38 +156,7 @@
     el('reader-return-note').textContent = returningResult;
     window.ReceiverFindings.refreshNotes();
   });
-  for(const id of ['dataset','window','metric','denominator'])el(id).addEventListener('change',render);
-
-  function download(name,content,type='text/plain;charset=utf-8'){
-    const url=URL.createObjectURL(new Blob([content],{type})),a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),5000);
-  }
-  for (const [button,key] of [['events-template','events'],['roster-template','roster']]){
-    el(button).addEventListener('click',()=>download(key==='events'?'接收记录.csv':'接收者名单.csv','\ufeff'+window.ReceiverImport.templates[key],'text/csv;charset=utf-8'));
-  }
-  for(const prefix of ['event','roster']){
-    const fileInput=el(prefix+'-file'),sheet=el(prefix+'-sheet'),label=el(prefix+'-sheet-label');
-    fileInput.addEventListener('change',async()=>{
-      const file=fileInput.files[0];label.hidden=true;sheet.replaceChildren();if(!file)return;
-      try{const names=await window.ReceiverImport.sheets(file);if(file!==fileInput.files[0])return;names.forEach(name=>sheet.add(new Option(name,name)));label.hidden=names.length<2;}
-      catch(err){if(file===fileInput.files[0])el('import-message').textContent=err.message;}
-    });
-  }
-  el('import-form').addEventListener('submit',async event=>{
-    event.preventDefault();const submit=event.submitter||el('import-form').querySelector('[type=submit]');submit.disabled=true;
-    const message=el('import-message');message.textContent='正在按人汇总……';
-    try {
-      const input={eventsFile:el('event-file').files[0],rosterFile:el('roster-file').files[0],startDate:el('start-date').value,eventsSheet:el('event-sheet').value||undefined,rosterSheet:el('roster-sheet').value||undefined};
-      const group=await window.ReceiverImport.load(input);
-      group.denominator=input.rosterFile?'完整接收者名单':'文件中出现过的人';
-      group.label='导入数据（观察起点 '+input.startDate+'）';
-      const selector=el('dataset');
-      datasets.set('import',group);
-      if(!Array.from(selector.options).some(o=>o.value==='import'))selector.add(new Option('我的接收记录','import'));
-      selector.value='import';el('denominator').options[0].textContent=group.denominator;el('denominator').value='all';
-      render(); message.textContent='已按接收者汇总，可回到图表查看。';el('experiment').scrollIntoView();
-    }catch(err){message.textContent=err.message||'请检查表头、日期和接收者编号。';}finally{submit.disabled=false;}
-  });
-  el('dataset').addEventListener('change',()=>{el('denominator').options[0].textContent=current()?.denominator||'完整名单';});
+  for(const id of ['window','metric','denominator'])el(id).addEventListener('change',render);
   const rules = {
     equal:'每篇都让 100 人以相同权重参与抽取。',
     interest:'固定 20 人的抽取权重为 5，其余 80 人的权重为 1。这个差异从第一篇开始就存在。',
@@ -237,7 +205,7 @@
   const questions = [
     ['要研究一个公众号当月的实际读者，应把哪些人列进来？',
       [['这个号的所有关注者。','关注者中有人当月没有打开，转发也会带来其他读者。关注者名单可以用于研究订阅人群。'],
-       ['当月打开过该号当月文章的人，包括从转发链接进入的人。','对。用匿名读者编号串起同一人的记录，就能数他打开过几篇。']],1],
+       ['当月打开过该号当月文章的人，包括从转发链接进入的人。','对。用读者编号串起同一人的记录，就能数他打开过几篇。']],1],
     ['两个公众号每篇的阅读人数一样，两个号的常读者比例会一样吗？',
       [['要把每个号多篇文章的读者名单连起来比较。','对。同样的阅读人数，可能由同一批人持续贡献，也可能每篇都换了一批人。'],
        ['只要每篇阅读人数一样，常读者比例就相同。','先看同一批名字是否跨篇出现。每篇的人数没有给出名单之间的重合程度。']],0],
@@ -259,7 +227,7 @@
   });
   // Bring previously shared exercise links to the corresponding receiver activity.
   const legacySections = {
-    domains:'example',compare:'simulate',data:'experiment',case:'experiment',tests:'challenge',
+    domains:'example',compare:'simulate',data:'experiment',importData:'experiment',case:'experiment',tests:'challenge',
     try:'simulate',corpusWorkbench:'experiment',receiverLog:'example','classroom-use':'lesson'
   };
   function followOldLink(){
