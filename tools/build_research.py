@@ -16,6 +16,8 @@ RESEARCH_HONOR_RECORDS = {
     'cnki-top5-2025',          # 中国知网高被引学者证书
     'fact-a8fd1a62c7dc08',    # iConference 论文奖提名
     'fact-b14ca893e6550e',    # 爱思唯尔2022年度“中国高被引学者”
+    'early-emerald-associate-editor-2020',
+    'early-emerald-reviewer-2019',
 }
 CONFERENCE_HONOR = re.compile(r'^[^。]*合著的论文获(?P<award>[^。]*奖(?:提名)?)。')
 

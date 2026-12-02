@@ -129,7 +129,7 @@ def build_news(site, papers):
     project_ids = {row['id'] for row in records
                    if row['category'] == 'research' and row['subcategory'] == '研究项目'}
     updated = link_projects(updated, project_ids)
-    updated = format_entries(updated, by_id, events)
+    updated = format_entries(updated, by_id, events, include_certificates=True)
     updated = merge_competition_news(updated, grouped_awards(by_id))
     path.write_text(updated, encoding='utf-8')
     home = site / 'index.html'
@@ -186,7 +186,7 @@ def update_award_copy(entry, row, heading):
     return entry[:match.start()] + title + f'<p>{escape(row["detail"])}</p>' + body
 
 
-def format_entries(source, by_id, events):
+def format_entries(source, by_id, events, *, include_certificates=False):
     def format_entry(match):
         rid, entry = match.group(1), match.group(0)
         row = by_id.get(rid)
@@ -202,7 +202,7 @@ def format_entries(source, by_id, events):
         entry = BASE_CATEGORY.sub(breadcrumb, entry, count=1)
         label = TAGS[row['subcategory']]
         entry = DATE_LABEL.sub(lambda _: tag_link(label, 'news.html', 'news-date-label'), entry, count=1)
-        entry = add_public_sources(entry, row)
+        entry = add_public_sources(entry, row, include_certificates=include_certificates)
         if row['subcategory'] == '竞赛指导':
             date = row['date']
             date_html = f'<time datetime="{escape(date)}">{escape(date.replace("-", "."))}</time>'
@@ -241,10 +241,17 @@ def format_entries(source, by_id, events):
     return ENTRY.sub(format_entry, source)
 
 
-def add_public_sources(entry, row):
+def add_public_sources(entry, row, *, include_certificates):
     existing = {unescape(url) for url in re.findall(r'\bhref="([^"]+)"', entry)}
-    sources = [src for src in row['sources']
-               if src['url'].startswith(('https://', 'http://')) and src['url'] not in existing]
+    local_paths = {url.partition('?')[0] for url in existing if url.startswith('assets/')}
+    sources = []
+    for src in row['sources']:
+        url = src['url']
+        if url.startswith(('https://', 'http://')) and url not in existing:
+            sources.append(src)
+        elif (include_certificates and url.startswith('assets/') and url not in local_paths
+              and any(word in src['label'] for word in ('证书', '入选凭证'))):
+            sources.append(src)
     if not sources:
         return entry
     links = source_links(sources, css_class='source')
