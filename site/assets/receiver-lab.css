@@ -92,7 +92,6 @@ main section[id]{scroll-margin-top:12px}
 .application-coach{border-left-color:var(--teal);background:var(--tint)}
 .application-turn strong{font-size:.91rem;color:var(--teal)}
 .application-turn p{margin:.25rem 0;white-space:pre-wrap}
-#application-evidence{white-space:pre-line}
 #application-form textarea{margin-top:.3rem}
 
 .reader-kelly{margin-top:1.6rem}

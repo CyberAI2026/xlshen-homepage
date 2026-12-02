@@ -1,12 +1,11 @@
 'use strict';
 
-window.createReceiverApplication = function createReceiverApplication(root, collectEvidence) {
+window.createReceiverApplication = function createReceiverApplication(root) {
   const form = root.querySelector('#application-form');
   const input = root.querySelector('#application-input');
   const log = root.querySelector('#application-log');
   const send = root.querySelector('#application-send');
   const status = root.querySelector('#application-status');
-  const reference = root.querySelector('#application-evidence');
   const offline = window.location.protocol === 'file:';
   let history = [];
   let busy = false;
@@ -18,10 +17,6 @@ window.createReceiverApplication = function createReceiverApplication(root, coll
 
   function refresh() {
     if (offline) return;
-    const evidence = collectEvidence();
-    reference.textContent = evidence.length
-      ? '随方案提交的实验观察\n' + evidence.join('\n')
-      : '查看练习二或练习三的开放大学数据结果后，相应的汇总观察会随方案提交。';
     send.disabled = busy || !input.value.trim();
   }
 
@@ -49,7 +44,8 @@ window.createReceiverApplication = function createReceiverApplication(root, coll
         method: 'POST',
         credentials: 'same-origin',
         headers: {'Content-Type':'application/json','Accept':'application/json'},
-        body: JSON.stringify({question, history, receiverApplication:collectEvidence()}),
+        // An empty array selects coaching mode without attaching course observations.
+        body: JSON.stringify({question, history, receiverApplication:[]}),
         signal: AbortSignal.timeout(55000)
       });
       const payload = await response.json();
@@ -78,5 +74,5 @@ window.createReceiverApplication = function createReceiverApplication(root, coll
     }
   });
   input.addEventListener('input', refresh);
-  return {refresh};
+  refresh();
 };
