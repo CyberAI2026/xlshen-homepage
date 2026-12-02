@@ -1727,6 +1727,26 @@
     "date_label": "2024年8月24日"
   },
   {
+    "id": "changjiangyun-network-governance-interview-2024",
+    "category": "research",
+    "subcategory": "研究传播",
+    "date": "2024-08-20",
+    "date_label": "2024年8月20日",
+    "title": "接受长江云新闻采访，谈网络信息治理与人工智能风险",
+    "role": "",
+    "detail": "8月20日，长江云新闻发布对沈校亮的采访。沈校亮谈到个人信息泄露、网络谣言和网络欺凌等问题，并介绍了网络信息内容治理、网络用户行为规范和人工智能风险治理等研究方向。",
+    "sources": [
+      {
+        "url": "https://m.hbtv.com.cn/p/4463263.html",
+        "label": "长江云新闻 · 报道及采访视频"
+      },
+      {
+        "url": "https://img.cjyun.org/a/10008/202408/46419c18e3cd4bd28dbb6fd28d2e36c8.jpeg",
+        "label": "长江云新闻 · 报道海报"
+      }
+    ]
+  },
+  {
     "id": "teaching-sanchuang-hubei-2024",
     "category": "teaching",
     "subcategory": "竞赛指导",
