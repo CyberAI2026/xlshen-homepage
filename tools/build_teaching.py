@@ -30,6 +30,7 @@ TEACHING_ACTIVITIES = (
     'mem-assessor-training-2026',
     'sim-information-analysis-summer-school-2025',
     'sim-class-mentor-visit-2024',
+    'sim-dongfang-dahua-visit-2024',
     'media-shidaofengfan-2023',
     'student-innovation-online-class-2022',
     'summer-teacher-training-2022',
