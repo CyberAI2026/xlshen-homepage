@@ -15,6 +15,10 @@ JOURNAL_TYPES = {'期刊论文', '期刊录用', '期刊导言'}
 PAPER_TYPES = JOURNAL_TYPES | CONFERENCE_TYPES | {'学术专著', '书籍章节', '学位论文'}
 ORAL_ACCEPTANCE = '录用，并作分会场报告'
 ENTRY = re.compile(r'<li id="([a-z0-9-]+)"[^>]*>.*?</li>', re.S)
+YEAR_ENTRIES = re.compile(
+    r'(<section class="block" id="news-(\d{4})" data-news-year="\2">'
+    r'\s*<h2>\2 年</h2>\s*<ul class="entries">)(.*?)(</ul>\s*</section>)', re.S)
+ENTRY_DATE = re.compile(r'<time datetime="([\d-]+)">')
 HEADLINE = re.compile(r'(<a\b[^>]*class="entry-title"[^>]*>)([^<]+)(</a>)')
 DATE_LABEL = re.compile(r'<(?:a|small) class="news-date-label"[^>]*>[^<]+</(?:a|small)>')
 BASE_CATEGORY = re.compile(r'(<a\b[^>]*class="category"[^>]*>)[^<]+</a>')
@@ -131,7 +135,7 @@ def build_news(site, papers):
                       and row['subcategory'] == '社会影响'),
                      key=lambda row: row['date'], reverse=True)
     existing_ids = {entry[1] for entry in ENTRY.finditer(updated)}
-    updated = merge_impact_news(updated, (row for row in impacts if row['id'] not in existing_ids), by_id)
+    updated = merge_impact_news(updated, (row for row in impacts if row['id'] not in existing_ids))
     years = re.findall(r'<section\b[^>]*data-news-year="([^"\s]+)"[^>]*>\s*<h2>([^<]+)</h2>', updated)
     year_options = ['<option value="all">全部年份</option>']
     for year, heading in years:
@@ -147,27 +151,33 @@ def build_news(site, papers):
     updated = format_entries(updated, by_id, events, include_certificates=True)
     updated = link_impact_news(updated, impacts)
     updated = merge_competition_news(updated, grouped_awards(by_id))
+    updated = sort_year_entries(updated)
     path.write_text(updated, encoding='utf-8')
     home = site / 'index.html'
     home.write_text(format_entries(home.read_text(encoding='utf-8'), by_id, events), encoding='utf-8')
     sync_competition_pages(site, by_id)
 
 
-def merge_impact_news(source, impacts, by_id):
+def merge_impact_news(source, impacts):
     for row in impacts:
         year = row['date'][:4]
         if year <= LAST_HISTORICAL_YEAR:
             continue
         opening = f'<section class="block" id="news-{year}" data-news-year="{year}">'
         start = source.index(opening)
-        end = source.index('</section>', start)
-        section = source[start:end]
-        position = next((entry.start() for entry in ENTRY.finditer(section)
-                         if (by_id.get(entry[1], {}).get('date') or '') < row['date']),
-                        section.rindex('</ul>'))
+        position = source.index('</ul>', start)
         entry = render_record(row, None, None, archive_year=year)
-        source = source[:start + position] + entry + source[start + position:]
+        source = source[:position] + entry + source[position:]
     return source
+
+
+def sort_year_entries(source):
+    def sort_section(section):
+        entries = ENTRY.finditer(section[3])
+        ordered = sorted(entries, key=lambda entry: ENTRY_DATE.search(entry[0])[1], reverse=True)
+        return section[1] + '\n' + '\n'.join(entry[0] for entry in ordered) + '\n' + section[4]
+
+    return YEAR_ENTRIES.sub(sort_section, source)
 
 
 def link_impact_news(source, impacts):
