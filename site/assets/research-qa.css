@@ -57,6 +57,11 @@
   font-size: clamp(1.95rem, 4.6vw, 3.25rem);
   letter-spacing: .02em;
 }
+.qa-course {
+  margin: -.2rem 0 1rem;
+  color: var(--muted);
+  font-size: .875rem;
+}
 .research-qa > .lead {
   margin: .65rem 0 .5rem;
 }
