@@ -3,14 +3,18 @@
     "id": "iscbi-tpc-2027",
     "category": "service",
     "subcategory": "会议服务",
-    "title": "ISCBI 2027 技术程序委员会委员",
+    "title": "担任 ISCBI 2027 技术程序委员会委员",
     "date": "2027-02-26",
     "date_label": "2027年",
-    "detail": "第9届计算与商务智能国际研讨会（ISCBI 2027）已公布技术程序委员会名单，沈校亮为委员。会议定于2027年2月26日至28日在澳门举行。",
+    "detail": "第9届计算与商务智能国际研讨会（ISCBI 2027）定于2027年2月26日至28日在中国澳门举行。沈校亮担任会议技术程序委员会委员。",
     "sources": [
       {
         "label": "ISCBI 2027 · 技术程序委员会",
         "url": "https://iscbi.com/com.html"
+      },
+      {
+        "label": "ISCBI 2027 · 会议时间与地点",
+        "url": "https://iscbi.com/news.html"
       }
     ],
     "role": "技术程序委员会委员"
@@ -228,10 +232,10 @@
     "category": "service",
     "subcategory": "会议服务",
     "date": "2026-10-30",
-    "date_label": "2026年10月30日",
-    "title": "IP&MC 2026 程序委员会委员及分会联合主席",
+    "date_label": "2026年10月30日至11月1日",
+    "title": "担任 IP&MC 2026 程序委员会委员及专题分会联合主席",
     "role": "",
-    "detail": "担任在武汉举行的 2026 年信息处理与管理大会（IP&MC 2026）程序委员会委员，并与 Matthew K. O. Lee、Christy M. K. Cheung、Tommy Chan 共同担任健康与福祉领域生成式人工智能专题分会主席。",
+    "detail": "2026年10月30日至11月1日，信息处理与管理大会（IP&MC 2026）在武汉举行。沈校亮担任会议程序委员会委员，并与 Matthew K. O. Lee、Christy M. K. Cheung 和 Tommy Chan 共同担任健康与福祉领域生成式人工智能专题分会主席。",
     "sources": [
       {
         "url": "https://www.elsevier.cn/events/conferences/all/information-processing-and-management-conference/committee-and-speakers/",
@@ -240,6 +244,10 @@
       {
         "url": "https://www.elsevier.cn/events/conferences/all/information-processing-and-management-conference/track-title/",
         "label": "Elsevier · 专题分会主席"
+      },
+      {
+        "label": "武汉大学新闻网 · 大会报道",
+        "url": "https://news.whu.edu.cn/info/1015/506727.htm"
       }
     ]
   },
@@ -414,10 +422,10 @@
     "category": "service",
     "subcategory": "会议服务",
     "date": "2026-07-16",
-    "date_label": "2026年7月16日",
-    "title": "ICEB 2026网络内容治理专题分会联合主席、博士生论坛导师",
+    "date_label": "2026年7月16日至20日",
+    "title": "担任 ICEB 2026 网络内容治理专题分会联合主席及博士生论坛导师",
     "role": "",
-    "detail": "沈校亮担任第26届电子商务国际会议“人工智能时代的网络空间内容治理”专题分会联合主席。7月17日，在北京航空航天大学举行的博士生论坛上，沈校亮与另外三位导师共同点评了14位博士生的论文报告。",
+    "detail": "2026年7月16日至20日，第26届电子商务国际会议（ICEB 2026）在北京航空航天大学举行。沈校亮担任「人工智能时代的网络空间内容治理」专题分会联合主席，并在7月17日的博士生论坛担任导师，与另外三位导师共同点评了14位博士生的论文报告。",
     "sources": [
       {
         "url": "https://iceb2026.johogo.com/conference_tracks.php",
@@ -758,7 +766,7 @@
     "date": "2026-04-24",
     "date_label": "2026年4月24日至26日",
     "title": "参与主持第二十三届中国信息资源管理论坛分论坛",
-    "detail": "4月24日至26日，第二十三届中国信息资源管理论坛暨第三届信息资源管理学科自主知识体系联盟论坛在武汉大学举行。沈校亮以武汉大学信息管理学院期刊与学术交流中心主任身份参与主持分论坛。",
+    "detail": "2026年4月24日至26日，第二十三届中国信息资源管理论坛暨第三届信息资源管理学科自主知识体系联盟论坛在武汉大学举行。沈校亮以武汉大学信息管理学院期刊与学术交流中心主任身份参与主持分论坛。",
     "role": "分论坛主持人之一",
     "sources": [
       {
@@ -824,15 +832,19 @@
     "category": "service",
     "subcategory": "会议服务",
     "date": "2026-02-06",
-    "date_label": "2026年2月6日",
-    "title": "ISCBI 2026 技术程序委员会委员",
+    "date_label": "2026年2月6日至8日",
+    "title": "担任 ISCBI 2026 技术程序委员会委员",
     "role": "",
-    "detail": "担任第 8 届计算与商务智能国际研讨会（ISCBI 2026）技术程序委员会委员。",
+    "detail": "2026年2月6日至8日，第8届计算与商务智能国际研讨会（ISCBI 2026）在印度尼西亚巴厘岛以线上线下相结合的方式举行。沈校亮担任会议技术程序委员会委员。",
     "sources": [
       {
         "url": "https://www.iscbi.com/ISCBI%202026%20Program-1%281%29.pdf",
         "label": "ISCBI 会议官网",
         "note": "会议手册第1、6、7页。"
+      },
+      {
+        "label": "ISCBI 2026 · 会后报告",
+        "url": "https://iscbi.com/ISCBI%202026%20conference%20report.pdf#page=2"
       }
     ]
   },
@@ -953,14 +965,18 @@
     "category": "service",
     "subcategory": "会议服务",
     "date": "2025-12-05",
-    "date_label": "2025年12月5日",
-    "title": "ICSeB 2025 程序委员会共同主席",
+    "date_label": "2025年12月5日至7日",
+    "title": "担任 ICSeB 2025 程序委员会共同主席",
     "role": "程序委员会共同主席",
-    "detail": "沈校亮担任第9届国际软件与电子商务会议（ICSeB 2025）程序委员会共同主席。",
+    "detail": "2025年12月5日至7日，第9届国际软件与电子商务会议（ICSeB 2025）在日本京都举行。沈校亮担任会议程序委员会共同主席。",
     "sources": [
       {
         "url": "assets/icseb-2025-organizing-committee.pdf",
         "label": "ICSeB 2025 · 组委会名单留档（PDF）"
+      },
+      {
+        "label": "ICSeB 2025 · 会议报道",
+        "url": "https://www.icseb.org/2025.html"
       }
     ]
   },
@@ -1206,9 +1222,9 @@
     "subcategory": "活动交流",
     "date": "2025-07-11",
     "date_label": "2025年7月11日至14日",
-    "title": "沈校亮主持2025年中国情报学年会“智能情报与智慧服务”分会",
+    "title": "担任2025年中国情报学年会「智能情报与智慧服务」分会主持人",
     "role": "分会主持人",
-    "detail": "沈校亮在西安举行的2025年中国情报学年会暨情报学与情报工作发展论坛上主持“智能情报与智慧服务”分会。",
+    "detail": "2025年7月11日至14日，中国情报学年会暨情报学与情报工作发展论坛、第十五届全国情报学博士生论坛在西安举行。沈校亮主持「智能情报与智慧服务」分会。",
     "sources": [
       {
         "url": "https://mp.weixin.qq.com/s/dw2xfOPly6TQrbp4K1n4cw",
@@ -1567,8 +1583,8 @@
     "detail": "Xiao-Liang Shen, Lin-Yao Liu, Yang-Jun Li · iConference 2025 · 长论文 · 分会场报告",
     "sources": [
       {
-        "label": "《Information Research》会议专辑原文",
-        "url": "https://publicera.kb.se/ir/article/view/47596"
+        "url": "https://doi.org/10.47989/ir30iconf47596",
+        "label": "出版原文 · DOI"
       }
     ]
   },
@@ -1688,14 +1704,18 @@
     "category": "service",
     "subcategory": "会议服务",
     "date": "2024-12-15",
-    "date_label": "2024年12月15日",
-    "title": "ICIS 共享经济、平台与众包专题分会副主编",
+    "date_label": "2024年12月15日至18日",
+    "title": "担任 ICIS 2024「共享经济、平台与众包」分会副编辑",
     "role": "",
-    "detail": "担任 2024 年国际信息系统大会（ICIS 2024）“共享经济、平台与众包”（Sharing Economy, Platforms, and Crowds）专题分会副主编（Associate Editor）。",
+    "detail": "2024年12月15日至18日，国际信息系统大会（ICIS 2024）在泰国曼谷举行。沈校亮担任会议「共享经济、平台与众包」（Sharing Economy, Platforms, and Crowds）专题分会副编辑（Associate Editor）。",
     "sources": [
       {
         "url": "https://web.archive.org/web/20250814124427/https://icis2024.aisconferences.org/submissions/track-descriptions/",
         "label": "ICIS 2024 会议官网"
+      },
+      {
+        "label": "ICIS 2024 · 会议官网",
+        "url": "https://icis2024.aisconferences.org/"
       }
     ]
   },
@@ -1826,15 +1846,19 @@
     "id": "pacis-user-behavior-ae-2024",
     "category": "service",
     "subcategory": "会议服务",
-    "title": "担任 PACIS 2024 用户行为、参与及其后果分会副主编",
+    "title": "担任 PACIS 2024「用户行为、参与及其后果」分会副编辑",
     "date": "2024-07-03",
-    "date_label": "2024年7月3日",
-    "role": "分会副主编（Associate Editor）",
-    "detail": "沈校亮担任 PACIS 2024 “User Behavior, Engagement, and Consequences”分会副主编（Associate Editor）。",
+    "date_label": "2024年7月3日至5日",
+    "role": "分会副编辑（Associate Editor）",
+    "detail": "2024年7月3日至5日，亚太信息系统年会（PACIS 2024）主会在越南胡志明市举行。沈校亮担任会议「用户行为、参与及其后果」（User Behavior, Engagement, and Consequences）分会副编辑（Associate Editor）。",
     "sources": [
       {
         "label": "PACIS 2024 · 分会及副主编名单",
         "url": "https://pacis2024.aisconferences.org/track-descriptions/"
+      },
+      {
+        "label": "PACIS 2024 · 会议议程",
+        "url": "https://pacis2024.aisconferences.org/program/conference-program/"
       }
     ]
   },
@@ -2033,8 +2057,8 @@
     "detail": "Xiao-Liang Shen, You Wu · Telematics and Informatics · 90, 102133",
     "sources": [
       {
-        "label": "ScienceDirect · 论文原文",
-        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0736585324000376"
+        "url": "https://doi.org/10.1016/j.tele.2024.102133",
+        "label": "出版原文 · DOI"
       }
     ]
   },
@@ -2097,8 +2121,8 @@
     "detail": "Yang-Jun Li, Christy M. K. Cheung, Xiao-Liang Shen, Matthew K. O. Lee · Journal of the Association for Information Systems · 25(6), 1466–1499",
     "sources": [
       {
-        "label": "AIS 电子图书馆",
-        "url": "https://aisel.aisnet.org/jais/vol25/iss6/8/"
+        "url": "https://doi.org/10.17705/1jais.00898",
+        "label": "出版原文 · DOI"
       }
     ]
   },
@@ -2161,8 +2185,8 @@
     "detail": "Yiwen Zhang, Yongqiang Sun, Nan Wang, Xiao-Liang Shen · HICSS-57 · 长论文 · 分会场报告",
     "sources": [
       {
-        "label": "AIS 电子图书馆",
-        "url": "https://aisel.aisnet.org/hicss-57/ks/knowledge_flows/5/"
+        "url": "https://aisel.aisnet.org/hicss-57/ks/knowledge_flows/5/",
+        "label": "出版原文"
       }
     ]
   },
@@ -2208,13 +2232,17 @@
     "subcategory": "会议服务",
     "date": "2024-12-04",
     "date_label": "2024年12月4日至6日",
-    "title": "ICSeB 2024 程序委员会共同主席",
+    "title": "担任 ICSeB 2024 程序委员会共同主席",
     "role": "程序委员会共同主席",
-    "detail": "沈校亮担任第8届国际软件与电子商务会议（ICSeB 2024）程序委员会共同主席。",
+    "detail": "2024年12月4日至6日，第8届国际软件与电子商务会议（ICSeB 2024）在日本大阪举行。沈校亮担任会议程序委员会共同主席。",
     "sources": [
       {
         "url": "assets/icseb-2024-organizing-committee.png",
         "label": "ICSeB 2024 · 组委会名单留档（截图）"
+      },
+      {
+        "label": "ICSeB 2024 · 会议报道",
+        "url": "https://www.icseb.org/2024.html"
       }
     ]
   },
@@ -2381,8 +2409,8 @@
     "detail": "Bo Yang, Yongqiang Sun, Xiao-Liang Shen · Information Processing & Management · 60(3), 103257",
     "sources": [
       {
-        "label": "ScienceDirect · 论文原文",
-        "url": "https://www.sciencedirect.com/science/article/pii/S0306457322003582"
+        "url": "https://doi.org/10.1016/j.ipm.2022.103257",
+        "label": "出版原文 · DOI"
       }
     ]
   },
@@ -2493,8 +2521,8 @@
     "detail": "Xiao-Liang Shen, You Wu · PACIS 2023 · 长论文 · 分会场报告",
     "sources": [
       {
-        "label": "AIS 电子图书馆",
-        "url": "https://aisel.aisnet.org/pacis2023/157/"
+        "url": "https://aisel.aisnet.org/pacis2023/157/",
+        "label": "出版原文"
       }
     ]
   },
@@ -2509,8 +2537,8 @@
     "detail": "Xusen Cheng, Jian Mou, Xiao-Liang Shen, Triparna de Vreede · HICSS-56 · 分会导言",
     "sources": [
       {
-        "label": "AIS 电子图书馆",
-        "url": "https://aisel.aisnet.org/hicss-56/cl/metaverse/1/"
+        "url": "https://aisel.aisnet.org/hicss-56/cl/metaverse/1/",
+        "label": "出版原文"
       }
     ]
   },
@@ -2552,13 +2580,17 @@
     "subcategory": "会议服务",
     "date": "2023-01-03",
     "date_label": "2023年1月3日至6日",
-    "title": "HICSS 元宇宙专题共同主席",
+    "title": "担任 HICSS 2023「元宇宙的机遇与挑战」专题共同主席",
     "role": "",
-    "detail": "担任第56届夏威夷系统科学年会（HICSS）“Opportunities and Challenges in the Metaverse”专题共同主席。",
+    "detail": "2023年1月3日至6日，第56届夏威夷国际系统科学会议（HICSS 2023）在美国夏威夷州毛伊岛举行。沈校亮担任会议「元宇宙的机遇与挑战」（Opportunities and Challenges in the Metaverse）专题共同主席。",
     "sources": [
       {
         "url": "https://web.archive.org/web/20220709173224/https://hicss.hawaii.edu/tracks-56/collaboration-systems-and-technologies/",
         "label": "HICSS-56 · 元宇宙专题分会共同主席（主办方官网存档）"
+      },
+      {
+        "label": "HICSS 2023 · 会议时间与地点",
+        "url": "https://dblp.org/rec/conf/hicss/2023.html"
       }
     ]
   },
@@ -2568,13 +2600,17 @@
     "subcategory": "会议服务",
     "date": "2023-12-21",
     "date_label": "2023年12月21日至23日",
-    "title": "ICSeB 2023 程序委员会共同主席",
+    "title": "担任 ICSeB 2023 程序委员会共同主席",
     "role": "程序委员会共同主席",
-    "detail": "沈校亮担任第7届国际软件与电子商务会议（ICSeB 2023）程序委员会共同主席。",
+    "detail": "2023年12月21日至23日，第7届国际软件与电子商务会议（ICSeB 2023）在日本大阪举行。沈校亮担任会议程序委员会共同主席。",
     "sources": [
       {
         "url": "assets/icseb-2023-organizing-committee.pdf",
         "label": "ICSeB 2023 · 组委会名单留档（PDF）"
+      },
+      {
+        "label": "ICSeB 2023 · 会议报道",
+        "url": "https://www.icseb.org/2023.html"
       }
     ]
   },
@@ -2795,8 +2831,8 @@
     "detail": "Yang-Jun Li, Christy M. K. Cheung, Xiao-Liang Shen, Matthew K. O. Lee · Journal of the Association for Information Systems · 23(3), 678–706",
     "sources": [
       {
-        "label": "AIS 电子图书馆",
-        "url": "https://aisel.aisnet.org/jais/vol23/iss3/5/"
+        "url": "https://doi.org/10.17705/1jais.00737",
+        "label": "出版原文 · DOI"
       }
     ]
   },
@@ -2811,11 +2847,11 @@
     "detail": "Yang-Jun Li, Jens Joachim Marga, Christy M. K. Cheung, Xiao-Liang Shen, Matthew K. O. Lee · AIS Transactions on Human-Computer Interaction · 14(2), 116–149",
     "sources": [
       {
-        "label": "AIS 电子图书馆",
-        "url": "https://aisel.aisnet.org/thci/vol14/iss2/2/"
+        "url": "https://doi.org/10.17705/1thci.00164",
+        "label": "出版原文 · DOI"
       },
       {
-        "label": "入选 AISeL Most Popular Papers",
+        "label": "入选期刊 Most Popular Papers（AISeL）",
         "url": "https://aisel.aisnet.org/thci/topdownloads.html"
       }
     ]
@@ -2831,8 +2867,8 @@
     "detail": "Yongqiang Sun, Yiwen Zhang, Xiao-Liang Shen · Journal of Knowledge Management · 26(9), 2255–2274",
     "sources": [
       {
-        "label": "Emerald · Journal of Knowledge Management",
-        "url": "https://www.emerald.com/jkm/article/26/9/2255/270036/Will-extrinsic-motivation-motivate-or-demotivate"
+        "url": "https://doi.org/10.1108/jkm-01-2021-0048",
+        "label": "出版原文 · DOI"
       }
     ]
   },
@@ -2847,8 +2883,8 @@
     "detail": "Chaofan Yang, Yongqiang Sun, Xiao-Liang Shen · Journal of Business Research · 146, 363–374",
     "sources": [
       {
-        "label": "ScienceDirect · 论文原文",
-        "url": "https://www.sciencedirect.com/science/article/pii/S0148296322003149"
+        "url": "https://doi.org/10.1016/j.jbusres.2022.03.076",
+        "label": "出版原文 · DOI"
       }
     ]
   },
@@ -2911,8 +2947,8 @@
     "detail": "Lin Xiao, Xiao-Liang Shen, Xusen Cheng · HICSS-55 · 分会导言",
     "sources": [
       {
-        "label": "AIS 电子图书馆",
-        "url": "https://aisel.aisnet.org/hicss-55/in/ai_dark_side/1/"
+        "url": "https://aisel.aisnet.org/hicss-55/in/ai_dark_side/1/",
+        "label": "出版原文"
       }
     ]
   },
@@ -2936,15 +2972,19 @@
     "id": "fact-727464dd4f7748",
     "category": "service",
     "subcategory": "会议服务",
-    "date": "2022-01-04",
-    "date_label": "2022年1月4日至7日",
-    "title": "HICSS 人工智能专题共同主席",
+    "date": "2022-01-03",
+    "date_label": "2022年1月3日至8日",
+    "title": "担任 HICSS 2022「人工智能的阴暗面」专题共同主席",
     "role": "",
-    "detail": "担任第55届夏威夷系统科学年会（HICSS）“The Dark Sides of AI”专题共同主席。",
+    "detail": "2022年1月3日至8日，第55届夏威夷国际系统科学会议（HICSS 2022）在线举行。沈校亮担任会议「人工智能的阴暗面」（The Dark Sides of AI）专题共同主席。",
     "sources": [
       {
         "url": "https://web.archive.org/web/20210413191233/https://hicss.hawaii.edu/tracks-55/internet-and-the-digital-economy/",
         "label": "HICSS-55 · 人工智能专题分会共同主席（主办方官网存档）"
+      },
+      {
+        "label": "夏威夷大学希德勒商学院 · 会议报道",
+        "url": "https://shidler.hawaii.edu/news/2022/01/26/hicss-2022-welcomes-1400-world-wide-participants"
       }
     ]
   },
@@ -2954,13 +2994,17 @@
     "subcategory": "会议服务",
     "date": "2022-07-05",
     "date_label": "2022年7月5日至9日",
-    "title": "PACIS 信息系统教育与电子学习分会共同主席",
+    "title": "担任 PACIS 2022「信息系统教育与电子学习」分会共同主席",
     "role": "",
-    "detail": "担任第26届亚太信息系统年会（PACIS 2022）“IS Education and e-Learning”分会共同主席。",
+    "detail": "2022年7月5日至9日，第26届亚太信息系统年会（PACIS 2022）在线举行。沈校亮担任会议「信息系统教育与电子学习」（IS Education and e-Learning）分会共同主席。",
     "sources": [
       {
         "url": "https://archives.aisconferences.org/pacis2022/track-descriptions/index.html",
         "label": "AIS 会议档案"
+      },
+      {
+        "label": "PACIS 2022 · 会议时间与形式",
+        "url": "https://archives.aisconferences.org/pacis2022/about/index.html"
       }
     ]
   },
@@ -3016,11 +3060,11 @@
     "id": "fact-53b8926dbeec41",
     "category": "service",
     "subcategory": "会议服务",
-    "date": "2022-05-27",
-    "date_label": "2022年5月27日至29日",
-    "title": "WHICEB 2022“数字赋能与数字治理”专题分会共同主席",
+    "date": "2022-05-28",
+    "date_label": "2022年5月28日至29日",
+    "title": "担任 WHICEB 2022「数字赋能与数字治理」专题分会共同主席",
     "role": "专题分会共同主席",
-    "detail": "担任第21届武汉电子商务国际会议“数字赋能与数字治理”专题共同主席，并在正式会议议程列为分会评议人。",
+    "detail": "2022年5月28日至29日，第21届武汉电子商务国际会议（WHICEB 2022）在线举行。沈校亮担任会议「数字赋能与数字治理」专题分会共同主席，并列入分会议程的评议人名单。",
     "sources": [
       {
         "label": "中国地质大学（武汉）经济管理学院 · 会议通知与专题共同主席名单",
@@ -3029,6 +3073,10 @@
       {
         "label": "WHICEB 2022 · 分会议程（第12页）",
         "url": "https://whiceb.cug.edu.cn/cn/wp-content/uploads/sites/3/2018/09/Conference-ProgramWHICEB2022.pdf#page=12"
+      },
+      {
+        "label": "中国地质大学（武汉）经济管理学院 · 会议报道",
+        "url": "https://jgxy.cug.edu.cn/info/1037/8284.htm"
       }
     ]
   },
@@ -3095,8 +3143,8 @@
     "detail": "Yongqiang Sun, Nan Wang, Xiao-Liang Shen · Information & Management · 58(8), 103556",
     "sources": [
       {
-        "label": "ScienceDirect · 论文原文",
-        "url": "https://www.sciencedirect.com/science/article/pii/S0378720621001300"
+        "url": "https://doi.org/10.1016/j.im.2021.103556",
+        "label": "出版原文 · DOI"
       }
     ]
   },
@@ -3111,8 +3159,8 @@
     "detail": "Xiao-Liang Shen, Yang-Jun Li, Yongqiang Sun, Feng Wang · Information & Management · 58(3), 103448",
     "sources": [
       {
-        "label": "ScienceDirect · 论文原文",
-        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378720621000227"
+        "url": "https://doi.org/10.1016/j.im.2021.103448",
+        "label": "出版原文 · DOI"
       }
     ]
   },
@@ -3202,13 +3250,21 @@
     "subcategory": "会议服务",
     "date": "2021-11-12",
     "date_label": "2021年11月12日至14日",
-    "title": "ICEBE 2021 程序委员会委员",
-    "role": "",
-    "detail": "担任 IEEE International Conference on e-Business Engineering (ICEBE 2021)程序委员会委员。",
+    "title": "担任 IEEE ICEBE 2021 电子商务交易技术与区块链专题程序委员会委员",
+    "role": "专题程序委员会委员",
+    "detail": "2021年11月12日至14日，IEEE 电子商务工程国际会议（ICEBE 2021）由华南理工大学在广州主办，以线上方式举行。沈校亮担任电子商务交易技术与区块链专题程序委员会委员。",
     "sources": [
       {
         "url": "https://conferences.computer.org/icebe/2021/program_committee.htm",
-        "label": "IEEE Computer Society"
+        "label": "IEEE ICEBE 2021 · 程序委员会委员名单"
+      },
+      {
+        "label": "IEEE ICEBE 2021 · 会议议程",
+        "url": "https://conferences.computer.org/icebe/2021/program.htm"
+      },
+      {
+        "label": "华南理工大学 · 会议时间与主办单位",
+        "url": "https://www2.scut.edu.cn/io/2022/0712/c32902a476624/page.htm"
       }
     ]
   },
@@ -3218,9 +3274,9 @@
     "subcategory": "会议服务",
     "date": "2021-10-25",
     "date_label": "2021年10月25日至27日",
-    "title": "KMIS 2021 程序委员会委员",
+    "title": "担任 KMIS 2021 程序委员会委员",
     "role": "",
-    "detail": "担任 International Conference on Knowledge Management and Information Systems (KMIS 2021)程序委员会委员。",
+    "detail": "2021年10月25日至27日，知识管理与信息系统国际会议（KMIS 2021）在线举行。沈校亮担任会议程序委员会委员。",
     "sources": [
       {
         "url": "https://link.springer.com/content/pdf/bfm:978-3-031-35924-8/1#page=11",
@@ -3260,10 +3316,10 @@
     "id": "whiceb-bright-dark-ebusiness-2021",
     "category": "service",
     "subcategory": "会议服务",
-    "title": "WHICEB 2021“电子商务的积极与消极影响”专题分会共同主席",
+    "title": "担任 WHICEB 2021「电子商务的积极与消极影响」专题分会共同主席",
     "date": "2021-05-28",
     "date_label": "2021年5月28日至30日",
-    "detail": "第20届武汉电子商务国际会议征稿通知列沈校亮为“Bright and Dark Sides in E-Business”专题共同主席。",
+    "detail": "2021年5月28日至30日，第20届武汉电子商务国际会议（WHICEB 2021）在武汉以线上线下相结合的方式举行。会议征稿通知列沈校亮为「电子商务的积极与消极影响」（Bright and Dark Sides in E-Business）专题分会共同主席。",
     "sources": [
       {
         "label": "中国地质大学（武汉）经济管理学院 · WHICEB 2021 会议报道",
@@ -3530,15 +3586,23 @@
     "id": "early-amcis-ai-track-2020",
     "category": "service",
     "subcategory": "学术服务",
-    "title": "任 AMCIS 2020 “The Dark Sides of AI”分会主席",
-    "date": "2020",
-    "date_label": "2020",
+    "title": "担任 AMCIS 2020「人工智能的阴暗面」分会主席",
+    "date": "2020-08-10",
+    "date_label": "2020年8月10日至14日",
     "role": "",
-    "detail": "沈校亮担任第26届美洲信息系统年会“The Dark Sides of AI”分会主席。",
+    "detail": "2020年8月10日至14日，美洲信息系统年会（AMCIS 2020）在线举行。沈校亮担任会议「人工智能的阴暗面」（The Dark Sides of AI）分会主席。",
     "sources": [
       {
         "label": "会议官方资料",
         "url": "https://archives.aisconferences.org/amcis2020/track-descriptions/"
+      },
+      {
+        "label": "AMCIS 2020 · 会议论文集",
+        "url": "https://aisel.aisnet.org/amcis2020/"
+      },
+      {
+        "label": "AIS · 线上会期公告",
+        "url": "https://cdn.ymaws.com/aisnet.org/resource/resmgr/community_newsletters/July_2020_-_Community_Leader.pdf#page=2"
       }
     ]
   },
@@ -3546,15 +3610,19 @@
     "id": "early-pacis-associate-editor-2020",
     "category": "service",
     "subcategory": "学术服务",
-    "title": "任 PACIS 2020 “Social Media and Sharing Economy”分会副编辑",
-    "date": "2020",
-    "date_label": "2020",
+    "title": "担任 PACIS 2020「社交媒体与共享经济」分会副编辑",
+    "date": "2020-06-20",
+    "date_label": "2020年6月20日至24日",
     "role": "",
-    "detail": "沈校亮担任第24届亚太信息系统年会“Social Media and Sharing Economy”分会副编辑。",
+    "detail": "2020年6月20日至24日，第24届亚太信息系统年会（PACIS 2020）在线举行。沈校亮担任会议「社交媒体与共享经济」（Social Media and Sharing Economy）分会副编辑。",
     "sources": [
       {
         "label": "武汉大学 · 教师公开简历",
         "url": "https://jszy.whu.edu.cn/_resources/group1/M00/00/E8/wKgCBWZalb2ATm8wAAXwbiMZ6Gc952.pdf"
+      },
+      {
+        "label": "AIS · 2020年度报告第3页",
+        "url": "https://cdn.ymaws.com/aisnet.org/resource/resmgr/insider/insider_2021/AIS_2020_Annual_Report.pdf#page=3"
       }
     ]
   },
@@ -3562,15 +3630,19 @@
     "id": "early-icis-associate-editor-2020",
     "category": "service",
     "subcategory": "学术服务",
-    "title": "任 ICIS 2020 “User Behavior & User Engagement”分会副编辑",
-    "date": "2020",
-    "date_label": "2020",
+    "title": "担任 ICIS 2020「用户行为与用户参与」分会副编辑",
+    "date": "2020-12-13",
+    "date_label": "2020年12月13日至16日",
     "role": "",
-    "detail": "沈校亮担任第41届国际信息系统年会“User Behavior & User Engagement”分会副编辑。",
+    "detail": "2020年12月13日至16日，第41届国际信息系统年会（ICIS 2020）在线举行。沈校亮担任会议「用户行为与用户参与」（User Behavior & User Engagement）分会副编辑。",
     "sources": [
       {
         "label": "武汉大学 · 教师公开简历",
         "url": "https://jszy.whu.edu.cn/_resources/group1/M00/00/E8/wKgCBWZalb2ATm8wAAXwbiMZ6Gc952.pdf"
+      },
+      {
+        "label": "AIS · 会议时间与形式",
+        "url": "https://insider.aisnet.org/aisnet.org/news/517644/ICIS-2020-is-Going-Virtual.html"
       }
     ]
   },
@@ -3585,8 +3657,8 @@
     "detail": "Y. Sun, W. Zou, N. Wang, Xiao-Liang Shen · ICIS 2019 长论文 · 分会场报告。",
     "sources": [
       {
-        "label": "AIS 原文",
-        "url": "https://aisel.aisnet.org/icis2019/behavior_is/behavior_is/12/"
+        "url": "https://aisel.aisnet.org/icis2019/behavior_is/behavior_is/12/",
+        "label": "出版原文"
       }
     ]
   },
@@ -3649,8 +3721,8 @@
     "detail": "Y.J. Li, C.M.K. Cheung, Xiao-Liang Shen, M.K.O. Lee · PACIS 2019 长论文 · 分会场报告。",
     "sources": [
       {
-        "label": "大学学术成果库",
-        "url": "https://scholars.hkmu.edu.hk/en/publications/health-misinformation-on-social-media-a-literature-review/"
+        "url": "https://aisel.aisnet.org/pacis2019/194/",
+        "label": "出版原文"
       }
     ]
   },
@@ -3681,8 +3753,8 @@
     "detail": "论文《Understanding the Role of Technology Attractiveness in Promoting Social Commerce Engagement: Moderating Effect of Personal Interest》在《Information & Management》发表。该刊为Elsevier 旗下的信息系统期刊，关注信息技术的管理与应用。",
     "sources": [
       {
-        "label": "出版原文",
-        "url": "https://www.sciencedirect.com/science/article/pii/S0378720617306420"
+        "url": "https://doi.org/10.1016/j.im.2018.09.006",
+        "label": "出版原文 · DOI"
       }
     ]
   },
@@ -3819,11 +3891,11 @@
     "id": "early-ecis-associate-editor-2019-2020",
     "category": "service",
     "subcategory": "学术服务",
-    "title": "任 ECIS “Social and Ethical Implications of ICT Use”分会副编辑",
+    "title": "担任 ECIS 2019、2020「信息通信技术使用的社会与伦理影响」分会副编辑",
     "date": "2019",
     "date_label": "2019",
     "role": "",
-    "detail": "沈校亮担任 2019、2020 年欧洲信息系统年会“Social and Ethical Implications of ICT Use”分会副编辑。",
+    "detail": "2019年6月，欧洲信息系统大会（ECIS 2019）在瑞典斯德哥尔摩举行。2020年6月，ECIS 2020 在线举行。沈校亮担任两届大会「信息通信技术使用的社会与伦理影响」（Social and Ethical Implications of ICT Use）分会副编辑。",
     "sources": [
       {
         "label": "武汉大学 · 教师公开简历",
@@ -4001,8 +4073,8 @@
     "detail": "论文《A Hybrid Particle Swarm Optimization Algorithm Using Adaptive Learning Strategy》在《Information Sciences》发表。该刊为Elsevier 旗下期刊，关注信息科学、人工智能与信息系统。",
     "sources": [
       {
-        "label": "出版原文",
-        "url": "https://www.sciencedirect.com/science/article/pii/S0020025518300380"
+        "url": "https://doi.org/10.1016/j.ins.2018.01.027",
+        "label": "出版原文 · DOI"
       }
     ]
   },
@@ -4273,11 +4345,11 @@
     "id": "early-whiceb-emerging-issues-2017-2020",
     "category": "service",
     "subcategory": "学术服务",
-    "title": "任武汉电子商务国际会议“Emerging Issues in E-Business”分会主席",
+    "title": "担任 WHICEB 2017—2020「电子商务新兴议题」分会主席",
     "date": "2017",
     "date_label": "2017",
     "role": "",
-    "detail": "沈校亮担任 2017–2020 年武汉电子商务国际会议“Emerging Issues in E-Business”分会主席。",
+    "detail": "2017年至2020年，沈校亮担任武汉电子商务国际会议（WHICEB）「电子商务新兴议题」（Emerging Issues in E-Business）分会主席。",
     "sources": [
       {
         "label": "武汉大学 · 教师公开简历",
@@ -4591,23 +4663,33 @@
     "id": "early-whiceb-track-2016",
     "category": "service",
     "subcategory": "学术服务",
-    "title": "任 WHICEB 2016 “Social Media and Electronic Business”分会主席",
-    "date": "2016",
-    "date_label": "2016",
+    "title": "担任 WHICEB 2016「社交媒体与电子商务」分会主席",
+    "date": "2016-05-27",
+    "date_label": "2016年5月27日至29日",
     "role": "",
-    "detail": "沈校亮担任第15届武汉电子商务国际会议“Social Media and Electronic Business”分会主席。",
-    "sources": []
+    "detail": "2016年5月27日至29日，第15届武汉电子商务国际会议（WHICEB 2016）在武汉举行。沈校亮担任会议「社交媒体与电子商务」（Social Media and Electronic Business）分会主席。",
+    "sources": [
+      {
+        "label": "AISWorld · 会议征稿通知",
+        "url": "https://lists.aisnet.org/pipermail/aisworld_lists.aisnet.org/20151129/073261.html"
+      }
+    ]
   },
   {
     "id": "early-pacis-associate-editor-2016",
     "category": "service",
     "subcategory": "学术服务",
-    "title": "任 PACIS 2016 “Societal Implications of ICT Use”分会副编辑",
-    "date": "2016",
-    "date_label": "2016",
+    "title": "担任 PACIS 2016「信息通信技术使用的社会影响」分会副编辑",
+    "date": "2016-06-27",
+    "date_label": "2016年6月27日至7月1日",
     "role": "",
-    "detail": "沈校亮担任第20届亚太信息系统年会“Societal Implications of ICT Use”分会副编辑。",
-    "sources": []
+    "detail": "2016年6月27日至7月1日，第20届亚太信息系统年会（PACIS 2016）在中国台湾嘉义举行。沈校亮担任会议「信息通信技术使用的社会影响」（Societal Implications of ICT Use）分会副编辑。",
+    "sources": [
+      {
+        "label": "AIS · 会议时间与地点",
+        "url": "https://insider.aisnet.org/aisnet.org/news/292124/20th-PACIS-is-Record-Breaking.html"
+      }
+    ]
   },
   {
     "id": "early-ems-young-faculty-association",
@@ -4656,8 +4738,8 @@
     "detail": "Y. Sun, Xiao-Liang Shen, N. Wang · ICIS 2015 长论文 · 分会场报告。",
     "sources": [
       {
-        "label": "AIS 原文",
-        "url": "https://aisel.aisnet.org/icis2015/proceedings/HumanBehaviorIS/27/"
+        "url": "https://aisel.aisnet.org/icis2015/proceedings/HumanBehaviorIS/27/",
+        "label": "出版原文"
       }
     ]
   },
@@ -4723,8 +4805,8 @@
     "detail": "沈校亮、Y.J. Li 与 Y. Sun 合著的论文获第24届信息系统开发国际会议最佳论文奖。获大会录用，并作分会场报告。",
     "sources": [
       {
-        "label": "AIS · ISD 2015 论文原文",
-        "url": "https://aisel.aisnet.org/isd2014/proceedings2015/ISDevelopment/4/"
+        "url": "https://aisel.aisnet.org/isd2014/proceedings2015/ISDevelopment/4/",
+        "label": "出版原文"
       }
     ]
   },
@@ -4739,8 +4821,8 @@
     "detail": "Xiao-Liang Shen, W. Gan, Y. Sun, N. Wang · PACIS 2015 长论文 · 分会场报告。",
     "sources": [
       {
-        "label": "AIS 原文",
-        "url": "https://aisel.aisnet.org/pacis2015/14/"
+        "url": "https://aisel.aisnet.org/pacis2015/14/",
+        "label": "出版原文"
       }
     ]
   },
@@ -4755,8 +4837,8 @@
     "detail": "Xiao-Liang Shen, S. Ma, Y. Sun · PACIS 2015 长论文 · 分会场报告。",
     "sources": [
       {
-        "label": "AIS · PACIS 2015 论文原文",
-        "url": "https://aisel.aisnet.org/pacis2015/13/"
+        "url": "https://aisel.aisnet.org/pacis2015/13/",
+        "label": "出版原文"
       },
       {
         "label": "武汉大学经济与管理学院 · PACIS 2015 论文报告报道",
@@ -4779,8 +4861,8 @@
     "detail": "L. Zhan, N. Wang, Xiao-Liang Shen, Y. Sun · PACIS 2015 长论文 · 分会场报告。",
     "sources": [
       {
-        "label": "AIS · PACIS 2015 论文原文",
-        "url": "https://aisel.aisnet.org/pacis2015/171/"
+        "url": "https://aisel.aisnet.org/pacis2015/171/",
+        "label": "出版原文"
       },
       {
         "label": "AIS 会议论文集",
@@ -4815,8 +4897,8 @@
     "detail": "论文《Promoting Sales of Online Games through Customer Engagement》在《Electronic Commerce Research and Applications》发表。该刊为Elsevier 旗下期刊，关注电子商务研究及其应用。",
     "sources": [
       {
-        "label": "出版原文",
-        "url": "https://www.sciencedirect.com/science/article/pii/S1567422315000125"
+        "url": "https://doi.org/10.1016/j.elerap.2015.03.001",
+        "label": "出版原文 · DOI"
       }
     ]
   },
@@ -4898,12 +4980,17 @@
     "id": "early-icis-associate-editor-2015",
     "category": "service",
     "subcategory": "学术服务",
-    "title": "任 ICIS 2015 “Exploring the Information Frontier”分会副编辑",
-    "date": "2015",
-    "date_label": "2015",
+    "title": "担任 ICIS 2015「探索信息前沿」分会副编辑",
+    "date": "2015-12-13",
+    "date_label": "2015年12月13日至16日",
     "role": "",
-    "detail": "沈校亮担任第36届国际信息系统年会“Exploring the Information Frontier”分会副编辑。",
-    "sources": []
+    "detail": "2015年12月13日至16日，第36届国际信息系统年会（ICIS 2015）在美国得克萨斯州沃思堡举行。沈校亮担任会议「探索信息前沿」（Exploring the Information Frontier）分会副编辑。",
+    "sources": [
+      {
+        "label": "ICIS 2015 · 会议官网存档",
+        "url": "https://archives.aisconferences.org/icis2015/"
+      }
+    ]
   },
   {
     "id": "social-commerce-questionnaire-2015",
@@ -5011,8 +5098,8 @@
     "detail": "Y. Sun, N. Wang, Xiao-Liang Shen · PACIS 2014 长论文 · 分会场报告。",
     "sources": [
       {
-        "label": "AIS · PACIS 2014 论文原文",
-        "url": "https://aisel.aisnet.org/pacis2014/135/"
+        "url": "https://aisel.aisnet.org/pacis2014/135/",
+        "label": "出版原文"
       },
       {
         "label": "论文目录",
@@ -5031,8 +5118,8 @@
     "detail": "Xiao-Liang Shen, K. Zhang, S. Zhao · HICSS 2014 长论文 · 分会场报告。",
     "sources": [
       {
-        "label": "出版原文",
-        "url": "https://ieeexplore.ieee.org/document/6758677"
+        "url": "https://doi.org/10.1109/hicss.2014.81",
+        "label": "出版原文 · DOI"
       }
     ]
   },
@@ -5099,11 +5186,11 @@
     "id": "early-pacis-chair-2014",
     "category": "service",
     "subcategory": "学术服务",
-    "title": "任 PACIS 2014 “Social Media and e-Commerce”分会主席",
-    "date": "2014",
-    "date_label": "2014",
+    "title": "担任 PACIS 2014「社交媒体与电子商务」分会主席",
+    "date": "2014-06-24",
+    "date_label": "2014年6月24日至28日",
     "role": "",
-    "detail": "沈校亮担任第18届亚太信息系统年会“Social Media and e-Commerce”分会主席。",
+    "detail": "2014年6月24日至28日，第18届亚太信息系统年会（PACIS 2014）在四川成都举行。沈校亮担任会议「社交媒体与电子商务」（Social Media and e-Commerce）分会主席。",
     "sources": [
       {
         "label": "武汉大学经济与管理学院 · 报道",
@@ -5138,8 +5225,8 @@
     "detail": "Y. Sun, Xiao-Liang Shen, N. Wang · PACIS 2013 长论文 · 分会场报告。",
     "sources": [
       {
-        "label": "AIS 原文",
-        "url": "https://aisel.aisnet.org/pacis2013/61/"
+        "url": "https://aisel.aisnet.org/pacis2013/61/",
+        "label": "出版原文"
       }
     ]
   },
@@ -5154,8 +5241,8 @@
     "detail": "S. Ma, Xiao-Liang Shen · WHICEB 2013 长论文 · 分会场报告。",
     "sources": [
       {
-        "label": "AIS · WHICEB 2013 论文原文",
-        "url": "https://aisel.aisnet.org/whiceb2013/88/"
+        "url": "https://aisel.aisnet.org/whiceb2013/88/",
+        "label": "出版原文"
       }
     ]
   },
@@ -5315,12 +5402,17 @@
     "id": "early-ecis-associate-editor-2013",
     "category": "service",
     "subcategory": "学术服务",
-    "title": "任 ECIS 2013 “Social Media and Society”分会副编辑",
-    "date": "2013",
-    "date_label": "2013",
+    "title": "担任 ECIS 2013「社交媒体与社会」分会副编辑",
+    "date": "2013-06-05",
+    "date_label": "2013年6月5日至8日",
     "role": "",
-    "detail": "沈校亮担任第21届欧洲信息系统年会“Social Media and Society”分会副编辑。",
-    "sources": []
+    "detail": "2013年6月5日至8日，第21届欧洲信息系统大会（ECIS 2013）在荷兰乌得勒支举行。沈校亮担任会议「社交媒体与社会」（Social Media and Society）分会副编辑。",
+    "sources": [
+      {
+        "label": "哥本哈根商学院 · 会期与地点",
+        "url": "https://research.cbs.dk/en/publications/influence-and-dissemination-of-sentiments-in-social-network-commu/"
+      }
+    ]
   },
   {
     "id": "early-management-science-deputy-chair",
@@ -5484,8 +5576,8 @@
     "detail": "章节《Harness the Wisdom of Crowds: The Importance of We-Intention in Social Computing Research》收入《Handbook of Research on Social Computing Theory and Practice: Interdisciplinary Approaches》。",
     "sources": [
       {
-        "label": "香港都会大学 · 成果库",
-        "url": "https://scholars.hkmu.edu.hk/en/publications/harness-the-wisdom-of-crowds-the-importance-of-we-intention-in-so/"
+        "url": "https://doi.org/10.4018/978-1-61692-904-6.ch002",
+        "label": "出版原文 · DOI"
       }
     ]
   },
@@ -5543,8 +5635,8 @@
     "detail": "论文《Gender Differences in Intentional Social Action: We-Intention to Engage in Social Network-Facilitated Team Collaboration》在《Journal of Information Technology》发表。该刊关注信息技术及其在组织和社会中的应用。",
     "sources": [
       {
-        "label": "AIS 原文",
-        "url": "https://aisel.aisnet.org/jit/vol25/iss2/5/"
+        "url": "https://doi.org/10.1057/jit.2010.12",
+        "label": "出版原文 · DOI"
       }
     ]
   },
@@ -5575,8 +5667,8 @@
     "detail": "Xiao-Liang Shen, M.K.O. Lee, C.M.K. Cheung, H. Chen · ICIS 2009 长论文 · 分会场报告。",
     "sources": [
       {
-        "label": "大学学术成果库",
-        "url": "https://scholars.hkbu.edu.hk/en/publications/an-investigation-into-contribution-i-intention-and-we-intention-i-11"
+        "url": "https://aisel.aisnet.org/icis2009/7/",
+        "label": "出版原文"
       }
     ]
   },
@@ -5591,8 +5683,8 @@
     "detail": "Xiao-Liang Shen, M.K.O. Lee, C.M.K. Cheung, H. Chen · ICEB 2009 长论文 · 分会场报告。",
     "sources": [
       {
-        "label": "AIS 原文",
-        "url": "https://aisel.aisnet.org/iceb2009/147/"
+        "url": "https://aisel.aisnet.org/iceb2009/147/",
+        "label": "出版原文"
       }
     ]
   },
@@ -5623,8 +5715,8 @@
     "detail": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee, W. Wang · ICE-B 2007 长论文 · 分会场报告。",
     "sources": [
       {
-        "label": "SCITEPRESS · 出版原文",
-        "url": "https://www.scitepress.org/PublishedPapers/2007/21088/"
+        "url": "https://doi.org/10.5220/0002108802350242",
+        "label": "出版原文 · DOI"
       }
     ]
   },
@@ -5639,8 +5731,8 @@
     "detail": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee, W. Wang · PACIS 2007 长论文 · 分会场报告。",
     "sources": [
       {
-        "label": "AIS · PACIS 2007 论文原文",
-        "url": "https://aisel.aisnet.org/pacis2007/105/"
+        "url": "https://aisel.aisnet.org/pacis2007/105/",
+        "label": "出版原文"
       }
     ]
   },
@@ -5655,8 +5747,8 @@
     "detail": "C.M.K. Cheung, Xiao-Liang Shen, M.K.O. Lee, W. Wang · ECIS 2007 长论文 · 分会场报告。",
     "sources": [
       {
-        "label": "大学学术成果库",
-        "url": "https://scholars.hkbu.edu.hk/en/publications/lets-work-together-we-intention-to-use-instant-messaging-for-e-co-10/"
+        "url": "https://aisel.aisnet.org/ecis2007/90/",
+        "label": "出版原文"
       }
     ]
   },
@@ -5788,11 +5880,11 @@
     "id": "ems-mobile-internet-management-workshop-2017",
     "category": "service",
     "subcategory": "学术会议",
-    "title": "联合主办“移动互联网与中国管理创新”学术研讨会",
+    "title": "联合主办「移动互联网与中国管理创新」学术研讨会",
     "date": "2017-04-07",
-    "date_label": "2017.04.07",
+    "date_label": "2017年4月7日至8日",
     "role": "",
-    "detail": "4月7日至8日，沈校亮与孙永强共同主持的“商业大数据驱动下的管理创新研究”学术团队，与武汉大学经济与管理学院、信息管理学院联合主办研讨会。与会学者交流数字商务、企业管理创新和移动互联网研究。",
+    "detail": "2017年4月7日至8日，「移动互联网与中国管理创新」学术研讨会在武汉大学举行。沈校亮和孙永强共同主持的「商业大数据驱动下的管理创新研究」学术团队，与武汉大学经济与管理学院、信息管理学院联合主办。与会学者交流数字商务、企业管理创新和移动互联网研究。",
     "sources": [
       {
         "label": "武汉大学经济与管理学院 · “移动互联网与中国管理创新”研讨会报道",
@@ -5910,9 +6002,9 @@
     "subcategory": "会议服务",
     "date": "2021-12-03",
     "date_label": "2021年12月3日",
-    "title": "主持“数智赋能与数智伦理”产学研圆桌论坛",
+    "title": "担任第六届知识服务与情报工程学术交流会产学研圆桌论坛主席",
     "role": "圆桌论坛主席",
-    "detail": "12月3日，沈校亮担任第六届知识服务与情报工程学术交流会“数智赋能与数智伦理”产学研圆桌论坛主席，主持当日14:00至16:00的讨论。",
+    "detail": "2021年12月3日，第六届知识服务与情报工程学术交流会举行「数智赋能与数智伦理」产学研圆桌论坛。沈校亮担任论坛主席，主持当日14:00至16:00的讨论。",
     "sources": [
       {
         "label": "会议议程 · 产学研圆桌论坛",
@@ -6130,7 +6222,7 @@
     "date_label": "2023年",
     "title": "意大利圣心天主教大学在健康传播简报中引用团队研究",
     "role": "",
-    "detail": "意大利圣心天主教大学的健康传播简报《Health Communication Monitor》第4期和第5期均援引团队2022年发表的综述《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》。第4期在讨论公共机构如何通过社交媒体提供经核查的信息时使用这项研究。2023年的第5期参考这项研究梳理健康错误信息的内容、传播者及其动机、传播媒介、受众影响和干预策略。",
+    "detail": "2023年，意大利圣心天主教大学发布《Health Communication Monitor》第5期，引用团队于2022年发表的《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》，用于梳理健康错误信息的内容、传播者及其动机、传播媒介、受众影响和干预策略。该简报第4期也引用了同一篇论文，用于说明公共机构如何通过社交媒体提供经核查的信息。",
     "sources": [
       {
         "label": "《Health Communication Monitor》第4期（正文第14页）",
@@ -6732,7 +6824,7 @@
     "date_label": "2025年2月22日",
     "title": "《中国工程科学》数据要素市场研究引用团队论文",
     "role": "",
-    "detail": "陈晓红等在《中国工程科学》2025年第1期发表《我国统一数据要素大市场框架体系与建设路径研究》。文章在讨论数据要素流通中的技术服务不足时引用沈校亮和钱倩文的《基于价值与风险整合视角的数据要素治理困境与防范机制研究》，说明现有技术应对数据滥用和泄露风险的局限。",
+    "detail": "2025年2月22日，陈晓红等在《中国工程科学》发表《我国统一数据要素大市场框架体系与建设路径研究》。该文在讨论数据要素流通中的技术服务不足时，引用团队于2023年发表的《基于价值与风险整合视角的数据要素治理困境与防范机制研究》，以说明现有技术措施在防范数据滥用和泄露方面的局限。《中国工程科学》是由中国工程院主管、中国工程院战略咨询中心和高等教育出版社有限公司共同主办的国家高端智库学术期刊，主要刊登工程科技战略咨询等研究成果。",
     "sources": [
       {
         "label": "《中国工程科学》· 论文发布页",
@@ -6741,6 +6833,14 @@
       {
         "label": "论文正文第3页",
         "url": "https://jf2.hep.com.cn/d9971c22680b4aab999c5eee656df00a.pdf#page=3"
+      },
+      {
+        "label": "《中国工程科学》· 期刊介绍",
+        "url": "https://www.engineering.org.cn/sscae/CN/about"
+      },
+      {
+        "label": "论文参考文献第10页",
+        "url": "https://jf2.hep.com.cn/d9971c22680b4aab999c5eee656df00a.pdf#page=10"
       }
     ],
     "cited_papers": [
@@ -6755,7 +6855,7 @@
     "date_label": "2026年2月20日",
     "title": "印度尼西亚媒体 Tirto.id 引用团队的健康错误信息研究",
     "role": "",
-    "detail": "2026年2月20日，印度尼西亚媒体 Tirto.id 发布健康错误信息专题报道。报道在讨论社交媒体如何传播健康错误信息时，直接链接了团队发表于 PACIS 2019 的会议论文《Health Misinformation on Social Media: A Literature Review》。",
+    "detail": "2026年2月20日，印度尼西亚媒体 Tirto.id 在介绍社交媒体上带有强烈情绪的健康错误信息为何更容易被分享时，引用了团队于2019年发表的会议论文《Health Misinformation on Social Media: A Literature Review》。",
     "sources": [
       {
         "label": "Tirto.id · 报道原文",
@@ -6771,29 +6871,6 @@
     ]
   },
   {
-    "id": "impact-unam-library-big-data-2022",
-    "category": "research",
-    "subcategory": "社会影响",
-    "date": "2022",
-    "date_label": "2022年",
-    "title": "墨西哥国立自治大学出版的图书引用团队的图书馆大数据研究",
-    "role": "",
-    "detail": "墨西哥国立自治大学图书馆学与信息研究所2022年出版《Datos masivos en bibliotecas / Big Data in Libraries》。该书在回顾图书馆大数据研究时，引用了刘汕和沈校亮发表于《Library Hi Tech》的2018年专刊导言《Library management and innovation in the Big Data Era》。",
-    "sources": [
-      {
-        "label": "墨西哥国立自治大学 · 图书馆藏页",
-        "url": "https://infobila.iibi.unam.mx/handle/123456789/30998"
-      },
-      {
-        "label": "图书西文正文第44页",
-        "url": "https://ru.iibi.unam.mx/jspui/bitstream/IIBI_UNAM/448/1/datos_masivos.pdf#page=50"
-      }
-    ],
-    "cited_papers": [
-      "pub-29bc61ccee1358"
-    ]
-  },
-  {
     "id": "impact-wikipedia-human-ai-interaction-2026",
     "category": "research",
     "subcategory": "社会影响",
@@ -6801,14 +6878,14 @@
     "date_label": "2026年4月29日",
     "title": "英文维基百科人智交互条目引用团队论文",
     "role": "",
-    "detail": "2026年4月29日，英文维基百科「Human–AI interaction」条目在介绍人智交互时，首次引用孙永强、沈校亮和张科于2023年发表在《Data and Information Management》的论文《Human-AI interaction》。",
+    "detail": "2026年4月29日，英文维基百科「Human–AI interaction」词条引用团队于2023年发表的论文《Human-AI interaction》，用于介绍人智交互的概念及其与人机交互的关系，并说明人工智能作为主动参与者带来的协作方式与研究方法变化。",
     "sources": [
       {
         "label": "英文维基百科 · Human–AI interaction",
         "url": "https://en.wikipedia.org/wiki/Human%E2%80%93AI_interaction"
       },
       {
-        "label": "首次加入引文的修订记录",
+        "label": "引文修订记录（2026年4月29日）",
         "url": "https://en.wikipedia.org/wiki/Special:Diff/1351325596/1351625547"
       }
     ],
@@ -6822,9 +6899,9 @@
     "subcategory": "期刊工作",
     "date": "2024-05-26",
     "date_label": "2024年5月26日",
-    "title": "WHICEB 2024 期刊投稿工作坊受邀编辑",
+    "title": "受邀参加 WHICEB 2024 期刊投稿工作坊",
     "role": "受邀编辑",
-    "detail": "第23届武汉电子商务国际会议（WHICEB 2024）5月26日的期刊投稿工作坊议程列沈校亮为受邀编辑，身份为《Data and Information Management》执行主编。",
+    "detail": "2024年5月26日，《Data and Information Management》执行主编沈校亮受邀参加在武汉举办的第23届武汉电子商务国际会议（WHICEB 2024）期刊投稿工作坊。",
     "sources": [
       {
         "label": "WHICEB 2024 · 会议议程第8页",
@@ -6838,13 +6915,17 @@
     "subcategory": "会议服务",
     "date": "2022-06-18",
     "date_label": "2022年6月18日至24日",
-    "title": "ECIS 2022「信息通信技术使用的社会与伦理影响」专题副编辑",
+    "title": "担任 ECIS 2022「信息通信技术使用的社会与伦理影响」专题副编辑",
     "role": "专题副编辑",
-    "detail": "欧洲信息系统大会 ECIS 2022 于6月18日至24日举行，会议官网列沈校亮为第14专题「Social and Ethical Implications of ICT Use」副编辑。",
+    "detail": "2022年6月18日至24日，第30届欧洲信息系统大会（ECIS 2022）在罗马尼亚蒂米什瓦拉举行。沈校亮担任会议第14专题「信息通信技术使用的社会与伦理影响」（Social and Ethical Implications of ICT Use）副编辑。",
     "sources": [
       {
         "label": "ECIS 2022 · 专题介绍与副编辑名单",
         "url": "https://ecis2022.eu/tracks-description/"
+      },
+      {
+        "label": "ECIS 2022 · 会议官网",
+        "url": "https://ecis2022.eu/"
       }
     ]
   },
@@ -6854,9 +6935,9 @@
     "subcategory": "学术交流",
     "date": "2018-05-27",
     "date_label": "2018年5月27日",
-    "title": "WHICEB 2018 特邀报告「信息系统间歇性中止」",
+    "title": "担任 WHICEB 2018「信息系统间歇性中止」特邀报告人",
     "role": "特邀报告人（会议议程）",
-    "detail": "WHICEB 2018 会议议程列沈校亮为「Emerging Issues in E-Business」分会特邀报告人，报告题为《Information Systems Intermittent Discontinuance: Conceptualization and Empirical Investigation》。",
+    "detail": "2018年5月27日，第17届武汉电子商务国际会议（WHICEB 2018）在武汉举行。会议议程列沈校亮为「电子商务新兴议题」分会特邀报告人，报告题为《Information Systems Intermittent Discontinuance: Conceptualization and Empirical Investigation》。",
     "sources": [
       {
         "label": "WHICEB 2018 · 分会议程第15页",
@@ -6870,13 +6951,17 @@
     "subcategory": "会议服务",
     "date": "2023-05-26",
     "date_label": "2023年5月26日至28日",
-    "title": "WHICEB 2023 程序委员会委员",
+    "title": "担任 WHICEB 2023 程序委员会委员",
     "role": "程序委员会委员",
-    "detail": "第22届武汉电子商务国际会议（WHICEB 2023）于5月26日至28日举行。会议通知列沈校亮为程序委员会委员。",
+    "detail": "2023年5月26日至28日，第22届武汉电子商务国际会议（WHICEB 2023）在武汉举行。沈校亮担任会议程序委员会委员。",
     "sources": [
       {
         "label": "WHICEB 2023 · 会议通知第5页",
         "url": "https://whiceb.cug.edu.cn/cn/wp-content/uploads/sites/3/2018/10/WHICEB2023%E4%BC%9A%E8%AE%AE%E9%80%9A%E7%9F%A5%E7%AE%80%E7%89%88.pdf#page=5"
+      },
+      {
+        "label": "中国地质大学（武汉）经济管理学院 · 会议报道",
+        "url": "https://jgxy.cug.edu.cn/info/1037/9722.htm"
       }
     ]
   },
@@ -6886,13 +6971,17 @@
     "subcategory": "会议服务",
     "date": "2023-11-04",
     "date_label": "2023年11月4日至6日",
-    "title": "ICEBE 2023 电子商务交易技术与区块链专题程序委员会委员",
+    "title": "担任 IEEE ICEBE 2023 电子商务交易技术与区块链专题程序委员会委员",
     "role": "专题程序委员会委员",
-    "detail": "IEEE 电子商务工程国际会议 ICEBE 2023 于11月4日至6日举行。会议官网列沈校亮为「Ecommerce Trading Technologies and Blockchain」专题程序委员会委员。",
+    "detail": "2023年11月4日至6日，IEEE 电子商务工程国际会议（ICEBE 2023）在澳大利亚悉尼新南威尔士大学举行。沈校亮担任电子商务交易技术与区块链专题程序委员会委员。",
     "sources": [
       {
-        "label": "IEEE ICEBE 2023 · 程序委员会名单",
+        "label": "IEEE ICEBE 2023 · 程序委员会委员名单",
         "url": "https://conferences.computer.org/icebe/2023/committees.html"
+      },
+      {
+        "label": "IEEE ICEBE 2023 · 会议官网",
+        "url": "https://conferences.computer.org/icebe/2023/"
       }
     ]
   }
