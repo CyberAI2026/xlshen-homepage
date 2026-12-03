@@ -2328,7 +2328,7 @@
         "url": "https://www.elsevier.com/zh-cn/about/press-releases/2022-chinese-highly-cited-researchers"
       },
       {
-        "label": "武汉大学人事部公众号 · 94人入选名单（2023年3月29日）",
+        "label": "武汉大学人事部 · 94人入选名单（2023年3月29日）",
         "url": "https://mp.weixin.qq.com/s/anr5qG-coQIlgRFwV54EZQ"
       }
     ],
@@ -4818,7 +4818,7 @@
       },
       {
         "label": "APA 提交的工具登记资料（Crossref）",
-        "url": "https://api.crossref.org/v1/works/10.1037/t52366-000"
+        "url": "https://search.crossref.org/?q=10.1037%2Ft52366-000&from_ui=yes"
       },
       {
         "label": "团队论文",
@@ -6538,7 +6538,7 @@
       },
       {
         "label": "APA 提交的工具登记资料（Crossref）",
-        "url": "https://api.crossref.org/v1/works/10.1037/t88408-000"
+        "url": "https://search.crossref.org/search/works?q=10.1037%2Ft88408-000&from_ui=yes"
       },
       {
         "label": "团队论文",
@@ -6565,7 +6565,7 @@
       },
       {
         "label": "APA 提交的工具登记资料（Crossref）",
-        "url": "https://api.crossref.org/v1/works/10.1037/t86008-000"
+        "url": "https://search.crossref.org/?q=10.1037%2Ft86008-000&from_ui=yes"
       },
       {
         "label": "团队论文",
