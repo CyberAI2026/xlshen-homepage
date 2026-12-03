@@ -76,7 +76,7 @@ def render_record(row, paper, event, *, archive_year):
             title, detail = conference_copy(row, unescape(venue[1]), event)
     target = f'facts.html#record-{rid}'
     related = ''
-    impact = bool(row.get('cited_papers'))
+    impact = category == 'research' and kind == '社会影响'
     if impact:
         target = f'research.html#research-{rid}'
         related = source_links(row['sources'], css_class='source')
@@ -127,9 +127,11 @@ def build_news(site, papers):
     start = source.index(section_opening) if section_opening in source else end
     updated = source[:start] + section + source[end:]
     by_id = {row['id']: row for row in records}
-    impacts = sorted((row for row in records if row.get('cited_papers')),
+    impacts = sorted((row for row in records if row['category'] == 'research'
+                      and row['subcategory'] == '社会影响'),
                      key=lambda row: row['date'], reverse=True)
-    updated = merge_impact_news(updated, impacts, by_id)
+    existing_ids = {entry[1] for entry in ENTRY.finditer(updated)}
+    updated = merge_impact_news(updated, (row for row in impacts if row['id'] not in existing_ids), by_id)
     years = re.findall(r'<section\b[^>]*data-news-year="([^"\s]+)"[^>]*>\s*<h2>([^<]+)</h2>', updated)
     year_options = ['<option value="all">全部年份</option>']
     for year, heading in years:
@@ -171,7 +173,7 @@ def merge_impact_news(source, impacts, by_id):
 def link_impact_news(source, impacts):
     by_paper = defaultdict(list)
     for row in impacts:
-        for paper_id in row['cited_papers']:
+        for paper_id in row.get('cited_papers', ()):
             by_paper[paper_id].append(
                 f'<a class="source" href="research.html#research-{row["id"]}">{escape(row["title"])}</a>'
             )
