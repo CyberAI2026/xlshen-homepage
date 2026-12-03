@@ -1,4 +1,4 @@
-"""Keep publications, projects, and awards ordered by their recorded dates."""
+"""Group research records by their recorded dates."""
 from collections import Counter, defaultdict
 from html import escape
 import re
@@ -129,46 +129,35 @@ def build_research(site):
                 + '\n'.join(group_records(groups, heading_id=None, list_class='records sourced'))
                 + '<p><a href="honors.html">查看荣誉与获奖</a></p>\n')
 
-    def social_impact(section):
-        groups = []
-        measures = []
-        for row in by_id.values():
-            if row['category'] != 'research' or row['subcategory'] != '社会影响':
-                continue
-            rid = row['id']
-            sources = source_links(row['sources'], css_class='source')
-            is_measure = any(APA_TEST_DOI.fullmatch(src['url']) for src in row['sources'])
-            paper_links = ''
-            if is_measure:
-                paper_links = ''.join(
-                    f' <a class="source" href="news.html#{paper}">原论文动态</a>'
-                    for paper in row.get('cited_papers', ())
-                )
-            entry = (f'<li id="research-{rid}">'
-                     f'<a class="award-title" href="facts.html#record-{rid}">{escape(row["title"])}</a>'
-                     f'<p>{escape(row["detail"])}</p>{sources} '
-                     f'<a class="source" href="news.html#{rid}">查看新闻动态</a>{paper_links}</li>')
-            if is_measure:
-                measures.append((row['date'], entry))
-            else:
-                groups.append((row['date'], entry))
-        measure_block = ''
-        if measures:
-            items = '\n'.join(entry for _, entry in sorted(measures, key=lambda pair: pair[0], reverse=True))
-            measure_block = ('<h3 id="research-measures">测量工具</h3>\n'
-                             '<p>以下工具收录于美国心理学会 APA PsycTests，按条目著录年份排列。</p>\n'
-                             f'<ul class="records sourced">\n{items}\n</ul>\n')
-        return ('<section class="block" id="research-communication"><h2 id="social-impact">社会影响</h2>\n'
-                + '\n'.join(group_records(groups, heading_id=None, list_class='records sourced'))
-                + measure_block)
+    impact_records = []
+    measure_records = []
+    for row in by_id.values():
+        if row['category'] != 'research' or row['subcategory'] != '社会影响':
+            continue
+        rid = row['id']
+        sources = source_links(row['sources'], css_class='source')
+        is_measure = any(APA_TEST_DOI.fullmatch(src['url']) for src in row['sources'])
+        paper_links = ''
+        if is_measure:
+            paper_links = ''.join(
+                f' <a class="source" href="news.html#{paper}">原论文动态</a>'
+                for paper in row.get('cited_papers', ())
+            )
+        entry = (f'<li id="research-{rid}">'
+                 f'<a class="award-title" href="facts.html#record-{rid}">{escape(row["title"])}</a>'
+                 f'<p>{escape(row["detail"])}</p>{sources} '
+                 f'<a class="source" href="news.html#{rid}">查看新闻动态</a>{paper_links}</li>')
+        (measure_records if is_measure else impact_records).append((row['date'], entry))
+
+    def render_yearly_records(section, records):
+        return (section.split('</h2>', 1)[0] + '</h2>\n'
+                + '\n'.join(group_records(records, heading_id=None, list_class='records sourced')))
 
     source = replace_section(source, 'papers', publications)
     source = replace_section(source, 'academic-records', projects)
     source = replace_section(source, 'research-awards', awards)
-    source = replace_section(source, 'research-communication', social_impact)
-    social_jump = '<a class="button secondary" href="#social-impact" target="_self">社会影响</a>'
-    measure_jump = '<a class="button secondary" href="#research-measures" target="_self">测量工具</a>'
-    source = source.replace('\n  ' + measure_jump, '')
-    if 'id="research-measures"' in source:
-        source = source.replace(social_jump, social_jump + '\n  ' + measure_jump, 1)
+    source = replace_section(source, 'research-communication',
+                             lambda section: render_yearly_records(section, impact_records))
+    source = replace_section(source, 'research-measures',
+                             lambda section: render_yearly_records(section, measure_records))
     path.write_text(source, encoding='utf-8')
