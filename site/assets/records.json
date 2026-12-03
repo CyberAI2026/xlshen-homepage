@@ -417,7 +417,7 @@
     "date_label": "2026年7月16日",
     "title": "ICEB 2026网络内容治理专题分会联合主席、博士生论坛导师",
     "role": "",
-    "detail": "沈校亮担任第26届电子商务国际会议“人工智能时代的网络空间内容治理”专题分会联合主席，并列入7月17日博士生论坛导师名单。",
+    "detail": "沈校亮担任第26届电子商务国际会议“人工智能时代的网络空间内容治理”专题分会联合主席。7月17日，在北京航空航天大学举行的博士生论坛上，沈校亮与另外三位导师共同点评了14位博士生的论文报告。",
     "sources": [
       {
         "url": "https://iceb2026.johogo.com/conference_tracks.php",
@@ -427,6 +427,10 @@
         "url": "https://iceb2026.buaa.edu.cn/Doctoral_Consortium.html",
         "label": "ICEB 2026 · 博士论坛导师与日程",
         "note": "主办方列出2026年7月17日博士论坛及导师沈校亮。"
+      },
+      {
+        "label": "北京航空航天大学英文新闻网 · 博士生论坛会后报道",
+        "url": "https://ev.buaa.edu.cn/info/1022/3225.htm"
       }
     ]
   },
@@ -2809,6 +2813,10 @@
       {
         "label": "AIS 电子图书馆",
         "url": "https://aisel.aisnet.org/thci/vol14/iss2/2/"
+      },
+      {
+        "label": "入选 AISeL Most Popular Papers",
+        "url": "https://aisel.aisnet.org/thci/topdownloads.html"
       }
     ]
   },
@@ -2920,7 +2928,7 @@
     "sources": [
       {
         "label": "教育部 · 2022年度人文社会科学研究规划基金、青年基金、自筹经费项目立项名单（第1730项）",
-        "url": "https://www.sinoss.net/upload/resources/file/2022/09/26/31003.pdf"
+        "url": "https://www.sinoss.net/upload/resources/file/2022/09/26/31003.pdf#page=109"
       }
     ]
   },
@@ -6122,8 +6130,16 @@
     "date_label": "2023年",
     "title": "意大利圣心天主教大学在健康传播简报中引用团队研究",
     "role": "",
-    "detail": "2023年，意大利圣心天主教大学发布《Health Communication Monitor》第5期，援引团队2022年发表的综述《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》。简报参考这项研究，梳理健康错误信息的内容、传播者及其动机、传播媒介、受众影响和干预策略。",
+    "detail": "意大利圣心天主教大学的健康传播简报《Health Communication Monitor》第4期和第5期均援引团队2022年发表的综述《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》。第4期在讨论公共机构如何通过社交媒体提供经核查的信息时使用这项研究。2023年的第5期参考这项研究梳理健康错误信息的内容、传播者及其动机、传播媒介、受众影响和干预策略。",
     "sources": [
+      {
+        "label": "《Health Communication Monitor》第4期（正文第14页）",
+        "url": "https://almed.unicatt.it/content/dam/siti-web/altescuole/almed/it/ricerca/Archivio/Healt%20Communication/NL/pdf/almed-HCM%204.pdf#page=14"
+      },
+      {
+        "label": "《Health Communication Monitor》第4期（参考文献第19页）",
+        "url": "https://almed.unicatt.it/content/dam/siti-web/altescuole/almed/it/ricerca/Archivio/Healt%20Communication/NL/pdf/almed-HCM%204.pdf#page=19"
+      },
       {
         "label": "《Health Communication Monitor》第5期（正文第9页）",
         "url": "https://almed.unicatt.it/content/dam/siti-web/altescuole/almed/it/ricerca/Archivio/Healt%20Communication/NL/pdf/almed-HCM5.pdf#page=9"
@@ -6705,6 +6721,178 @@
       {
         "label": "昆士兰大学 · 项目合作研究人员",
         "url": "https://business.uq.edu.au/node/17116"
+      }
+    ]
+  },
+  {
+    "id": "impact-engineering-data-elements-2025",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2025-02-22",
+    "date_label": "2025年2月22日",
+    "title": "《中国工程科学》数据要素市场研究引用团队论文",
+    "role": "",
+    "detail": "陈晓红等在《中国工程科学》2025年第1期发表《我国统一数据要素大市场框架体系与建设路径研究》。文章在讨论数据要素流通中的技术服务不足时引用沈校亮和钱倩文的《基于价值与风险整合视角的数据要素治理困境与防范机制研究》，说明现有技术应对数据滥用和泄露风险的局限。",
+    "sources": [
+      {
+        "label": "《中国工程科学》· 论文发布页",
+        "url": "https://www.engineering.org.cn/sscae/CN/1160105947622335285"
+      },
+      {
+        "label": "论文正文第3页",
+        "url": "https://jf2.hep.com.cn/d9971c22680b4aab999c5eee656df00a.pdf#page=3"
+      }
+    ],
+    "cited_papers": [
+      "paper-data-governance-2023"
+    ]
+  },
+  {
+    "id": "impact-tirto-health-misinformation-2026",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2026-02-20",
+    "date_label": "2026年2月20日",
+    "title": "印度尼西亚媒体 Tirto.id 引用团队的健康错误信息研究",
+    "role": "",
+    "detail": "2026年2月20日，印度尼西亚媒体 Tirto.id 发布健康错误信息专题报道。报道在讨论社交媒体如何传播健康错误信息时，直接链接了团队发表于 PACIS 2019 的会议论文《Health Misinformation on Social Media: A Literature Review》。",
+    "sources": [
+      {
+        "label": "Tirto.id · 报道原文",
+        "url": "https://tirto.id/di-balik-bebalnya-orang-orang-soal-misinformasi-kesehatan-hrhU"
+      },
+      {
+        "label": "AISeL · PACIS 2019 论文原文",
+        "url": "https://aisel.aisnet.org/pacis2019/194/"
+      }
+    ],
+    "cited_papers": [
+      "pub-02deccc97fa74d"
+    ]
+  },
+  {
+    "id": "impact-unam-library-big-data-2022",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2022",
+    "date_label": "2022年",
+    "title": "墨西哥国立自治大学出版的图书引用团队的图书馆大数据研究",
+    "role": "",
+    "detail": "墨西哥国立自治大学图书馆学与信息研究所2022年出版《Datos masivos en bibliotecas / Big Data in Libraries》。该书在回顾图书馆大数据研究时，引用了刘汕和沈校亮发表于《Library Hi Tech》的2018年专刊导言《Library management and innovation in the Big Data Era》。",
+    "sources": [
+      {
+        "label": "墨西哥国立自治大学 · 图书馆藏页",
+        "url": "https://infobila.iibi.unam.mx/handle/123456789/30998"
+      },
+      {
+        "label": "图书西文正文第44页",
+        "url": "https://ru.iibi.unam.mx/jspui/bitstream/IIBI_UNAM/448/1/datos_masivos.pdf#page=50"
+      }
+    ],
+    "cited_papers": [
+      "pub-29bc61ccee1358"
+    ]
+  },
+  {
+    "id": "impact-wikipedia-human-ai-interaction-2026",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2026-04-29",
+    "date_label": "2026年4月29日",
+    "title": "英文维基百科人智交互条目引用团队论文",
+    "role": "",
+    "detail": "2026年4月29日，英文维基百科「Human–AI interaction」条目在介绍人智交互时，首次引用孙永强、沈校亮和张科于2023年发表在《Data and Information Management》的论文《Human-AI interaction》。",
+    "sources": [
+      {
+        "label": "英文维基百科 · Human–AI interaction",
+        "url": "https://en.wikipedia.org/wiki/Human%E2%80%93AI_interaction"
+      },
+      {
+        "label": "首次加入引文的修订记录",
+        "url": "https://en.wikipedia.org/wiki/Special:Diff/1351325596/1351625547"
+      }
+    ],
+    "cited_papers": [
+      "special-human-ai-2023"
+    ]
+  },
+  {
+    "id": "whiceb-2024-journal-publishing-workshop",
+    "category": "service",
+    "subcategory": "期刊工作",
+    "date": "2024-05-26",
+    "date_label": "2024年5月26日",
+    "title": "WHICEB 2024 期刊投稿工作坊受邀编辑",
+    "role": "受邀编辑",
+    "detail": "第23届武汉电子商务国际会议（WHICEB 2024）5月26日的期刊投稿工作坊议程列沈校亮为受邀编辑，身份为《Data and Information Management》执行主编。",
+    "sources": [
+      {
+        "label": "WHICEB 2024 · 会议议程第8页",
+        "url": "https://whiceb.cug.edu.cn/cn/wp-content/uploads/sites/3/2018/09/Conference-ProgramWHICEB2024-3.pdf#page=8"
+      }
+    ]
+  },
+  {
+    "id": "ecis-associate-editor-2022",
+    "category": "service",
+    "subcategory": "会议服务",
+    "date": "2022-06-18",
+    "date_label": "2022年6月18日至24日",
+    "title": "ECIS 2022「信息通信技术使用的社会与伦理影响」专题副编辑",
+    "role": "专题副编辑",
+    "detail": "欧洲信息系统大会 ECIS 2022 于6月18日至24日举行，会议官网列沈校亮为第14专题「Social and Ethical Implications of ICT Use」副编辑。",
+    "sources": [
+      {
+        "label": "ECIS 2022 · 专题介绍与副编辑名单",
+        "url": "https://ecis2022.eu/tracks-description/"
+      }
+    ]
+  },
+  {
+    "id": "early-whiceb-2018-special-address",
+    "category": "service",
+    "subcategory": "学术交流",
+    "date": "2018-05-27",
+    "date_label": "2018年5月27日",
+    "title": "WHICEB 2018 特邀报告「信息系统间歇性中止」",
+    "role": "特邀报告人（会议议程）",
+    "detail": "WHICEB 2018 会议议程列沈校亮为「Emerging Issues in E-Business」分会特邀报告人，报告题为《Information Systems Intermittent Discontinuance: Conceptualization and Empirical Investigation》。",
+    "sources": [
+      {
+        "label": "WHICEB 2018 · 分会议程第15页",
+        "url": "https://whiceb.cug.edu.cn/wp-content/uploads/2018/05/Conference-ProgramWHICEB2018.pdf#page=15"
+      }
+    ]
+  },
+  {
+    "id": "whiceb-programme-committee-2023",
+    "category": "service",
+    "subcategory": "会议服务",
+    "date": "2023-05-26",
+    "date_label": "2023年5月26日至28日",
+    "title": "WHICEB 2023 程序委员会委员",
+    "role": "程序委员会委员",
+    "detail": "第22届武汉电子商务国际会议（WHICEB 2023）于5月26日至28日举行。会议通知列沈校亮为程序委员会委员。",
+    "sources": [
+      {
+        "label": "WHICEB 2023 · 会议通知第5页",
+        "url": "https://whiceb.cug.edu.cn/cn/wp-content/uploads/sites/3/2018/10/WHICEB2023%E4%BC%9A%E8%AE%AE%E9%80%9A%E7%9F%A5%E7%AE%80%E7%89%88.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "id": "icebe-programme-committee-2023",
+    "category": "service",
+    "subcategory": "会议服务",
+    "date": "2023-11-04",
+    "date_label": "2023年11月4日至6日",
+    "title": "ICEBE 2023 电子商务交易技术与区块链专题程序委员会委员",
+    "role": "专题程序委员会委员",
+    "detail": "IEEE 电子商务工程国际会议 ICEBE 2023 于11月4日至6日举行。会议官网列沈校亮为「Ecommerce Trading Technologies and Blockchain」专题程序委员会委员。",
+    "sources": [
+      {
+        "label": "IEEE ICEBE 2023 · 程序委员会名单",
+        "url": "https://conferences.computer.org/icebe/2023/committees.html"
       }
     ]
   }
