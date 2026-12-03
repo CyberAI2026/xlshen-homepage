@@ -699,6 +699,22 @@
     ]
   },
   {
+    "id": "whu-young-faculty-practice-2026",
+    "category": "service",
+    "subcategory": "青年教职工交流",
+    "date": "2026-05-16",
+    "date_label": "2026年5月16日",
+    "title": "武汉大学青年教职工交流协会举办“青春同行·共话发展”主题实践活动",
+    "role": "",
+    "detail": "5月16日，武汉大学青年教职工交流协会举办“青春同行·共话发展”主题实践活动，组织青年教职工参观江夏烈士纪念馆并参加非遗螺钿体验。",
+    "sources": [
+      {
+        "label": "武汉大学工会 · 主题实践活动报道",
+        "url": "https://gh.whu.edu.cn/info/1047/19451.htm"
+      }
+    ]
+  },
+  {
     "id": "whu-young-faculty-2026",
     "category": "service",
     "subcategory": "社会服务",
@@ -742,7 +758,7 @@
     "sources": [
       {
         "url": "https://mem.whu.edu.cn/info/1271/2551.htm",
-        "label": "武汉大学工程管理项目中心 · 项目名单"
+        "label": "武汉大学工程管理项目中心 · 教学改革研究项目名单"
       }
     ],
     "date_label": "2026年4月22日"
@@ -1043,6 +1059,10 @@
         "url": "https://3chuang.oss-cn-hangzhou.aliyuncs.com/uploads/file/2025/08/22/131c72eb256fcafea77332578693e8e0.pdf#page=6"
       },
       {
+        "label": "武汉大学新闻网 · 第十五届三创赛全国总决赛获奖报道",
+        "url": "https://news.whu.edu.cn/info/2111/485317.htm"
+      },
+      {
         "label": "全国总决赛一等奖获奖证书",
         "url": "assets/sanchuang-byd-national-2025.jpg"
       }
@@ -1111,8 +1131,8 @@
         "url": "https://3chuang.oss-cn-hangzhou.aliyuncs.com/uploads/file/2025/08/22/131c72eb256fcafea77332578693e8e0.pdf#page=34"
       },
       {
-        "url": "https://mp.weixin.qq.com/s?__biz=MzA5MjM3MzUxMA%3D%3D&idx=1&mid=2656201074&sn=f6e10a6ac75ad58e85765f8effa9657e",
-        "label": "武汉大学官方微信 · 全国总决赛收官，武大学子斩获7项奖！"
+        "label": "武汉大学新闻网 · 第十五届三创赛全国总决赛获奖报道",
+        "url": "https://news.whu.edu.cn/info/2111/485317.htm"
       },
       {
         "label": "全国总决赛一等奖获奖证书",
@@ -1156,10 +1176,6 @@
       {
         "label": "全国总决赛优秀指导教师奖获奖证书",
         "url": "assets/sanchuang-shiji-national-instructor-2025.jpg"
-      },
-      {
-        "url": "https://mp.weixin.qq.com/s?__biz=MzA5MjM3MzUxMA%3D%3D&idx=1&mid=2656201074&sn=f6e10a6ac75ad58e85765f8effa9657e",
-        "label": "武汉大学官方微信 · 全国总决赛收官，武大学子斩获7项奖！"
       }
     ],
     "role": "优秀指导教师"
@@ -1719,10 +1735,6 @@
       {
         "label": "三创赛组委会 · 全国总决赛优秀指导教师名单（第10页）",
         "url": "https://3chuang.oss-cn-hangzhou.aliyuncs.com/uploads/file/2024/08/26/927bff34787bce33c2d61be0d993d23c.pdf#page=10"
-      },
-      {
-        "label": "武汉大学新闻网 · 全国总决赛获奖报道",
-        "url": "https://news.whu.edu.cn/info/1007/464187.htm"
       }
     ]
   },
@@ -1738,6 +1750,10 @@
       {
         "url": "https://3chuang.oss-cn-hangzhou.aliyuncs.com/uploads/file/2024/08/26/927bff34787bce33c2d61be0d993d23c.pdf#page=2",
         "label": "三创赛全国决赛获奖公示"
+      },
+      {
+        "label": "武汉大学新闻网 · 第十四届三创赛全国总决赛获奖报道",
+        "url": "https://news.whu.edu.cn/info/1007/464187.htm"
       },
       {
         "label": "全国总决赛一等奖获奖证书",
@@ -2630,7 +2646,12 @@
     "title": "教育部人文社科重点研究基地重大项目子课题四",
     "role": "子课题负责人",
     "detail": "担任教育部人文社科重点研究基地重大项目“智能情报支持下的科技决策与创新政策研究”子课题四负责人，承担“数智赋能的科技决策支撑服务研究”（22JJD870002，2023–2025）。",
-    "sources": []
+    "sources": [
+      {
+        "label": "武汉大学信息资源研究中心 · 基地重大项目开题报道",
+        "url": "https://csir.whu.edu.cn/info/1581/7721.htm"
+      }
+    ]
   },
   {
     "id": "fact-f0dd1fe79f52b9",
@@ -4073,6 +4094,10 @@
       {
         "label": "武汉大学优秀学术团队荣誉证书（PDF）",
         "url": "assets/whu-excellent-research-team-2019.pdf"
+      },
+      {
+        "label": "武汉大学人文社会科学研究院 · “移动互联网与中国管理创新”研讨会报道",
+        "url": "https://ssroff.whu.edu.cn/info/1154/4462.htm"
       }
     ]
   },
@@ -5690,6 +5715,10 @@
       {
         "label": "武汉大学经济与管理学院 · “移动互联网与中国管理创新”研讨会报道",
         "url": "https://ems.whu.edu.cn/info/1587/6335.htm"
+      },
+      {
+        "label": "武汉大学人文社会科学研究院 · “移动互联网与中国管理创新”研讨会报道",
+        "url": "https://ssroff.whu.edu.cn/info/1154/4462.htm"
       }
     ]
   },
