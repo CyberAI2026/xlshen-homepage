@@ -6328,7 +6328,7 @@
     "subcategory": "社会影响",
     "date": "2025-08",
     "date_label": "2025年8月",
-    "title": "香港浸会大学工商管理学院向公众介绍团队关于网络“起底”的研究",
+    "title": "香港浸会大学向公众介绍团队关于网络“起底”的研究",
     "role": "",
     "detail": "2025年8月，香港浸会大学工商管理学院在《Research Espresso》第34期刊发封面专题《Viral Justice: The Moral Dilemma of Doxing》，介绍团队2024年发表的《Doxing on Social Networking Sites: An Extension of the Social Cognitive Theory of Moral Thought and Action》。文章解释了人们如何根据当事人的过错、公开个人资料可能造成的伤害以及旁人的态度，判断网络“起底”是否正当，并讨论社交平台如何在用户发帖前提示泄露隐私的风险。",
     "sources": [
@@ -6438,11 +6438,11 @@
     "date_label": "2024年12月17日",
     "title": "Psychology & Psychiatry Daily 介绍团队的智能客服共情研究",
     "role": "",
-    "detail": "2024年12月17日，NewsRx 旗下《Psychology & Psychiatry Daily》报道了团队的研究《Building harmonious human–AI relationship through empathy in frontline service encounters: underlying mechanisms and journey stage differences》。",
+    "detail": "2024年12月17日，《Psychology & Psychiatry Daily》报道了团队2024年在线发表的论文《Building harmonious human–AI relationship through empathy in frontline service encounters: underlying mechanisms and journey stage differences》。",
     "sources": [
       {
-        "label": "PlumX · 该条报道题名、日期与摘要（公开记录）",
-        "url": "https://plu.mx/api/v1/artifact/id/8mh-swS1cwVQXDqLXbH14E5je45DF28GFNuCQ0M_YfA/metricsEvidence/news?offset=0&size=1"
+        "label": "PlumX · 报道记录",
+        "url": "https://plu.mx/plum/a/news?doi=10.1108%2FIJCHM-05-2024-0676"
       },
       {
         "label": "出版原文 · DOI",
@@ -6454,29 +6454,6 @@
     ]
   },
   {
-    "id": "newsrx-rumor-behavior-2024",
-    "category": "research",
-    "subcategory": "社会影响",
-    "date": "2024-10-28",
-    "date_label": "2024年10月28日",
-    "title": "Tech Daily News 再次介绍团队的网络辟谣行为分类研究",
-    "role": "",
-    "detail": "2024年10月28日，NewsRx 旗下《Tech Daily News》再次报道了团队的研究《Establishing the typology and the underlying structure of rumor-combating behaviors: a multidimensional scaling approach》。",
-    "sources": [
-      {
-        "label": "PlumX · 该条报道题名、日期与摘要（公开记录）",
-        "url": "https://plu.mx/api/v1/artifact/id/JQPQn-IzGfjTWbb8WcYg2a7FmpFBCW7spisJuVxdktY/metricsEvidence/news?offset=0&size=1"
-      },
-      {
-        "label": "出版原文 · DOI",
-        "url": "https://doi.org/10.1108/itp-01-2022-0072"
-      }
-    ],
-    "cited_papers": [
-      "pub-95c42cfb250fa9"
-    ]
-  },
-  {
     "id": "newsrx-rumor-atmosphere-2024",
     "category": "research",
     "subcategory": "社会影响",
@@ -6484,11 +6461,11 @@
     "date_label": "2024年6月24日",
     "title": "Psychology & Psychiatry Daily 介绍团队关于公众辟谣氛围的研究",
     "role": "",
-    "detail": "2024年6月24日，NewsRx 旗下《Psychology & Psychiatry Daily》报道了团队的研究《From whispers to warriors: Public atmosphere’s role in mobilizing social media users against rumors》。",
+    "detail": "2024年6月24日，《Psychology & Psychiatry Daily》报道了团队2024年发表的论文《From whispers to warriors: Public atmosphere’s role in mobilizing social media users against rumors》。",
     "sources": [
       {
-        "label": "PlumX · 该条报道题名、日期与摘要（公开记录）",
-        "url": "https://plu.mx/api/v1/artifact/id/LrERGU0lT2LKhtzyUwlp5KVMZ4zyd001nY7irA8Nlmc/metricsEvidence/news?offset=0&size=1"
+        "label": "PlumX · 报道记录",
+        "url": "https://plu.mx/plum/a/news?doi=10.1016%2Fj.tele.2024.102133"
       },
       {
         "label": "出版原文 · DOI",
@@ -6507,11 +6484,11 @@
     "date_label": "2024年1月10日",
     "title": "Economics Daily Report 介绍团队关于在线课程付费意愿的研究",
     "role": "",
-    "detail": "2024年1月10日，NewsRx 旗下《Economics Daily Report》报道了团队的研究《Building an economically sustainable online learning ecosystem with freemium model: A sequential mixed-method approach》。",
+    "detail": "2024年1月10日，《Economics Daily Report》报道了团队2023年在线发表的论文《Building an economically sustainable online learning ecosystem with freemium model: A sequential mixed-method approach》。",
     "sources": [
       {
-        "label": "PlumX · 该条报道题名、日期与摘要（公开记录）",
-        "url": "https://plu.mx/api/v1/artifact/id/7Zsvgv8i02EyJCVO_0hUmL21f5VuGZB49xKuXMGwCV0/metricsEvidence/news?offset=0&size=1"
+        "label": "PlumX · 报道记录",
+        "url": "https://plu.mx/plum/a/news?doi=10.1007%2Fs10639-023-12347-7"
       },
       {
         "label": "出版原文 · DOI",
@@ -6528,13 +6505,13 @@
     "subcategory": "社会影响",
     "date": "2022-11-07",
     "date_label": "2022年11月7日",
-    "title": "Tech Daily News 介绍团队关于社交媒体用户辟谣行为的研究",
+    "title": "Tech Daily News 介绍团队的网络辟谣行为分类研究",
     "role": "",
-    "detail": "2022年11月7日，NewsRx 旗下《Tech Daily News》报道了团队的研究《Establishing the typology and the underlying structure of rumor-combating behaviors: a multidimensional scaling approach》。",
+    "detail": "2022年11月7日，《Tech Daily News》报道了团队2022年在线发表的论文《Establishing the typology and the underlying structure of rumor-combating behaviors: a multidimensional scaling approach》。",
     "sources": [
       {
-        "label": "PlumX · 该条报道题名、日期与摘要（公开记录）",
-        "url": "https://plu.mx/api/v1/artifact/id/JQPQn-IzGfjTWbb8WcYg2a7FmpFBCW7spisJuVxdktY/metricsEvidence/news?offset=1&size=1"
+        "label": "PlumX · 2022年11月7日报道记录",
+        "url": "https://plu.mx/plum/a/news?doi=10.1108%2FITP-01-2022-0072"
       },
       {
         "label": "出版原文 · DOI",
@@ -6605,40 +6582,16 @@
     "subcategory": "社会影响",
     "date": "2026-05-29",
     "date_label": "2026年5月29日",
-    "title": "《南华早报》合作专题介绍团队参与的网络群体攻击研究项目",
+    "title": "《南华早报》介绍团队参与的网络群体攻击研究项目",
     "role": "",
-    "detail": "2026年5月29日，《南华早报》Morning Studio 与香港浸会大学合作推出数字安全与科学研究专题。专题介绍了张美君教授主持、沈校亮参与的社交媒体网络群体攻击项目，重点讨论如何通过平台设计预防与干预这类行为。",
+    "detail": "2026年5月29日，《南华早报》推出数字安全与科学研究专题。专题介绍了由张美君教授主持、沈校亮教授参与的香港研究资助局高级研究学者计划项目《Cybermobbing on Social Media: The Role of Technology in Formation, Prevention, and Intervention of Online Collective Deviant Behavior》。该项目重点研究如何通过平台设计预防和干预网络群体攻击事件。",
     "sources": [
       {
-        "label": "《南华早报》· 合作专题原文",
+        "label": "《南华早报》· 专题原文",
         "url": "https://www.scmp.com/native/news/hong-kong/education/topics/research-real-world-impact/article/3354906/meet-professors-advancing-digital-safety-and-molecular-design"
       },
       {
         "label": "香港浸会大学 · 项目及成果",
-        "url": "https://research.hkbu.edu.hk/page/detail/22696"
-      },
-      {
-        "label": "昆士兰大学 · 项目合作研究人员",
-        "url": "https://business.uq.edu.au/node/17116"
-      }
-    ]
-  },
-  {
-    "id": "impact-jessica-cybermobbing-2022",
-    "category": "research",
-    "subcategory": "社会影响",
-    "date": "2022-08-24",
-    "date_label": "2022年8月24日",
-    "title": "香港《旭茉 JESSICA》报道团队参与的网络群体攻击研究项目",
-    "role": "",
-    "detail": "2022年8月24日，香港《旭茉 JESSICA》刊发对香港浸会大学张美君教授的专访《探索科技背後的人性——張美君教授》。专访介绍了由她主持、沈校亮参与的社交媒体网络群体攻击项目，讨论旁观者在网络欺凌中的行为，以及技术和平台可以如何介入。",
-    "sources": [
-      {
-        "label": "《旭茉 JESSICA》· 专访原文",
-        "url": "https://www.jessicahk.com/work/%E6%8E%A2%E7%B4%A2%E7%A7%91%E6%8A%80%E8%83%8C%E5%BE%8C%E7%9A%84%E4%BA%BA%E6%80%A7-%E5%BC%B5%E7%BE%8E%E5%90%9B%E6%95%99%E6%8E%88"
-      },
-      {
-        "label": "香港浸会大学 · 项目媒体报道及成果",
         "url": "https://research.hkbu.edu.hk/page/detail/22696"
       },
       {
