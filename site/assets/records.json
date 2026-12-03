@@ -346,6 +346,22 @@
     ]
   },
   {
+    "id": "whu-young-faculty-honghu-2026",
+    "category": "service",
+    "subcategory": "青年教职工交流",
+    "date": "2026-09-15",
+    "date_label": "2026年9月15日",
+    "title": "武汉大学开展青年教职工主题实践暨工会新会员培训",
+    "role": "",
+    "detail": "9月15日，武汉大学工会主办、青年教职工交流协会承办“凝聚青年力量，践行初心使命”主题实践暨工会新会员培训。170余名青年教职工及工会新会员赴洪湖瞿家湾参观并开展交流。",
+    "sources": [
+      {
+        "url": "https://gh.whu.edu.cn/info/1047/20671.htm",
+        "label": "武汉大学工会 · 青年教职工主题实践暨工会新会员培训报道"
+      }
+    ]
+  },
+  {
     "id": "mem-offline-admissions-briefing-2026",
     "category": "service",
     "date": "2026-09-05",
@@ -1016,15 +1032,15 @@
     "id": "fact-451d83b44bd7bd",
     "category": "service",
     "subcategory": "期刊工作",
-    "date": "2025-10-24",
-    "date_label": "2025年10月24日",
+    "date": "2025-10-22",
+    "date_label": "2025年10月22日",
     "title": "《Data and Information Management》被科睿唯安新兴来源引文索引（ESCI）收录",
     "role": "",
     "detail": "《Data and Information Management》被科睿唯安新兴来源引文索引（ESCI）收录。",
     "sources": [
       {
-        "url": "https://en.whu.edu.cn/info/4551/56201.htm",
-        "label": "武汉大学英文网"
+        "url": "https://news.whu.edu.cn/info/1015/486697.htm",
+        "label": "武汉大学新闻网 · 期刊被ESCI收录报道"
       }
     ]
   },
@@ -2575,6 +2591,10 @@
       {
         "label": "三创赛组委会 · 全国总决赛获奖名单",
         "url": "https://www.cqgjxh.com/upload/file/202308/1693496695872969.pdf"
+      },
+      {
+        "url": "https://news.whu.edu.cn/info/1007/441247.htm",
+        "label": "武汉大学新闻网 · 第十三届三创赛全国总决赛获奖报道"
       }
     ]
   },
@@ -3101,6 +3121,10 @@
       {
         "url": "https://news.whu.edu.cn/info/1015/64004.htm",
         "label": "武汉大学新闻网 · 论坛报道（2021年4月13日）"
+      },
+      {
+        "url": "https://ssroff.whu.edu.cn/info/1154/3374.htm",
+        "label": "武汉大学人文社会科学研究院 · “人工智能+人文社会科学”前沿论坛报道"
       }
     ]
   },
@@ -3467,7 +3491,12 @@
     "date_label": "2020",
     "role": "主持",
     "detail": "沈校亮主持武汉大学“人工智能问题”融通研究专项《人工智能的阴暗面：概念分类、产生原因与干预策略》。项目编号 2020AI012。研究期为 2020–2021 年。",
-    "sources": []
+    "sources": [
+      {
+        "url": "https://ssroff.whu.edu.cn/info/1181/5179.htm",
+        "label": "武汉大学人文社会科学研究院 · “人工智能问题”融通研究专项拟立项名单"
+      }
+    ]
   },
   {
     "id": "early-emerald-associate-editor-2020",
@@ -4098,6 +4127,10 @@
       {
         "label": "武汉大学人文社会科学研究院 · “移动互联网与中国管理创新”研讨会报道",
         "url": "https://ssroff.whu.edu.cn/info/1154/4462.htm"
+      },
+      {
+        "url": "https://ssroff.whu.edu.cn/info/1137/1230.htm",
+        "label": "武汉大学人文社会科学研究院 · 第四批人文社会科学青年学术团队名单"
       }
     ]
   },
@@ -4160,14 +4193,14 @@
     "category": "teaching",
     "subcategory": "教学报道",
     "title": "感念师恩 | 甘为人梯的科研引路人——沈校亮老师",
-    "date": "2017-05-10",
-    "date_label": "2017年5月10日",
+    "date": "2017-05-08",
+    "date_label": "2017年5月8日",
     "role": "报道人物",
     "detail": "武汉大学经济与管理学院刊发厉洋军撰写的《感念师恩 | 甘为人梯的科研引路人——沈校亮老师》。报道回顾了沈校亮指导学生阅读文献、确定研究问题和撰写论文的经历，也介绍了他的课堂教学。",
     "sources": [
       {
         "label": "武汉大学经济与管理学院 · 甘为人梯的科研引路人",
-        "url": "https://mp.weixin.qq.com/s/gMN8Ofg4hILPh0p4lx8Dpg"
+        "url": "https://ems.whu.edu.cn/info/1587/6266.htm"
       }
     ]
   },
@@ -4729,6 +4762,22 @@
       {
         "label": "AIS 会议论文集",
         "url": "https://aisel.aisnet.org/pacis2015/"
+      }
+    ]
+  },
+  {
+    "id": "whu-young-faculty-exchange-2015",
+    "category": "service",
+    "subcategory": "青年教职工交流",
+    "date": "2015-06-30",
+    "date_label": "2015年6月30日",
+    "title": "参加武汉大学青年教师交流座谈",
+    "role": "参加",
+    "detail": "6月30日，武汉大学党委副书记黄泰岩在经济与管理学院与两位青年教师交流，沈校亮参加。武汉大学新闻网于7月1日报道。",
+    "sources": [
+      {
+        "url": "https://news.whu.edu.cn/info/1002/43823.htm",
+        "label": "武汉大学新闻网 · 青年教师交流报道"
       }
     ]
   },
