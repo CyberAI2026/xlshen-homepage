@@ -6118,7 +6118,7 @@
     "date_label": "2026年4月17日",
     "title": "加拿大安大略省学校心理健康机构的学生教育资源引用团队研究",
     "role": "",
-    "detail": "2026年4月17日，加拿大安大略省学校心理健康机构（School Mental Health Ontario）更新学生教育资源《Mental health misinformation on social media》，援引团队2022年发表的综述《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》。网页帮助学生辨别社交媒体上的心理健康错误信息，内容来自该机构2025年发布的播客《Mindful Media: A Student Take on Mental Health》第2集。播客系列也将团队综述列为参考文献。",
+    "detail": "2026年4月17日，加拿大安大略省学校心理健康机构（School Mental Health Ontario）更新学生教育资源《Mental health misinformation on social media》，援引团队2022年发表的综述《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》。网页帮助学生辨别社交媒体上的心理健康错误信息，内容来自该机构2025年发布的播客《Mindful Media: A Student Take on Mental Health》第2集。该播客系列也引用了这篇综述。",
     "sources": [
       {
         "label": "播客官网 · 节目与日期",
@@ -6445,9 +6445,9 @@
     "subcategory": "社会影响",
     "date": "2018-06-04",
     "date_label": "2018年6月4日",
-    "title": "维基媒体基金会的读者信任项目书目收录团队研究",
+    "title": "维基媒体基金会的读者信任项目书目引用团队研究",
     "role": "",
-    "detail": "2018年6月4日，维基媒体基金会公开的《读者为何信任维基百科》项目书目列入了团队2013年发表的论文《What leads students to adopt information from Wikipedia? An empirical investigation into the role of trust and information usefulness》。该项目探讨引文和内容呈现等因素如何影响读者对维基百科信息的可信度判断。",
+    "detail": "2018年6月4日，维基媒体基金会公开的《读者为何信任维基百科》项目书目引用了团队2013年发表的论文《What leads students to adopt information from Wikipedia? An empirical investigation into the role of trust and information usefulness》。该项目探讨引文和内容呈现等因素如何影响读者对维基百科信息的可信度判断。",
     "sources": [
       {
         "label": "项目书目（第6条）",
@@ -7316,7 +7316,7 @@
     "date_label": "2024年9月",
     "title": "澳大利亚社会科学院院士 Andrew Burton-Jones 等关于数字颠覆的研究引用团队成果",
     "role": "",
-    "detail": "2024年9月，Andrew Burton-Jones 与合作者在《Information Systems Journal》发表题为《A configurational theory of digital disruption》的论文。该文从组态视角解释数字颠覆如何发生，并在附录E的组态研究对照表中引用团队2021年发表的《Calculus interdependency, personality contingency, and causal asymmetry: Toward a configurational privacy calculus model of information disclosure》，以说明研究者如何将隐私权衡理论与模糊集定性比较分析用于信息披露研究。Andrew Burton-Jones 是澳大利亚社会科学院院士、昆士兰大学教授，曾任国际信息系统协会主席和MIS Quarterly主编。",
+    "detail": "2024年9月，Andrew Burton-Jones 与合作者在《Information Systems Journal》发表题为《A configurational theory of digital disruption》的论文。该文从组态视角解释数字颠覆如何发生，并在附录E的组态研究对照表中引用团队2021年发表的《Calculus interdependency, personality contingency, and causal asymmetry: Toward a configurational privacy calculus model of information disclosure》，以说明研究者如何将隐私权衡理论与模糊集定性比较分析用于信息披露研究。Andrew Burton-Jones 是澳大利亚社会科学院院士、昆士兰大学教授、国际信息系统协会第30任主席和《MIS Quarterly》主编。",
     "sources": [
       {
         "label": "澳大利亚社会科学院 · 院士名录",
@@ -7341,6 +7341,14 @@
       {
         "label": "出版社全文 · 附录表E1",
         "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/isj.12510#:~:text=Sun%20et%20al.%2C%202021"
+      },
+      {
+        "label": "国际信息系统协会 · 第30任主席公告",
+        "url": "https://insider.aisnet.org/aisnet.org/news/682378/AIS-Welcomes-Five-New-Council-Members.html"
+      },
+      {
+        "label": "国际信息系统协会 · Andrew Burton-Jones 履历",
+        "url": "https://aisnet.org/team/andrew-burton-jones-2/"
       }
     ],
     "cited_papers": [
@@ -7578,7 +7586,7 @@
     "date_label": "2021年10月6日",
     "title": "欧洲科学院院士 Katariina Salmela-Aro 等关于大学生远程学习动机的研究引用团队成果",
     "role": "",
-    "detail": "2021年10月6日，Katariina Salmela-Aro 与合作者在《PLOS ONE》发表题为《Distance learning in higher education during COVID-19: The role of basic psychological needs and intrinsic motivation for persistence and procrastination–a multi-country study》的论文。该文比较多个国家的大学生在疫情期间远程学习的坚持与拖延行为，两次引用团队2019年发表的《Understanding students’ engagement in MOOCs: An integration of self-determination theory and theory of relationship quality》，以说明内在动机与学习投入的关系，以及自我决定理论在教育研究中的应用。Katariina Salmela-Aro 是欧洲科学院院士、芬兰科学与文学院院士，曾任赫尔辛基大学教育学教授、欧洲发展心理学协会主席。",
+    "detail": "2021年10月6日，Katariina Salmela-Aro 与合作者在《PLOS ONE》发表题为《Distance learning in higher education during COVID-19: The role of basic psychological needs and intrinsic motivation for persistence and procrastination–a multi-country study》的论文。该文比较多个国家的大学生在疫情期间远程学习的坚持与拖延行为，两次引用团队2019年发表的《Understanding students’ engagement in MOOCs: An integration of self-determination theory and theory of relationship quality》，以说明内在动机与学习投入的关系，以及自我决定理论在教育研究中的应用。Katariina Salmela-Aro 是欧洲科学院院士、芬兰科学与文学院院士，曾任赫尔辛基大学教育学教授，也是欧洲发展心理学协会第9任主席（2015–2017年）。",
     "sources": [
       {
         "label": "欧洲科学院院士名录",
@@ -7603,6 +7611,10 @@
       {
         "label": "团队论文 · DOI",
         "url": "https://doi.org/10.1111/bjet.12724"
+      },
+      {
+        "label": "欧洲发展心理学协会 · 历届主席任期",
+        "url": "https://www.eadp.info/about-us/history/"
       }
     ],
     "cited_papers": [
@@ -7735,7 +7747,7 @@
     "date_label": "2020年7月",
     "title": "加拿大皇家学会院士 Izak Benbasat 与澳大利亚社会科学院院士 Andrew Burton-Jones 关于社会化商务网络的研究引用团队成果",
     "role": "",
-    "detail": "2020年7月，Izak Benbasat、Andrew Burton-Jones 与合作者 在《Computers in Human Behavior》发表题为《A network-based conceptualization of social commerce and social commerce value》的论文。该文从网络关系出发分析消费者与商家如何通过社会化商务创造价值，并在回顾社会化商务领域的实证研究时引用团队2015年发表的《Consumers’ decisions in social commerce context: An empirical investigation》。Izak Benbasat 是加拿大皇家学会社会科学院院士，获加拿大勋章成员荣誉、国际信息系统协会终身成就奖（LEO Award）。Andrew Burton-Jones 是澳大利亚社会科学院院士，曾任国际信息系统协会主席和MIS Quarterly主编。",
+    "detail": "2020年7月，Izak Benbasat、Andrew Burton-Jones 与合作者 在《Computers in Human Behavior》发表题为《A network-based conceptualization of social commerce and social commerce value》的论文。该文从网络关系出发分析消费者与商家如何通过社会化商务创造价值，并在回顾社会化商务领域的实证研究时引用团队2015年发表的《Consumers’ decisions in social commerce context: An empirical investigation》。Izak Benbasat 是加拿大皇家学会社会科学院院士，获加拿大勋章成员荣誉、国际信息系统协会终身成就奖（LEO Award）。Andrew Burton-Jones 是澳大利亚社会科学院院士、国际信息系统协会第30任主席和《MIS Quarterly》主编。",
     "sources": [
       {
         "label": "加拿大皇家学会 · Izak Benbasat 院士名录",
@@ -7768,6 +7780,14 @@
       {
         "label": "团队论文 · DOI",
         "url": "https://doi.org/10.1016/j.dss.2015.07.012"
+      },
+      {
+        "label": "国际信息系统协会 · 第30任主席公告",
+        "url": "https://insider.aisnet.org/aisnet.org/news/682378/AIS-Welcomes-Five-New-Council-Members.html"
+      },
+      {
+        "label": "国际信息系统协会 · Andrew Burton-Jones 履历",
+        "url": "https://aisnet.org/team/andrew-burton-jones-2/"
       }
     ],
     "cited_papers": [
@@ -7825,7 +7845,7 @@
     "date_label": "2019年1月2日",
     "title": "美国国家教育科学院院士 Patricia A. Alexander 等关于多文本阅读的研究引用团队成果",
     "role": "",
-    "detail": "2019年1月2日，Patricia A. Alexander 与合作者 Alexandra List 在《Educational Psychologist》发表题为《Toward an Integrated Framework of Multiple Text Use》的论文。该文构建多文本使用框架，讨论学生如何判断信息来源，并引用团队2013年发表的《What leads students to adopt information from Wikipedia? An empirical investigation into the role of trust and information usefulness》，以说明学生即使知道维基百科属于非学术来源，仍可能因内容有用而采纳其中的信息。Alexander 是美国国家教育科学院院士、美国心理学会和美国教育研究协会会士，曾任美国心理学会教育心理学分会主席。",
+    "detail": "2019年1月2日，Patricia A. Alexander 与合作者 Alexandra List 在《Educational Psychologist》发表题为《Toward an Integrated Framework of Multiple Text Use》的论文。该文构建多文本使用框架，讨论学生如何判断信息来源，并引用团队2013年发表的《What leads students to adopt information from Wikipedia? An empirical investigation into the role of trust and information usefulness》，以说明学生即使知道维基百科属于非学术来源，仍可能因内容有用而采纳其中的信息。Alexander 是美国国家教育科学院院士、美国心理学会和美国教育研究协会会士，也是美国心理学会教育心理学分会主席（2000–2001年）。",
     "sources": [
       {
         "label": "美国国家教育科学院 · 院士名录",
@@ -7846,6 +7866,10 @@
       {
         "label": "团队论文 · DOI",
         "url": "https://doi.org/10.1111/j.1467-8535.2012.01335.x"
+      },
+      {
+        "label": "美国心理学会教育心理学分会 · 历届主席名录",
+        "url": "https://apadiv15.org/past-division-15-presidents/"
       }
     ],
     "cited_papers": [
@@ -8360,9 +8384,9 @@
     "subcategory": "社会影响",
     "date": "2019-03",
     "date_label": "2019年3月",
-    "title": "《MIS Quarterly》前主编 Detmar Straub 等关于在线知识社区持续贡献的研究引用团队成果",
+    "title": "《MIS Quarterly》主编 Detmar Straub 等关于在线知识社区持续贡献的研究引用团队成果",
     "role": "",
-    "detail": "2019年3月，Detmar Straub 与合作者在《Decision Support Systems》发表题为《Why do participants continue to contribute? Evaluation of usefulness voting and commenting motivational affordances within an online knowledge community》的论文。该文研究在线知识社区如何通过投票和评论鼓励用户持续贡献，分析用户收到赞同票、反对票和评论后的参与行为，并引用了团队2015年发表的《Consumers' decisions in social commerce context: An empirical investigation》。\n\nDetmar Straub 是《MIS Quarterly》前主编、国际信息系统协会 LEO 终身成就奖得主。",
+    "detail": "2019年3月，Detmar Straub 与合作者在《Decision Support Systems》发表题为《Why do participants continue to contribute? Evaluation of usefulness voting and commenting motivational affordances within an online knowledge community》的论文。该文研究在线知识社区如何通过投票和评论鼓励用户持续贡献，分析用户收到赞同票、反对票和评论后的参与行为，并引用了团队2015年发表的《Consumers' decisions in social commerce context: An empirical investigation》。\n\nDetmar Straub 是《MIS Quarterly》主编、国际信息系统协会 LEO 终身成就奖得主。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -8446,9 +8470,9 @@
     "subcategory": "社会影响",
     "date": "2017-08-28",
     "date_label": "2017年8月28日",
-    "title": "国际信息系统协会旗舰期刊 JAIS 前主编 Sirkka L. Jarvenpaa 等在虚拟环境信任专章中引用团队成果",
+    "title": "JAIS 主编 Sirkka L. Jarvenpaa 等在虚拟环境信任专章中引用团队成果",
     "role": "",
-    "detail": "2017年8月28日，Sirkka L. Jarvenpaa 与合作者在 Wiley 出版的《The Wiley Blackwell Handbook of the Psychology of the Internet at Work》中在线发表题为《Trust in Virtual Online Environments》的章节。该章比较电子商务与虚拟团队两类环境中的信任研究，并引用了团队2013年发表的《Transition of electronic word-of-mouth services from web to mobile context: A trust transfer perspective》。\n\nSirkka L. Jarvenpaa 是国际信息系统协会旗舰期刊《Journal of the Association for Information Systems》前主编、该协会 LEO 终身成就奖得主。",
+    "detail": "2017年8月28日，Sirkka L. Jarvenpaa 与合作者在 Wiley 出版的《The Wiley Blackwell Handbook of the Psychology of the Internet at Work》中在线发表题为《Trust in Virtual Online Environments》的章节。该章比较电子商务与虚拟团队两类环境中的信任研究，并引用了团队2013年发表的《Transition of electronic word-of-mouth services from web to mobile context: A trust transfer perspective》。\n\nSirkka L. Jarvenpaa 是《Journal of the Association for Information Systems》（JAIS）主编、国际信息系统协会 LEO 终身成就奖得主。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -8675,7 +8699,7 @@
     "date_label": "2023年8月14日",
     "title": "美国管理学会第80任主席 Peter A. Bamberger、澳大利亚社会科学院院士 Michelle Brown 等关于奖金披露的研究引用团队成果",
     "role": "",
-    "detail": "2023年8月14日，Peter A. Bamberger、Michelle Brown 与合作者在《Journal of Organizational Behavior》发表题为《Fairness uncertainty and pay information exchange: Why and when employees disclose bonus pay to pay information websites》的论文。该文研究员工何时愿意向薪资比较网站透露奖金，并引用团队2015年发表的《Location information disclosure in location-based social network services: Privacy calculus, benefit structure, and gender differences》，改编其中的信息披露意愿题项，以五点量表测量员工披露实际年度奖金数额的意愿。Peter A. Bamberger 是美国管理学会第80任主席，曾任《Academy of Management Discoveries》主编。Michelle Brown 是澳大利亚社会科学院院士、墨尔本大学人力资源管理教授。",
+    "detail": "2023年8月14日，Peter A. Bamberger、Michelle Brown 与合作者在《Journal of Organizational Behavior》发表题为《Fairness uncertainty and pay information exchange: Why and when employees disclose bonus pay to pay information websites》的论文。该文研究员工何时愿意向薪资比较网站透露奖金，并引用团队2015年发表的《Location information disclosure in location-based social network services: Privacy calculus, benefit structure, and gender differences》，改编其中的信息披露意愿题项，以五点量表测量员工披露实际年度奖金数额的意愿。Peter A. Bamberger 是美国管理学会第80任主席和《Academy of Management Discoveries》主编。Michelle Brown 是澳大利亚社会科学院院士、墨尔本大学人力资源管理教授。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -8716,16 +8740,16 @@
     "subcategory": "社会影响",
     "date": "2019-03-05",
     "date_label": "2019年3月5日",
-    "title": "JASIST 前主编 Steve Sawyer 等在知识社会信息学专刊导言中评述团队的知识隐藏研究",
+    "title": "JASIST 主编 Steve Sawyer 等在知识社会信息学专刊导言中评述团队的知识隐藏研究",
     "role": "",
-    "detail": "2019年3月5日，Steve Sawyer 与合作者在《Journal of the Association for Information Science and Technology》（JASIST）发表题为《The social informatics of knowledge》的专刊导言。该文梳理社会信息学对知识生产和分享的研究，并引用团队2019年在同一专刊发表的《Knowledge Withholding in Online Knowledge Spaces: Social Deviance Behavior and Secondary Control Perspective》，以中国在线问答社区为例，说明用户关系较松散时为什么会出现知识隐藏和囤积，以及分享知识可能给用户带来哪些成本。Steve Sawyer 是美国雪城大学教授、JASIST 前主编，曾获信息科学与技术协会最高荣誉功绩奖（ASIS&T Award of Merit）。",
+    "detail": "2019年3月5日，Steve Sawyer 与合作者在《Journal of the Association for Information Science and Technology》（JASIST）发表题为《The social informatics of knowledge》的专刊导言。该文梳理社会信息学对知识生产和分享的研究，并引用团队2019年在同一专刊发表的《Knowledge Withholding in Online Knowledge Spaces: Social Deviance Behavior and Secondary Control Perspective》，以中国在线问答社区为例，指出在用户关系较松散的互动环境中，知识隐藏与囤积值得关注，并提出分享知识的交易成本问题。Steve Sawyer 是美国雪城大学教授，2020年获任 JASIST 主编，曾获信息科学与技术学会（ASIS&T）功绩奖。",
     "sources": [
       {
         "label": "专刊导言 · 出版原文",
         "url": "https://doi.org/10.1002/asi.24205"
       },
       {
-        "label": "ASIS&T · 前任及继任主编",
+        "label": "JASIST · 主编任职记录",
         "url": "https://www.asist.org/publications/inside-asist-newsletter/inside-asist-05-2026/"
       },
       {
@@ -8733,7 +8757,7 @@
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6853194/#:~:text=Shen%2C%20Li%2C%20Sun"
       },
       {
-        "label": "信息科学与技术协会 · JASIST 主编交接公告",
+        "label": "信息科学与技术学会（ASIS&T） · JASIST 主编交接公告",
         "url": "https://www.asist.org/2026/05/14/given-named-jasist-editor-in-chief/"
       },
       {
@@ -8741,11 +8765,11 @@
         "url": "https://doi.org/10.1002/asi.24192"
       },
       {
-        "label": "信息科学与技术协会 · JASIST 主编任命公告",
+        "label": "信息科学与技术学会（ASIS&T） · JASIST 主编任命公告",
         "url": "https://www.asist.org/2020/12/16/jasist-editor-in-chief-named/"
       },
       {
-        "label": "信息科学与技术协会 · Steve Sawyer 功绩奖授奖公告",
+        "label": "信息科学与技术学会（ASIS&T） · Steve Sawyer 功绩奖授奖公告",
         "url": "https://www.asist.org/2021/06/07/dr-steve-sawyer-to-receive-2021%E2%80%AFaward-of-merit/"
       }
     ],
@@ -8761,7 +8785,7 @@
     "date_label": "2025年10月9日",
     "title": "《Information Processing & Management》主编 Bernard J. Jansen 等关于负面口碑与社交媒体停用的研究引用两项团队成果",
     "role": "",
-    "detail": "2025年10月9日，Bernard J. Jansen 与合作者在《Technology in Society》发表题为《Does negative buzz result in social media discontinuation? Investigating the effects of negative word of mouth in the United States, India, and Finland》的论文。该文比较美国、印度和芬兰用户如何回应有关社交平台的负面口碑，并引用团队2013年发表的《Transition of electronic word-of-mouth services from web to mobile context: A trust transfer perspective》和《Perceived critical mass and collective intention in social media-supported small group communication》。前一项研究用于说明用户为何阅读网络口碑，后一项用于解释芬兰受访者为何会因亲友的负面评价而对平台产生不信任。Bernard J. Jansen 是卡塔尔计算研究所首席科学家、《Information Processing & Management》主编，曾任《Internet Research》主编。",
+    "detail": "2025年10月9日，Bernard J. Jansen 与合作者在《Technology in Society》发表题为《Does negative buzz result in social media discontinuation? Investigating the effects of negative word of mouth in the United States, India, and Finland》的论文。该文比较美国、印度和芬兰用户如何回应有关社交平台的负面口碑，并引用团队2013年发表的《Transition of electronic word-of-mouth services from web to mobile context: A trust transfer perspective》和《Perceived critical mass and collective intention in social media-supported small group communication》。前一项研究用于说明用户为何阅读网络口碑，后一项用于解释芬兰受访者为何会因亲友的负面评价而对平台产生不信任。Bernard J. Jansen 是卡塔尔计算研究所首席科学家、《Information Processing & Management》和《Internet Research》主编。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -8805,7 +8829,7 @@
     "date_label": "2025年10月8日",
     "title": "《Information Processing & Management》主编 Bernard J. Jansen 等关于 Instagram 帖子互动的研究引用团队成果",
     "role": "",
-    "detail": "2025年10月8日，Bernard J. Jansen 与合作者在《Data and Information Management》发表题为《Multiple engagement by an individual on a social media post is rare: Insight from an analysis of 3.5 million Instagram user accounts and 29 user interviews》的论文。该文结合350万个 Instagram 账户的互动数据和29名用户的访谈，研究同一用户为何很少对同一条帖子采取多种互动行为，并引用团队2025年发表的《An integrated model of ambivalence and deterrence of bystander inaction in delegitimizing doxing》，以说明寻求社会认可、期待他人回应等心理因素也会影响用户是否互动。Bernard J. Jansen 是卡塔尔计算研究所首席科学家、《Information Processing & Management》主编，曾任《Internet Research》主编。",
+    "detail": "2025年10月8日，Bernard J. Jansen 与合作者在《Data and Information Management》发表题为《Multiple engagement by an individual on a social media post is rare: Insight from an analysis of 3.5 million Instagram user accounts and 29 user interviews》的论文。该文结合350万个 Instagram 账户的互动数据和29名用户的访谈，研究同一用户为何很少对同一条帖子采取多种互动行为，并引用团队2025年发表的《An integrated model of ambivalence and deterrence of bystander inaction in delegitimizing doxing》，以说明寻求社会认可、期待他人回应等心理因素也会影响用户是否互动。Bernard J. Jansen 是卡塔尔计算研究所首席科学家、《Information Processing & Management》和《Internet Research》主编。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -8838,9 +8862,9 @@
     "subcategory": "社会影响",
     "date": "2013-09",
     "date_label": "2013年9月",
-    "title": "信息科学与技术协会候任主席 Isto Huvila 关于信息工作的研究引用团队成果",
+    "title": "信息科学与技术学会（ASIS&T）候任主席 Isto Huvila 关于信息工作的研究引用团队成果",
     "role": "",
-    "detail": "2013年9月，Isto Huvila 在《Information Research》发表题为《Meta-games in information work》的论文。该文通过对两个北欧国家档案馆、图书馆和博物馆工作人员的22次访谈，研究人们如何借助非正式人际网络获取工作所需的信息，并引用团队2012年发表的《Harnessing collective intelligence of Web 2.0: group adoption and use of Internet-based collaboration technologies》。Isto Huvila 是瑞典乌普萨拉大学教授、信息科学与技术协会（ASIS&T）候任主席，担任欧洲数字人文研究基础设施（DARIAH）科学顾问委员会主席。",
+    "detail": "2013年9月，Isto Huvila 在《Information Research》发表题为《Meta-games in information work》的论文。该文通过对两个北欧国家档案馆、图书馆和博物馆工作人员的22次访谈，研究人们如何借助非正式人际网络获取工作所需的信息，并引用团队2012年发表的《Harnessing collective intelligence of Web 2.0: group adoption and use of Internet-based collaboration technologies》。Isto Huvila 是瑞典乌普萨拉大学教授、信息科学与技术学会（ASIS&T）候任主席，担任欧洲数字人文研究基础设施（DARIAH）科学顾问委员会主席。",
     "sources": [
       {
         "label": "期刊全文 · 讨论段",
@@ -8851,7 +8875,7 @@
         "url": "https://informationr.net/ir/18-3/colis/paperC01.html#shen12"
       },
       {
-        "label": "信息科学与技术协会 · 理事会成员",
+        "label": "信息科学与技术学会（ASIS&T） · 理事会成员",
         "url": "https://www.asist.org/about/board-of-directors/"
       },
       {
@@ -8865,6 +8889,10 @@
       {
         "label": "DARIAH · 科学顾问委员会主席任命",
         "url": "https://www.dariah.eu/news/dariah-welcomes-isto-huvila-as-the-new-chair-of-the-scientific-board"
+      },
+      {
+        "label": "信息科学与技术学会（ASIS&T） · 候任主席任期公告",
+        "url": "https://www.asist.org/publications/inside-asist-newsletter/inside-asist-08-2026/"
       }
     ],
     "cited_papers": [
@@ -8998,9 +9026,9 @@
     "subcategory": "社会影响",
     "date": "2019-02-06",
     "date_label": "2019年2月6日",
-    "title": "国际信息系统学会中国分会创始主席陈国青等关于移动新闻应用持续使用的研究引用团队成果",
+    "title": "国际信息系统协会中国分会首任主席陈国青等关于移动新闻应用持续使用的研究引用团队成果",
     "role": "",
-    "detail": "2019年2月6日，陈国青与合作者在《Journal of Systems Science and Systems Engineering》发表题为《Users Intention for Continuous Usage of Mobile News Apps: the Roles of Quality, Switching Costs, and Personalization》的论文。该文分析应用质量、个性化和转换成本如何影响用户持续使用移动新闻应用的意愿，并引用团队2017年发表的《Understanding users’ switching behavior of mobile instant messaging applications: An empirical study from the perspective of push-pull-mooring framework》，以说明当用户认为自己已在某项服务上投入较多时，转换成本会形成使用惯性，使其倾向于继续使用原有服务。陈国青是国际信息系统学会会士、中国分会创始主席，曾任国际管理商学院联盟联执主席、国际模糊系统学会副主席。",
+    "detail": "2019年2月6日，陈国青与合作者在《Journal of Systems Science and Systems Engineering》发表题为《Users Intention for Continuous Usage of Mobile News Apps: the Roles of Quality, Switching Costs, and Personalization》的论文。该文分析应用质量、个性化和转换成本如何影响用户持续使用移动新闻应用的意愿，并引用团队2017年发表的《Understanding users’ switching behavior of mobile instant messaging applications: An empirical study from the perspective of push-pull-mooring framework》，以说明当用户认为自己已在某项服务上投入较多时，转换成本会形成使用惯性，使其倾向于继续使用原有服务。陈国青是国际信息系统协会会士、中国分会首任主席，也担任过国际管理商学院联盟联执主席和国际模糊系统学会副主席。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -9329,7 +9357,7 @@
     "date_label": "2015年7月",
     "title": "英国社会科学院院士 Philip Powell 等关于在线社区持续参与的研究引用团队成果",
     "role": "",
-    "detail": "2015年7月，Philip Powell 与合作者在《Technological Forecasting and Social Change》发表题为《A study on the continuance participation in on-line communities with social commerce perspective》的论文。该文从社会支持和计划行为理论出发，分析用户持续参与在线社区的因素，并引用团队2010年发表的《Gender Differences in Intentional Social Action: We-Intention to Engage in Social Network-Facilitated Team Collaboration》，说明 Web 2.0 如何帮助用户建立和维系社交网络、促进团队协作。Philip Powell 是英国社会科学院院士、伦敦大学荣休讲席教授，曾任英国信息系统学会主席。",
+    "detail": "2015年7月，Philip Powell 与合作者在《Technological Forecasting and Social Change》发表题为《A study on the continuance participation in on-line communities with social commerce perspective》的论文。该文从社会支持和计划行为理论出发，分析用户持续参与在线社区的因素，并引用团队2010年发表的《Gender Differences in Intentional Social Action: We-Intention to Engage in Social Network-Facilitated Team Collaboration》，说明 Web 2.0 如何帮助用户建立和维系社交网络、促进团队协作。Philip Powell 是英国社会科学院院士、伦敦大学荣休讲席教授、英国信息系统学会第5任主席和《Information Systems Journal》主编。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -9358,6 +9386,10 @@
       {
         "label": "作者全文 · 导言引用",
         "url": "https://www.academia.edu/11952299/A_study_on_the_continuance_participation_in_on_line_communities_with_social_commerce_perspective#:~:text=team%20collaboration%20(Shen%20et%20al."
+      },
+      {
+        "label": "英国信息系统学会 · 历届主席任期",
+        "url": "https://www.ukais.org/ukais-presidents/"
       }
     ],
     "cited_papers": [
@@ -9372,7 +9404,7 @@
     "date_label": "2022年1月21日",
     "title": "英国社会科学院院士 Pawan Budhwar 等关于企业社交网络与技术压力的研究引用团队成果",
     "role": "",
-    "detail": "2022年1月21日，Pawan Budhwar 与 Sunanda Nayak 在《Aslib Journal of Information Management》在线发表题为《Negative effects of enterprise social networks (ESNs) and technostress: empirical evidence from R&D centres operating in India》的论文。该文考察印度研发中心使用企业社交网络带来的技术压力，并引用团队2018年发表的《Understanding the Trust Building Mechanisms in Social Media: Regulatory Effectiveness, Trust Transfer, and Gender Difference》。Pawan Budhwar 是英国社会科学院院士、美国管理学会会士和阿斯顿商学院50周年讲席教授，是印度管理学会联合创始人及首任主席，曾任《British Journal of Management》联合主编。",
+    "detail": "2022年1月21日，Pawan Budhwar 与 Sunanda Nayak 在《Aslib Journal of Information Management》在线发表题为《Negative effects of enterprise social networks (ESNs) and technostress: empirical evidence from R&D centres operating in India》的论文。该文考察印度研发中心使用企业社交网络带来的技术压力，并引用团队2018年发表的《Understanding the Trust Building Mechanisms in Social Media: Regulatory Effectiveness, Trust Transfer, and Gender Difference》。Pawan Budhwar 是英国社会科学院院士、美国管理学会会士和阿斯顿商学院50周年讲席教授，也是印度管理学会联合创始人及首任主席、《British Journal of Management》联合主编。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -10258,7 +10290,7 @@
     "date_label": "2023年4月18日",
     "title": "芬兰科学与文学院院士 Juho Hamari 等关于游戏合作动机的研究引用团队成果",
     "role": "",
-    "detail": "2023年4月18日，Juho Hamari 与合作者发表题为《Altruism or egoism – how do game features motivate cooperation? An investigation into user we-intention and I-intention》的论文。该文以增强现实游戏 Ingress 为例，考察游戏功能如何激发利他和利己动机，并引用团队2011年发表的《How Social Influence Affects We-Intention to Use Instant Messaging: The Moderating Effect of Usage Experience》、2021年发表的《Good for use, but better for choice: A relative model of competing social networking services》，以梳理即时通信和社交网络中的集体意愿研究。作者还改编了团队2009年发表的《An Investigation into Contribution I-intention and We-intention in Open Web-based Encyclopedia: Roles of Joint Commitment and Mutual Agreement》、2014年发表的《Exploring online social behavior in crowdsourcing communities: A relationship management perspective》中的题项，以测量玩家与原小组共同游戏的意愿，以及在原小组不参加时继续游戏的意愿。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授。",
+    "detail": "2023年4月18日，Juho Hamari 与合作者发表题为《Altruism or egoism – how do game features motivate cooperation? An investigation into user we-intention and I-intention》的论文。该文以增强现实游戏 Ingress 为例，考察游戏功能如何激发利他和利己动机，并引用团队2011年发表的《How Social Influence Affects We-Intention to Use Instant Messaging: The Moderating Effect of Usage Experience》、2021年发表的《Good for use, but better for choice: A relative model of competing social networking services》，以梳理即时通信和社交网络中的集体意愿研究。作者还改编了团队2009年发表的《An Investigation into Contribution I-intention and We-intention in Open Web-based Encyclopedia: Roles of Joint Commitment and Mutual Agreement》、2014年发表的《Exploring online social behavior in crowdsourcing communities: A relationship management perspective》中的题项，以测量玩家与原小组共同游戏的意愿，以及在原小组不参加时继续游戏的意愿。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授、游戏化现实研究中心（Research Centre of Gameful Realities）主任，并领导该校游戏化研究组。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -10295,6 +10327,14 @@
       {
         "label": "身份来源",
         "url": "https://acadsci.fi/en/members-category/new-members-2025/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化现实研究中心主任",
+        "url": "https://researchportal.tuni.fi/en/persons/juho-hamari/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化研究组负责人",
+        "url": "https://research.tuni.fi/gameful-realities/gamification-group/"
       }
     ],
     "cited_papers": [
@@ -10312,7 +10352,7 @@
     "date_label": "2019年7月31日",
     "title": "芬兰科学与文学院院士 Juho Hamari 等关于视频平台用户内容创作动机的研究引用团队成果",
     "role": "",
-    "detail": "2019年7月31日，Juho Hamari 与合作者发表题为《Fame and fortune, or just fun? A study on why people create content on video platforms》的论文。该文考察乐趣、社交、收入和声誉等因素如何驱动视频创作，并引用团队2014年发表的《Exploring online social behavior in crowdsourcing communities: A relationship management perspective》，以举例说明社交平台上的用户创作也可以是休闲活动的一部分。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授。",
+    "detail": "2019年7月31日，Juho Hamari 与合作者发表题为《Fame and fortune, or just fun? A study on why people create content on video platforms》的论文。该文考察乐趣、社交、收入和声誉等因素如何驱动视频创作，并引用团队2014年发表的《Exploring online social behavior in crowdsourcing communities: A relationship management perspective》，以举例说明社交平台上的用户创作也可以是休闲活动的一部分。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授、游戏化现实研究中心（Research Centre of Gameful Realities）主任，并领导该校游戏化研究组。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -10333,6 +10373,14 @@
       {
         "label": "身份来源",
         "url": "https://acadsci.fi/en/members-category/new-members-2025/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化现实研究中心主任",
+        "url": "https://researchportal.tuni.fi/en/persons/juho-hamari/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化研究组负责人",
+        "url": "https://research.tuni.fi/gameful-realities/gamification-group/"
       }
     ],
     "cited_papers": [
@@ -10347,7 +10395,7 @@
     "date_label": "2019年7月",
     "title": "芬兰科学与文学院院士 Juho Hamari 等关于众包中的合作与竞争的研究引用团队成果",
     "role": "",
-    "detail": "2019年7月，Juho Hamari 与合作者发表题为《Cooperation or competition – When do people contribute more? A field experiment on gamification of crowdsourcing》的论文。该文通过实地实验比较合作、竞争和组间竞争设计对众包贡献的影响，并引用团队2014年发表的《Exploring online social behavior in crowdsourcing communities: A relationship management perspective》，以解释众包中的合作如何促使参与者形成共同承诺并承担对彼此的义务。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授。",
+    "detail": "2019年7月，Juho Hamari 与合作者发表题为《Cooperation or competition – When do people contribute more? A field experiment on gamification of crowdsourcing》的论文。该文通过实地实验比较合作、竞争和组间竞争设计对众包贡献的影响，并引用团队2014年发表的《Exploring online social behavior in crowdsourcing communities: A relationship management perspective》，以解释众包中的合作如何促使参与者形成共同承诺并承担对彼此的义务。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授、游戏化现实研究中心（Research Centre of Gameful Realities）主任，并领导该校游戏化研究组。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -10372,6 +10420,14 @@
       {
         "label": "身份来源",
         "url": "https://acadsci.fi/en/members-category/new-members-2025/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化现实研究中心主任",
+        "url": "https://researchportal.tuni.fi/en/persons/juho-hamari/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化研究组负责人",
+        "url": "https://research.tuni.fi/gameful-realities/gamification-group/"
       }
     ],
     "cited_papers": [
@@ -10386,7 +10442,7 @@
     "date_label": "2017年12月",
     "title": "芬兰科学与文学院院士 Juho Hamari 等关于增强现实游戏中合作行为的研究引用团队成果",
     "role": "",
-    "detail": "2017年12月，Juho Hamari 与合作者发表题为《How games induce cooperation? A study on the relationship between game features and we-intentions in an augmented reality game》的论文。该文考察增强现实游戏 Ingress 的哪些功能能促进玩家合作，并引用团队2013年发表的《Perceived critical mass and collective intention in social media-supported small group communication》、2011年发表的《How Social Influence Affects We-Intention to Use Instant Messaging: The Moderating Effect of Usage Experience》、2014年发表的《Exploring online social behavior in crowdsourcing communities: A relationship management perspective》，以梳理即时通信和众包中的集体意愿研究。作者还借鉴团队2009年发表的《An Investigation into Contribution I-intention and We-intention in Open Web-based Encyclopedia: Roles of Joint Commitment and Mutual Agreement》设计共同承诺量表，并改编其中一道题项以测量玩家共同游戏的意愿。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授。",
+    "detail": "2017年12月，Juho Hamari 与合作者发表题为《How games induce cooperation? A study on the relationship between game features and we-intentions in an augmented reality game》的论文。该文考察增强现实游戏 Ingress 的哪些功能能促进玩家合作，并引用团队2013年发表的《Perceived critical mass and collective intention in social media-supported small group communication》、2011年发表的《How Social Influence Affects We-Intention to Use Instant Messaging: The Moderating Effect of Usage Experience》、2014年发表的《Exploring online social behavior in crowdsourcing communities: A relationship management perspective》，以梳理即时通信和众包中的集体意愿研究。作者还借鉴团队2009年发表的《An Investigation into Contribution I-intention and We-intention in Open Web-based Encyclopedia: Roles of Joint Commitment and Mutual Agreement》设计共同承诺量表，并改编其中一道题项以测量玩家共同游戏的意愿。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授、游戏化现实研究中心（Research Centre of Gameful Realities）主任，并领导该校游戏化研究组。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -10427,6 +10483,14 @@
       {
         "label": "身份来源",
         "url": "https://acadsci.fi/en/members-category/new-members-2025/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化现实研究中心主任",
+        "url": "https://researchportal.tuni.fi/en/persons/juho-hamari/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化研究组负责人",
+        "url": "https://research.tuni.fi/gameful-realities/gamification-group/"
       }
     ],
     "cited_papers": [
@@ -10444,7 +10508,7 @@
     "date_label": "2017年10月",
     "title": "芬兰科学与文学院院士 Juho Hamari 等关于众包活动游戏化设计的研究引用团队成果",
     "role": "",
-    "detail": "2017年10月，Juho Hamari 与合作者发表题为《Gamified crowdsourcing: Conceptualization, literature review, and future agenda》的论文。该文系统梳理众包中的游戏化设计，并引用团队2009年发表的《An Investigation into Contribution I-intention and We-intention in Open Web-based Encyclopedia: Roles of Joint Commitment and Mutual Agreement》、2014年发表的《Exploring online social behavior in crowdsourcing communities: A relationship management perspective》，以说明集体意愿在众包合作中的作用。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授。",
+    "detail": "2017年10月，Juho Hamari 与合作者发表题为《Gamified crowdsourcing: Conceptualization, literature review, and future agenda》的论文。该文系统梳理众包中的游戏化设计，并引用团队2009年发表的《An Investigation into Contribution I-intention and We-intention in Open Web-based Encyclopedia: Roles of Joint Commitment and Mutual Agreement》、2014年发表的《Exploring online social behavior in crowdsourcing communities: A relationship management perspective》，以说明集体意愿在众包合作中的作用。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授、游戏化现实研究中心（Research Centre of Gameful Realities）主任，并领导该校游戏化研究组。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -10473,6 +10537,14 @@
       {
         "label": "身份来源",
         "url": "https://acadsci.fi/en/members-category/new-members-2025/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化现实研究中心主任",
+        "url": "https://researchportal.tuni.fi/en/persons/juho-hamari/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化研究组负责人",
+        "url": "https://research.tuni.fi/gameful-realities/gamification-group/"
       }
     ],
     "cited_papers": [
@@ -10488,7 +10560,7 @@
     "date_label": "2022年8月11日",
     "title": "芬兰科学与文学院院士 Juho Hamari 等关于合作情境中游戏化设计的研究引用团队成果",
     "role": "",
-    "detail": "2022年8月11日，Juho Hamari 与合作者发表题为《Gamification of cooperation: A framework, literature review and future research agenda》的论文。该文综述了游戏化设计如何促进合作，并引用团队2010年发表的《Gender Differences in Intentional Social Action: We-Intention to Engage in Social Network-Facilitated Team Collaboration》、2011年发表的《How Social Influence Affects We-Intention to Use Instant Messaging: The Moderating Effect of Usage Experience》，以指出性别和使用经验都可能调节社会互动和集体行动，有待在合作游戏化研究中检验。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授。",
+    "detail": "2022年8月11日，Juho Hamari 与合作者发表题为《Gamification of cooperation: A framework, literature review and future research agenda》的论文。该文综述了游戏化设计如何促进合作，并引用团队2010年发表的《Gender Differences in Intentional Social Action: We-Intention to Engage in Social Network-Facilitated Team Collaboration》、2011年发表的《How Social Influence Affects We-Intention to Use Instant Messaging: The Moderating Effect of Usage Experience》，以指出性别和使用经验都可能调节社会互动和集体行动，有待在合作游戏化研究中检验。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授、游戏化现实研究中心（Research Centre of Gameful Realities）主任，并领导该校游戏化研究组。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -10521,6 +10593,14 @@
       {
         "label": "出版全文 · 第19页研究议题8",
         "url": "https://www.researchgate.net/profile/Marc-Riar-2/publication/362653334_Gamification_of_cooperation_A_framework_literature_review_and_future_research_agenda/links/62fa1214c6f6732999d0d290/Gamification-of-cooperation-A-framework-literature-review-and-future-research-agenda.pdf#page=19"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化现实研究中心主任",
+        "url": "https://researchportal.tuni.fi/en/persons/juho-hamari/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化研究组负责人",
+        "url": "https://research.tuni.fi/gameful-realities/gamification-group/"
       }
     ],
     "cited_papers": [
@@ -10536,7 +10616,7 @@
     "date_label": "2022年6月13日",
     "title": "芬兰科学与文学院院士 Juho Hamari 等关于《宝可梦 GO》玩家社会互动与游戏行为的研究引用团队成果",
     "role": "",
-    "detail": "2022年6月13日，Juho Hamari 与合作者发表题为《Territorial or nomadic? Geo-social determinants of location-based IT use: a study in Pokémon GO》的论文。该文考察《宝可梦 GO》玩家的社交联系、组队和利他倾向与探索和控制游戏地点之间的关系，并引用团队2015年发表的《Promoting Sales of Online Games through Customer Engagement》，以说明社交互动是传统网络游戏中玩家心理参与的重要预测因素。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授。",
+    "detail": "2022年6月13日，Juho Hamari 与合作者发表题为《Territorial or nomadic? Geo-social determinants of location-based IT use: a study in Pokémon GO》的论文。该文考察《宝可梦 GO》玩家的社交联系、组队和利他倾向与探索和控制游戏地点之间的关系，并引用团队2015年发表的《Promoting Sales of Online Games through Customer Engagement》，以说明社交互动是传统网络游戏中玩家心理参与的重要预测因素。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授、游戏化现实研究中心（Research Centre of Gameful Realities）主任，并领导该校游戏化研究组。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -10557,6 +10637,14 @@
       {
         "label": "身份来源",
         "url": "https://acadsci.fi/en/members-category/new-members-2025/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化现实研究中心主任",
+        "url": "https://researchportal.tuni.fi/en/persons/juho-hamari/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化研究组负责人",
+        "url": "https://research.tuni.fi/gameful-realities/gamification-group/"
       }
     ],
     "cited_papers": [
@@ -10571,7 +10659,7 @@
     "date_label": "2019年11月26日",
     "title": "芬兰科学与文学院院士 Juho Hamari 等关于免费网络游戏中持续使用与付费意愿的研究引用团队成果",
     "role": "",
-    "detail": "2019年11月26日，Juho Hamari 与合作者发表题为《\"Why pay premium in freemium services?\" A study on perceived value, continued use and purchase intentions in free-to-play games》的论文。该文考察玩家感知的价值如何影响继续游戏和购买付费内容的意愿，并引用团队2015年发表的《Promoting Sales of Online Games through Customer Engagement》，以举例说明基础功能免费、额外内容付费的模式在网络游戏中的运用。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授。",
+    "detail": "2019年11月26日，Juho Hamari 与合作者发表题为《\"Why pay premium in freemium services?\" A study on perceived value, continued use and purchase intentions in free-to-play games》的论文。该文考察玩家感知的价值如何影响继续游戏和购买付费内容的意愿，并引用团队2015年发表的《Promoting Sales of Online Games through Customer Engagement》，以举例说明基础功能免费、额外内容付费的模式在网络游戏中的运用。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授、游戏化现实研究中心（Research Centre of Gameful Realities）主任，并领导该校游戏化研究组。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -10596,6 +10684,14 @@
       {
         "label": "身份来源",
         "url": "https://acadsci.fi/en/members-category/new-members-2025/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化现实研究中心主任",
+        "url": "https://researchportal.tuni.fi/en/persons/juho-hamari/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化研究组负责人",
+        "url": "https://research.tuni.fi/gameful-realities/gamification-group/"
       }
     ],
     "cited_papers": [
@@ -10610,7 +10706,7 @@
     "date_label": "2017年11月20日",
     "title": "芬兰科学与文学院院士 Juho Hamari 等关于社交媒体虚拟商品的百科全书条目引用团队成果",
     "role": "",
-    "detail": "2017年11月20日，Juho Hamari 与 Jarosław Jankowski 在施普林格出版社的《社交网络分析与挖掘百科全书》（Encyclopedia of Social Network Analysis and Mining）在线发表题为《Virtual Goods in Social Media》的条目。该条目介绍社交媒体中的虚拟商品，并引用团队2015年发表的《Promoting Sales of Online Games through Customer Engagement》。条目于2018年收入百科全书第二版。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授。",
+    "detail": "2017年11月20日，Juho Hamari 与 Jarosław Jankowski 在施普林格出版社的《社交网络分析与挖掘百科全书》（Encyclopedia of Social Network Analysis and Mining）在线发表题为《Virtual Goods in Social Media》的条目。该条目介绍社交媒体中的虚拟商品，并引用团队2015年发表的《Promoting Sales of Online Games through Customer Engagement》。条目于2018年收入百科全书第二版。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授、游戏化现实研究中心（Research Centre of Gameful Realities）主任，并领导该校游戏化研究组。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -10635,6 +10731,14 @@
       {
         "label": "身份来源",
         "url": "https://acadsci.fi/en/members-category/new-members-2025/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化现实研究中心主任",
+        "url": "https://researchportal.tuni.fi/en/persons/juho-hamari/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化研究组负责人",
+        "url": "https://research.tuni.fi/gameful-realities/gamification-group/"
       }
     ],
     "cited_papers": [
@@ -10649,7 +10753,7 @@
     "date_label": "2015年9月",
     "title": "芬兰科学与文学院院士 Juho Hamari 等关于运动游戏化中社会影响的研究引用团队成果",
     "role": "",
-    "detail": "2015年9月，Juho Hamari 与合作者发表题为《“Working out for likes”: An empirical study on social influence in exercise gamification》的论文。该文考察同伴认可、互惠及社交关系如何影响健身应用的使用和运动意愿，并引用团队2013年发表的《Perceived critical mass and collective intention in social media-supported small group communication》，以梳理技术采纳研究中社会规范、社会认同与集体使用意愿的关系。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授。",
+    "detail": "2015年9月，Juho Hamari 与合作者发表题为《“Working out for likes”: An empirical study on social influence in exercise gamification》的论文。该文考察同伴认可、互惠及社交关系如何影响健身应用的使用和运动意愿，并引用团队2013年发表的《Perceived critical mass and collective intention in social media-supported small group communication》，以梳理技术采纳研究中社会规范、社会认同与集体使用意愿的关系。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授、游戏化现实研究中心（Research Centre of Gameful Realities）主任，并领导该校游戏化研究组。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -10674,6 +10778,14 @@
       {
         "label": "身份来源",
         "url": "https://acadsci.fi/en/members-category/new-members-2025/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化现实研究中心主任",
+        "url": "https://researchportal.tuni.fi/en/persons/juho-hamari/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化研究组负责人",
+        "url": "https://research.tuni.fi/gameful-realities/gamification-group/"
       }
     ],
     "cited_papers": [
@@ -10686,9 +10798,9 @@
     "subcategory": "社会影响",
     "date": "2022-10-03",
     "date_label": "2022年10月3日",
-    "title": "《Journal of Marketing》前主编 V. Kumar 等关于新兴技术与消费者技术压力的研究引用团队成果",
+    "title": "《Journal of Marketing》主编 V. Kumar 等关于新兴技术与消费者技术压力的研究引用团队成果",
     "role": "",
-    "detail": "2022年10月3日，V. Kumar 与合作者发表题为《Relating the dark side of new‐age technologies and customer technostress》的论文。该文探讨新兴技术带来的消费者技术压力及其对顾客参与的影响，并引用团队2022年发表的《The dark sides of AI》。V. Kumar 曾任《Journal of Marketing》主编，是美国市场营销协会会士、加拿大布鲁克大学古德曼商学院市场营销教授。",
+    "detail": "2022年10月3日，V. Kumar 与合作者发表题为《Relating the dark side of new‐age technologies and customer technostress》的论文。该文探讨新兴技术带来的消费者技术压力及其对顾客参与的影响，并引用团队2022年发表的《The dark sides of AI》。V. Kumar 是《Journal of Marketing》主编、美国市场营销协会会士、加拿大布鲁克大学古德曼商学院市场营销教授。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -10729,9 +10841,9 @@
     "subcategory": "社会影响",
     "date": "2022-03-05",
     "date_label": "2022年3月5日",
-    "title": "《Journal of the Academy of Marketing Science》前主编 Robert W. Palmatier 等关于数字技术、位置数据与消费者隐私的研究引用团队成果",
+    "title": "《Journal of the Academy of Marketing Science》主编 Robert W. Palmatier 等关于数字技术、位置数据与消费者隐私的研究引用团队成果",
     "role": "",
-    "detail": "2022年3月5日，Robert W. Palmatier 与合作者发表题为《Digital technologies: tensions in privacy and data》的论文。该文梳理企业使用数字技术获取数据所带来的隐私问题，并引用团队2015年发表的《Location information disclosure in location-based social network services: Privacy calculus, benefit structure, and gender differences》，以举例说明企业可通过地理信息系统、地理围栏和 GPS 获取消费者的位置数据。Robert W. Palmatier 曾任《Journal of the Academy of Marketing Science》主编及《Journal of Marketing》共同编辑，现任华盛顿大学福斯特商学院市场营销讲席教授。",
+    "detail": "2022年3月5日，Robert W. Palmatier 与合作者发表题为《Digital technologies: tensions in privacy and data》的论文。该文梳理企业使用数字技术获取数据所带来的隐私问题，并引用团队2015年发表的《Location information disclosure in location-based social network services: Privacy calculus, benefit structure, and gender differences》，以举例说明企业可通过地理信息系统、地理围栏和 GPS 获取消费者的位置数据。Robert W. Palmatier 是华盛顿大学福斯特商学院市场营销讲席教授、《Journal of the Academy of Marketing Science》主编及《Journal of Marketing》共同编辑。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -10770,7 +10882,7 @@
     "date_label": "2020年1月10日",
     "title": "芬兰科学与文学院院士 Juho Hamari 等关于游戏设计、利他动机与集体行动的研究引用团队成果",
     "role": "",
-    "detail": "2020年1月10日，Juho Hamari 与合作者在第53届夏威夷国际系统科学会议（HICSS 2020）上发表题为《How Game Features Give Rise to Altruism and Collective Action? Implications for Cultivating Cooperation by Gamification》的论文。该文考察游戏的合作功能如何通过利他动机促进集体行动，并借鉴团队2009年发表的《An Investigation into Contribution I-intention and We-intention in Open Web-based Encyclopedia: Roles of Joint Commitment and Mutual Agreement》中的题项，以测量玩家的集体意愿和群体目标。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授。",
+    "detail": "2020年1月10日，Juho Hamari 与合作者在第53届夏威夷国际系统科学会议（HICSS 2020）上发表题为《How Game Features Give Rise to Altruism and Collective Action? Implications for Cultivating Cooperation by Gamification》的论文。该文考察游戏的合作功能如何通过利他动机促进集体行动，并借鉴团队2009年发表的《An Investigation into Contribution I-intention and We-intention in Open Web-based Encyclopedia: Roles of Joint Commitment and Mutual Agreement》中的题项，以测量玩家的集体意愿和群体目标。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授、游戏化现实研究中心（Research Centre of Gameful Realities）主任，并领导该校游戏化研究组。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -10799,6 +10911,14 @@
       {
         "label": "院士名录",
         "url": "https://acadsci.fi/en/members-category/new-members-2025/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化现实研究中心主任",
+        "url": "https://researchportal.tuni.fi/en/persons/juho-hamari/"
+      },
+      {
+        "label": "坦佩雷大学 · 游戏化研究组负责人",
+        "url": "https://research.tuni.fi/gameful-realities/gamification-group/"
       }
     ],
     "cited_papers": [
