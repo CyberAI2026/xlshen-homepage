@@ -22,12 +22,12 @@
   {
     "id": "em-ai-cyberspace-governance-2026",
     "category": "research",
-    "subcategory": "期刊导言",
+    "subcategory": "期刊论文",
     "title": "Cyberspace governance in the AI era: A conceptual framework for governing AI and governing through AI",
     "date": "2026-12-04",
     "date_label": "2026年12月4日",
     "role": "第一作者",
-    "detail": "2026年12月4日，沈校亮与合作者撰写的专刊导言《Cyberspace governance in the AI era: A conceptual framework for governing AI and governing through AI》发表于《Electronic Markets》。文章提出人工智能时代的网络空间治理框架，讨论如何治理人工智能，以及如何运用人工智能治理网络空间。该刊由 Springer Nature 出版，关注数字平台与电子商务，收录于 SSCI。",
+    "detail": "论文《Cyberspace governance in the AI era: A conceptual framework for governing AI and governing through AI》发表于《Electronic Markets》。该文是沈校亮教授牵头组织的“人工智能时代的网络空间治理”专刊的导言。文章梳理了相关研究进展，从治理人工智能和运用人工智能开展治理两个方面提出网络空间治理的概念框架，并讨论后续研究方向。该刊由 Springer Nature 出版，关注数字平台与电子商务，收录于 SSCI。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -36,6 +36,10 @@
       {
         "label": "期刊简介",
         "url": "https://link.springer.com/journal/12525"
+      },
+      {
+        "label": "Springer Nature · 专刊专题页",
+        "url": "https://link.springer.com/collections/bhghgahhif"
       }
     ]
   },
