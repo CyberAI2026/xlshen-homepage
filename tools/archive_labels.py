@@ -20,9 +20,11 @@ TAG_GROUPS = {
     '课程实验': set(),
     '教学资源': {'课程建设', '教材出版'},
     '社会影响': set(),
+    '专家引用': set(),
     '著作与其他成果': {'学术专著', '书籍章节', '学位论文', '研究工具'},
 }
 TAGS = {kind: label for label, kinds in TAG_GROUPS.items() for kind in kinds | {label}}
+RESEARCH_CITATION_TYPES = {'社会影响', '专家引用'}
 
 
 def tag_link(label, page, css_class):

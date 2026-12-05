@@ -3,6 +3,7 @@ from collections import Counter, defaultdict
 from html import escape
 import re
 
+from archive_labels import RESEARCH_CITATION_TYPES
 from build_facts import load_records, source_links
 
 
@@ -129,14 +130,15 @@ def build_research(site):
                 + '\n'.join(group_records(groups, heading_id=None, list_class='records sourced'))
                 + '<p><a href="honors.html">查看荣誉与获奖</a></p>\n')
 
-    impact_records = []
+    citation_records = {kind: [] for kind in RESEARCH_CITATION_TYPES}
     measure_records = []
     for row in by_id.values():
-        if row['category'] != 'research' or row['subcategory'] != '社会影响':
+        kind = row['subcategory']
+        if row['category'] != 'research' or kind not in citation_records:
             continue
         rid = row['id']
         sources = source_links(row['sources'], css_class='source')
-        is_measure = any(APA_TEST_DOI.fullmatch(src['url']) for src in row['sources'])
+        is_measure = kind == '社会影响' and any(APA_TEST_DOI.fullmatch(src['url']) for src in row['sources'])
         paper_links = ''
         if is_measure:
             paper_links = ''.join(
@@ -147,7 +149,7 @@ def build_research(site):
                  f'<a class="award-title" href="facts.html#record-{rid}">{escape(row["title"])}</a>'
                  f'<p>{escape(row["detail"])}</p>{sources} '
                  f'<a class="source" href="news.html#{rid}">查看新闻动态</a>{paper_links}</li>')
-        (measure_records if is_measure else impact_records).append((row['date'], entry))
+        (measure_records if is_measure else citation_records[kind]).append((row['date'], entry))
 
     def render_yearly_records(section, records):
         return (section.split('</h2>', 1)[0] + '</h2>\n'
@@ -157,7 +159,9 @@ def build_research(site):
     source = replace_section(source, 'academic-records', projects)
     source = replace_section(source, 'research-awards', awards)
     source = replace_section(source, 'research-communication',
-                             lambda section: render_yearly_records(section, impact_records))
+                             lambda section: render_yearly_records(section, citation_records['社会影响']))
+    source = replace_section(source, 'expert-citations',
+                             lambda section: render_yearly_records(section, citation_records['专家引用']))
     source = replace_section(source, 'research-measures',
                              lambda section: render_yearly_records(section, measure_records))
     path.write_text(source, encoding='utf-8')

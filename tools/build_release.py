@@ -9,7 +9,7 @@ import re
 import stat
 import zipfile
 
-from archive_labels import TAGS, tag_link
+from archive_labels import RESEARCH_CITATION_TYPES, TAGS, tag_link
 from build_conference_bibliography import build_conference_bibliography
 from build_facts import build_facts, load_records
 from build_links import set_link_targets
@@ -88,13 +88,13 @@ def validate_archive(site):
                 raise ValueError(f'Place historical news under 2020及以前: {rid}')
         if row['category'] == 'research' and row['subcategory'] == '研究项目':
             check_research_links(research, news, 'project', rid)
-        if row['category'] == 'research' and row['subcategory'] == '社会影响':
+        if row['category'] == 'research' and row['subcategory'] in RESEARCH_CITATION_TYPES:
             if f'href="news.html#{rid}"' not in research.get(f'research-{rid}', ''):
-                raise ValueError(f'Missing social impact entry in Research: {rid}')
+                raise ValueError(f'Missing {label} entry in Research: {rid}')
             for paper_id in row.get('cited_papers', ()):
                 if (f'paper-{paper_id}' not in research
                         or f'href="research.html#research-{rid}"' not in news.get(paper_id, '')):
-                    raise ValueError(f'Missing social impact link in paper news: {rid} / {paper_id}')
+                    raise ValueError(f'Missing {label} link in paper news: {rid} / {paper_id}')
         if row['subcategory'] not in PAPER_TYPES:
             continue
         check_research_links(research, news, 'paper', rid)
