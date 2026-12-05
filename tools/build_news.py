@@ -3,7 +3,7 @@ from collections import defaultdict
 from html import escape, unescape
 import re
 
-from archive_labels import TAGS, tag_link
+from archive_labels import RESEARCH_CITATION_TYPES, TAGS, tag_link
 from build_facts import CATEGORIES, load_records, source_links
 from competition_awards import award_alias_markup, grouped_awards
 from conference_schedule import CONFERENCE_TYPES, conference_lead, load_conference_events, news_date_html
@@ -80,8 +80,8 @@ def render_record(row, paper, event, *, archive_year):
             title, detail = conference_copy(row, unescape(venue[1]), event)
     target = f'facts.html#record-{rid}'
     related = ''
-    impact = category == 'research' and kind == '社会影响'
-    if impact:
+    linked_research = category == 'research' and kind in RESEARCH_CITATION_TYPES
+    if linked_research:
         target = f'research.html#research-{rid}'
         related = source_links(row['sources'], css_class='source')
     elif paper:
@@ -96,8 +96,8 @@ def render_record(row, paper, event, *, archive_year):
     if certificates:
         related = ' '.join(filter(None, [related, source_links(certificates, css_class='source')]))
     links = f'<p class="source-address">{related}</p>' if related else ''
-    generated = ' data-generated-impact' if impact else ''
-    displayed_date = (row['date_label'] if impact else None) or date.replace('-', '.')
+    generated = ' data-generated-impact' if linked_research else ''
+    displayed_date = (row['date_label'] if linked_research else None) or date.replace('-', '.')
     return (
         f'<li id="{rid}" data-category="{category}" data-year="{archive_year}"{generated}>'
         f'<div><time datetime="{date}">{escape(displayed_date)}</time>'
@@ -131,11 +131,11 @@ def build_news(site, papers):
     start = source.index(section_opening) if section_opening in source else end
     updated = source[:start] + section + source[end:]
     by_id = {row['id']: row for row in records}
-    impacts = sorted((row for row in records if row['category'] == 'research'
-                      and row['subcategory'] == '社会影响'),
-                     key=lambda row: row['date'], reverse=True)
+    citations = sorted((row for row in records if row['category'] == 'research'
+                        and row['subcategory'] in RESEARCH_CITATION_TYPES),
+                       key=lambda row: row['date'], reverse=True)
     existing_ids = {entry[1] for entry in ENTRY.finditer(updated)}
-    updated = merge_impact_news(updated, (row for row in impacts if row['id'] not in existing_ids))
+    updated = merge_impact_news(updated, (row for row in citations if row['id'] not in existing_ids))
     years = re.findall(r'<section\b[^>]*data-news-year="([^"\s]+)"[^>]*>\s*<h2>([^<]+)</h2>', updated)
     year_options = ['<option value="all">全部年份</option>']
     for year, heading in years:
@@ -149,7 +149,7 @@ def build_news(site, papers):
                    if row['category'] == 'research' and row['subcategory'] == '研究项目'}
     updated = link_projects(updated, project_ids)
     updated = format_entries(updated, by_id, events, include_certificates=True)
-    updated = link_impact_news(updated, impacts)
+    updated = link_impact_news(updated, citations)
     updated = merge_competition_news(updated, grouped_awards(by_id))
     updated = sort_year_entries(updated)
     path.write_text(updated, encoding='utf-8')

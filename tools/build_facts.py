@@ -5,7 +5,7 @@ from pathlib import Path, PurePosixPath
 import re
 from urllib.parse import urlsplit
 
-from archive_labels import TAGS, tag_link
+from archive_labels import RESEARCH_CITATION_TYPES, TAGS, tag_link
 
 
 CATEGORIES = {
@@ -63,16 +63,16 @@ def load_records(site):
                 raise ValueError(f"Invalid evidence link: {rid}")
         if 'cited_papers' in row:
             papers = row['cited_papers']
-            if (row['category'] != 'research' or row['subcategory'] != '社会影响'
+            if (row['category'] != 'research' or row['subcategory'] not in RESEARCH_CITATION_TYPES
                     or not isinstance(papers, list) or not papers
                     or any(not isinstance(paper, str) for paper in papers)
                     or len(set(papers)) != len(papers) or rid in papers
                     or not re.fullmatch(r'\d{4}(?:-\d{2}(?:-\d{2})?)?', row['date'] or '')
                     or not row['sources']):
-                raise ValueError(f'Invalid social impact citation: {rid}')
+                raise ValueError(f'Invalid linked research citation: {rid}')
     for row in records:
         if set(row.get('cited_papers', ())) - seen:
-            raise ValueError(f'Unknown cited paper in social impact record: {row["id"]}')
+            raise ValueError(f'Unknown cited paper in research record: {row["id"]}')
     return records
 
 
