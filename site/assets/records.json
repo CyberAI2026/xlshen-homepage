@@ -6739,6 +6739,33 @@
     ]
   },
   {
+    "id": "impact-orecord-fake-news-reporting-2025",
+    "category": "research",
+    "subcategory": "社会影响",
+    "date": "2025-04-03",
+    "date_label": "2025年4月3日",
+    "title": "ORecord 报道团队关于虚假新闻举报动机的研究",
+    "role": "",
+    "detail": "2025年4月3日，ORecord 报道了团队发表于 Information Research 的论文《Motivational duality and fake news reporting behavior: a polynomial regression with response surface analysis》。报道介绍了团队如何运用多项式回归与响应面分析，考察两类道德动机的强度及其一致性与虚假新闻举报行为的关系。",
+    "sources": [
+      {
+        "label": "ORecord · 报道原文",
+        "url": "https://orecord.org.cn/news/paper-1582921357"
+      },
+      {
+        "label": "出版原文 · DOI",
+        "url": "https://doi.org/10.47989/ir30iconf47596"
+      },
+      {
+        "label": "查看论文条目",
+        "url": "research.html#paper-paper-reporting-2025"
+      }
+    ],
+    "cited_papers": [
+      "paper-reporting-2025"
+    ]
+  },
+  {
     "id": "newsrx-service-chatbot-empathy-2024",
     "category": "research",
     "subcategory": "社会影响",
