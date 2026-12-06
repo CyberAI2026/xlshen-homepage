@@ -24,7 +24,7 @@
     const requested = params.get('category');
     category = filters.some(button => button.dataset.filter === requested) ? requested : 'all';
     const requestedTag = params.get('tag');
-    const tagAliases = {'榜单发布':'学术荣誉', '证书日期':'学术荣誉', '知识产权':'专利软著', '研究传播':'社会影响', '科学传播':'社会影响'};
+    const tagAliases = {'榜单发布':'学术荣誉', '证书日期':'学术荣誉', '知识产权':'专利软著', '研究传播':'社会影响', '科学传播':'社会影响', '期刊工作':'期刊服务'};
     const canonical = tagAliases[requestedTag] || requestedTag;
     tag = availableTags.has(canonical) ? canonical : '';
     if (input) input.value = params.get('q') || '';
@@ -84,7 +84,7 @@
   tagLinks.filter(Boolean).forEach(link => link.addEventListener('click', event => {
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    category = 'all';
+    category = new URL(link.href).searchParams.get('category') || 'all';
     tag = link.dataset.archiveTag;
     if (years) years.value = 'all';
     if (input) input.value = '';

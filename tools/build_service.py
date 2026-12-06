@@ -1,6 +1,7 @@
 """Group public service records by the work performed."""
 from collections import defaultdict
 from html import escape
+from urllib.parse import urlencode
 
 from build_facts import load_records, source_links
 from build_research import group_records
@@ -16,28 +17,15 @@ SECTIONS = (
 )
 
 RECORD_SECTIONS = {
-    '期刊工作': 'editorial-work',
+    '期刊服务': 'editorial-work',
     '会议服务': 'conference-organization',
-    '学术服务': 'conference-organization',
-    '学术会议': 'conference-organization',
+    'MEM项目': 'mem-program',
     '社会服务': 'campus-service',
     '青年教职工交流': 'campus-service',
     '校园志愿服务': 'campus-service',
     '学术交流': 'activity-exchange',
     '学术讲座': 'activity-exchange',
     '活动交流': 'activity-exchange',
-}
-
-MEM_RECORDS = {
-    'whu-mem-open-day-2026',
-    'mem-offline-admissions-briefing-2026',
-    'mem-welcome-2026',
-    'mem-national-presentation-2026',
-    'mem-xian-alumni-2026',
-    'mem-alumni-advisors-2026',
-    'fact-9d6e7dbd36d1e4',
-    'whu-mem-committee-2025',
-    'sim-mem-director-2024',
 }
 
 # The projects also appear in the research catalog under their original IDs.
@@ -52,9 +40,7 @@ SECTION_OVERRIDES = {
     'ami-university-journal-seminar-2026': 'editorial-work',
     'early-emerald-associate-editor-2020': 'editorial-work',
     'early-emerald-reviewer-2019': 'editorial-work',
-    'china-intelligence-annual-conference-2025': 'conference-organization',
     'early-surrey-cooperation-platform': 'campus-service',
-    **dict.fromkeys(MEM_RECORDS, 'mem-program'),
     **dict.fromkeys(COMMISSIONED_PROJECTS, 'public-industry-service'),
 }
 
@@ -90,7 +76,11 @@ def build_service(site):
             continue
         nav.append(f'  <a class="button secondary" href="#{section}" target="_self">{title}</a>')
         records = ''.join(group_records(sections[section], heading_id=None, list_class='records sourced'))
-        blocks.append(f'<section class="block" id="{section}"><h2>{title}</h2>\n{records}</section>')
+        news_link = ''
+        if section == 'mem-program':
+            filters = urlencode({'category': 'service', 'tag': 'MEM项目'})
+            news_link = f'<a class="category-entry" href="news.html?{escape(filters)}">查看MEM项目动态 →</a>\n'
+        blocks.append(f'<section class="block" id="{section}"><h2>{title}</h2>\n{news_link}{records}</section>')
     nav.append('  <a class="button secondary" href="news.html?category=service">服务动态</a>')
     nav.append('</nav>')
 

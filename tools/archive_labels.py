@@ -5,9 +5,11 @@ from urllib.parse import urlencode
 
 
 TAG_GROUPS = {
-    '学术论文': {'期刊论文', '期刊录用', '会议论文', '会议报告', '会议海报'},
-    '期刊工作': {'期刊导言'},
-    '社会服务': {'会议服务', '学术服务', '校园志愿服务'},
+    '学术论文': {'期刊论文', '期刊录用', '期刊导言', '会议论文', '会议报告', '会议海报'},
+    '期刊服务': set(),
+    '会议服务': set(),
+    'MEM项目': set(),
+    '社会服务': {'校园志愿服务'},
     '活动交流': {'学术交流', '学术讲座', '学术会议', '青年教职工交流', '会议预告'},
     '研究项目': {'教学改革', '项目获批'},
     '教学荣誉': {'教学获奖'},
@@ -25,9 +27,13 @@ TAG_GROUPS = {
 }
 TAGS = {kind: label for label, kinds in TAG_GROUPS.items() for kind in kinds | {label}}
 RESEARCH_CITATION_TYPES = {'社会影响', '专家引用'}
+SERVICE_TAGS = {'期刊服务', '会议服务', 'MEM项目'}
 
 
 def tag_link(label, page, css_class):
-    href = page + '?' + urlencode({'tag': label})
+    filters = {'tag': label}
+    if label in SERVICE_TAGS:
+        filters['category'] = 'service'
+    href = page + '?' + urlencode(filters)
     return (f'<a class="{css_class}" data-archive-tag="{escape(label)}" '
             f'href="{escape(href)}">{escape(label)}</a>')

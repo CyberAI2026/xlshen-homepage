@@ -344,7 +344,7 @@
   {
     "id": "whu-mem-open-day-2026",
     "category": "service",
-    "subcategory": "社会服务",
+    "subcategory": "MEM项目",
     "date": "2026-09-19",
     "date_label": "2026年9月19日",
     "title": "在武汉大学工程管理硕士（MEM）校园开放日介绍MEM项目及招生政策",
@@ -407,12 +407,12 @@
       }
     ],
     "date_label": "2026年9月5日",
-    "subcategory": "社会服务"
+    "subcategory": "MEM项目"
   },
   {
     "id": "mem-welcome-2026",
     "category": "service",
-    "subcategory": "社会服务",
+    "subcategory": "MEM项目",
     "date": "2026-09-02",
     "date_label": "2026年9月2日",
     "title": "在武汉大学2026级MEM新生迎新大会上解读培养方案",
@@ -427,8 +427,8 @@
   },
   {
     "id": "mem-class-two-mentor-2026",
-    "category": "teaching",
-    "subcategory": "研究生培养",
+    "category": "service",
+    "subcategory": "MEM项目",
     "title": "受聘担任武汉大学国家卓越工程师学院2026级工程管理二班班主任",
     "detail": "武汉大学国家卓越工程师学院聘请沈校亮担任2026级工程管理二班班主任，聘期为2026年9月至2027年8月。",
     "role": "班主任",
@@ -469,7 +469,7 @@
   {
     "id": "mem-national-presentation-2026",
     "category": "service",
-    "subcategory": "社会服务",
+    "subcategory": "MEM项目",
     "date": "2026-07-04",
     "date_label": "2026年7月4日",
     "title": "在高校MEM项目全国宣传会上介绍武汉大学MEM项目",
@@ -501,7 +501,7 @@
   {
     "id": "mem-xian-alumni-2026",
     "category": "service",
-    "subcategory": "社会服务",
+    "subcategory": "MEM项目",
     "date": "2026-07-02",
     "date_label": "2026年7月2日",
     "title": "赴武汉大学西安校友会交流MEM人才培养",
@@ -517,7 +517,7 @@
   {
     "id": "dim-jcr-2026",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "date": "2026-06-26",
     "date_label": "2026年6月26日",
     "title": "《Data and Information Management》首次获得期刊影响因子",
@@ -617,7 +617,7 @@
   {
     "id": "dim-citescore-2025",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "date": "2026-06-06",
     "date_label": "2026年6月6日",
     "title": "《Data and Information Management》2025年CiteScore升至11.1",
@@ -633,7 +633,7 @@
   {
     "id": "ruc-press-center-visit-2026",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "date": "2026-06-01",
     "date_label": "2026年6月1日",
     "title": "赴中国人民大学书报资料中心开展专项调研",
@@ -697,7 +697,7 @@
   {
     "id": "mem-alumni-advisors-2026",
     "category": "service",
-    "subcategory": "社会服务",
+    "subcategory": "MEM项目",
     "date": "2026-05-18",
     "date_label": "2026年5月18日",
     "title": "出席武汉大学MEM“薪火引航”校友班主任聘任仪式",
@@ -786,7 +786,7 @@
   {
     "id": "irm-forum-2026",
     "category": "service",
-    "subcategory": "学术会议",
+    "subcategory": "会议服务",
     "date": "2026-04-24",
     "date_label": "2026年4月24日至26日",
     "title": "参与主持第二十三届中国信息资源管理论坛分论坛",
@@ -1075,7 +1075,7 @@
   {
     "id": "fact-451d83b44bd7bd",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "date": "2025-10-22",
     "date_label": "2025年10月22日",
     "title": "《Data and Information Management》被科睿唯安新兴来源引文索引（ESCI）收录",
@@ -1243,7 +1243,7 @@
   {
     "id": "china-intelligence-annual-conference-2025",
     "category": "service",
-    "subcategory": "活动交流",
+    "subcategory": "会议服务",
     "date": "2025-07-11",
     "date_label": "2025年7月11日至14日",
     "title": "担任2025年中国情报学年会「智能情报与智慧服务」分会主持人",
@@ -1270,12 +1270,12 @@
       }
     ],
     "date_label": "2025年7月11日",
-    "subcategory": "期刊工作"
+    "subcategory": "期刊服务"
   },
   {
     "id": "dim-fms-2025",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "title": "《Data and Information Management》入选 2025 年 FMS 高质量期刊推荐列表",
     "date": "2025-07-07",
     "date_label": "2025年7月7日",
@@ -1385,7 +1385,7 @@
     "title": "担任武汉大学工程管理项目中心副主任",
     "detail": "沈校亮自武汉大学工程管理项目中心成立之日（2025年3月26日）起担任中心副主任。",
     "date": "2025-03-26",
-    "subcategory": "社会服务",
+    "subcategory": "MEM项目",
     "category": "service",
     "role": "副主任",
     "sources": [
@@ -1437,7 +1437,7 @@
     "title": "武汉大学工程管理专业学位研究生教育指导委员会成立",
     "detail": "沈校亮自武汉大学工程管理专业学位研究生教育指导委员会成立之日（2025年3月20日）起担任副主任委员。武汉大学于2025年3月21日颁发聘书，聘期为2025年3月至2030年3月。",
     "date": "2025-03-20",
-    "subcategory": "社会服务",
+    "subcategory": "MEM项目",
     "category": "service",
     "role": "副主任委员",
     "sources": [
@@ -1469,7 +1469,7 @@
     "date": "2025-01",
     "date_label": "2025年1月",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "title": "获《图书情报知识》2024年度优秀审稿专家称号",
     "detail": "《图书情报知识》编辑部于2025年1月授予沈校亮“2024年度优秀审稿专家”称号。",
     "sources": [
@@ -1762,7 +1762,7 @@
   {
     "id": "fact-f2e2975b086a6e",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "date": "2024-09-17",
     "date_label": "2024年9月17日",
     "title": "《Annual Review of Information Science and Technology》编委",
@@ -1780,7 +1780,7 @@
     "title": "接任武汉大学信息管理学院 MEM 项目主任",
     "detail": "2024年9月4日起，沈校亮担任武汉大学信息管理学院工程管理硕士（MEM）项目主任。",
     "date": "2024-09-04",
-    "subcategory": "社会服务",
+    "subcategory": "MEM项目",
     "category": "service",
     "role": "项目主任",
     "sources": [],
@@ -1989,7 +1989,7 @@
   {
     "id": "fact-cbb3eed6e5261a",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "date": "2024-04-11",
     "date_label": "2024年4月11日",
     "title": "《Data and Information Management》执行主编",
@@ -2289,7 +2289,7 @@
   {
     "id": "fact-f940052784fc08",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "date": "2026",
     "date_label": "2026年出版",
     "title": "《Electronic Markets》专刊“Cyberspace Governance in the AI Era”",
@@ -2305,7 +2305,7 @@
   {
     "id": "fact-c1c923f8e63597",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "date": "2024",
     "date_label": "2024年出版",
     "title": "《Internet Research》专刊“Opportunities and Challenges in the Metaverse”",
@@ -2353,7 +2353,7 @@
   {
     "id": "fact-52533e55ee9972",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "date": "2026",
     "date_label": "2026年出版",
     "title": "《Information Processing & Management》专刊“Understanding Human Behaviors Through Large Language Models”",
@@ -2665,7 +2665,7 @@
   {
     "id": "fact-d7e1dd71e060fe",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "date": "2023-09",
     "date_label": "2023年出版",
     "title": "《Data and Information Management》专刊“Human-AI Interaction”",
@@ -3035,7 +3035,7 @@
   {
     "id": "fact-e4e2f945d1c956",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "date": "2022-03",
     "date_label": "2022年出版",
     "title": "《Electronic Markets》专刊“The Dark Sides of AI”",
@@ -3143,7 +3143,7 @@
   {
     "id": "internet-research-editor-2018",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "date": "2021",
     "date_label": "2021年起",
     "title": "《Internet Research》高级编辑",
@@ -3251,7 +3251,7 @@
   {
     "id": "fact-1108a01340fbf5",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "date": "2021",
     "date_label": "2021年",
     "title": "《Data and Information Management》执行副主编",
@@ -3312,7 +3312,7 @@
   {
     "id": "management-science-editor-2016",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "date": "2021-09",
     "date_label": "2016年至2021年",
     "title": "《管理科学》管理信息系统领域副主编",
@@ -3377,7 +3377,7 @@
   {
     "id": "fact-ad4d25ea22c9ce",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "date": "2020",
     "date_label": "2020年起",
     "title": "《Electronic Commerce Research》副主编",
@@ -3393,7 +3393,7 @@
   {
     "id": "ecr-social-networks-special-2020",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "date": "2020-03",
     "date_label": "2020年出版",
     "title": "《Electronic Commerce Research》专刊“Electronic Commerce in Social Networks”",
@@ -3413,7 +3413,7 @@
   {
     "id": "ipm-dark-information-behavior-special-2020",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "date": "2021",
     "date_label": "2021年出版",
     "title": "《Information Processing & Management》专刊“Dark Side of Online Information Behavior”",
@@ -3449,7 +3449,7 @@
   {
     "id": "lht-big-data-special-2018",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "date": "2018",
     "date_label": "2018年出版",
     "title": "《Library Hi Tech》专刊“Library Management and Innovation in the Big Data Era”",
@@ -3505,7 +3505,7 @@
   {
     "id": "early-em-dark-sides-cfp",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "title": "《Electronic Markets》专刊“The Dark Sides of AI”发布征稿",
     "date": "2020-09-22",
     "date_label": "2020.09.22",
@@ -3609,7 +3609,7 @@
   {
     "id": "early-amcis-ai-track-2020",
     "category": "service",
-    "subcategory": "学术服务",
+    "subcategory": "会议服务",
     "title": "担任 AMCIS 2020「人工智能的阴暗面」分会主席",
     "date": "2020-08-10",
     "date_label": "2020年8月10日至14日",
@@ -3633,7 +3633,7 @@
   {
     "id": "early-pacis-associate-editor-2020",
     "category": "service",
-    "subcategory": "学术服务",
+    "subcategory": "会议服务",
     "title": "担任 PACIS 2020「社交媒体与共享经济」分会副编辑",
     "date": "2020-06-20",
     "date_label": "2020年6月20日至24日",
@@ -3653,7 +3653,7 @@
   {
     "id": "early-icis-associate-editor-2020",
     "category": "service",
-    "subcategory": "学术服务",
+    "subcategory": "会议服务",
     "title": "担任 ICIS 2020「用户行为与用户参与」分会副编辑",
     "date": "2020-12-13",
     "date_label": "2020年12月13日至16日",
@@ -3914,7 +3914,7 @@
   {
     "id": "early-ecis-associate-editor-2019-2020",
     "category": "service",
-    "subcategory": "学术服务",
+    "subcategory": "会议服务",
     "title": "担任 ECIS 2019、2020「信息通信技术使用的社会与伦理影响」分会副编辑",
     "date": "2019",
     "date_label": "2019",
@@ -4143,7 +4143,7 @@
   {
     "id": "early-internet-research-associate-editor-2018",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "title": "任《Internet Research》副主编",
     "date": "2018",
     "date_label": "2018",
@@ -4368,7 +4368,7 @@
   {
     "id": "early-whiceb-emerging-issues-2017-2020",
     "category": "service",
-    "subcategory": "学术服务",
+    "subcategory": "会议服务",
     "title": "担任 WHICEB 2017—2020「电子商务新兴议题」分会主席",
     "date": "2017",
     "date_label": "2017",
@@ -4670,7 +4670,7 @@
   {
     "id": "early-management-science-associate-editor-2016",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "title": "任《管理科学》管理信息系统领域副主编",
     "date": "2016-10",
     "date_label": "2016年10月",
@@ -4686,7 +4686,7 @@
   {
     "id": "early-whiceb-track-2016",
     "category": "service",
-    "subcategory": "学术服务",
+    "subcategory": "会议服务",
     "title": "担任 WHICEB 2016「社交媒体与电子商务」分会主席",
     "date": "2016-05-27",
     "date_label": "2016年5月27日至29日",
@@ -4702,7 +4702,7 @@
   {
     "id": "early-pacis-associate-editor-2016",
     "category": "service",
-    "subcategory": "学术服务",
+    "subcategory": "会议服务",
     "title": "担任 PACIS 2016「信息通信技术使用的社会影响」分会副编辑",
     "date": "2016-06-27",
     "date_label": "2016年6月27日至7月1日",
@@ -5003,7 +5003,7 @@
   {
     "id": "early-icis-associate-editor-2015",
     "category": "service",
-    "subcategory": "学术服务",
+    "subcategory": "会议服务",
     "title": "担任 ICIS 2015「探索信息前沿」分会副编辑",
     "date": "2015-12-13",
     "date_label": "2015年12月13日至16日",
@@ -5209,7 +5209,7 @@
   {
     "id": "early-pacis-chair-2014",
     "category": "service",
-    "subcategory": "学术服务",
+    "subcategory": "会议服务",
     "title": "担任 PACIS 2014「社交媒体与电子商务」分会主席",
     "date": "2014-06-24",
     "date_label": "2014年6月24日至28日",
@@ -5425,7 +5425,7 @@
   {
     "id": "early-ecis-associate-editor-2013",
     "category": "service",
-    "subcategory": "学术服务",
+    "subcategory": "会议服务",
     "title": "担任 ECIS 2013「社交媒体与社会」分会副编辑",
     "date": "2013-06-05",
     "date_label": "2013年6月5日至8日",
@@ -5903,7 +5903,7 @@
   {
     "id": "ems-mobile-internet-management-workshop-2017",
     "category": "service",
-    "subcategory": "学术会议",
+    "subcategory": "会议服务",
     "title": "联合主办「移动互联网与中国管理创新」学术研讨会",
     "date": "2017-04-07",
     "date_label": "2017年4月7日至8日",
@@ -5971,7 +5971,7 @@
   {
     "id": "sim-dim-first-citescore-ei-2023",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "title": "《Data and Information Management》获首个 CiteScore 并被 EI Compendex 收录",
     "date": "2023-06-20",
     "date_label": "2023.06.20",
@@ -7031,7 +7031,7 @@
   {
     "id": "whiceb-2024-journal-publishing-workshop",
     "category": "service",
-    "subcategory": "期刊工作",
+    "subcategory": "期刊服务",
     "date": "2024-05-26",
     "date_label": "2024年5月26日",
     "title": "受邀参加 WHICEB 2024 期刊投稿工作坊",
