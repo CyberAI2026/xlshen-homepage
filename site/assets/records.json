@@ -811,7 +811,7 @@
     "sources": [
       {
         "url": "https://mp.weixin.qq.com/s/dzTOuLL8_eRcadKEcruPDg",
-        "label": "调研报道 · 微信公众号"
+        "label": "武汉大学信息管理学院期刊与学术交流中心 · 新闻报道"
       },
       {
         "url": "https://ci1st.library.sh.cn/CN/news/news223.shtml",
@@ -1116,11 +1116,15 @@
     "date": "2025-09-15",
     "date_label": "2025年9月15日",
     "role": "",
-    "detail": "竞赛项目“时迹”的相关软件《“时迹”：数智沉浸交互体验平台软件》（V1.0）完成计算机软件著作权登记。著作权人为武汉大学，登记号为2025SR1774349。",
+    "detail": "《“时迹”：数智沉浸交互体验平台软件》（V1.0）完成计算机软件著作权登记。著作权人为武汉大学，登记号为2025SR1774349。该软件基于贺超城、沈校亮共同指导的竞赛项目《时迹：AI赋能的AR四维时空折叠文旅平台》开发。该项目获第十五届三创赛常规赛全国总决赛一等奖、最佳创新奖、最佳创意奖。",
     "sources": [
       {
         "label": "软件著作权登记证书（PDF）",
         "url": "assets/shiji-software-copyright-2025.pdf"
+      },
+      {
+        "label": "三创赛全国总决赛获奖动态",
+        "url": "news.html#fact-ec293fd07ed681"
       }
     ]
   },
