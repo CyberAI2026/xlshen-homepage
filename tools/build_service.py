@@ -3,30 +3,21 @@ from collections import defaultdict
 from html import escape
 from urllib.parse import urlencode
 
+from archive_labels import TAGS
 from build_facts import load_records, source_links
 from build_research import group_records
 
 
 SECTIONS = (
-    ('editorial-work', '期刊建设与编审'),
-    ('conference-organization', '学术会议组织'),
-    ('campus-service', '协会与校内服务'),
-    ('mem-program', 'MEM项目建设'),
+    ('editorial-work', '期刊服务'),
+    ('conference-organization', '会议服务'),
+    ('mem-program', 'MEM项目'),
     ('public-industry-service', '政府与企业服务'),
+    ('campus-service', '协会与校内服务'),
     ('activity-exchange', '活动交流'),
 )
 
-RECORD_SECTIONS = {
-    '期刊服务': 'editorial-work',
-    '会议服务': 'conference-organization',
-    'MEM项目': 'mem-program',
-    '社会服务': 'campus-service',
-    '青年教职工交流': 'campus-service',
-    '校园志愿服务': 'campus-service',
-    '学术交流': 'activity-exchange',
-    '学术讲座': 'activity-exchange',
-    '活动交流': 'activity-exchange',
-}
+RECORD_SECTIONS = {title: section for section, title in SECTIONS}
 
 # The projects also appear in the research catalog under their original IDs.
 COMMISSIONED_PROJECTS = {
@@ -37,10 +28,8 @@ COMMISSIONED_PROJECTS = {
 }
 
 SECTION_OVERRIDES = {
-    'ami-university-journal-seminar-2026': 'editorial-work',
     'early-emerald-associate-editor-2020': 'editorial-work',
     'early-emerald-reviewer-2019': 'editorial-work',
-    'early-surrey-cooperation-platform': 'campus-service',
     **dict.fromkeys(COMMISSIONED_PROJECTS, 'public-industry-service'),
 }
 
@@ -66,7 +55,7 @@ def build_service(site):
         section = SECTION_OVERRIDES.get(rid)
         if (row['category'] != 'service' and not section) or rid in alternate_ids:
             continue
-        section = section or RECORD_SECTIONS.get(row['subcategory'], 'activity-exchange')
+        section = section or RECORD_SECTIONS.get(TAGS[row['subcategory']], 'activity-exchange')
         sections[section].append((row['date'] or '', service_entry(row)))
 
     nav = ['<nav id="academic-records" class="actions archive-jumps" aria-label="社会服务栏目快速跳转">']

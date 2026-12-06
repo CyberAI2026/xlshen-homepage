@@ -612,7 +612,7 @@
       }
     ],
     "date_label": "2026年6月12日",
-    "subcategory": "活动交流"
+    "subcategory": "政府与企业服务"
   },
   {
     "id": "dim-citescore-2025",
@@ -1450,7 +1450,7 @@
       }
     ],
     "date_label": "2025年3月23日",
-    "subcategory": "活动交流"
+    "subcategory": "期刊服务"
   },
   {
     "id": "whu-mem-committee-2025",
@@ -2855,7 +2855,7 @@
   {
     "id": "lis-doctoral-journal-salon-2022",
     "category": "service",
-    "subcategory": "活动交流",
+    "subcategory": "期刊服务",
     "date": "2022-07-12",
     "date_label": "2022年7月12日至13日",
     "title": "在武汉大学图书馆学情报学博士生论坛介绍期刊投审稿流程",
@@ -4678,7 +4678,7 @@
   {
     "id": "early-surrey-cooperation-platform",
     "category": "service",
-    "subcategory": "学术交流",
+    "subcategory": "协会与校内服务",
     "title": "任武汉大学–萨里大学国际合作创新平台中方负责人",
     "date": "2016",
     "date_label": "2016",
@@ -6031,7 +6031,7 @@
   {
     "id": "sim-dim-text-mining-seminar-2022",
     "category": "service",
-    "subcategory": "学术交流",
+    "subcategory": "期刊服务",
     "title": "主持 DIM 知识实体提取与文本挖掘线上研讨会",
     "date": "2022-06-16",
     "date_label": "2022.06.16",
@@ -6067,7 +6067,7 @@
   {
     "id": "sim-joi-editor-forum-2021",
     "category": "service",
-    "subcategory": "学术交流",
+    "subcategory": "期刊服务",
     "title": "主持国际期刊主编论坛首场专题分享",
     "date": "2021-12-23",
     "date_label": "2021.12.23",
