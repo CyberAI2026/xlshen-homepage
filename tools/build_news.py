@@ -5,7 +5,7 @@ import re
 
 from archive_labels import RESEARCH_CITATION_TYPES, TAGS, tag_link
 from build_facts import CATEGORIES, load_records, source_links
-from competition_awards import award_alias_markup, grouped_awards, order_source_links
+from competition_awards import award_alias_markup, grouped_awards, order_source_links, ordered_sources
 from conference_schedule import CONFERENCE_TYPES, conference_lead, load_conference_events, news_date_html
 
 
@@ -88,6 +88,9 @@ def render_record(row, paper, event, *, archive_year):
         related = f'<a class="source" href="research.html#paper-{rid}">查看科研论文列表</a>'
     elif category == 'research' and kind == '研究项目':
         related = f'<a class="source" href="research.html#project-{rid}">查看科研项目</a>'
+    elif kind == '竞赛指导':
+        related = source_links(ordered_sources(row['sources']), css_class='source')
+        related += f' <a class="source" href="teaching.html#award-{rid}">查看该项目奖项</a>'
     elif kind == '教学获奖' or (label == '学术荣誉'
                              and any(src['url'].startswith('assets/') for src in row['sources'])):
         related = source_links(row['sources'], css_class='source')

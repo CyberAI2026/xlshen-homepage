@@ -325,7 +325,7 @@
     "date": "2026-09-30",
     "date_label": "2026年9月30日",
     "role": "共同指导教师",
-    "detail": "沈校亮与王楠共同指导的“就想拿点小奖”团队凭借《低空经济视域下消费型无人机公众认知破局研究——以大疆为例》获第十六届全国大学生电子商务“创新、创意及创业”挑战赛湖北赛区商务大数据分析实战赛一等奖。沈校亮获湖北赛区优秀指导教师奖。",
+    "detail": "沈校亮与王楠共同指导的“就想拿点小奖”团队凭借《低空经济视域下消费型无人机公众认知破局研究——以大疆为例》获第十六届全国大学生电子商务“创新、创意及创业”挑战赛湖北赛区商务大数据分析实战赛一等奖。",
     "sources": [
       {
         "url": "https://sim.whu.edu.cn/info/1748/116202.htm",
@@ -334,7 +334,19 @@
       {
         "label": "湖北赛区一等奖获奖证书",
         "url": "assets/sanchuang-data-hubei-first-2026.jpg"
-      },
+      }
+    ]
+  },
+  {
+    "id": "sanchuang-hubei-data-instructor-2026",
+    "category": "teaching",
+    "subcategory": "竞赛指导",
+    "title": "指导“就想拿点小奖”团队参赛，沈校亮获第十六届三创赛商务大数据分析实战赛湖北赛区优秀指导教师奖",
+    "date": "2026-07-01",
+    "date_label": "2026年7月1日",
+    "role": "指导教师",
+    "detail": "沈校亮获第十六届全国大学生电子商务“创新、创意及创业”挑战赛商务大数据分析实战赛湖北赛区优秀指导教师奖，证书落款为2026年7月1日。沈校亮与王楠共同指导的“就想拿点小奖”团队凭借《低空经济视域下消费型无人机公众认知破局研究——以大疆为例》获湖北赛区一等奖。",
+    "sources": [
       {
         "label": "湖北赛区优秀指导教师奖获奖证书",
         "url": "assets/sanchuang-data-hubei-instructor-2026.jpg"
@@ -1384,10 +1396,6 @@
       {
         "label": "湖北赛区最佳指导教师奖获奖证书",
         "url": "assets/sanchuang-shiji-hubei-instructor-2025.jpg"
-      },
-      {
-        "label": "湖北赛区特等奖获奖证书",
-        "url": "assets/sanchuang-shiji-hubei-2025.webp"
       }
     ],
     "role": "最佳指导教师"
@@ -1404,10 +1412,6 @@
       {
         "label": "湖北赛区优秀指导教师奖获奖证书",
         "url": "assets/sanchuang-byd-hubei-instructor-2025.jpg"
-      },
-      {
-        "label": "湖北赛区一等奖获奖证书",
-        "url": "assets/sanchuang-byd-hubei-2025.webp"
       }
     ],
     "role": "优秀指导教师"
@@ -7405,7 +7409,7 @@
     "subcategory": "专家引用",
     "date": "2024-09",
     "date_label": "2024年9月",
-    "title": "澳大利亚社会科学院院士、MIS Quarterly 原主编 Andrew Burton-Jones 等关于数字颠覆的研究引用团队成果",
+    "title": "MIS Quarterly 主编 Andrew Burton-Jones 等关于数字颠覆的研究引用团队成果",
     "role": "",
     "detail": "2024年9月，Andrew Burton-Jones 与合作者发表了题为《A configurational theory of digital disruption》的论文。该文从组态视角解释数字颠覆如何发生，并引用团队2021年发表的《Calculus interdependency, personality contingency, and causal asymmetry: Toward a configurational privacy calculus model of information disclosure》，以说明信息披露研究如何依据隐私权衡等既有理论选取组态分析条件。Andrew Burton-Jones 是澳大利亚社会科学院院士、昆士兰大学教授、国际信息系统协会第30任主席，曾任 MIS Quarterly 主编（2021–2023年）。",
     "sources": [
@@ -7836,7 +7840,7 @@
     "subcategory": "专家引用",
     "date": "2020-07",
     "date_label": "2020年7月",
-    "title": "Information Systems Research 原主编 Izak Benbasat 与 MIS Quarterly 原主编 Andrew Burton-Jones 等关于社会化商务网络的研究引用团队成果",
+    "title": "Information Systems Research 主编 Izak Benbasat 与 MIS Quarterly 主编 Andrew Burton-Jones 等关于社会化商务网络的研究引用团队成果",
     "role": "",
     "detail": "2020年7月，Izak Benbasat、Andrew Burton-Jones 与合作者发表了题为《A network-based conceptualization of social commerce and social commerce value》的论文。该文从网络关系出发分析消费者与商家如何通过社会化商务创造价值，并在回顾社会化商务领域的实证研究时引用团队2015年发表的《Consumers' decisions in social commerce context: An empirical investigation》。Izak Benbasat 是加拿大皇家学会社会科学院院士，曾任 Information Systems Research 主编，获加拿大勋章成员荣誉、国际信息系统协会终身成就奖（LEO Award）。Andrew Burton-Jones 是澳大利亚社会科学院院士、国际信息系统协会第30任主席，曾任 MIS Quarterly 主编（2021–2023年）。",
     "sources": [
@@ -8059,7 +8063,7 @@
     "subcategory": "专家引用",
     "date": "2021-12",
     "date_label": "2021年12月",
-    "title": "国际信息系统协会第25任主席 Alan R. Dennis 等关于信息安全决策中从众行为的研究引用团队成果",
+    "title": "国际信息系统协会第25任主席 Alan R. Dennis 等关于信息安全决策中从众行为的研究引用两项团队成果",
     "role": "",
     "detail": "2021年12月，Alan R. Dennis 与合作者发表了题为《Herd behavior in information security decision-making》的论文。该文研究个人在面对网络安全威胁时如何权衡自身判断和他人的技术选择，并引用了团队2014年发表的会议论文《Understanding Information Adoption in Online Review Communities: The Role of Herd Factors》和2016年发表的期刊论文《Herd behavior in consumers' adoption of online reviews》。\n\nAlan R. Dennis 是印第安纳大学凯利商学院 John T. Chambers 讲席教授、国际信息系统协会第25任主席、会士和 LEO 终身成就奖得主，曾任 MIS Quarterly 高级编辑，也是 MIS Quarterly Executive 的创刊出版人。",
     "sources": [
@@ -8483,7 +8487,7 @@
     "subcategory": "专家引用",
     "date": "2019-03",
     "date_label": "2019年3月",
-    "title": "MIS Quarterly 原主编 Detmar Straub 等关于在线知识社区持续贡献的研究引用团队成果",
+    "title": "MIS Quarterly 主编 Detmar Straub 等关于在线知识社区持续贡献的研究引用团队成果",
     "role": "",
     "detail": "2019年3月，Detmar Straub 与合作者发表了题为《Why do participants continue to contribute? Evaluation of usefulness voting and commenting motivational affordances within an online knowledge community》的论文。该文研究在线知识社区如何通过投票和评论鼓励用户持续贡献，分析用户收到赞同票、反对票和评论后的参与行为，并引用了团队2015年发表的《Consumers' decisions in social commerce context: An empirical investigation》。\n\nDetmar Straub 曾任 MIS Quarterly 主编（2008–2012年），获国际信息系统协会 LEO 终身成就奖。",
     "sources": [
@@ -8604,7 +8608,7 @@
     "subcategory": "专家引用",
     "date": "2021-02",
     "date_label": "2021年2月",
-    "title": "Information Systems Journal 主编 Robert M. Davison 等关于社会化商务中模仿购买的研究引用团队成果",
+    "title": "Information Systems Journal 主编 Robert M. Davison 等关于社会化商务中模仿购买的研究引用两项团队成果",
     "role": "",
     "detail": "2021年2月，Robert M. Davison 与合作者发表了题为《The impact of imitation on Chinese social commerce buyers' purchase behavior: The moderating role of uncertainty》的论文。该文研究不确定性如何影响社会化商务中消费者的模仿购买行为，并引用了团队2016年发表的《Herd behavior in consumers' adoption of online reviews》，以说明买家如何参考他人的行为采纳在线评论，进而提出模仿会增强购买意愿的假设。该文还引用了团队2019年发表的《Understanding the Role of Technology Attractiveness in Promoting Social Commerce Engagement: Moderating Effect of Personal Interest》。\n\nRobert M. Davison 是 Information Systems Journal 主编、国际信息系统协会会士。",
     "sources": [
@@ -9630,7 +9634,7 @@
     "subcategory": "专家引用",
     "date": "2023-06",
     "date_label": "2023年6月",
-    "title": "香港工程院院士郑大昭等关于游戏内合作知识与玩家忠诚的研究引用团队成果",
+    "title": "香港工程院院士郑大昭等关于游戏内合作知识与玩家忠诚的研究引用四项团队成果",
     "role": "",
     "detail": "2023年6月，郑大昭（T.C. Edwin Cheng）与合作者发表了题为《Cooperate to play: How in-game cooperation knowledge impacts online gamer loyalty》的论文。该文探讨熟悉游戏内合作方式如何影响玩家的团队参与、社区认同与忠诚，并引用团队2015年发表的《Promoting Sales of Online Games through Customer Engagement》，以说明网络游戏是一种广泛使用的线上场景。该文也引用了团队2013年发表的《Perceived critical mass and collective intention in social media-supported small group communication》、2011年发表的《How Social Influence Affects We-Intention to Use Instant Messaging: The Moderating Effect of Usage Experience》、2014年发表的《Exploring online social behavior in crowdsourcing communities: A relationship management perspective》。郑大昭是香港工程院院士、香港理工大学管理学讲座教授，曾获裘槎优秀科研者奖。",
     "sources": [
@@ -9727,7 +9731,7 @@
     "subcategory": "专家引用",
     "date": "2023-11-24",
     "date_label": "2023年11月24日",
-    "title": "香港工程院院士郑大昭等关于游戏设计与持续使用的研究引用团队成果",
+    "title": "香港工程院院士郑大昭等关于游戏设计与持续使用的研究引用三项团队成果",
     "role": "",
     "detail": "2023年11月24日，郑大昭（T.C. Edwin Cheng）与合作者发表了题为《Creatability, achievability, and immersibility: New game design elements that increase online game usage》的论文。该文基于自我决定理论，考察支持玩家创作、达成目标和沉浸体验的游戏设计如何影响持续使用，并引用团队2015年发表的《Promoting Sales of Online Games through Customer Engagement》，以说明化身和道具的个性化设计如何提高玩家参与度。该文还引用团队2020年发表的《When digitalized customers meet digitalized services: A digitalized social cognitive perspective of omnichannel service usage》，以说明持续使用如何形成习惯并促进重复使用。该文也参考了这项全渠道服务研究和团队2021年发表的《Understanding how firm attributes affect voice in brand community》，以呈现量表的效度检验结果。郑大昭是香港工程院院士、香港理工大学管理学讲座教授，曾获裘槎优秀科研者奖。",
     "sources": [
@@ -9823,7 +9827,7 @@
     "subcategory": "专家引用",
     "date": "2022-10",
     "date_label": "2022年10月",
-    "title": "香港工程院院士郑大昭等关于目标接近程度与网络游戏使用的研究引用团队成果",
+    "title": "香港工程院院士郑大昭等关于目标接近程度与网络游戏使用的研究引用两项团队成果",
     "role": "",
     "detail": "2022年10月，郑大昭（T.C. Edwin Cheng）与合作者发表了题为《Drawing goals nearer: Using the goal-gradient perspective to increase online game usage》的论文。该文从目标梯度视角探讨游戏中的目标何时显得足够接近，以及这如何影响玩家继续参与，并引用团队2015年发表的《Promoting Sales of Online Games through Customer Engagement》，以说明社交互动是以往研究识别出的影响游戏使用的因素。该文也引用了团队2020年发表的《When digitalized customers meet digitalized services: A digitalized social cognitive perspective of omnichannel service usage》。郑大昭是香港工程院院士、香港理工大学管理学讲座教授，曾获裘槎优秀科研者奖。",
     "sources": [
@@ -10428,7 +10432,7 @@
     "subcategory": "专家引用",
     "date": "2023-04-18",
     "date_label": "2023年4月18日",
-    "title": "芬兰科学与文学院院士 Juho Hamari 等关于游戏合作动机的研究引用团队成果",
+    "title": "芬兰科学与文学院院士 Juho Hamari 等关于游戏合作动机的研究引用四项团队成果",
     "role": "",
     "detail": "2023年4月18日，Juho Hamari 与合作者发表了题为《Altruism or egoism – how do game features motivate cooperation? An investigation into user we-intention and I-intention》的论文。该文以增强现实游戏 Ingress 为例，考察游戏功能如何激发利他和利己动机，并引用团队2011年发表的《How Social Influence Affects We-Intention to Use Instant Messaging: The Moderating Effect of Usage Experience》、2021年发表的《Good for use, but better for choice: A relative model of competing social networking services》，以梳理即时通信和社交网络中的集体意愿研究。作者还改编了团队2009年发表的《An Investigation into Contribution I-intention and We-intention in Open Web-based Encyclopedia: Roles of Joint Commitment and Mutual Agreement》、2014年发表的《Exploring online social behavior in crowdsourcing communities: A relationship management perspective》中的题项，以测量玩家与原小组共同游戏的意愿，以及在原小组不参加时继续游戏的意愿。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授、游戏化现实研究中心（Research Centre of Gameful Realities）主任，并领导该校游戏化研究组。",
     "sources": [
@@ -10580,7 +10584,7 @@
     "subcategory": "专家引用",
     "date": "2017-12",
     "date_label": "2017年12月",
-    "title": "芬兰科学与文学院院士 Juho Hamari 等关于增强现实游戏中合作行为的研究引用团队成果",
+    "title": "芬兰科学与文学院院士 Juho Hamari 等关于增强现实游戏中合作行为的研究引用四项团队成果",
     "role": "",
     "detail": "2017年12月，Juho Hamari 与合作者发表了题为《How games induce cooperation? A study on the relationship between game features and we-intentions in an augmented reality game》的论文。该文考察增强现实游戏 Ingress 的哪些功能能促进玩家合作，并引用团队2013年发表的《Perceived critical mass and collective intention in social media-supported small group communication》、2011年发表的《How Social Influence Affects We-Intention to Use Instant Messaging: The Moderating Effect of Usage Experience》、2014年发表的《Exploring online social behavior in crowdsourcing communities: A relationship management perspective》，以梳理即时通信和众包中的集体意愿研究。作者还借鉴团队2009年发表的《An Investigation into Contribution I-intention and We-intention in Open Web-based Encyclopedia: Roles of Joint Commitment and Mutual Agreement》设计共同承诺量表，并改编其中一道题项以测量玩家共同游戏的意愿。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授、游戏化现实研究中心（Research Centre of Gameful Realities）主任，并领导该校游戏化研究组。",
     "sources": [
@@ -10646,7 +10650,7 @@
     "subcategory": "专家引用",
     "date": "2017-10",
     "date_label": "2017年10月",
-    "title": "芬兰科学与文学院院士 Juho Hamari 等关于众包活动游戏化设计的研究引用团队成果",
+    "title": "芬兰科学与文学院院士 Juho Hamari 等关于众包活动游戏化设计的研究引用两项团队成果",
     "role": "",
     "detail": "2017年10月，Juho Hamari 与合作者发表了题为《Gamified crowdsourcing: Conceptualization, literature review, and future agenda》的论文。该文系统梳理众包中的游戏化设计，并引用团队2009年发表的《An Investigation into Contribution I-intention and We-intention in Open Web-based Encyclopedia: Roles of Joint Commitment and Mutual Agreement》、2014年发表的《Exploring online social behavior in crowdsourcing communities: A relationship management perspective》，以说明集体意愿在众包合作中的作用。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授、游戏化现实研究中心（Research Centre of Gameful Realities）主任，并领导该校游戏化研究组。",
     "sources": [
@@ -10698,7 +10702,7 @@
     "subcategory": "专家引用",
     "date": "2022-08-11",
     "date_label": "2022年8月11日",
-    "title": "芬兰科学与文学院院士 Juho Hamari 等关于合作情境中游戏化设计的研究引用团队成果",
+    "title": "芬兰科学与文学院院士 Juho Hamari 等关于合作情境中游戏化设计的研究引用两项团队成果",
     "role": "",
     "detail": "2022年8月11日，Juho Hamari 与合作者发表了题为《Gamification of cooperation: A framework, literature review and future research agenda》的论文。该文综述了游戏化设计如何促进合作，并引用团队2010年发表的《Gender Differences in Intentional Social Action: We-Intention to Engage in Social Network-Facilitated Team Collaboration》、2011年发表的《How Social Influence Affects We-Intention to Use Instant Messaging: The Moderating Effect of Usage Experience》，以指出性别和使用经验都可能调节社会互动和集体行动，有待在合作游戏化研究中检验。Juho Hamari 是芬兰科学与文学院院士、坦佩雷大学游戏化研究教授、游戏化现实研究中心（Research Centre of Gameful Realities）主任，并领导该校游戏化研究组。",
     "sources": [
@@ -10938,7 +10942,7 @@
     "subcategory": "专家引用",
     "date": "2022-10-03",
     "date_label": "2022年10月3日",
-    "title": "Journal of Marketing 原主编 V. Kumar 等关于新兴技术与消费者技术压力的研究引用团队成果",
+    "title": "Journal of Marketing 主编 V. Kumar 等关于新兴技术与消费者技术压力的研究引用团队成果",
     "role": "",
     "detail": "2022年10月3日，V. Kumar 与合作者发表了题为《Relating the dark side of new‐age technologies and customer technostress》的论文。该文探讨新兴技术带来的消费者技术压力及其对顾客参与的影响，并引用团队2022年发表的《The dark sides of AI》。V. Kumar 是美国市场营销协会会士、加拿大布鲁克大学古德曼商学院市场营销教授，曾任 Journal of Marketing 主编（2014–2018年）。",
     "sources": [
@@ -11127,7 +11131,7 @@
     "subcategory": "专家引用",
     "date": "2011-12",
     "date_label": "2011年12月",
-    "title": "Information Systems Research 原主编 Vallabh Sambamurthy 等将团队成果纳入知识共享元分析",
+    "title": "Information Systems Research 主编 Vallabh Sambamurthy 等关于知识共享的元分析研究引用团队成果",
     "role": "",
     "detail": "2011年12月，Vallabh Sambamurthy 与合作者发表了题为《Knowledge Sharing as Social Exchange: Evidence from a Meta-Analysis》的论文。该文对52项知识共享研究进行元分析，纳入团队2009年发表的《An Investigation into Contribution I-Intention and We-Intention in Open Web-Based Encyclopedia: Roles of Joint Commitment and Mutual Agreement》，将其对百度百科和互动百科用户的调查归为信息技术支持的知识共享研究。Vallabh Sambamurthy 曾任 Information Systems Research 主编，获国际信息系统协会 LEO 终身成就奖。",
     "sources": [
@@ -11158,6 +11162,49 @@
     ],
     "cited_papers": [
       "pub-eb12de487e8e09"
+    ]
+  },
+  {
+    "id": "impact-huvila-information-work-metagames-2013",
+    "category": "research",
+    "subcategory": "专家引用",
+    "title": "信息科学与技术学会（ASIS&T）候任主席 Isto Huvila 关于信息活动中元游戏的研究引用团队成果",
+    "date": "2013-09",
+    "date_label": "2013年9月",
+    "role": "",
+    "detail": "2013年9月，Isto Huvila 发表了题为《Meta-games in information work》的论文。该文研究信息工作者如何利用正式流程之外的活动开展协作，并引用团队2012年发表的《Harnessing collective intelligence of Web 2.0: group adoption and use of Internet-based collaboration technologies》，以说明信息工作中的元游戏活动与游戏场景中的元游戏活动一样，都具有社会互动性。Isto Huvila 是乌普萨拉大学教授、信息科学与技术学会（ASIS&T）候任主席。",
+    "sources": [
+      {
+        "label": "Information Research · 论文原文",
+        "url": "https://informationr.net/ir/18-3/colis/paperC01.html"
+      },
+      {
+        "label": "ERIC · 卷期及发表时间",
+        "url": "https://eric.ed.gov/?id=EJ1044641"
+      },
+      {
+        "label": "论文第9页 · 元游戏的社会互动性",
+        "url": "https://files.eric.ed.gov/fulltext/EJ1044641.pdf#page=9"
+      },
+      {
+        "label": "论文第13页 · 团队论文参考文献",
+        "url": "https://files.eric.ed.gov/fulltext/EJ1044641.pdf#page=13"
+      },
+      {
+        "label": "信息科学与技术学会（ASIS&T） · 候任主席公告",
+        "url": "https://www.asist.org/2026/08/11/newest-board-members/"
+      },
+      {
+        "label": "信息科学与技术学会（ASIS&T） · 理事会名录",
+        "url": "https://www.asist.org/about/board-of-directors/"
+      },
+      {
+        "label": "团队论文 · DOI",
+        "url": "https://doi.org/10.1057/kmrp.2012.30"
+      }
+    ],
+    "cited_papers": [
+      "pub-533a5b2cb5de71"
     ]
   }
 ]
