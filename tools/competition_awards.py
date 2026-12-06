@@ -1,5 +1,6 @@
-"""Combine awards announced together for one team and one competition stage."""
-from html import escape
+"""Combine competition awards and keep their public evidence in a consistent order."""
+from html import escape, unescape
+import re
 
 
 AWARD_GROUPS = (
@@ -26,6 +27,50 @@ AWARD_GROUPS = (
     ),
 )
 
+SOURCE_LINK = re.compile(
+    r'<a\b[^>]*\bclass="(?:[^"]* )?source(?: [^"]*)?"[^>]*>(.*?)</a>'
+    r'(?:\s*<small class="citation-note">.*?</small>)?', re.S,
+)
+OFFICIAL_MATERIAL = ('组委会', '名单', '公示', '表彰通知', '获奖公告', '评奖日程')
+
+
+def source_order(label):
+    if '证书' in label:
+        if '指导教师' in label:
+            return (0, 3)
+        if '创意奖' in label:
+            return (0, 1)
+        if '创新奖' in label or '最佳' in label:
+            return (0, 2)
+        return (0, 0)
+    if label.startswith('查看'):
+        return (3, 0)
+    if label.startswith('武汉大学新闻网'):
+        return (1, 0)
+    if label.startswith('武汉大学官方微信'):
+        return (1, 1)
+    if any(kind in label for kind in OFFICIAL_MATERIAL):
+        if '指导教师' in label:
+            return (2, 3)
+        if '创新奖' in label:
+            return (2, 1)
+        if '创意奖' in label or '最佳' in label:
+            return (2, 2)
+        return (2, 0)
+    return (1, 2)
+
+
+def ordered_sources(sources):
+    return sorted(sources, key=lambda source: source_order(source['label']))
+
+
+def order_source_links(entry):
+    def link_order(link):
+        return source_order(unescape(re.sub(r'<[^>]+>', '', link[1])).strip())
+
+    ordered = iter(sorted(SOURCE_LINK.finditer(entry), key=link_order))
+    return SOURCE_LINK.sub(lambda _: next(ordered)[0], entry)
+
 
 def grouped_awards(by_id):
     groups = {}
@@ -46,7 +91,7 @@ def grouped_awards(by_id):
             'title': f'指导{group}{result}',
             'detail': f'{advisors}共同指导的{group}凭作品《{work}》{result}。沈校亮获{instructor_award}。',
             'brief': f'{advisors}共同指导的{group}{result}，沈校亮获{instructor_award}。',
-            'sources': list(sources.values()),
+            'sources': ordered_sources(sources.values()),
         }
     return groups
 

@@ -5,7 +5,7 @@ import re
 
 from archive_labels import RESEARCH_CITATION_TYPES, TAGS, tag_link
 from build_facts import CATEGORIES, load_records, source_links
-from competition_awards import award_alias_markup, grouped_awards
+from competition_awards import award_alias_markup, grouped_awards, order_source_links
 from conference_schedule import CONFERENCE_TYPES, conference_lead, load_conference_events, news_date_html
 
 
@@ -229,9 +229,11 @@ def sync_competition_pages(site, by_id):
     def update_award(match):
         entry = match[0]
         row = by_id.get(match[1])
-        if not row or row['subcategory'] != '竞赛指导' or 'class="award-project-links"' in entry:
+        if not row or row['subcategory'] != '竞赛指导':
             return entry
-        return update_award_copy(entry, row, AWARD_TITLE)
+        if 'class="award-project-links"' not in entry:
+            entry = update_award_copy(entry, row, AWARD_TITLE)
+        return order_source_links(entry)
 
     for page in ('teaching.html', 'honors.html'):
         path = site / page
@@ -268,7 +270,8 @@ def format_entries(source, by_id, events, *, include_certificates=False):
         if row['subcategory'] == '竞赛指导':
             date = row['date']
             date_html = f'<time datetime="{escape(date)}">{escape(date.replace("-", "."))}</time>'
-            return ENTRY_DATES.sub(date_html, update_award_copy(entry, row, HEADLINE), count=1)
+            entry = ENTRY_DATES.sub(date_html, update_award_copy(entry, row, HEADLINE), count=1)
+            return order_source_links(entry)
         if row['subcategory'] not in CONFERENCE_TYPES:
             return entry
         event = events[rid]

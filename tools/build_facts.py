@@ -6,6 +6,7 @@ import re
 from urllib.parse import urlsplit
 
 from archive_labels import RESEARCH_CITATION_TYPES, TAGS, tag_link
+from competition_awards import ordered_sources
 
 
 CATEGORIES = {
@@ -106,7 +107,10 @@ def source_links(sources, css_class=""):
 def record_html(row):
     tag = tag_link(TAGS[row["subcategory"]], "facts.html", "fact-tag")
     date_label = escape(row["date_label"] or row["date"] or "日期未载")
-    links = source_links(row["sources"])
+    sources = row["sources"]
+    if row["subcategory"] == "竞赛指导":
+        sources = ordered_sources(sources)
+    links = source_links(sources)
     role = f'\n        <p class="fact-role"><span>角色</span>　{escape(row["role"])}</p>' if row["role"] else ""
     year = escape(row["date"][:4]) if row["date"] else "current"
     rid = row["id"]
