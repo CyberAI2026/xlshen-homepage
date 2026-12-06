@@ -643,10 +643,6 @@
       {
         "url": "https://sim.whu.edu.cn/info/2236/113002.htm",
         "label": "武汉大学信息管理学院 · DIM期刊CiteScore攀升至11.1 跻身全球学科前6%"
-      },
-      {
-        "label": "瓦伦西亚理工大学图书馆 · CiteScore 2025发布日期",
-        "url": "https://www.upv.es/entidades/abdc/2026/06/26/citescore-2025-datos-y-presencia-de-polipapers/"
       }
     ]
   },
@@ -2406,7 +2402,7 @@
     "sources": [
       {
         "url": "https://www.sciencedirect.com/special-issue/305192/understanding-human-behaviors-through-large-language-models",
-        "label": "Elsevier · 专刊信息"
+        "label": "Elsevier · 专刊专题页"
       }
     ]
   },
@@ -7501,7 +7497,7 @@
     "date_label": "2024年5月11日",
     "title": "美国人文与科学院院士 Gregory D. Abowd 等关于工作场所人工智能的研究引用团队成果",
     "role": "",
-    "detail": "2024年5月11日，Gregory D. Abowd 与合作者发表了题为《Sensible and Sensitive AI for Worker Wellbeing: Factors that Inform Adoption and Resistance for Information Workers》的论文。该文研究员工接受或抵制工作场所人工智能感知系统的原因，并改编团队2015年发表的《Location information disclosure in location-based social network services: Privacy calculus, benefit structure, and gender differences》中的三个测量题项，用于评估员工对系统有用性、潜在危害及使用意愿的判断。Abowd 是美国人文与科学院院士、ACM 会士、ACM CHI Academy 成员，获 ACM SIGCHI 终身研究奖。",
+    "detail": "2024年5月11日，Gregory D. Abowd 与合作者发表了题为《Sensible and Sensitive AI for Worker Wellbeing: Factors that Inform Adoption and Resistance for Information Workers》的论文。该文研究员工接受或抵制工作场所人工智能感知系统的原因，并改编团队2015年发表的《Location information disclosure in location-based social network services: Privacy calculus, benefit structure, and gender differences》中的三个测量题项，用于评估员工对系统有用性、潜在危害及使用意愿的判断。Abowd 是美国人文与科学院院士、ACM 会士、ACM CHI Academy 成员，曾任 Foundations and Trends in Human–Computer Interaction 和 PACM IMWUT 创刊主编，获2023年 ACM SIGCHI 终身研究奖。",
     "sources": [
       {
         "label": "美国人文与科学院 · 院士名录",
@@ -7522,6 +7518,10 @@
       {
         "label": "团队论文 · DOI",
         "url": "https://doi.org/10.1016/j.chb.2015.06.006"
+      },
+      {
+        "label": "美国东北大学 · Gregory D. Abowd 主编与获奖履历",
+        "url": "https://coe.northeastern.edu/people/abowd-gregory/"
       }
     ],
     "cited_papers": [
@@ -10966,7 +10966,7 @@
     "date_label": "2022年10月3日",
     "title": "Journal of Marketing 主编 V. Kumar 等关于新兴技术与消费者技术压力的研究引用团队成果",
     "role": "",
-    "detail": "2022年10月3日，V. Kumar 与合作者发表了题为《Relating the dark side of new‐age technologies and customer technostress》的论文。该文探讨新兴技术带来的消费者技术压力及其对顾客参与的影响，并引用团队2022年发表的《The dark sides of AI》。V. Kumar 是美国市场营销协会会士、加拿大布鲁克大学古德曼商学院市场营销教授，曾任 Journal of Marketing 主编（2014–2018年）。",
+    "detail": "2022年10月3日，V. Kumar 与合作者发表了题为《Relating the dark side of new‐age technologies and customer technostress》的论文。该文探讨新兴技术带来的消费者技术压力及其对顾客参与的影响，并引用团队2022年发表的《The dark sides of AI》。V. Kumar 是美国市场营销协会会士、加拿大布鲁克大学古德曼商学院市场营销教授，曾任 Journal of Marketing 主编（2014–2018年）。他获2012年保罗·D. 康弗斯奖（Paul D. Converse Award）。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -10995,6 +10995,10 @@
       {
         "label": "主编、美国市场营销协会会士 · 得州农工大学",
         "url": "https://hias.tamu.edu/fellow/dr-v-kumar/"
+      },
+      {
+        "label": "伊利诺伊大学吉斯商学院 · 康弗斯奖历届得主",
+        "url": "https://giesbusiness.illinois.edu/docs/default-source/default-document-library/events/paul_d_converse-winners.pdf#page=1"
       }
     ],
     "cited_papers": [
@@ -11126,8 +11130,24 @@
         "url": "https://www.elsevier.com/events/conferences/all/information-processing-and-management-conference/track-title"
       },
       {
-        "label": "ScienceDirect · FIRM 专刊客座编辑名单",
-        "url": "https://www.sciencedirect.com/special-issue/338285/firm-foundation-model-integrity-and-ranking-methods-in-the-llm-era"
+        "label": "Elsevier · 专刊专题页 · AI Decision Support Based on Multimodal Information",
+        "url": "https://www.sciencedirect.com/special-issue/338283/ai-decision-support-based-on-multimodal-information"
+      },
+      {
+        "label": "Elsevier · 专刊专题页 · Explainable and Responsible Information Systems for Social Good",
+        "url": "https://www.sciencedirect.com/special-issue/338428/explainable-and-responsible-information-systems-for-social-good"
+      },
+      {
+        "label": "Elsevier · 专刊专题页 · Generative AI for Health and Well-being: Information Processing, Psychological Mechanisms, and Behavioral Impact",
+        "url": "https://www.sciencedirect.com/special-issue/337611/generative-ai-for-health-and-well-being-information-processing-psychological-mechanisms-and-behavioral-impact"
+      },
+      {
+        "label": "Elsevier · 专刊专题页 · Generative AI for Knowledge Work: Trust, Productivity, and Information Quality",
+        "url": "https://www.sciencedirect.com/special-issue/337946/generative-ai-for-knowledge-work-trust-productivity-and-information-quality"
+      },
+      {
+        "label": "Elsevier · 专刊专题页 · The Algorithmic Anomie and its Social Consequences in a Society with AI-driven Systems",
+        "url": "https://www.sciencedirect.com/special-issue/337962/the-algorithmic-anomie-and-its-social-consequences-in-a-society-with-ai-driven-systems"
       }
     ]
   },
@@ -11159,7 +11179,7 @@
     "date_label": "2011年12月",
     "title": "ISR 主编 Vallabh Sambamurthy 等关于知识共享的元分析研究引用团队成果",
     "role": "",
-    "detail": "2011年12月，Vallabh Sambamurthy 与合作者发表了题为《Knowledge Sharing as Social Exchange: Evidence from a Meta-Analysis》的论文。该文对52项知识共享研究进行元分析，纳入团队2009年发表的《An Investigation into Contribution I-Intention and We-Intention in Open Web-Based Encyclopedia: Roles of Joint Commitment and Mutual Agreement》，将其对百度百科和互动百科用户的调查归为信息技术支持的知识共享研究。Vallabh Sambamurthy 曾任 Information Systems Research 主编（2005–2010年），获国际信息系统协会 LEO 终身成就奖。",
+    "detail": "2011年12月，Vallabh Sambamurthy、梁定澎（Ting-Peng Liang）与合作者发表了题为《Knowledge Sharing as Social Exchange: Evidence from a Meta-Analysis》的论文。该文对52项知识共享研究进行元分析，纳入团队2009年发表的《An Investigation into Contribution I-Intention and We-Intention in Open Web-Based Encyclopedia: Roles of Joint Commitment and Mutual Agreement》，将其对百度百科和互动百科用户的调查归为信息技术支持的知识共享研究。Vallabh Sambamurthy 曾任 Information Systems Research 主编（2005–2010年），获国际信息系统协会 LEO 终身成就奖。梁定澎曾任国际信息系统协会第24任主席（2018–2019年）和 PAJAIS 创刊主编，获2014年 AIS LEO 终身成就奖。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -11188,6 +11208,14 @@
       {
         "label": "INFORMS · Vallabh Sambamurthy 卸任社论",
         "url": "https://pubsonline.informs.org/doi/pdf/10.1287/isre.1100.0333#page=5"
+      },
+      {
+        "label": "国际信息系统协会 · 历任主席",
+        "url": "https://aisnet.org/about-ais/presidential-gallery/"
+      },
+      {
+        "label": "国际信息系统协会 · 梁定澎主编与获奖履历",
+        "url": "https://aisel.aisnet.org/pajais/vol14/iss1/2/"
       }
     ],
     "cited_papers": [
@@ -11348,6 +11376,45 @@
     ],
     "cited_papers": [
       "pub-f88e311943601d"
+    ]
+  },
+  {
+    "id": "impact-sabherwal-mobile-cloud-disclosure-2021",
+    "category": "research",
+    "subcategory": "专家引用",
+    "date": "2021-06-29",
+    "date_label": "2021年6月29日",
+    "title": "IEEE TEM 主编 Rajiv Sabherwal 等关于移动云应用信息披露的研究引用团队成果",
+    "role": "",
+    "detail": "2021年6月29日，Rajiv Sabherwal 与合作者在线发表了题为《Mobile cloud computing apps and information disclosure: the moderating roles of dispositional and behaviour-based traits》的论文。该文考察移动云应用中的信息披露意愿，并引用团队2018年发表的《Channel integration quality, perceived fluency and omnichannel service usage: The moderating roles of internal and external usage experience》，据此提出既有使用经验可能调节隐私风险和预期收益对披露意愿的影响。\n\nRajiv Sabherwal 是阿肯色大学杰出教授，曾任 IEEE Transactions on Engineering Management 主编（2011–2017年），获2022年 AIS LEO 终身成就奖。",
+    "sources": [
+      {
+        "label": "出版原文 · DOI",
+        "url": "https://doi.org/10.1080/0144929X.2021.1946591"
+      },
+      {
+        "label": "作者公开稿 · 正文第2.4节与参考文献",
+        "url": "https://www.researchgate.net/publication/352820587_Mobile_cloud_computing_apps_and_information_disclosure_the_moderating_roles_of_dispositional_and_behaviour-based_traits"
+      },
+      {
+        "label": "Crossref · 出版方提交的参考文献",
+        "url": "https://api.crossref.org/works/10.1080/0144929X.2021.1946591"
+      },
+      {
+        "label": "团队论文 · DOI",
+        "url": "https://doi.org/10.1016/j.dss.2018.01.006"
+      },
+      {
+        "label": "IEEE · 期刊主编任期",
+        "url": "https://www.ieee-tems.org/wp-content/uploads/2023/01/IEEE_Transactions_on_Engineering_Management_Publication_Information-1.pdf#page=1"
+      },
+      {
+        "label": "国际信息系统协会 · LEO 终身成就奖及履历",
+        "url": "https://ishistory.aisnet.org/awards/leoaward/"
+      }
+    ],
+    "cited_papers": [
+      "pub-ed849c2ef35c02"
     ]
   }
 ]
