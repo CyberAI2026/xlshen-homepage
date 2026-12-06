@@ -1,4 +1,4 @@
-"""Build the teaching page's competition summary, projects, honors, and activities."""
+"""Build the teaching page's competition summary, projects, research, and honors."""
 from html import escape
 from html.parser import HTMLParser
 import re
@@ -21,29 +21,6 @@ TEACHING_PAPERS = {
 }
 TEACHING_PAPER_AWARDS = {
     'pub-8960b2ab15d69d': ('early-teaching-paper-2013', '本论文获武汉大学2013年度优秀教学研究论文一等奖。'),
-}
-TEACHING_ACTIVITIES = (
-    'liu-linyao-phd-defence-2026',
-    'mem-class-two-mentor-2026',
-    'ai-faculty-training-2026',
-    'cp-cup-experience-sharing-2026',
-    'mem-assessor-training-2026',
-    'hubei-life-market-research-video-2025',
-    'sim-information-analysis-summer-school-2025',
-    'sim-class-mentor-visit-2024',
-    'sim-dongfang-dahua-visit-2024',
-    'media-shidaofengfan-2023',
-    'student-innovation-online-class-2022',
-    'summer-teacher-training-2022',
-    'faculty-curriculum-2021',
-    'ems-li-yangjun-research-2019',
-    'ems-research-mentor-profile-2017',
-    'ems-undergraduate-teaching-roundtable-2013',
-)
-ACTIVITY_DATE_RANGES = {
-    'mem-assessor-training-2026': '2026年7月3日至4日',
-    'sim-dongfang-dahua-visit-2024': '6月25日至26日',
-    'summer-teacher-training-2022': '2022年7月20日至8月31日',
 }
 
 
@@ -93,11 +70,8 @@ def build_teaching(site):
     source = replace_section(source, 'teaching-research', lambda _: teaching_research(site, by_id))
     honors = (row for row in by_id.values() if row['category'] == 'teaching' and row['date']
               and row['subcategory'] in {'教学获奖', '教学荣誉'})
-    activities = (by_id[rid] for rid in TEACHING_ACTIVITIES)
     source = replace_section(source, 'teaching-honors',
                              lambda _: teaching_timeline('teaching-honors', '教学荣誉', honors))
-    source = replace_section(source, 'academic-records',
-                             lambda _: teaching_timeline('academic-records', '教学动态', activities))
     path.write_text(source, encoding='utf-8')
 
 
@@ -157,15 +131,14 @@ def teaching_timeline(section_id, title, rows):
     entries = []
     for row in rows:
         rid = row['id']
-        date = ACTIVITY_DATE_RANGES.get(rid, row['date_label'])
+        date = row['date_label']
         if re.fullmatch(r'\d{4}(?:\.\d{2}){0,2}', date):
             date = ''.join(f'{int(part)}{unit}' for part, unit in zip(date.split('.'), '年月日'))
         detail = re.sub(r'^(?:\d{4}年)?\d{1,2}月\d{1,2}日(?:至(?:\d{1,2}月)?\d{1,2}日)?，',
                         '', row['detail'])
         sources = source_links(row['sources'], css_class='source')
         link = f'<a class="source" href="news.html#{rid}">查看动态</a>'
-        anchor = 'project-' + rid if rid == 'student-innovation-online-class-2022' else rid
-        entry = (f'<li id="{anchor}"><p><time datetime="{row["date"]}">{escape(date)}</time>，'
+        entry = (f'<li id="{rid}"><p><time datetime="{row["date"]}">{escape(date)}</time>，'
                  f'{escape(detail)}</p>{sources} {link}</li>')
         entries.append((row['date'], entry))
     return (f'<section class="block" id="{section_id}"><h2>{title}</h2>\n'

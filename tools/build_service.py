@@ -91,6 +91,7 @@ def build_service(site):
         nav.append(f'  <a class="button secondary" href="#{section}" target="_self">{title}</a>')
         records = ''.join(group_records(sections[section], heading_id=None, list_class='records sourced'))
         blocks.append(f'<section class="block" id="{section}"><h2>{title}</h2>\n{records}</section>')
+    nav.append('  <a class="button secondary" href="news.html?category=service">服务动态</a>')
     nav.append('</nav>')
 
     path = site / 'service.html'

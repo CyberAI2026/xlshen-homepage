@@ -3369,7 +3369,7 @@
     "date_label": "2021年",
     "category": "research",
     "subcategory": "研究项目",
-    "title": "基于流量管理的互联网生态治理（网络直播领域）",
+    "title": "基于流量生态的互联网生态治理",
     "detail": "主持湖北省委网络安全与信息化办公室委托课题，研究期为2021–2022年。",
     "sources": [],
     "role": "主持"
@@ -6583,7 +6583,7 @@
     "date_label": "2026年5月14日",
     "title": "英国政府科学办公室发布的错误信息证据报告收录团队研究",
     "role": "",
-    "detail": "2026年5月14日，英国政府科学办公室发布《虚假与误导性信息：面向政策与实践的证据综述与地图》。团队2022年发表的《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》是该报告证据地图收录的228篇综述与证据综合研究之一。政策制定者可按议题查找有关健康错误信息传播、危害和干预措施的证据。该报告的作者之一 Linda Bauld 是英国医学科学院院士、爱丁堡皇家学会会士，担任苏格兰政府首席社会政策顾问，并获大英帝国官佐勋章（OBE）。",
+    "detail": "2026年5月14日，英国政府科学办公室发布《虚假与误导性信息：面向政策与实践的证据综述与地图》。团队2022年发表的《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》是该证据地图收录的综述与证据综合研究之一。政策制定者可按议题查找有关健康错误信息传播、危害和干预措施的证据。该报告的作者之一 Linda Bauld 是英国医学科学院院士、爱丁堡皇家学会会士，担任苏格兰政府首席社会政策顾问，并获大英帝国官佐勋章（OBE）。",
     "sources": [
       {
         "label": "英国议会 · 政府致函确认发布机构（第2页）",
@@ -7128,7 +7128,7 @@
     "date_label": "2026年11月17日",
     "title": "英国国务大臣致议会函件提及收录团队研究的错误信息证据报告",
     "role": "",
-    "detail": "2026年11月17日，英国创意产业、媒体与网络安全事务国务大臣 Ian Murray 致函英国下议院科学、创新和技术委员会。在回应委员会关于如何干预错误信息传播的建议时，他提及英国政府科学办公室发布的《虚假与误导性信息：面向政策与实践的证据综述与地图》。该报告收录了团队2022年发表的综述《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》。Ian Murray 曾任英国苏格兰事务大臣，是苏格兰唯一一位在2015年和2019年两次英国大选中都保住议席的工党议员。",
+    "detail": "2026年11月17日，英国创意产业、媒体与网络安全事务国务大臣 Ian Murray 致函英国下议院科学、创新和技术委员会。在回应委员会关于如何干预错误信息传播的建议时，他提及英国政府科学办公室发布的《虚假与误导性信息：面向政策与实践的证据综述与地图》。该报告收录了团队2022年发表的综述《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》。",
     "sources": [
       {
         "label": "英国议会 · 部长函件第2页",
@@ -9149,7 +9149,7 @@
     "date_label": "2022年3月29日",
     "title": "阿斯利康肿瘤研发首席科学家 Ultan McDermott 等关于肺癌耐药的研究引用团队成果",
     "role": "",
-    "detail": "2022年3月29日，Ultan McDermott 与合作者发表了题为《Knowledge graph-based recommendation framework identifies drivers of resistance in EGFR mutant non-small cell lung cancer》的论文。该文利用知识图谱筛选可能导致 EGFR 突变型非小细胞肺癌耐药的候选基因，并引用团队2019年发表的《An adaptive weight vector guided evolutionary algorithm for preference-based multi-objective optimization》，以说明后续研究可根据领域知识和各类证据的重要性动态调整指标权重，改进候选基因的排序。Ultan McDermott 是阿斯利康肿瘤研发首席科学家、功能基因组学中心负责人，曾任英国威康桑格研究所研究组组长。",
+    "detail": "2022年3月29日，Ultan McDermott 与合作者在《Nature Communications》发表了题为《Knowledge graph-based recommendation framework identifies drivers of resistance in EGFR mutant non-small cell lung cancer》的论文。该文利用知识图谱筛选可能导致 EGFR 突变型非小细胞肺癌耐药的候选基因，并引用团队2019年发表的《An adaptive weight vector guided evolutionary algorithm for preference-based multi-objective optimization》，以说明后续研究可根据领域知识和各类证据的重要性动态调整指标权重，改进候选基因的排序。Ultan McDermott 是阿斯利康肿瘤研发首席科学家、功能基因组学中心负责人，曾任英国威康桑格研究所研究组组长。",
     "sources": [
       {
         "label": "出版原文 · DOI",
