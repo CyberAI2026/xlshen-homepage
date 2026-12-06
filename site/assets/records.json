@@ -518,11 +518,11 @@
     "id": "dim-jcr-2026",
     "category": "service",
     "subcategory": "期刊服务",
-    "date": "2026-06-26",
-    "date_label": "2026年6月26日",
-    "title": "《Data and Information Management》首次获得期刊影响因子",
+    "date": "2026-06-17",
+    "date_label": "2026年6月17日",
+    "title": "《Data and Information Management》首次获得JCR期刊影响因子（Impact Factor）",
     "role": "",
-    "detail": "沈校亮担任执行主编的《Data and Information Management》首次获得期刊影响因子 8.3，在信息科学与图书馆学学科的 172 本期刊中排名第 8，位列 JCR 一区。",
+    "detail": "6月17日，科睿唯安发布2026版《期刊引证报告》（JCR）。沈校亮担任执行主编的《Data and Information Management》首次获得JCR期刊影响因子（Impact Factor）8.3，在信息科学与图书馆学类172本期刊中排名第8，位列JCR一区。",
     "sources": [
       {
         "label": "武汉大学信息管理学院 · DIM 首个期刊影响因子报道",
@@ -531,6 +531,10 @@
       {
         "url": "https://news.whu.edu.cn/info/1015/499067.htm",
         "label": "武汉大学新闻网"
+      },
+      {
+        "label": "科睿唯安 · 2026版JCR发布公告",
+        "url": "https://ir.clarivate.com/news-events/press-releases/news-details/2026/Clarivate-Releases-Journal-Citation-Reports-2026/default.aspx"
       }
     ]
   },
@@ -618,15 +622,19 @@
     "id": "dim-citescore-2025",
     "category": "service",
     "subcategory": "期刊服务",
-    "date": "2026-06-06",
-    "date_label": "2026年6月6日",
+    "date": "2026-06-03",
+    "date_label": "2026年6月3日",
     "title": "《Data and Information Management》2025年CiteScore升至11.1",
-    "detail": "沈校亮担任执行主编的《Data and Information Management》2025年CiteScore为11.1，在Scopus“图书馆学与信息科学”类别的296种期刊中排名第18。",
+    "detail": "6月3日，Scopus发布2025年CiteScore。沈校亮担任执行主编的《Data and Information Management》CiteScore升至11.1，在Scopus“图书馆学与信息科学”类别的296种期刊中排名第18。",
     "role": "执行主编",
     "sources": [
       {
         "url": "https://sim.whu.edu.cn/info/2236/113002.htm",
         "label": "武汉大学信息管理学院 · DIM期刊CiteScore攀升至11.1 跻身全球学科前6%"
+      },
+      {
+        "label": "瓦伦西亚理工大学图书馆 · CiteScore 2025发布日期",
+        "url": "https://www.upv.es/entidades/abdc/2026/06/26/citescore-2025-datos-y-presencia-de-polipapers/"
       }
     ]
   },
@@ -637,7 +645,7 @@
     "date": "2026-06-01",
     "date_label": "2026年6月1日",
     "title": "赴中国人民大学书报资料中心开展专项调研",
-    "detail": "随武汉大学副校长陆伟一行到访中国人民大学书报资料中心，介绍武汉大学信息资源管理学科及系列期刊的建设情况，并围绕学术出版和期刊发展开展交流。",
+    "detail": "6月1日下午，沈校亮随武汉大学副校长陆伟一行到访中国人民大学书报资料中心开展专项调研，介绍武汉大学信息资源管理学科及系列期刊的建设情况，并围绕学术出版和期刊发展开展交流。",
     "role": "",
     "sources": [
       {
@@ -807,7 +815,7 @@
     "date": "2026-03-25",
     "date_label": "2026年3月25日",
     "role": "主持人",
-    "detail": "2026年3月25日，上海图书馆（上海科学技术情报研究所）曲蕴一行五人到武汉大学信息管理学院期刊与学术交流中心调研。沈校亮主持交流，学院副院长周力虹出席。双方围绕期刊集群的组织架构、资源配置、各刊定位、技术平台和多刊协同等议题展开讨论，并交流了人工智能背景下的图书情报研究议题。",
+    "detail": "3月25日，上海图书馆（上海科学技术情报研究所）曲蕴一行五人到武汉大学信息管理学院期刊与学术交流中心调研。沈校亮主持交流，学院副院长周力虹出席。双方围绕期刊集群的组织架构、资源配置、各刊定位、技术平台和多刊协同等议题展开讨论，并交流了人工智能背景下的图书情报研究议题。",
     "sources": [
       {
         "url": "https://mp.weixin.qq.com/s/dzTOuLL8_eRcadKEcruPDg",
@@ -11051,6 +11059,50 @@
     ],
     "cited_papers": [
       "pub-eb12de487e8e09"
+    ]
+  },
+  {
+    "id": "ipmc-2026-journal-conference-integration",
+    "category": "service",
+    "subcategory": "期刊服务",
+    "title": "Data and Information Management 与 Information Processing & Management 共同支持 IP&MC 2026",
+    "date": "2026-10-30",
+    "date_label": "2026年10月30日至11月1日",
+    "role": "Data and Information Management 执行主编",
+    "detail": "10月30日至11月1日，信息处理与管理大会（Information Processing & Management Conference，IP&MC 2026）在武汉举行。大会由爱思唯尔与武汉大学信息管理学院联合主办，Information Processing & Management 和沈校亮担任执行主编的 Data and Information Management 两刊共同支持。大会围绕人工智能与大语言模型时代的计算信息科学展开研讨，吸引来自30多个国家的近400位学者参会，其中海外学者90余人。大会采用“刊会一体”模式，作者可根据会议反馈修订录用稿件，并向两刊相关专刊投稿。",
+    "sources": [
+      {
+        "label": "Elsevier · 大会官网与专刊投稿安排",
+        "url": "https://www.elsevier.com/events/conferences/all/information-processing-and-management-conference"
+      },
+      {
+        "label": "武汉大学新闻网 · 大会报道",
+        "url": "https://news.whu.edu.cn/info/1015/506727.htm"
+      },
+      {
+        "label": "武汉大学英文网 · 大会报道与参会规模",
+        "url": "https://en.whu.edu.cn/info/4551/58841.htm"
+      }
+    ]
+  },
+  {
+    "id": "hubei-journal-conference-integration-project-2026",
+    "category": "service",
+    "subcategory": "期刊服务",
+    "title": "三本中文期刊参与湖北省科协“刊会融合”项目",
+    "date": "2026-06-23",
+    "date_label": "2026年6月23日",
+    "role": "期刊与学术交流中心主任",
+    "detail": "6月23日，湖北省科协公示2026年度“刊会融合”项目评审结果。“刊会融合助力湖北科技信息事业高质量发展”项目列入拟立项资助名单。项目由湖北省信息学会（原湖北省科技情报学会）牵头，沈校亮担任主任的武汉大学信息管理学院期刊与学术交流中心所属三本中文期刊《图书情报知识》《信息资源管理学报》《出版科学》参与联合申报。随后，学会联合相关期刊开展主题征稿。",
+    "sources": [
+      {
+        "label": "湖北省科协 · 2026年度“刊会融合”项目评审结果公示",
+        "url": "https://www.hbkx.org.cn/news/info?newsid=e3a2c373ec214840b3212a6d58f923dc"
+      },
+      {
+        "label": "哲社预印本平台 · 联合主题征稿启事",
+        "url": "https://zsyyb.cn/meeting/meetingDetail/1a505d71c4c14ac087ee4cc2a4e8ce46"
+      }
     ]
   }
 ]
