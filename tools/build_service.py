@@ -6,6 +6,7 @@ from urllib.parse import urlencode
 from archive_labels import TAGS
 from build_facts import load_records, source_links
 from build_research import group_records
+from conference_schedule import conference_record, load_conference_profiles
 
 
 SECTIONS = (
@@ -49,6 +50,7 @@ def service_entry(row):
 
 def build_service(site):
     sections = defaultdict(list)
+    profiles = load_conference_profiles()
     alternate_ids = set(ALTERNATE_IDS.values())
     for row in load_records(site):
         rid = row['id']
@@ -56,7 +58,8 @@ def build_service(site):
         if (row['category'] != 'service' and not section) or rid in alternate_ids:
             continue
         section = section or RECORD_SECTIONS.get(TAGS[row['subcategory']], 'activity-exchange')
-        sections[section].append((row['date'] or '', service_entry(row)))
+        record = conference_record(row, profiles.get(rid))
+        sections[section].append((row['date'] or '', service_entry(record)))
 
     nav = ['<nav id="academic-records" class="actions archive-jumps" aria-label="社会服务栏目快速跳转">']
     blocks = []

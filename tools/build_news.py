@@ -6,7 +6,8 @@ import re
 from archive_labels import RESEARCH_CITATION_TYPES, archive_tag, tag_link
 from build_facts import CATEGORIES, load_records, source_links
 from competition_awards import award_alias_markup, grouped_awards, order_source_links, ordered_sources
-from conference_schedule import CONFERENCE_TYPES, conference_lead, load_conference_events, news_date_html
+from conference_schedule import (CONFERENCE_TYPES, conference_lead, conference_sources,
+                                 load_conference_events, load_conference_profiles, news_date_html)
 
 
 HISTORY = '2020-and-earlier'
@@ -22,6 +23,7 @@ ENTRY_DATE = re.compile(r'<time datetime="([\d-]+)">')
 HEADLINE = re.compile(r'(<a\b[^>]*class="entry-title"[^>]*>)([^<]+)(</a>)')
 DATE_LABEL = re.compile(r'<(?:a|small) class="news-date-label"[^>]*>[^<]+</(?:a|small)>')
 BASE_CATEGORY = re.compile(r'(<a\b[^>]*class="category"[^>]*>)[^<]+</a>')
+CONFERENCE_PROFILE = re.compile(r'<p class="conference-profile">.*?</p>', re.S)
 IMPACT_LINKS = re.compile(r'<p class="source-address impact-links">.*?</p>', re.S)
 TIME = r'<time datetime="[^"]+">[^<]+</time>'
 ENTRY_DATES = re.compile(TIME + rf'(?:<br>{TIME})*')
@@ -119,6 +121,7 @@ def build_news(site, papers):
     preview = '<section class="block" id="news-2027"'
     records = load_records(site)
     events = load_conference_events()
+    profiles = load_conference_profiles(events)
     rows = sorted(
         (row for row in records if row['date'] and row['date'][:4] <= LAST_HISTORICAL_YEAR),
         key=lambda row: row['date'],
@@ -150,13 +153,13 @@ def build_news(site, papers):
     project_ids = {row['id'] for row in records
                    if row['category'] == 'research' and row['subcategory'] == '研究项目'}
     updated = link_projects(updated, project_ids)
-    updated = format_entries(updated, by_id, events, include_certificates=True)
+    updated = format_entries(updated, by_id, events, profiles, include_certificates=True)
     updated = link_impact_news(updated, citations)
     updated = merge_competition_news(updated, grouped_awards(by_id))
     updated = sort_year_entries(updated)
     path.write_text(updated, encoding='utf-8')
     home = site / 'index.html'
-    home.write_text(format_entries(home.read_text(encoding='utf-8'), by_id, events), encoding='utf-8')
+    home.write_text(format_entries(home.read_text(encoding='utf-8'), by_id, events, profiles), encoding='utf-8')
     sync_competition_pages(site, by_id)
 
 
@@ -252,7 +255,18 @@ def update_award_copy(entry, row, heading):
     return entry[:match.start()] + title + f'<p>{escape(row["detail"])}</p>' + body
 
 
-def format_entries(source, by_id, events, *, include_certificates=False):
+def add_conference_profile(entry, profile):
+    entry = CONFERENCE_PROFILE.sub('', entry)
+    if not profile:
+        return entry
+    opening = entry.find('<p class="source-address">')
+    if opening == -1:
+        opening = entry.rindex('</div></li>')
+    description = f'<p class="conference-profile">{escape(profile["description"])}</p>'
+    return entry[:opening] + description + entry[opening:]
+
+
+def format_entries(source, by_id, events, profiles, *, include_certificates=False):
     def format_entry(match):
         rid, entry = match.group(1), match.group(0)
         row = by_id.get(rid)
@@ -268,7 +282,10 @@ def format_entries(source, by_id, events, *, include_certificates=False):
         entry = BASE_CATEGORY.sub(breadcrumb, entry, count=1)
         label = archive_tag(row)
         entry = DATE_LABEL.sub(lambda _: tag_link(label, 'news.html', 'news-date-label'), entry, count=1)
-        entry = add_public_sources(entry, row, include_certificates=include_certificates)
+        profile = profiles.get(rid)
+        sources = conference_sources(row['sources'], profile)
+        entry = add_public_sources(entry, sources, include_certificates=include_certificates)
+        entry = add_conference_profile(entry, profile)
         if row['subcategory'] == '竞赛指导':
             date = row['date']
             date_html = f'<time datetime="{escape(date)}">{escape(date.replace("-", "."))}</time>'
@@ -307,11 +324,11 @@ def format_entries(source, by_id, events, *, include_certificates=False):
     return ENTRY.sub(format_entry, source)
 
 
-def add_public_sources(entry, row, *, include_certificates):
+def add_public_sources(entry, public_sources, *, include_certificates):
     existing = {unescape(url) for url in re.findall(r'\bhref="([^"]+)"', entry)}
     local_paths = {url.partition('?')[0] for url in existing if url.startswith('assets/')}
     sources = []
-    for src in row['sources']:
+    for src in public_sources:
         url = src['url']
         if url.startswith(('https://', 'http://')) and url not in existing:
             sources.append(src)

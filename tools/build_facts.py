@@ -7,6 +7,7 @@ from urllib.parse import urlsplit
 
 from archive_labels import RESEARCH_CITATION_TYPES, TAG_GROUPS, TAGS, archive_tag, tag_link
 from competition_awards import ordered_sources
+from conference_schedule import conference_record, load_conference_profiles
 
 
 CATEGORIES = {
@@ -129,6 +130,7 @@ def record_html(row):
 
 def build_facts(site=SITE):
     records = load_records(site)
+    profiles = load_conference_profiles()
     years = sorted({row["date"][:4] for row in records if row["date"]}, reverse=True)
     options = ['<option value="all">全部年份</option>']
     options.extend(f'<option value="{escape(year)}">{escape(year)} 年</option>' for year in years)
@@ -142,7 +144,7 @@ def build_facts(site=SITE):
         if not members:
             continue
         filters.append(f'<button class="topic-filter" type="button" data-filter="{code}" aria-pressed="false">{label}</button>')
-        items = "".join(record_html(item) for item in members)
+        items = "".join(record_html(conference_record(item, profiles.get(item["id"]))) for item in members)
         groups.append(f'<section class="fact-group" id="{code}" aria-labelledby="group-{code}">'
                       f'<h2 id="group-{code}">{label}</h2><ul class="fact-list">{items}</ul></section>')
     # Reuse the site's navigation and footer so shared links stay in sync.

@@ -19,6 +19,35 @@ def load_conference_events():
     return events
 
 
+def load_conference_profiles(events=None):
+    profiles = json.loads(Path(__file__).with_name('conference_profiles.json').read_text(encoding='utf-8'))
+    if events is None:
+        events = load_conference_events()
+    by_record = {rid: profiles[event['profile']] for rid, event in events.items()}
+    for profile in profiles.values():
+        for rid in profile.get('service_records', ()):
+            if rid in by_record:
+                raise ValueError(f'Multiple conference profiles for {rid}')
+            by_record[rid] = profile
+    return by_record
+
+
+def conference_sources(sources, profile):
+    if not profile or any(source['url'] == profile['url'] for source in sources):
+        return sources
+    return [*sources, {'label': '会议简介', 'url': profile['url']}]
+
+
+def conference_record(row, profile):
+    if not profile:
+        return row
+    detail = row['detail']
+    if detail and not detail.endswith(('。', '！', '？')):
+        detail += '。'
+    return {**row, 'detail': detail + profile['description'],
+            'sources': conference_sources(row['sources'], profile)}
+
+
 def date_range(session, *, numeric=False, include_year=True):
     start = date.fromisoformat(session['start'])
     end = date.fromisoformat(session['end'])

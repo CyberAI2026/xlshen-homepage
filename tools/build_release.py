@@ -19,7 +19,8 @@ from build_search import build_search
 from build_service import build_service
 from build_teaching import build_teaching
 from competition_awards import award_alias_markup, grouped_awards
-from conference_schedule import archive_date, conference_lead, load_conference_events, news_date_html
+from conference_schedule import (archive_date, conference_lead, load_conference_events,
+                                 load_conference_profiles, news_date_html)
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -49,6 +50,9 @@ def validate_archive(site):
     events = load_conference_events()
     if set(events) != {r['id'] for r in records if r['subcategory'] in CONFERENCE_TYPES}:
         raise ValueError('Conference schedules must cover the current conference records')
+    profiles = load_conference_profiles(events)
+    if set(profiles) != set(events) | {r['id'] for r in records if r['subcategory'] == '会议服务'}:
+        raise ValueError('Conference profiles must cover the current conference papers and service records')
     news_path = site / 'news.html'
     news = archive_entries(news_path)
     news_source = news_path.read_text(encoding='utf-8')
@@ -74,6 +78,10 @@ def validate_archive(site):
             raise ValueError(f'Missing record tag link: {rid}')
         if rid in news and tag_link(label, 'news.html', 'news-date-label') not in news[rid]:
             raise ValueError(f'Use the same tag link in news and records: {rid}')
+        if rid in profiles:
+            description = escape(profiles[rid]['description'])
+            if description not in news.get(rid, '') or description not in facts.get(f'record-{rid}', ''):
+                raise ValueError(f'Include the conference description in news and records: {rid}')
         if row['subcategory'] == '竞赛指导':
             if rid not in competition_aliases:
                 title = competition_groups.get(rid, row)['title']
