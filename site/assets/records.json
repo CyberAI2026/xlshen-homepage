@@ -692,7 +692,6 @@
   {
     "id": "ruc-press-center-visit-2026",
     "category": "service",
-    "archive_tag": "活动交流",
     "subcategory": "期刊服务",
     "date": "2026-06-01",
     "date_label": "2026年6月1日",
@@ -709,7 +708,6 @@
   {
     "id": "ami-university-journal-seminar-2026",
     "category": "service",
-    "archive_tag": "活动交流",
     "date": "2026-06-01",
     "title": "参加图书馆、情报与档案学专家委员会换届与期刊建设研讨会",
     "role": "参与研讨",
@@ -865,7 +863,6 @@
   {
     "id": "shanghai-library-journal-cluster-visit-2026",
     "category": "service",
-    "archive_tag": "活动交流",
     "subcategory": "期刊服务",
     "title": "主持与上海图书馆的期刊集群建设调研交流",
     "date": "2026-03-25",
@@ -1512,7 +1509,6 @@
   {
     "id": "dim-carrie-hu-visit-2025",
     "category": "service",
-    "archive_tag": "活动交流",
     "date": "2025-03-23",
     "title": "爱思唯尔出版人 Carrie Hu 访问武汉大学，沈校亮主持两场讲座",
     "role": "讲座主持人",
@@ -3009,7 +3005,6 @@
   {
     "id": "lis-doctoral-journal-salon-2022",
     "category": "service",
-    "archive_tag": "活动交流",
     "subcategory": "期刊服务",
     "date": "2022-07-12",
     "date_label": "2022年7月12日至13日",
@@ -6381,7 +6376,6 @@
   {
     "id": "sim-dim-text-mining-seminar-2022",
     "category": "service",
-    "archive_tag": "活动交流",
     "subcategory": "期刊服务",
     "title": "主持 DIM 知识实体提取与文本挖掘线上研讨会",
     "date": "2022-06-16",
@@ -6419,8 +6413,7 @@
   {
     "id": "sim-joi-editor-forum-2021",
     "category": "service",
-    "archive_tag": "活动交流",
-    "subcategory": "期刊服务",
+    "subcategory": "活动交流",
     "title": "主持国际期刊主编论坛首场专题分享",
     "date": "2021-12-23",
     "date_label": "2021.12.23",
@@ -7455,7 +7448,6 @@
   {
     "id": "whiceb-2024-journal-publishing-workshop",
     "category": "service",
-    "archive_tag": "活动交流",
     "subcategory": "期刊服务",
     "date": "2024-05-26",
     "date_label": "2024年5月26日",
@@ -11539,7 +11531,6 @@
   {
     "id": "hubei-journal-conference-integration-project-2026",
     "category": "service",
-    "archive_tag": "研究项目",
     "subcategory": "期刊服务",
     "title": "三本中文期刊参与湖北省科协“刊会融合”项目",
     "date": "2026-06-23",
