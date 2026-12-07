@@ -42,7 +42,7 @@
   {
     "id": "em-ai-cyberspace-governance-2026",
     "category": "research",
-    "subcategory": "期刊论文",
+    "subcategory": "编辑社论",
     "title": "Cyberspace governance in the AI era: A conceptual framework for governing AI and governing through AI",
     "date": "2026-12-04",
     "date_label": "2026年12月4日",
@@ -122,7 +122,6 @@
   {
     "id": "rumor-verification-bilingual",
     "category": "research",
-    "archive_tag": "学术论文",
     "subcategory": "社会影响",
     "title": "网络谣言验证研究入选中国科协“科技期刊双语传播工程”",
     "date": "2026-11-22",
@@ -2276,12 +2275,12 @@
   {
     "id": "pub-831b9bbd3c147c",
     "category": "research",
-    "subcategory": "期刊论文",
+    "subcategory": "编辑社论",
     "date": "2024",
     "date_label": "2024年",
     "title": "Guest editorial: Exploring the research opportunities and challenges in the metaverse",
     "role": "",
-    "detail": "论文《Guest editorial: Exploring the research opportunities and challenges in the metaverse》发表于《Internet Research》。该刊由 Emerald 出版，关注互联网及数字技术带来的社会、伦理、经济与政策问题，为 SCI/SSCI 收录期刊。",
+    "detail": "论文《Guest editorial: Exploring the research opportunities and challenges in the metaverse》发表于《Internet Research》。该文是沈校亮参与组织的“元宇宙的机遇与挑战”专刊的编辑社论。该专刊旨在汇集元宇宙技术、用户行为和管理方面的研究，探讨元宇宙的应用机遇与风险。社论梳理了元宇宙的技术基础、应用场景与挑战，概述了专刊收录的11篇论文，并提出加强对非预期影响和组织层面应用的研究。该刊由 Emerald 出版，关注互联网及数字技术带来的社会、伦理、经济与政策问题，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -2290,6 +2289,10 @@
       {
         "label": "期刊简介",
         "url": "https://www.emerald.com/intr"
+      },
+      {
+        "label": "Emerald · 专刊专题页",
+        "url": "https://www.emerald.com/intr/issue/34/1"
       }
     ]
   },
@@ -2616,12 +2619,12 @@
   {
     "id": "special-human-ai-2023",
     "category": "research",
-    "subcategory": "期刊论文",
+    "subcategory": "编辑社论",
     "date": "2023",
     "date_label": "2023年",
     "title": "Human-AI interaction",
     "role": "",
-    "detail": "论文《Human-AI interaction》发表于《Data and Information Management》。该刊由 Elsevier 出版，关注数据与信息的组织、分析、管理和利用，为 ESCI 收录期刊。",
+    "detail": "论文《Human-AI interaction》发表于《Data and Information Management》。该文是沈校亮参与组织的“人智交互”专刊的编辑社论。该专刊旨在从不同理论视角和研究方法推进人智交互研究，关注互动中产生的数据与信息。社论提出了将人工智能参与方式与人机适配、任务适配相结合的概念框架，并讨论了由人主导、由人工智能辅助及由人工智能完成任务等不同分工。该刊由 Elsevier 出版，关注数据与信息的组织、分析、管理和利用，为 ESCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -2630,6 +2633,10 @@
       {
         "label": "期刊简介",
         "url": "https://en.whu.edu.cn/info/4551/56201.htm"
+      },
+      {
+        "label": "国际信息系统协会 · 专刊征稿与客座编辑名单",
+        "url": "https://lists.aisnet.org/pipermail/aisworld_lists.aisnet.org/20220904/046021.html"
       }
     ]
   },
@@ -2656,16 +2663,20 @@
   {
     "id": "pub-5c9fe47fca1048",
     "category": "research",
-    "subcategory": "期刊论文",
+    "subcategory": "编辑社论",
     "date": "2023",
     "date_label": "2023年",
     "title": "“数据要素生态体系建设”专题前言",
     "role": "",
-    "detail": "沈校亮 · 信息资源管理学报 · 13(6)",
+    "detail": "论文《“数据要素生态体系建设”专题前言》发表于《信息资源管理学报》。该文是沈校亮为“数据要素生态体系建设”专题撰写的前言。该专题围绕数据要素价值创造、治理与市场化流通展开研究。前言回顾了我国将数据纳入生产要素以来的政策进展，说明了开发利用数据、建设数据要素市场和构建数据要素生态体系的背景。该刊由武汉大学主办，关注信息资源管理的理论、方法和技术，为 CSSCI 来源期刊、中国人文社会科学期刊 AMI 核心期刊及人大复印报刊资料重要转载来源期刊，并入选 FMS 管理科学高质量中文期刊 T2 级。",
     "sources": [
       {
         "label": "《信息资源管理学报》专题前言",
         "url": "https://jirm.whu.edu.cn/jwk3/xxzyglxb/CN/Y2023/V13/I6/4"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://jirm.whu.edu.cn/jwk3/xxzyglxb/CN/column/column90.shtml"
       }
     ]
   },
@@ -3083,12 +3094,12 @@
   {
     "id": "pub-bc1a16a5746d56",
     "category": "research",
-    "subcategory": "期刊导言",
+    "subcategory": "编辑社论",
     "date": "2022",
     "date_label": "2022年",
     "title": "The dark sides of AI",
     "role": "",
-    "detail": "论文《The dark sides of AI》发表于《Electronic Markets》。该刊由 Springer Nature 出版，关注数字平台与电子商务的社会、经济和技术问题，为 SSCI 收录期刊。",
+    "detail": "论文《The dark sides of AI》发表于《Electronic Markets》。该文是沈校亮参与组织的“人工智能的负面影响”专刊的编辑社论。该专刊旨在探讨人工智能在数字商务中给个人、组织和社会带来的风险。社论从个人、组织和社会三个层面梳理了人工智能应用的负面影响，并介绍了专刊收录的6篇论文，涉及智能助手、推荐算法、人工智能治理与职场应用等议题。该刊由 Springer Nature 出版，关注数字平台与电子商务的社会、经济和技术问题，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -3097,6 +3108,10 @@
       {
         "label": "期刊简介",
         "url": "https://link.springer.com/journal/12525"
+      },
+      {
+        "label": "国际信息系统协会 · 专刊征稿与客座编辑名单",
+        "url": "https://lists.aisnet.org/pipermail/aisworld_lists.aisnet.org/20200827/038740.html"
       }
     ]
   },
@@ -4309,12 +4324,12 @@
   {
     "id": "pub-29bc61ccee1358",
     "category": "research",
-    "subcategory": "期刊导言",
+    "subcategory": "编辑社论",
     "title": "Library management and innovation in the Big Data Era",
     "date": "2018",
     "date_label": "2018",
     "role": "S. Liu, Xiao-Liang Shen",
-    "detail": "论文《Library management and innovation in the Big Data Era》发表于《Library Hi Tech》。该刊由 Emerald 出版，关注图书馆及其他机构的信息管理和信息技术应用。",
+    "detail": "论文《Library management and innovation in the Big Data Era》发表于《Library Hi Tech》。该文是沈校亮参与组织的“大数据时代的图书馆管理与创新”专刊的编辑社论。该专刊旨在探讨如何运用大数据分析解决图书馆管理问题、推动服务创新。社论区分了图书馆的目录数据和业务过程数据，据此提出大数据驱动的图书馆管理与创新框架，并概述了专刊收录的10篇论文。该刊由 Emerald 出版，关注图书馆及其他机构的信息管理和信息技术应用，为 Scopus 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
@@ -4323,6 +4338,14 @@
       {
         "label": "期刊简介",
         "url": "https://www.emerald.com/lht/pages/about"
+      },
+      {
+        "label": "Emerald · 专刊专题页",
+        "url": "https://www.emerald.com/lht/issue/36/3"
+      },
+      {
+        "label": "Emerald · 期刊收录信息",
+        "url": "https://www.emerald.com/lht/pages/indexing-and-metrics"
       }
     ]
   },

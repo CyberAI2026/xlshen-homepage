@@ -11,7 +11,7 @@ from conference_schedule import CONFERENCE_TYPES, conference_lead, load_conferen
 
 HISTORY = '2020-and-earlier'
 LAST_HISTORICAL_YEAR = '2020'
-JOURNAL_TYPES = {'期刊论文', '期刊录用', '期刊导言'}
+JOURNAL_TYPES = {'期刊论文', '期刊录用', '期刊导言', '编辑社论'}
 PAPER_TYPES = JOURNAL_TYPES | CONFERENCE_TYPES | {'学术专著', '书籍章节', '学位论文'}
 ORAL_ACCEPTANCE = '录用，并作分会场报告'
 ENTRY = re.compile(r'<li id="([a-z0-9-]+)"[^>]*>.*?</li>', re.S)
