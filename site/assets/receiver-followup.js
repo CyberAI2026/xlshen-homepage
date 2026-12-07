@@ -6,8 +6,8 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord =
   const prediction = find('prediction');
   const reveal = find('reveal');
   const result = find('result');
-  const topGroup = '前 20% 组';
-  const remainingGroup = '后约 80% 组';
+  const topGroup = '前20%组';
+  const remainingGroup = '后80%组';
   const format = number => number.toLocaleString('zh-CN');
   const saved = new Map();
   let scope = null;
@@ -131,7 +131,7 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord =
     root.querySelector('#followup-title').textContent = from + metric.label + '前 20% 的人，' + to +
       '的' + metric.label + '中位数也更高吗？';
     find('intro').textContent = '沿用练习二选择的指标，按' + from + '每人的' + metric.label +
-      '从高到低排序。前 20% 分为一组（人数向上取整），其余约 80% 分为另一组。分组边界如遇并列，按数据中的固定名单顺序分组。' +
+      '从高到低排序。前20%为一组，其余80%为另一组。前20%组人数向上取整。若分组边界出现并列，按数据中的固定名单顺序分组。' +
       to + '沿用同一分组，比较两组每人的' + metric.label + '中位数。';
     find('question').textContent = '你预计' + to + '哪一组的' + metric.label +
       '中位数更高？（中位数是排序后居中的值，有两个居中值时取平均。）';

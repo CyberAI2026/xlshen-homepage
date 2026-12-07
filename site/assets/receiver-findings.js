@@ -12,7 +12,7 @@ window.ReceiverFindings = (() => {
 
   function shareResult(summary, metric) {
     if (!summary.n) return '这个时段没有符合条件的接收者。';
-    if (!summary.total) return '这组记录的'+metric.total+'为零，无法计算前两成的份额。';
+    if (!summary.total) return '这组记录的'+metric.total+'为零，无法计算前 20% 的份额。';
     const baseline = 100 * summary.k / summary.n;
     const topTotal = summary.cumulative[summary.k];
     const share = 100 * summary.share;
@@ -50,8 +50,14 @@ window.ReceiverFindings = (() => {
     return entry.contexts.get(key);
   }
 
+  function predictionPrompt(metric) {
+    return '按每人的'+metric.label+'从高到低排序，前 20% 的接收者合计占'+metric.total;
+  }
+
   function predictionText(attempt) {
-    return '我的预测：'+attempt.metric.leader+'的前两成人，合计占'+attempt.metric.total+'的 '+attempt.percent+'%。'+
+    const prediction = attempt.percent === '' ? '未填写预测比例。' :
+      predictionPrompt(attempt.metric)+'的 '+attempt.percent+'%。';
+    return '我的预测：'+prediction+
       (attempt.reason ? '我的理由是'+attempt.reason+'。' : '');
   }
 
@@ -111,8 +117,8 @@ window.ReceiverFindings = (() => {
     el('finding-capture').hidden = !attempt;
     if (selected) {
       const {metric,windowLabel} = selected;
-      el('finding-question').textContent = '你的预测：'+windowLabel+'，'+metric.leader+'的前两成人，合计占'+metric.total+'的百分之几？';
-      el('finding-method').textContent = (metric.shareMethod ? metric.shareMethod+' ' : '')+'前两成的人数向上取整。';
+      el('finding-question').textContent = '你的预测：'+windowLabel+'，'+predictionPrompt(metric)+'的百分之几？';
+      el('finding-method').textContent = (metric.shareMethod ? metric.shareMethod+' ' : '')+'前 20% 的人数向上取整。';
       el('finding-reason').placeholder = '你觉得'+metric.label+'会接近均分，还是集中在一部分接收者身上？';
       el('finding-capture').textContent = '记下“'+metric.label+'”这组观察';
     }
@@ -183,7 +189,7 @@ window.ReceiverFindings = (() => {
   function mount() {
     if (mounted) return;
     el('finding-prediction').innerHTML = `
-      <label><span id="finding-question">你的预测：排名前两成人合计占总量的百分之几？</span>
+      <label><span id="finding-question">你的预测：排名前 20% 的接收者合计占总量的百分之几？</span>
         <input id="finding-percent" type="number" min="0" max="100" step="any" required placeholder="输入 0 至 100 之间的数" aria-describedby="finding-percent-error">
       </label>
       <p id="finding-percent-error" role="status"></p>
