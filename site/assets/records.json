@@ -1053,11 +1053,15 @@
       },
       {
         "label": "人大复印报刊资料 · 2026年第4期转载目录",
-        "url": "https://wap.ipub.exuezhe.com/Qk/Qk_menu?dh=G9&nf=2026&qh=04"
+        "url": "https://wap.ipub.exuezhe.com/Qk/Qk_menu?dh=G9&nf=2026&qh=4"
       },
       {
         "label": "查看 2024 年中国情报学年会会议论文",
         "url": "research.html#paper-pub-b9acb25bbb8f60"
+      },
+      {
+        "label": "查看转载动态",
+        "url": "news.html#reprint-data-element-value-2026-04"
       }
     ]
   },
@@ -1627,6 +1631,10 @@
       {
         "url": "https://opaj.napstic.cn/periodicalArticle/0120250100812613",
         "label": "《现代情报》原刊论文 · 国家科技期刊平台"
+      },
+      {
+        "label": "查看转载动态",
+        "url": "news.html#reprint-digital-human-2025-05"
       }
     ]
   },
@@ -6023,8 +6031,9 @@
         "url": "https://www18.hkbu.edu.hk/~uao/foundation/publications/annualReport/2011/eng/files/hkbuf1011.pdf#page=15"
       },
       {
-        "label": "e-CASE & e-Tech 2011 杰出论文奖获奖证书（PDF）",
-        "url": "assets/ecase-distinguished-paper-2011.pdf"
+        "label": "e-CASE & e-Tech 2011 杰出论文奖证书（JPG）",
+        "url": "assets/ecase-distinguished-paper-2011-certificate.jpg",
+        "download": "ecase-distinguished-paper-2011-certificate.jpg"
       }
     ]
   },
@@ -11889,6 +11898,54 @@
     ],
     "cited_papers": [
       "pub-ed849c2ef35c02"
+    ]
+  },
+  {
+    "id": "reprint-digital-human-2025-05",
+    "category": "research",
+    "subcategory": "论文转载",
+    "date": "2025-05",
+    "date_label": "2025年5月",
+    "title": "论文《虚拟数字人对用户在线学习效果的影响研究》获人大复印报刊资料全文转载",
+    "role": "",
+    "detail": "人大复印报刊资料《图书馆学情报学》2025年第5期全文转载了赵一鸣、郑乔治、沈校亮合著的论文《虚拟数字人对用户在线学习效果的影响研究》。该文原载《现代情报》2025年第1期。",
+    "sources": [
+      {
+        "label": "人大复印报刊资料 · 2025年第5期目录",
+        "url": "https://wap.ipub.exuezhe.com/Qk/Qk_menu?dh=G9&nf=2025&qh=05"
+      },
+      {
+        "label": "人大复印报刊资料 · 转载全文入口",
+        "url": "https://www.rdfybk.com/qw/detail?id=883598"
+      },
+      {
+        "label": "查看原论文条目",
+        "url": "research.html#paper-teaching-digital-human-paper"
+      }
+    ]
+  },
+  {
+    "id": "reprint-data-element-value-2026-04",
+    "category": "research",
+    "subcategory": "论文转载",
+    "date": "2026-04",
+    "date_label": "2026年4月",
+    "title": "论文《超越价值沉淀：数据要素应用价值分类体系构建》获人大复印报刊资料全文转载",
+    "role": "",
+    "detail": "人大复印报刊资料《图书馆学情报学》2026年第4期全文转载了沈校亮、王晨悦合著的论文《超越价值沉淀：数据要素应用价值分类体系构建》。该文原载《情报理论与实践》2026年第1期。",
+    "sources": [
+      {
+        "label": "人大复印报刊资料 · 2026年第4期目录",
+        "url": "https://wap.ipub.exuezhe.com/Qk/Qk_menu?dh=G9&nf=2026&qh=4"
+      },
+      {
+        "label": "人大复印报刊资料 · 转载全文入口",
+        "url": "https://www.rdfybk.com/qw/detail?id=917884"
+      },
+      {
+        "label": "查看原论文条目",
+        "url": "research.html#paper-pub-3ce0d3364d4f30"
+      }
     ]
   }
 ]

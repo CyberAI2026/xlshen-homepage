@@ -4,8 +4,10 @@ from html import escape
 from urllib.parse import urlencode
 
 
+PAPER_REPRINT = '论文转载'
 TAG_GROUPS = {
     '学术论文': {'期刊论文', '期刊录用', '期刊导言', '编辑社论', '会议论文', '会议报告', '会议海报'},
+    PAPER_REPRINT: set(),
     '期刊工作': {'期刊服务'},
     '会议服务': set(),
     'MEM项目': set(),

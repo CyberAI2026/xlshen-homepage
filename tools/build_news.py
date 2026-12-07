@@ -3,7 +3,7 @@ from collections import defaultdict
 from html import escape, unescape
 import re
 
-from archive_labels import RESEARCH_CITATION_TYPES, archive_tag, tag_link
+from archive_labels import PAPER_REPRINT, RESEARCH_CITATION_TYPES, archive_tag, tag_link
 from build_facts import CATEGORIES, load_records, source_links
 from competition_awards import award_alias_markup, grouped_awards, order_source_links, ordered_sources
 from conference_schedule import (CONFERENCE_TYPES, conference_description, conference_lead,
@@ -81,9 +81,11 @@ def render_record(row, paper, event, *, archive_year):
             title, detail = conference_copy(row, unescape(venue[1]), event)
     target = f'facts.html#record-{rid}'
     related = ''
+    reprint = kind == PAPER_REPRINT
     linked_research = category == 'research' and kind in RESEARCH_CITATION_TYPES
     if linked_research:
         target = f'research.html#research-{rid}'
+    if linked_research or reprint:
         related = source_links(row['sources'], css_class='source')
     elif paper:
         related = f'<a class="source" href="research.html#paper-{rid}">查看科研论文列表</a>'
@@ -101,7 +103,9 @@ def render_record(row, paper, event, *, archive_year):
         related = ' '.join(filter(None, [related, source_links(certificates, css_class='source')]))
     links = f'<p class="source-address">{related}</p>' if related else ''
     generated = ' data-generated-impact' if linked_research else ''
-    displayed_date = (row['date_label'] if linked_research else None) or date.replace('-', '.')
+    if reprint:
+        generated = ' data-generated-reprint'
+    displayed_date = (row['date_label'] if linked_research or reprint else None) or date.replace('-', '.')
     return (
         f'<li id="{rid}" data-category="{category}" data-year="{archive_year}"{generated}>'
         f'<div><time datetime="{date}">{escape(displayed_date)}</time>'
@@ -115,7 +119,7 @@ def render_record(row, paper, event, *, archive_year):
 def build_news(site, papers):
     path = site / 'news.html'
     source = path.read_text(encoding='utf-8')
-    source = ENTRY.sub(lambda m: '' if ' data-generated-impact>' in m[0] else m[0], source)
+    source = ENTRY.sub(lambda m: '' if re.search(r' data-generated-(?:impact|reprint)>', m[0]) else m[0], source)
     section_id = f'news-{HISTORY}'
     section_opening = f'<section class="block" id="{section_id}" data-news-year="{HISTORY}">'
     preview = '<section class="block" id="news-2027"'
@@ -139,8 +143,10 @@ def build_news(site, papers):
     citations = sorted((row for row in records if row['category'] == 'research'
                         and row['subcategory'] in RESEARCH_CITATION_TYPES),
                        key=lambda row: row['date'], reverse=True)
+    reprints = [row for row in records if row['subcategory'] == PAPER_REPRINT]
     existing_ids = {entry[1] for entry in ENTRY.finditer(updated)}
-    updated = merge_impact_news(updated, (row for row in citations if row['id'] not in existing_ids))
+    updated = merge_generated_news(updated, (row for row in (*citations, *reprints)
+                                             if row['id'] not in existing_ids))
     years = re.findall(r'<section\b[^>]*data-news-year="([^"\s]+)"[^>]*>\s*<h2>([^<]+)</h2>', updated)
     year_options = ['<option value="all">全部年份</option>']
     for year, heading in years:
@@ -163,8 +169,8 @@ def build_news(site, papers):
     sync_competition_pages(site, by_id)
 
 
-def merge_impact_news(source, impacts):
-    for row in impacts:
+def merge_generated_news(source, records):
+    for row in records:
         year = row['date'][:4]
         if year <= LAST_HISTORICAL_YEAR:
             continue

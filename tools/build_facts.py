@@ -57,12 +57,16 @@ def load_records(site):
         if not isinstance(row["sources"], list):
             raise ValueError(f"Invalid sources: {rid}")
         for src in row["sources"]:
-            if (not isinstance(src, dict) or not {"label", "url"} <= set(src) <= {"label", "url", "note", "show_note"}
+            if (not isinstance(src, dict)
+                    or not {"label", "url"} <= set(src) <= {"label", "url", "note", "show_note", "download"}
                     or not isinstance(src["label"], str) or not src["label"].strip()
                     or ("show_note" in src and ("note" not in src or not isinstance(src["show_note"], bool)))
                     or ("note" in src and (not isinstance(src["note"], str) or not src["note"].strip()))
                     or not safe_link(src["url"], site)):
                 raise ValueError(f"Invalid evidence link: {rid}")
+            if "download" in src and (urlsplit(src["url"]).scheme or not isinstance(src["download"], str)
+                                      or not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9._-]*", src["download"])):
+                raise ValueError(f"Invalid download filename: {rid}")
         if 'cited_papers' in row:
             papers = row['cited_papers']
             if (row['category'] != 'research' or row['subcategory'] not in RESEARCH_CITATION_TYPES
@@ -84,7 +88,9 @@ def source_links(sources, css_class=""):
         label = escape(src["label"])
         url = src["url"]
         external = urlsplit(url).scheme in {"http", "https"}
-        if external or PurePosixPath(url).suffix.lower() in {".webp", ".jpg", ".jpeg"}:
+        if src.get("download"):
+            action = f' download="{escape(src["download"], quote=True)}"'
+        elif external or PurePosixPath(url).suffix.lower() in {".webp", ".jpg", ".jpeg"}:
             action = ' target="_blank" rel="noopener"'
         elif PurePosixPath(url).suffix.lower() in {".pdf", ".zip", ".png"}:
             action = " download"
