@@ -60,8 +60,6 @@
     meta.className = 'site-search-meta';
     meta.textContent = [row.label, row.date].filter(Boolean).join(' · ');
     link.href = row.url;
-    link.target = '_blank';
-    link.rel = 'noopener';
     link.textContent = row.title;
     item.append(meta, link);
     if (row.summary) {

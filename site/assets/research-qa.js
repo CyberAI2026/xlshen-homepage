@@ -125,8 +125,10 @@
     if (url.protocol !== 'https:' || url.username || url.password) return plainTitle;
     const link = node('a', 'qa-reference-link', title);
     link.href = url.href;
-    link.target = '_blank';
-    link.rel = 'noopener noreferrer';
+    if (!/^(?:www\.)?xlshen\.cn\.?$/i.test(url.hostname)) {
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+    }
     return link;
   }
 

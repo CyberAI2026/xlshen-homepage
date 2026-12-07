@@ -8,14 +8,12 @@ from urllib.parse import urlsplit
 
 
 PREVIEWABLE = {'.pdf', '.png', '.jpg', '.jpeg', '.webp', '.gif'}
-EXPERIMENT_PAGES = {'information-reception-lab.html', 'reception-comparison.html'}
-
+SITE_HOSTS = {'xlshen.cn', 'www.xlshen.cn'}
 
 
 class LinkTargets(HTMLParser):
-    def __init__(self, source, page):
+    def __init__(self, source):
         super().__init__(convert_charrefs=False)
-        self.page = page
         self.line_starts = [0] + [m.end() for m in re.finditer('\n', source)]
         self.edits = []
 
@@ -24,25 +22,35 @@ class LinkTargets(HTMLParser):
             return
         attrs = dict(attrs)
         href = attrs.get('href')
-        if not href or 'data-archive-tag' in attrs or 'skip' in (attrs.get('class') or '').split():
-            return
-        if href.startswith('#') and (self.page in EXPERIMENT_PAGES or attrs.get('target') == '_self'):
+        if not href:
             return
         url = urlsplit(href)
         if url.scheme not in ('', 'http', 'https'):
             return
 
-        download = 'download' in attrs
-        # An explicit filename marks a file the page offers for download.
-        if download and (attrs['download'] or PurePosixPath(url.path).suffix.lower() not in PREVIEWABLE):
-            return
+        old_attrs = attrs.copy()
+        # Next to inline certificate and image links, a bare download marker came
+        # from the catalog generator. Links with a filename remain downloads.
+        if 'download' in attrs and not attrs['download'] and PurePosixPath(url.path).suffix.lower() in PREVIEWABLE:
+            attrs.pop('download')
+
+        external = bool(url.netloc) and (url.hostname or '').rstrip('.') not in SITE_HOSTS
         rel = (attrs.get('rel') or '').split()
-        if attrs.get('target') == '_blank' and 'noopener' in rel and not download:
+        if external and 'download' not in attrs:
+            attrs['target'] = '_blank'
+            if 'noopener' not in rel:
+                attrs['rel'] = ' '.join([*rel, 'noopener'])
+        elif not external and (attrs.get('target') or '').lower() not in ('', '_self'):
+            attrs.pop('target')
+            if 'noopener' in rel:
+                rel = [value for value in rel if value != 'noopener']
+                if rel:
+                    attrs['rel'] = ' '.join(rel)
+                else:
+                    attrs.pop('rel')
+
+        if attrs == old_attrs:
             return
-        attrs.pop('download', None)
-        attrs['target'] = '_blank'
-        if 'noopener' not in rel:
-            attrs['rel'] = ' '.join([*rel, 'noopener'])
 
         original = self.get_starttag_text()
         attributes = [name if value is None else f'{name}="{escape(value, quote=True)}"'
@@ -54,12 +62,11 @@ class LinkTargets(HTMLParser):
 
 
 def set_link_targets(files):
-    for name, path in files.items():
+    for path in files.values():
         if path.suffix != '.html':
             continue
-        original = path.read_text(encoding='utf-8')
-        source = original
-        parser = LinkTargets(source, name)
+        source = path.read_text(encoding='utf-8')
+        parser = LinkTargets(source)
         parser.feed(source)
         parser.close()
         if parser.edits:
@@ -69,6 +76,4 @@ def set_link_targets(files):
                 parts.extend((source[start:offset], updated))
                 start = offset + length
             parts.append(source[start:])
-            source = ''.join(parts)
-        if source != original:
-            path.write_text(source, encoding='utf-8')
+            path.write_text(''.join(parts), encoding='utf-8')

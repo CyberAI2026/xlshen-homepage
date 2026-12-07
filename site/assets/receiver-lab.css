@@ -90,11 +90,15 @@ main section[id]{scroll-margin-top:12px}
 .application-workbench{background:var(--white)}
 .application-feedback{border-left:3px solid var(--teal);padding:.65rem .85rem;margin-top:1rem;background:var(--tint);overflow-wrap:anywhere}
 .application-feedback h3{margin:0;font-size:1rem;color:var(--teal)}
-.application-feedback p{margin:.35rem 0 0;white-space:pre-wrap}
+.application-feedback section{margin-top:.65rem}
+.application-feedback h4{margin:0;font-family:var(--sans);font-size:.95rem;font-weight:700;color:var(--ink)}
+.application-feedback p{margin:.15rem 0 0}
+#application-criteria{margin:0 0 .85rem;color:var(--muted)}
 #application-form textarea{margin-top:.3rem}
 
 .reader-kelly{margin-top:1.6rem}
 #reader-check-return{margin:.85rem 0}
+#reader-check-return:disabled{background:#ecefee;border-color:#c8cecb;color:#4b5550;opacity:1}
 
 /* Two distributions share a scale and a total. The bars represent recipients. */
 .lesson-hero .hero-grid{grid-template-columns:minmax(0,1.16fr) minmax(0,1fr);gap:clamp(28px,5vw,68px)}

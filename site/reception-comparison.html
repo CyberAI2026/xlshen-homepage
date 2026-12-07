@@ -293,7 +293,7 @@ details summary{cursor:pointer;color:#236857;font-weight:680;width:fit-content}
 <body>
 <noscript><div class="noscript">本实验需要浏览器启用 JavaScript 才能操作模拟、图表与数据分析。</div></noscript>
 <header class="nav"><div class="container nav-in">
-  <a class="brand" href="information-reception-lab.html" aria-label="返回信息接收者分布实验室" target="_blank" rel="noopener"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>内容热度与分布方法<small>扩展练习</small></span></a>
+  <a class="brand" href="information-reception-lab.html" aria-label="返回信息接收者分布实验室"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>内容热度与分布方法<small>扩展练习</small></span></a>
   <nav class="nav-links" aria-label="课堂导航"><a href="#question">研究问题</a><a href="#simulate">分布实验</a><a href="#domains">信息生态</a><a href="#compare">跨域比较</a><a href="#data">分析数据</a><a href="#challenge">科研挑战</a><a href="#reading">研究资源</a></nav>
 <details class="mobile-nav"><summary aria-label="打开栏目导航">栏目</summary><div><a href="#question">研究问题</a><a href="#simulate">分布实验</a><a href="#domains">信息生态</a><a href="#compare">跨域比较</a><a href="#data">分析数据</a><a href="#challenge">科研挑战</a><a href="#reading">研究资源</a></div></details>
   
@@ -302,7 +302,7 @@ details summary{cursor:pointer;color:#236857;font-weight:680;width:fit-content}
   <span class="badge"><span class="dot"></span> 信息接收者分布实验室 · 选做对照</span>
   <h1>按内容排序，<br><span class="highlight">哪些信息更受关注？</span></h1>
   <p class="lede">这个对照练习按视频、论文或数据集汇总，比较内容热度及其集中程度。要了解阅读或访问活动怎样分布在不同人之间，请进入接收者主实验，使用带有接收者编号的记录。</p>
-  <div class="hero-actions"><a class="btn" href="information-reception-lab.html#experiment" target="_blank" rel="noopener">进入接收者主实验</a><a class="btn alt" href="#simulate">进入分布实验</a><a class="btn alt" href="#corpusWorkbench">用真实数据试一试</a></div>
+  <div class="hero-actions"><a class="btn" href="information-reception-lab.html#experiment">进入接收者主实验</a><a class="btn alt" href="#simulate">进入分布实验</a><a class="btn alt" href="#corpusWorkbench">用真实数据试一试</a></div>
   <div class="hero-notes"><span>无需注册</span><span>可导入自己的数据</span><span>实验数据仅在本地处理</span></div>
 </div><div class="hero-panel" aria-label="信息接收集中曲线示意">
   <div class="p-top"><div><div class="tiny" style="color:#a5cbc6;letter-spacing:.15em">CUMULATIVE SHARE</div><h3 style="margin:7px 0 0;color:#fff">关注如何被分配？</h3></div><span class="pill" style="color:#c4e4df;background:#254857">模拟示意</span></div>
@@ -1188,12 +1188,21 @@ $('simSeed').addEventListener('keydown',event=>{if(event.key==='Enter'){event.pr
 const SOURCES = {"issue": {"title": "《情报学报》2023 年第 3 期目录", "url": "https://qbxb.istic.ac.cn/CN/volumn/volumn_1201_abs.shtml", "access": "", "counts": "2 个返回 2xx、15 个未获得有效 HTTP 响应。", "limited": false, "regionOK": true}, "book": {"title": "国家图书馆 · 中华古籍资源库", "url": "https://www.nlc.cn/pcab/zy/zhgj_zyk/index.shtml", "access": "", "counts": "17 个返回 2xx。", "limited": false, "regionOK": true}, "news": {"title": "阿里云天池 · 新闻推荐数据集", "url": "https://tianchi.aliyun.com/dataset/183569", "access": "", "counts": "3 个返回 2xx、14 个收到响应但未报告状态码。", "limited": false, "regionOK": true}, "fieldguide": {"title": "阿里云开发者社区 · 新闻点击日志示例", "url": "https://developer.aliyun.com/article/1625740", "access": "此来源的中国内地访问尚未确认，可使用本页已保存的字段。", "counts": "17 个收到响应但未报告状态码。", "limited": true, "regionOK": false}, "qa": {"title": "博客园 · 博问社区栏目", "url": "https://q.cnblogs.com/", "access": "", "counts": "3 个返回 2xx、14 个收到响应但未报告状态码。", "limited": false, "regionOK": true}, "wuhan": {"title": "武汉市政府 · 关于公共图书馆的一封来信", "url": "https://www.wuhan.gov.cn/hdjl/lxgs/202004/t20200416_1019941.shtml", "access": "", "counts": "17 个返回 2xx。", "limited": false, "regionOK": true}, "video": {"title": "《上海视觉》原文 · 表 3", "url": "https://vision.siva.edu.cn/CN/Y2023/V0/I2/85", "access": "", "counts": "16 个返回 4xx 或 5xx、1 个未获得有效 HTTP 响应。", "limited": false, "regionOK": true}, "gini": {"title": "国家统计局 · 什么是基尼系数", "url": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903941.html", "access": "", "counts": "17 个返回 2xx。", "limited": false, "regionOK": true}, "plant": {"title": "中国科学院植物研究所 · 植物智「银杏」", "url": "https://www.iplant.cn/info/Ginkgo%20biloba", "access": "", "counts": "17 个返回 2xx。", "limited": false, "regionOK": true}, "ai": {"title": "复旦大学 · MOSS 开源与问答示例报道", "url": "https://news.fudan.edu.cn/2023/0508/c2463a134800/page.htm", "access": "", "counts": "17 个返回 2xx。", "limited": false, "regionOK": true}, "broadcast": {"title": "国家广电总局 · 2026 上半年国产电视剧收视报告", "url": "https://www.nrta.gov.cn/art/2026/7/11/art_114_73688.html", "access": "", "counts": "17 个返回 2xx。", "limited": false, "regionOK": true}, "pku": {"title": "北京大学期刊网 · 中文高下载量论文研究", "url": "https://ccj.pku.edu.cn/article/info?id=363646418", "access": "", "counts": "17 个返回 2xx。", "limited": false, "regionOK": true}, "ytu": {"title": "烟台大学 · 70 条高校图书馆视频研究", "url": "https://skc.ytu.edu.cn/info/1084/1917.htm", "access": "", "counts": "17 个返回 2xx。", "limited": false, "regionOK": true}};
 const issueCSV = "DOI,页码,摘要访问数,PDF下载数\n10.3772/j.issn.1000-0135.2023.03.001,255–267,652,449\n10.3772/j.issn.1000-0135.2023.03.002,268–278,607,669\n10.3772/j.issn.1000-0135.2023.03.003,279–288,527,822\n10.3772/j.issn.1000-0135.2023.03.004,289–303,727,367\n10.3772/j.issn.1000-0135.2023.03.005,304–315,637,470\n10.3772/j.issn.1000-0135.2023.03.006,316–326,642,685\n10.3772/j.issn.1000-0135.2023.03.007,327–340,523,606\n10.3772/j.issn.1000-0135.2023.03.008,341–353,615,468\n10.3772/j.issn.1000-0135.2023.03.009,354–364,907,529\n10.3772/j.issn.1000-0135.2023.03.010,365–379,412,522";
 const DOMAINS = [{"id": "paper", "em": "📄", "name": "学术论文", "src": "按篇", "metric": "摘要页访问与 PDF 下载", "note": "一行对应一篇论文。同一期刊网站、相同观测窗内分别记录访问和下载。", "caution": "期刊页面的累计计数受文章上线时长影响。同一个人可多次访问或下载。", "task": "同一批论文的两种排序一致吗？", "local": "issue", "links": []}, {"id": "books", "em": "📚", "name": "电子图书", "src": "按书或版本", "metric": "借阅或全文访问", "note": "先决定将不同版本合并到书名，还是把版本分别记录。用固定期间的借阅日志计数。", "caution": "续借、试读与首次外借是三种事件。只有目录时，逐书使用量应记作缺失。", "task": "一本书有三个版本，合并之后，哪些量可以直接相加？", "local": "", "links": []}, {"id": "news", "em": "📰", "name": "新闻", "src": "按篇", "metric": "文章点击与独立访问用户", "note": "用文章标识归并点击日志，先限定统一起止时间。", "caution": "同一人点同一篇两次，贡献两次点击和一位独立用户。估算点击率还需要曝光量。", "task": "比较点击总量与去重用户数，你的假设针对哪个？", "local": "", "links": []}, {"id": "qa", "em": "💬", "name": "知识问答", "src": "按提问", "metric": "提问浏览与回答数", "note": "把每个问题作为一行，在相同发布后时长记录浏览与回答行为。", "caution": "浏览、作答与采纳分别代表不同的参与。缺少浏览字段时，回答数无法还原浏览量。", "task": "零回答的问题应不应该保留？为什么？", "local": "", "links": []}, {"id": "video", "em": "▶", "name": "网络视频", "src": "按视频", "metric": "播放、弹幕、收藏", "note": "用稳定视频号去重。分别记录播放、弹幕和收藏的累计计数及抓取时点。", "caution": "播放不等于看完；同一人可以发多条弹幕。热门榜只覆盖入榜视频。", "task": "要回答“引发即时讨论”，你会选哪项指标？", "local": "video", "links": []}, {"id": "wiki", "em": "🌐", "name": "百科词条", "src": "按词条", "metric": "页面浏览与条目修订", "note": "使用固定词条标识汇总同一时间窗的浏览记录，并事前决定是否合并重定向页。", "caution": "编辑次数衡量内容维护。缺少浏览历史时，无法据此补出读者量。", "task": "两个别名指向同一条目，你准备在什么层级去重？", "local": "", "links": []}, {"id": "ai", "em": "✦", "name": "AI 回答", "src": "按回答或主题", "metric": "回答展示、重读或转发", "note": "在获得适当授权的记录中界定一次回答、一次对话或一个主题，按同一规则记录展示、重开或转发。", "caution": "若系统给每个提问生成一条专属回答，默认展示一次便可能形成机械的全 1 分布。", "task": "改变观察单位以后，原假设还能用相同数据检验吗？", "local": "", "links": []}, {"id": "broadcast", "em": "📻", "name": "广播电视", "src": "按节目或集", "metric": "平均收视率与累计收视人次", "note": "固定频道、时段、受众范围与样本口径，再比较节目或单集。", "caution": "累计人次可重复，时长与集数都会影响可比性。不同指标需要不同分母。", "task": "比较一部 6 集和一部 30 集的节目，你会如何处理集数？", "local": "", "links": []}];
+function sourceTab(url) {
+  try {
+    const {hostname} = new URL(url, document.baseURI);
+    return hostname && !/^(?:www\.)?xlshen\.cn\.?$/i.test(hostname)
+      ? ' target="_blank" rel="noopener noreferrer"' : '';
+  } catch {
+    return '';
+  }
+}
 function sourceLink(key) {
   const source = SOURCES[key];
   const label = esc(source.title);
   if (!source.url) return '<span>' + label + '</span>';
   const url = esc(source.url);
-  return '<a class="source external-source" href="' + url + '" target="_blank" rel="noopener noreferrer">' +
+  return '<a class="source external-source" href="' + url + '"' + sourceTab(source.url) + '>' +
     '<span class="source-name">' + label + '</span></a>';
 }
 function showDomain(id) {
@@ -2235,7 +2244,12 @@ function updateMobileComparison(profiles, labels) {
   });
   svg.setAttribute('aria-label',accessibility.join('；')+'。横轴为信息项占比，纵轴为累计接收份额。');
 }
-function rowSource(row){const label=esc(row[1]);return /^https:\/\//i.test(row[5]||'')?'<a href="'+esc(row[5])+'" target="_blank" rel="noopener noreferrer">'+label+'</a>':label;}
+function rowSource(row) {
+  const label = esc(row[1]);
+  const url = row[5] || '';
+  if (!/^https:\/\//i.test(url)) return label;
+  return '<a href="' + esc(url) + '"' + sourceTab(url) + '>' + label + '</a>';
+}
 const rawClassSets=JSON.parse($('corpusRecords').textContent);
 const classSets=rawClassSets.slice();
 const sampleLookup=new Map();

@@ -5,22 +5,22 @@
 <title>信息接收者分布实验室｜沈校亮 · 课程实验</title>
 <meta name="description" content="文献计量学三大定律从信息生产者和信息内容出发考察分布规律。当我们把目光转向读者，信息的接收又会呈现怎样的分布？在这里，你可以提出自己的猜想，用真实记录加以检验。">
 <link rel="stylesheet" href="assets/site.css?v=421b097cdc42">
-<link rel="stylesheet" href="assets/receiver-lab.css?v=b349b02bbd41">
-<script defer src="assets/receiver-findings.js?v=93fde1207abb"></script><script defer src="assets/receiver-followup.js?v=6eed09a782fd"></script><script defer src="assets/receiver-application.js?v=403e687538ab"></script><script defer src="assets/receiver-lab.js?v=c5cfc0fd37b4"></script>
+<link rel="stylesheet" href="assets/receiver-lab.css?v=b344f4774237">
+<script defer src="assets/receiver-findings.js?v=93fde1207abb"></script><script defer src="assets/receiver-followup.js?v=3f2ddc243dd5"></script><script defer src="assets/receiver-application.js?v=7b019cf4aaae"></script><script defer src="assets/receiver-lab.js?v=09e8c26d1f23"></script>
 <link rel="stylesheet" href="assets/season.css?v=cbbb7416cdf6"></head>
 <body><a class="skip" href="#main">跳到正文</a>
 <header class="site-head">
   <div class="wrap head">
-    <a class="brand" href="index.html" target="_blank" rel="noopener"><span>沈校亮 · 个人主页</span></a>
+    <a class="brand" href="index.html"><span>沈校亮 · 个人主页</span></a>
     <nav aria-label="主导航">
-      <a class="nav-link" href="index.html" target="_blank" rel="noopener">首页</a>
-      <a class="nav-link" href="news.html" target="_blank" rel="noopener">新闻动态</a>
-      <a class="nav-link" href="teaching.html" target="_blank" rel="noopener">教学</a>
-      <a class="nav-link" href="research.html" target="_blank" rel="noopener">科研</a>
-      <a class="nav-link" href="service.html" target="_blank" rel="noopener">社会服务</a>
+      <a class="nav-link" href="index.html">首页</a>
+      <a class="nav-link" href="news.html">新闻动态</a>
+      <a class="nav-link" href="teaching.html">教学</a>
+      <a class="nav-link" href="research.html">科研</a>
+      <a class="nav-link" href="service.html">社会服务</a>
 
-      <a class="nav-link" href="about.html" target="_blank" rel="noopener">关于我</a>
-      <a class="nav-link lab-link" href="course-lab.html" target="_blank" rel="noopener">课程实验</a>
+      <a class="nav-link" href="about.html">关于我</a>
+      <a class="nav-link lab-link" href="course-lab.html">课程实验</a>
     </nav>
   </div>
 </header>
@@ -71,14 +71,14 @@
 <tr><th scope="row">教学楼的灯光</th><td>小林、小吴、小陈、小许</td></tr>
 <tr><th scope="row">毕业照的背后</th><td>小林、小吴、小孙、小赵</td></tr>
 <tr><th scope="row">操场边的市集</th><td>小林、小吴、小郑、小方</td></tr></tbody></table>
-<button type="button" id="reader-check-return">核对两个月的读者</button><p id="reader-return-note" role="status"></p></details></div>
+<button type="button" id="reader-check-return" aria-controls="reader-return-note">核对两个月的读者</button><p id="reader-return-note" role="status"></p></details></div>
 <div class="research-prompt reader-kelly"><h3>理论延伸：1000铁杆粉丝理论</h3>
 <p>凯文·凯利提出，创作者可以靠少数愿意持续购买作品的铁杆粉丝维持生计，“1000”是他用来说明这一想法的估算。由此可以追问：同一个信源发布的大多数内容，是否也由一小群人持续接收？我们可以用阅读记录观察谁在持续接收，再结合付费订阅或购买记录了解谁在持续支持创作者。</p>
 <p><a href="https://kk.org/thetechnium/1000-true-fans/" target="_blank" rel="noopener">阅读凯利原文</a></p></div>
 </div></section>
 <section class="frame block" id="experiment"><p class="step-label">练习二 · 检验猜想</p>
 <h2>一门真实课程里，信息接收集中在少数人身上吗？</h2>
-<p class="section-lead">这里有一份开放大学的真实课程记录。你可以选择观察时段，按每位学生的访问次数、活跃天数或打开的不同资源数来比较。先猜猜排在前两成的人占了总量的多少，再换一个时段或指标，看看信息接收的集中程度会怎么变。</p><p id="dataset-note" class="muted" aria-live="polite">正在读取课程记录……</p>
+<p class="section-lead">本练习使用英国开放大学的真实课程记录 BBB 2013J（BBB 是课程代码，2013J 表示 2013 年 10 月开课的批次）。你可以选择观察时段，按每位学生的访问次数、活跃天数或打开的不同资源数来比较。先猜猜排在前两成的人占了总量的多少，再换一个时段或指标，看看信息接收的集中程度会怎么变。</p><p id="dataset-note" class="muted" aria-live="polite">正在读取课程记录……</p>
 <div class="workbench"><details class="scope-settings" open><summary>选择时段和统计口径</summary><div class="toolbar">
 <label>观察时段<select id="window"><option value="0">第 1–4 周</option><option value="1">第 5–8 周</option><option value="2">第 1–8 周</option></select></label>
 <label>每人统计什么<select id="metric"><option value="0" selected>访问次数</option><option value="1">活跃天数</option><option value="2">不同资源数</option></select></label>
@@ -96,16 +96,16 @@
 </ul></div></section>
 <section id="followup" class="frame block" aria-labelledby="followup-title">
   <p class="step-label">练习三 · 追踪同一批人</p>
-  <h2 id="followup-title">换一个时段，排在前面的还是同一批人吗？</h2>
-  <p data-followup="intro">沿用练习二选择的指标，对照两个时段中同一批人的记录。</p>
+  <h2 id="followup-title">第 1–4 周访问次数前 20% 的人，第 5–8 周的访问次数中位数也更高吗？</h2>
+  <p data-followup="intro">按第 1–4 周每人的访问次数从高到低排序，前 20% 分为一组，其余约 80% 分为另一组。第 5–8 周沿用同一分组，比较两组每人的访问次数中位数。</p>
   <p class="muted" data-followup="source">等待接收记录载入。</p>
   <div class="followup-pick">
-    <label for="followup-guess" data-followup="question">你预计哪个组的中位数更高？</label>
+    <label for="followup-guess" data-followup="question">你预计第 5–8 周哪一组的访问次数中位数更高？</label>
     <select id="followup-guess" data-followup="prediction" disabled>
       <option value="">暂不判断</option>
-      <option value="higher">排名靠前的一组更高</option>
-      <option value="equal">两组一样高</option>
-      <option value="lower">其余接收者的中位数更高</option>
+      <option value="higher">前 20% 组的中位数更高</option>
+      <option value="lower">后约 80% 组的中位数更高</option>
+      <option value="equal">两组的中位数相同</option>
     </select>
     <button class="primary" type="button" data-followup="reveal" aria-controls="followup-result" aria-expanded="false" disabled>查看答案</button>
   </div>
@@ -124,14 +124,14 @@
 </section>
 
 <section class="frame block optional" id="simulate"><details open><summary>分布模拟：什么机制可能产生接收差距？</summary>
-<p class="section-lead">在模拟中，100 人都有机会接触每篇文章。每篇恰好由 20 位不同的人打开。改变谁更容易打开下一篇？</p>
-<div class="workbench"><div class="sim-controls"><label>谁更容易打开下一篇？<select id="sim-rule"><option value="equal">每个人机会相同</option><option value="interest">固定的一组读者兴趣更强</option><option value="advantage">先前打开越多，越容易再次打开</option></select></label>
+<p class="section-lead">每篇文章都从 100 人中抽取 20 位不同的读者。切换规则，看看哪些人更容易打开下一篇，以及阅读是否更集中。</p>
+<div class="workbench"><div class="sim-controls"><label>按哪种规则选出读者？<select id="sim-rule"><option value="equal">人人机会相同（对照）</option><option value="interest">固定兴趣差异</option><option value="advantage">累积优势</option></select></label>
 <label>总共推送多少篇？<select id="sim-posts"><option value="10">10 篇</option><option value="30" selected>30 篇</option><option value="60">60 篇</option></select></label>
 <button type="button" id="sim-reroll">换一次随机抽样</button></div>
 <p id="sim-method" class="method"></p>
 <div class="sim-display"><div><h3>100 位接收者的接触篇数</h3><div id="sim-chart"></div><p class="muted">每根柱代表一人，按打开篇数从高到低排列。实色标出前 20 人。</p></div><div class="sim-summary"><span>前 20 人的份额</span><strong id="sim-share"></strong><p id="sim-note" aria-live="polite"></p></div></div>
 <div class="actions"><button type="button" id="sim-save">记下这次模拟</button><a href="#lesson">去写实验结论</a><span class="save-note" id="sim-saved" role="status"></span></div></div>
-<p class="source">固定推送篇数，切换规则会沿用同一组随机数。两种机制都可能产生集中的分布。若要检验马太效应，可以继续追问：在兴趣和机会相近的人中，早期一次偶然接触，会不会提高之后继续接触的概率？</p></details></section>
+<p class="source">和「人人机会相同」的对照相比，固定兴趣差异（同一批人始终更容易打开）与累积优势（先前打开得越多，之后越容易打开）都可能让阅读量更集中。推送篇数相同时，切换规则会沿用同一组随机数，便于比较。若要检验马太效应，可以继续追问：兴趣和阅读机会相近的人，早期偶然多读一篇，之后会不会更容易继续读？</p></details></section>
 <section id="lesson" class="frame block"><h2>我的实验结论</h2><p>回到开头的猜想。前两成人的接收份额是多少？换一个时段，哪些人仍然接收得多？结合你记下的模拟结果，写下哪些机制可能产生类似的分布。</p><div id="finding-conclusions"></div></section>
 <section id="challenge" class="frame block optional"><details open><summary>自测：换一个场景，还会判断吗？</summary>
 <p>每题选一个判断，再看理由。可以修改答案。</p><div id="receiver-quiz" class="quiz-grid"></div></details></section>
@@ -141,10 +141,11 @@
 <p class="section-lead">你负责运营一项校园系列讲座。团队可以从自己的报名和签到系统导出过去两个月的记录，包括场次、主题、日期、参与者编号及报名和到场情况。同一参与者在不同场次沿用同一个编号。</p>
 <p class="section-lead">写一段运营推广方案。你会分析哪些数据，预计看到怎样的参与者分布？根据可能的结果，你会怎样调整下一期讲座的宣传、报名提醒或选题？你准备用什么指标检验效果？</p>
 <div class="workbench application-workbench">
-  <p id="application-offline" hidden>请打开<a href="https://xlshen.cn/information-reception-lab.html#application" target="_blank" rel="noopener">在线应用练习</a>获取 AI 反馈。</p>
+  <p id="application-offline" hidden>请打开<a href="https://xlshen.cn/information-reception-lab.html#application">在线应用练习</a>获取 AI 反馈。</p>
   <form id="application-form">
+    <p id="application-criteria">AI 会看你选了哪些记录和分组、推广措施怎样回应观察结果，以及如何检验措施的效果。反馈仅供练习，不计入考试成绩。</p>
     <label for="application-input">我的运营推广方案</label>
-    <textarea id="application-input" rows="3" maxlength="500" required placeholder="我会先分析……，预计看到……，再据此调整……。我准备用……检验效果。"></textarea>
+    <textarea id="application-input" rows="3" maxlength="500" required aria-describedby="application-criteria" placeholder="我会先分析……，预计看到……，再据此调整……。我准备用……检验效果。"></textarea>
     <div class="actions">
       <button class="primary" id="application-send" type="submit" disabled>提交方案</button>
       <span id="application-status" role="status"></span>
@@ -152,7 +153,7 @@
   </form>
   <article id="application-feedback" class="application-feedback" tabindex="-1" aria-labelledby="application-feedback-title" hidden>
     <h3 id="application-feedback-title">AI 反馈</h3>
-    <p id="application-answer"></p>
+    <div id="application-answer"></div>
   </article>
 </div>
 </section>
@@ -234,6 +235,6 @@
 </li>
 </ul>
 </div></section>
-</main><footer><div class="frame">信息接收者分布实验室　<a href="course-lab.html" target="_blank" rel="noopener">返回课程实验</a>　<a href="index.html" target="_blank" rel="noopener">返回个人主页</a></div></footer>
+</main><footer><div class="frame">信息接收者分布实验室　<a href="course-lab.html">返回课程实验</a>　<a href="index.html">返回个人主页</a></div></footer>
 <noscript>请启用 JavaScript 以计算分布和切换指标。</noscript>
 </body></html>

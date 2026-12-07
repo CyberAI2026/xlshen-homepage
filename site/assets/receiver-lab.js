@@ -2,13 +2,13 @@
 (() => {
   const el = id => document.getElementById(id);
   const metrics = [
-    {label:'访问次数', unit:'次', leader:'访问次数最多', comparison:'也访问得更多吗',
+    {label:'访问次数', unit:'次',
       method:'把一个人对各项资源的点击次数相加，反复访问也计数。',
       total:'总访问次数', totalUnit:'次'},
-    {label:'活跃天数', unit:'天', leader:'活跃天数最多', comparison:'也活跃了更多天吗',
+    {label:'活跃天数', unit:'天',
       method:'一个人当天只要访问过资源就计一天，同一天重复访问仍计一天。',
       total:'总活跃天数', totalUnit:'人天', shareMethod:'同一天有多人活跃，每人各计一天。'},
-    {label:'不同资源数', unit:'项', leader:'打开不同资源最多', comparison:'也打开了更多不同资源吗',
+    {label:'不同资源数', unit:'项',
       method:'按人把访问过的资源去重，同一资源在所选窗口内只计一项。',
       total:'总资料接触量', totalUnit:'人项', shareMethod:'每人每接触一项不同的资源，计为一人项。'}
   ];
@@ -146,7 +146,7 @@
       window.ReceiverFindings.refreshNotes();
     });
   });
-  el('reader-check-return').addEventListener('click', () => {
+  el('reader-check-return').addEventListener('click', event => {
     const next = readersAcrossPosts(el('reader-month-two'));
     const former = firstMonth.regulars.map(name => name + '读了 ' + (next.counts.get(name) || 0) + ' 篇');
     const both = next.regulars.filter(name => firstMonth.regulars.includes(name));
@@ -154,13 +154,15 @@
       next.regulars.join('和') + '，合计占当月阅读的 ' + Math.round(100 * next.share) +
       '%。两个月的份额一样，连续两个月篇篇都读的只有' + both.join('、') + '。';
     el('reader-return-note').textContent = returningResult;
+    event.currentTarget.textContent = '已核对';
+    event.currentTarget.disabled = true;
     window.ReceiverFindings.refreshNotes();
   });
   for(const id of ['window','metric','denominator'])el(id).addEventListener('change',render);
   const rules = {
-    equal:'每篇都让 100 人以相同权重参与抽取。',
-    interest:'固定 20 人的抽取权重为 5，其余 80 人的权重为 1。这个差异从第一篇开始就存在。',
-    advantage:'起初每人权重为 1。每打开一篇，其后抽取权重增加 1；同一篇最多打开一次。'
+    equal:'对照组中，每篇文章都让所有人以相同权重参与抽取。之前读过几篇不会改变机会。',
+    interest:'固定 20 位高兴趣读者，每篇的抽取权重为 5，其余 80 人的权重为 1。这一差异从第一篇开始就存在，之后保持不变。',
+    advantage:'所有人的起始权重都是 1。每打开一篇，之后文章的抽取权重增加 1。之前读得越多，就越容易再被抽到。'
   };
   let seed=32, sample=1, simRecord='';
   function randomSequence(start) {

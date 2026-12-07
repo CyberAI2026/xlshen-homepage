@@ -6,6 +6,8 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord =
   const prediction = find('prediction');
   const reveal = find('reveal');
   const result = find('result');
+  const topGroup = '前 20% 组';
+  const remainingGroup = '后约 80% 组';
   const format = number => number.toLocaleString('zh-CN');
   const saved = new Map();
   let scope = null;
@@ -49,19 +51,21 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord =
     }
     const {people, metric, baseline, comparison, from, to, data, key, roster} = scope;
     const rank = Math.ceil(people.length / 5);
-    const counts = people.map(row => row[baseline]).sort((a, b) => b - a);
-    const cutoff = counts[rank - 1];
-    const higher = [], others = [];
-    for (const row of people) {
-      (row[baseline] >= cutoff ? higher : others).push(row);
-    }
-    const threshold = from + '按' + metric.label + '从高到低排，第 ' + format(rank) + ' 位的记录为 ' +
-      format(cutoff) + ' ' + metric.unit + '。以这一位为前 20% 的门槛（人数向上取整），与门槛并列者一并入组。';
-    find('threshold').textContent = threshold + to + '沿用同一分组。' +
-      (higher.length > rank ? '计入并列者后，第一组共有 ' + format(higher.length) + ' 人。' : '');
+    // A stable sort leaves ties in the fixed, anonymized roster order.
+    const ranked = [...people].sort((a, b) => b[baseline] - a[baseline]);
+    const higher = ranked.slice(0, rank);
+    const others = ranked.slice(rank);
+    const cutoff = higher.at(-1)[baseline];
+    const topTotal = higher.reduce((sum, row) => sum + row[baseline], 0);
+    const baselineTotal = others.reduce((sum, row) => sum + row[baseline], topTotal);
+    const share = baselineTotal ? '这 ' + format(higher.length) + ' 人的' + metric.label +
+      '合计占' + from + '总量的 ' + (100 * topTotal / baselineTotal).toFixed(1) + '%。' : '';
+    const tie = others[0]?.[baseline] === cutoff ? '分组边界有并列，按固定名单顺序确定归组。' : '';
+    find('threshold').textContent = from + '排名第 ' + format(rank) + ' 位的' + metric.label + '为 ' +
+      format(cutoff) + ' ' + metric.unit + '。' + tie + share;
     find('rows').replaceChildren();
-    const a = groupRow('排名靠前的一组', higher, baseline, comparison);
-    const b = groupRow('其余接收者', others, baseline, comparison);
+    const a = groupRow(topGroup, higher, baseline, comparison);
+    const b = groupRow(remainingGroup, others, baseline, comparison);
     const valueWithUnit = value => format(value) + ' ' + metric.unit;
 
     let finding;
@@ -69,21 +73,18 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord =
     if (people.length === 1) {
       finding = '名单中只有一位接收者。此人的' + to + metric.label + '为 ' + valueWithUnit(a) + '。';
       meaning = '可以描述这个人的变化。比较两个组还需要更多接收者。';
-    } else if (!others.length) {
-      finding = from + '每个人的' + metric.label + (counts[0] === 0 ? '都是 0。' : '都一样。');
-      finding += '这 ' + format(higher.length) + ' 人在' + to + '的中位数为 ' + valueWithUnit(a) + '。';
-      meaning = '并列者都留在第一组，第二组为空。可以换一个时段或指标再比较。';
     } else {
       const actual = a === b ? 'equal' : a > b ? 'higher' : 'lower';
-      finding = '沿用' + from + '的分组。' + to + '的' + metric.label + '中位数，前列组 ' +
-        format(higher.length) + ' 人为 ' + valueWithUnit(a) + '，其余 ' + format(others.length) +
-        ' 人为 ' + valueWithUnit(b) + '。';
-      if (people.every(row => row[comparison] === 0)) {
+      finding = '沿用' + from + '的分组。' + to + '的' + metric.label + '中位数，' + topGroup +
+        '为 ' + valueWithUnit(a) + '，' + remainingGroup + '为 ' + valueWithUnit(b) + '。';
+      if (ranked[0][baseline] === ranked.at(-1)[baseline]) {
+        meaning = from + '所有人的' + metric.label + '相同，只能按固定名单顺序分组。可以换一个指标再比较。';
+      } else if (people.every(row => row[comparison] === 0)) {
         meaning = to + '每个人的' + metric.label + '都是 0，两组持平。';
       } else if (actual === 'equal') {
         meaning = '两组的中位数相同，组内个人的记录仍可能有差异。';
       } else {
-        const group = actual === 'higher' ? '排名靠前的一组' : '其余接收者';
+        const group = actual === 'higher' ? topGroup : remainingGroup;
         meaning = group + '在' + to + '的' + metric.label + '中位数更高。';
       }
       if (prediction.value) {
@@ -99,16 +100,13 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord =
     find('meaning').textContent = meaning;
     const outcome = '在' + to + '的' + metric.label + '中位数';
     const guesses = {
-      higher: '我预计，' + from + '排名靠前的一组' + outcome + '更高。',
+      higher: '我预计，' + topGroup + outcome + '更高。',
       equal: '我预计，两组' + outcome + '相同。',
-      lower: '我预计，其余接收者' + outcome + '更高。'
+      lower: '我预计，' + remainingGroup + outcome + '更高。'
     };
     const heading = [data.label, '按' + from + '的' + metric.label + '分组', '对照' + to,
       roster + '（' + format(people.length) + ' 人）'].join(' · ');
-    const measured = b === null ? finding : to + '的' + metric.label + '中位数，前列组为 ' +
-      valueWithUnit(a) + '（' + format(higher.length) + ' 人），其余接收者为 ' + valueWithUnit(b) +
-      '（' + format(others.length) + ' 人）。';
-    record = [heading, guesses[prediction.value], '实测中，' + measured].filter(Boolean).join('\n');
+    record = [heading, guesses[prediction.value], '实测中，' + share + finding].filter(Boolean).join('\n');
     if (!saved.has(data)) saved.set(data, new Map());
     saved.get(data).set(key, record);
     setExpanded(true);
@@ -117,27 +115,26 @@ window.createReceiverFollowup = function createReceiverFollowup(root, onRecord =
   }
 
   function update(selection) {
-    const {data,w,m,active,people,metric,windowLabel,windows} = selection;
-    if (scope && scope.data === data && scope.w === w && scope.m === m && scope.active === active) return;
-    const first = w === 1 ? 1 : 0;
-    const second = 1 - first;
-    const baseline = first * 3 + m;
-    const comparison = second * 3 + m;
-    const from = windows[first], to = windows[second];
-    const roster = active ? windowLabel + '有记录者' : data.denominator;
+    const {data,m,active,metric,windows} = selection;
+    if (scope && scope.data === data && scope.m === m && scope.active === active) return;
+    const baseline = m;
+    const comparison = 3 + m;
+    const [from, to] = windows;
+    const people = active ? data.students.filter(row => row[0] > 0) : data.students;
+    const roster = active ? from + '有访问记录的接收者' : data.denominator;
     const source = data.label + ' · ' + roster + ' · ' + format(people.length) + ' 人。';
-    scope = {data,w,m,active,people,metric,baseline,comparison,from,to,roster,key: [w,m,active].join('-')};
+    scope = {data,m,active,people,metric,baseline,comparison,from,to,roster,key: [m,active].join('-')};
     record = '';
     prediction.value = '';
     setExpanded(false);
 
-    root.querySelector('#followup-title').textContent = from + metric.leader + '的那组人，' + to + metric.comparison + '？';
-    const split = w === 2 ? '练习二选了' + windowLabel + '，这里分成两个四周时段来比较。' : '';
-    find('intro').textContent = split + '按每位接收者在' + from + '的' + metric.label +
-      '排名。把排名靠前的人分成一组，再到' + to + '用同一个指标比较这两组人。';
+    root.querySelector('#followup-title').textContent = from + metric.label + '前 20% 的人，' + to +
+      '的' + metric.label + '中位数也更高吗？';
+    find('intro').textContent = '沿用练习二选择的指标，按' + from + '每人的' + metric.label +
+      '从高到低排序。前 20% 分为一组（人数向上取整），其余约 80% 分为另一组。分组边界如遇并列，按数据中的固定名单顺序分组。' +
+      to + '沿用同一分组，比较两组每人的' + metric.label + '中位数。';
     find('question').textContent = '你预计' + to + '哪一组的' + metric.label +
       '中位数更高？（中位数是排序后居中的值，有两个居中值时取平均。）';
-    prediction.options[1].textContent = from + '排名靠前的一组更高';
     find('caption').textContent = '同一批接收者在两个时段的' + metric.label + '中位数';
     find('group-label').textContent = '按' + from + '分组';
     find('baseline-label').textContent = from + '（' + metric.unit + '）';
