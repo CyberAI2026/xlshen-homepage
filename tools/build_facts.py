@@ -117,13 +117,12 @@ def record_html(row):
     source_block = f'<div class="fact-sources"><span>来源</span>　{links}</div>' if links else ""
     news_link = f'<a class="source" href="news.html#{rid}">查看新闻动态</a>'
     actions = f'\n        <div class="fact-actions">{source_block}{news_link}</div>'
-    detail = "" if row["detail"].rstrip("。") == row["title"] else f'<p class="fact-detail">{escape(row["detail"])}</p>'
+    detail = "" if row["detail"].rstrip("。") == row["title"] else f'\n        <p class="fact-detail">{escape(row["detail"])}</p>'
     return f"""
     <li class="fact" id="record-{rid}" data-category="{row['category']}" data-year="{year}">
       <div class="fact-meta"><span class="fact-date">{date_label}</span>{tag}</div>
       <div class="fact-main">
-        <h3 class="fact-title">{escape(row['title'])}</h3>{role}
-        {detail}{actions}
+        <h3 class="fact-title">{escape(row['title'])}</h3>{role}{detail}{actions}
       </div>
     </li>"""
 
