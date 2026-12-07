@@ -1622,8 +1622,8 @@
     "id": "teaching-digital-human-paper",
     "category": "research",
     "subcategory": "期刊论文",
-    "date": "2025",
-    "date_label": "2025年",
+    "date": "2025-01",
+    "date_label": "2025年1月",
     "title": "虚拟数字人对用户在线学习效果的影响研究",
     "role": "",
     "detail": "赵一鸣、郑乔治、沈校亮 · 现代情报 · 45(1), 81–96",
@@ -6032,8 +6032,7 @@
       },
       {
         "label": "e-CASE & e-Tech 2011 杰出论文奖证书（JPG）",
-        "url": "assets/ecase-distinguished-paper-2011-certificate.jpg",
-        "download": "ecase-distinguished-paper-2011-certificate.jpg"
+        "url": "assets/ecase-distinguished-paper-2011-certificate.jpg"
       }
     ]
   },
@@ -11908,7 +11907,7 @@
     "date_label": "2025年5月",
     "title": "论文《虚拟数字人对用户在线学习效果的影响研究》获人大复印报刊资料全文转载",
     "role": "",
-    "detail": "人大复印报刊资料《图书馆学情报学》2025年第5期全文转载了赵一鸣、郑乔治、沈校亮合著的论文《虚拟数字人对用户在线学习效果的影响研究》。该文原载《现代情报》2025年第1期。",
+    "detail": "人大复印报刊资料《图书馆学情报学》2025年第5期全文转载了赵一鸣、郑乔治、沈校亮合著的论文《虚拟数字人对用户在线学习效果的影响研究》。该文原载于《现代情报》2025年第1期。",
     "sources": [
       {
         "label": "人大复印报刊资料 · 2025年第5期目录",
@@ -11917,6 +11916,10 @@
       {
         "label": "人大复印报刊资料 · 转载全文入口",
         "url": "https://www.rdfybk.com/qw/detail?id=883598"
+      },
+      {
+        "label": "查看论文发表动态",
+        "url": "news.html#teaching-digital-human-paper"
       },
       {
         "label": "查看原论文条目",

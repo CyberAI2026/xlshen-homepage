@@ -70,10 +70,10 @@ button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px soli
 .role-date{color:var(--muted);font-size:.9rem}
 .student-awards{padding-left:0;list-style:none}
 .student-awards li{padding:.65rem 0;border-bottom:1px solid var(--line)}
-.award-title{color:var(--ink);font-weight:700;text-decoration:none}
+.award-title,.award-project h4{color:var(--ink);font-weight:700;text-decoration:none}
 .award-title:hover{text-decoration:underline}
 .student-awards p{margin:.18rem 0 .1rem;color:var(--muted)}
-.award-project h4{margin:0;font-size:1.1rem}
+.award-project h4{margin:0;font-size:inherit}
 .award-project-list{list-style:none;padding:0;margin:.5rem 0 0}
 .student-awards .award-project-list li{border:0;padding:.25rem 0}
 .award-project-links{display:flex;flex-wrap:wrap;gap:.2rem .85rem;font-size:.875rem}
