@@ -17,7 +17,7 @@ SECTIONS = (
     ('activity-exchange', '活动交流'),
 )
 
-RECORD_SECTIONS = {title: section for section, title in SECTIONS}
+RECORD_SECTIONS = {TAGS[title]: section for section, title in SECTIONS}
 
 # The projects also appear in the research catalog under their original IDs.
 COMMISSIONED_PROJECTS = {

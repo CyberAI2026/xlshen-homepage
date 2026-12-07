@@ -5,7 +5,7 @@ from pathlib import Path, PurePosixPath
 import re
 from urllib.parse import urlsplit
 
-from archive_labels import RESEARCH_CITATION_TYPES, TAGS, tag_link
+from archive_labels import RESEARCH_CITATION_TYPES, TAG_GROUPS, TAGS, archive_tag, tag_link
 from competition_awards import ordered_sources
 
 
@@ -37,7 +37,7 @@ def load_records(site):
         raise ValueError("records.json must contain public records")
     seen = set()
     for row in records:
-        if not isinstance(row, dict) or not FIELDS <= set(row) <= FIELDS | {'cited_papers'}:
+        if not isinstance(row, dict) or not FIELDS <= set(row) <= FIELDS | {'cited_papers', 'archive_tag'}:
             raise ValueError("Only reviewed public record fields are allowed")
         rid = row["id"]
         if (not isinstance(rid, str) or not re.fullmatch(r"[a-z][a-z0-9-]{0,100}", rid)
@@ -47,7 +47,7 @@ def load_records(site):
         if not all(isinstance(row[key], str) and row[key].strip()
                    for key in ("title", "subcategory", "detail")) or not isinstance(row["role"], str):
             raise ValueError(f"Missing public record text: {rid}")
-        if row["subcategory"] not in TAGS:
+        if row["subcategory"] not in TAGS or archive_tag(row) not in TAG_GROUPS:
             raise ValueError(f"Missing public tag for {rid}: {row['subcategory']}")
         if row["date"] is not None and not isinstance(row["date"], str):
             raise ValueError(f"Invalid date: {rid}")
@@ -105,7 +105,7 @@ def source_links(sources, css_class=""):
 
 
 def record_html(row):
-    tag = tag_link(TAGS[row["subcategory"]], "facts.html", "fact-tag")
+    tag = tag_link(archive_tag(row), "facts.html", "fact-tag")
     date_label = escape(row["date_label"] or row["date"] or "日期未载")
     sources = row["sources"]
     if row["subcategory"] == "竞赛指导":

@@ -27,8 +27,12 @@
     "date": "2026-12-04",
     "date_label": "2026年12月4日",
     "role": "第一作者",
-    "detail": "论文《Cyberspace governance in the AI era: A conceptual framework for governing AI and governing through AI》发表于《Electronic Markets》。该论文是沈校亮教授牵头组织的“人工智能时代的网络空间治理”专刊的编辑社论。该专刊旨在推动学界围绕人工智能为网络空间治理带来的机遇和挑战展开讨论。社论梳理了相关研究进展，从治理人工智能和运用人工智能开展治理两个方向提出网络空间治理的概念框架，并据此指出未来研究方向。《Electronic Markets》为SSCI收录期刊。按2025年度JCR数据，该刊位列商学类一区（23/323）和管理学类一区（30/426），期刊影响因子为8.8。",
+    "detail": "论文《Cyberspace governance in the AI era: A conceptual framework for governing AI and governing through AI》发表于《Electronic Markets》。作者依次为 Xiao-Liang Shen、Jian Mou、Emma Gritt、Jin Li、Wei He。该文为“人工智能时代的网络空间治理”专刊导言。该专刊旨在推动学界围绕人工智能为网络空间治理带来的机遇和挑战展开讨论。社论梳理了相关研究进展，从治理人工智能和运用人工智能开展治理两个方向提出网络空间治理的概念框架，并据此指出未来研究方向。《Electronic Markets》为SSCI收录期刊。按2025年度JCR数据，该刊位列商学类一区（23/323）和管理学类一区（30/426），期刊影响因子为8.8。",
     "sources": [
+      {
+        "label": "Springer Nature · Electronic Markets 导言",
+        "url": "https://link.springer.com/article/10.1007/s12525-026-00962-4"
+      },
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1007/s12525-026-00962-4"
@@ -98,6 +102,7 @@
   {
     "id": "rumor-verification-bilingual",
     "category": "research",
+    "archive_tag": "学术论文",
     "subcategory": "社会影响",
     "title": "网络谣言验证研究入选中国科协“科技期刊双语传播工程”",
     "date": "2026-11-22",
@@ -150,6 +155,7 @@
   {
     "id": "whu-faculty-career-2026",
     "category": "service",
+    "archive_tag": "活动交流",
     "subcategory": "青年教职工交流",
     "title": "主持“规划引领·成长有约”职业规划分享会",
     "date": "2026-11-19",
@@ -356,6 +362,7 @@
   {
     "id": "whu-mem-open-day-2026",
     "category": "service",
+    "archive_tag": "活动交流",
     "subcategory": "MEM项目",
     "date": "2026-09-19",
     "date_label": "2026年9月19日",
@@ -408,6 +415,7 @@
   {
     "id": "mem-offline-admissions-briefing-2026",
     "category": "service",
+    "archive_tag": "活动交流",
     "date": "2026-09-05",
     "title": "在首场线下宣讲会上解读武汉大学2027级MEM招生政策",
     "role": "招生政策宣讲",
@@ -424,6 +432,7 @@
   {
     "id": "mem-welcome-2026",
     "category": "service",
+    "archive_tag": "活动交流",
     "subcategory": "MEM项目",
     "date": "2026-09-02",
     "date_label": "2026年9月2日（报道）",
@@ -481,6 +490,7 @@
   {
     "id": "mem-national-presentation-2026",
     "category": "service",
+    "archive_tag": "活动交流",
     "subcategory": "MEM项目",
     "date": "2026-07-04",
     "date_label": "2026年7月4日",
@@ -513,6 +523,7 @@
   {
     "id": "mem-xian-alumni-2026",
     "category": "service",
+    "archive_tag": "活动交流",
     "subcategory": "MEM项目",
     "date": "2026-07-02",
     "date_label": "2026年7月2日",
@@ -585,6 +596,7 @@
   {
     "id": "whu-faculty-interdisciplinary-2026",
     "category": "service",
+    "archive_tag": "活动交流",
     "subcategory": "青年教职工交流",
     "title": "出席“自科交叉 跨界成长”跨学科融合沙龙",
     "date": "2026-06-17",
@@ -649,6 +661,7 @@
   {
     "id": "ruc-press-center-visit-2026",
     "category": "service",
+    "archive_tag": "活动交流",
     "subcategory": "期刊服务",
     "date": "2026-06-01",
     "date_label": "2026年6月1日",
@@ -665,6 +678,7 @@
   {
     "id": "ami-university-journal-seminar-2026",
     "category": "service",
+    "archive_tag": "活动交流",
     "date": "2026-06-01",
     "title": "参加图书馆、情报与档案学专家委员会换届与期刊建设研讨会",
     "role": "参与研讨",
@@ -769,6 +783,7 @@
   {
     "id": "whu-young-faculty-practice-2026",
     "category": "service",
+    "archive_tag": "活动交流",
     "subcategory": "青年教职工交流",
     "date": "2026-05-16",
     "date_label": "2026年5月16日",
@@ -802,6 +817,7 @@
   {
     "id": "irm-forum-2026",
     "category": "service",
+    "archive_tag": "活动交流",
     "subcategory": "会议服务",
     "date": "2026-04-24",
     "date_label": "2026年4月24日至26日",
@@ -818,6 +834,7 @@
   {
     "id": "shanghai-library-journal-cluster-visit-2026",
     "category": "service",
+    "archive_tag": "活动交流",
     "subcategory": "期刊服务",
     "title": "主持与上海图书馆的期刊集群建设调研交流",
     "date": "2026-03-25",
@@ -1283,6 +1300,7 @@
   {
     "id": "china-intelligence-annual-conference-2025",
     "category": "service",
+    "archive_tag": "活动交流",
     "subcategory": "会议服务",
     "date": "2025-07-11",
     "date_label": "2025年7月11日至14日",
@@ -1451,6 +1469,7 @@
   {
     "id": "dim-carrie-hu-visit-2025",
     "category": "service",
+    "archive_tag": "活动交流",
     "date": "2025-03-23",
     "title": "爱思唯尔出版人 Carrie Hu 访问武汉大学，沈校亮主持两场讲座",
     "role": "讲座主持人",
@@ -2871,6 +2890,7 @@
   {
     "id": "lis-doctoral-journal-salon-2022",
     "category": "service",
+    "archive_tag": "活动交流",
     "subcategory": "期刊服务",
     "date": "2022-07-12",
     "date_label": "2022年7月12日至13日",
@@ -5911,6 +5931,7 @@
   {
     "id": "ems-young-faculty-roundtable-2018",
     "category": "service",
+    "archive_tag": "活动交流",
     "subcategory": "青年教职工交流",
     "title": "主持武汉大学经济与管理学院青年教师座谈会",
     "date": "2018-01-04",
@@ -5943,6 +5964,7 @@
   {
     "id": "ems-mobile-internet-management-workshop-2017",
     "category": "service",
+    "archive_tag": "活动交流",
     "subcategory": "会议服务",
     "title": "联合主办「移动互联网与中国管理创新」学术研讨会",
     "date": "2017-04-07",
@@ -5963,6 +5985,7 @@
   {
     "id": "ems-young-faculty-gathering-2016",
     "category": "service",
+    "archive_tag": "活动交流",
     "subcategory": "青年教职工交流",
     "title": "参加武汉大学经济与管理学院青年教师协会联谊活动",
     "date": "2016-12-22",
@@ -6047,6 +6070,7 @@
   {
     "id": "sim-dim-text-mining-seminar-2022",
     "category": "service",
+    "archive_tag": "活动交流",
     "subcategory": "期刊服务",
     "title": "主持 DIM 知识实体提取与文本挖掘线上研讨会",
     "date": "2022-06-16",
@@ -6063,6 +6087,7 @@
   {
     "id": "knowledge-service-intelligence-engineering-roundtable-2021",
     "category": "service",
+    "archive_tag": "活动交流",
     "subcategory": "会议服务",
     "date": "2021-12-03",
     "date_label": "2021年12月3日",
@@ -6083,6 +6108,7 @@
   {
     "id": "sim-joi-editor-forum-2021",
     "category": "service",
+    "archive_tag": "活动交流",
     "subcategory": "期刊服务",
     "title": "主持国际期刊主编论坛首场专题分享",
     "date": "2021-12-23",
@@ -7118,6 +7144,7 @@
   {
     "id": "whiceb-2024-journal-publishing-workshop",
     "category": "service",
+    "archive_tag": "活动交流",
     "subcategory": "期刊服务",
     "date": "2024-05-26",
     "date_label": "2024年5月26日",
@@ -11201,6 +11228,7 @@
   {
     "id": "hubei-journal-conference-integration-project-2026",
     "category": "service",
+    "archive_tag": "研究项目",
     "subcategory": "期刊服务",
     "title": "三本中文期刊参与湖北省科协“刊会融合”项目",
     "date": "2026-06-23",

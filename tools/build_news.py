@@ -3,7 +3,7 @@ from collections import defaultdict
 from html import escape, unescape
 import re
 
-from archive_labels import RESEARCH_CITATION_TYPES, TAGS, tag_link
+from archive_labels import RESEARCH_CITATION_TYPES, archive_tag, tag_link
 from build_facts import CATEGORIES, load_records, source_links
 from competition_awards import award_alias_markup, grouped_awards, order_source_links, ordered_sources
 from conference_schedule import CONFERENCE_TYPES, conference_lead, load_conference_events, news_date_html
@@ -31,7 +31,7 @@ AWARD_TITLE = re.compile(r'(<a\b[^>]*class="award-title"[^>]*>)([^<]+)(</a>)')
 
 def category_label(row):
     category = CATEGORIES[row['category']][0]
-    label = TAGS[row['subcategory']]
+    label = archive_tag(row)
     return category if category == label else f'{category} · {label}'
 
 
@@ -65,7 +65,7 @@ def render_record(row, paper, event, *, archive_year):
     rid = row['id']
     category = row['category']
     kind = row['subcategory']
-    label = TAGS[kind]
+    label = archive_tag(row)
     date = row['date']
     title = row['title']
     detail = row['detail']
@@ -215,7 +215,7 @@ def merge_competition_news(source, groups):
         shown.add(lead)
         row = groups[lead]
         date = row['date']
-        tag = tag_link(TAGS[row['subcategory']], 'news.html', 'news-date-label')
+        tag = tag_link(archive_tag(row), 'news.html', 'news-date-label')
         sources = source_links(row['sources'], css_class='source')
         aliases = award_alias_markup(row['aliases'])
         return (f'<li id="{lead}" data-category="teaching" data-year="{date[:4]}">'
@@ -267,7 +267,7 @@ def format_entries(source, by_id, events, *, include_certificates=False):
             return f'{opening}{escape(category_label(row))}</a>'
 
         entry = BASE_CATEGORY.sub(breadcrumb, entry, count=1)
-        label = TAGS[row['subcategory']]
+        label = archive_tag(row)
         entry = DATE_LABEL.sub(lambda _: tag_link(label, 'news.html', 'news-date-label'), entry, count=1)
         entry = add_public_sources(entry, row, include_certificates=include_certificates)
         if row['subcategory'] == '竞赛指导':

@@ -9,7 +9,7 @@ import re
 import stat
 import zipfile
 
-from archive_labels import RESEARCH_CITATION_TYPES, TAGS, tag_link
+from archive_labels import RESEARCH_CITATION_TYPES, archive_tag, tag_link
 from build_conference_bibliography import build_conference_bibliography
 from build_facts import build_facts, load_records
 from build_links import set_link_targets
@@ -69,7 +69,7 @@ def validate_archive(site):
             raise ValueError(f'Keep all competition award anchors in the grouped news item: {lead}')
     for row in records:
         rid = row['id']
-        label = TAGS[row['subcategory']]
+        label = archive_tag(row)
         if tag_link(label, 'facts.html', 'fact-tag') not in facts.get(f'record-{rid}', ''):
             raise ValueError(f'Missing record tag link: {rid}')
         if rid in news and tag_link(label, 'news.html', 'news-date-label') not in news[rid]:
