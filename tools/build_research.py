@@ -92,9 +92,14 @@ def build_research(site):
             roles[role] += 1
             title = escape(row['title'])
             detail = escape(row['detail'])
+            certificates = source_links([
+                src for src in row['sources']
+                if src['url'].startswith('assets/') and '验收证书' in src['label']
+            ], css_class='source')
+            news = f'<a class="source" href="news.html#{rid}">查看新闻动态</a>'
+            links = ' '.join(filter(None, (certificates, news)))
             entry = (f'<li id="project-{rid}"><a class="award-title" href="facts.html#record-{rid}">{title}</a>'
-                     f'<p>{detail}</p><p class="source-address">'
-                     f'<a class="source" href="news.html#{rid}">查看新闻动态</a></p></li>')
+                     f'<p>{detail}</p><p class="source-address">{links}</p></li>')
             groups.append((row['date'], entry))
         leads = sum(roles[role] for role in PROJECT_LEAD_ROLES)
         summary = (f'<p id="research-project-summary">本页共收录科研项目 <strong>{len(groups)} 项</strong>，'
