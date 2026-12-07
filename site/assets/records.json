@@ -1897,7 +1897,7 @@
     "date_label": "2024年9月17日",
     "title": "《Annual Review of Information Science and Technology》编委",
     "role": "",
-    "detail": "2024年9月17日，ASIS&T 公布《Annual Review of Information Science and Technology》（ARIST）新任编委名单，沈校亮入选，是此次公布的7位新任编委中唯一一位任职于大中华区高校的学者。",
+    "detail": "2024年9月17日，ASIS&T 公布《Annual Review of Information Science and Technology》（ARIST）新任编委名单，沈校亮入选，是此次公布的7位新任编委中唯一一位任职于大中华区高校的学者。ARIST 由信息科学与技术学会（ASIS&T）组织，由 Wiley 在《Journal of the Association for Information Science and Technology》（JASIST）刊载，聚焦信息科学、计算科学与相关技术领域的同行评议综述。",
     "sources": [
       {
         "url": "https://www.asist.org/2024/09/17/new-members-of-arist-editorial-board-announced/",
@@ -1906,6 +1906,10 @@
       {
         "url": "https://www.asist.org/publications/arist/arist-editorialboard/",
         "label": "ASIS&T · ARIST现任编委名单"
+      },
+      {
+        "label": "ASIS&T · ARIST 简介",
+        "url": "https://www.asist.org/publications/arist/"
       }
     ]
   },
@@ -2128,7 +2132,7 @@
     "date_label": "2024年4月11日",
     "title": "《Data and Information Management》执行主编",
     "role": "",
-    "detail": "4月11日，《Data and Information Management》在武汉大学信息管理学院召开主编换届会议。创刊主编马费成宣布，沈校亮担任新一届执行主编。",
+    "detail": "4月11日，《Data and Information Management》在武汉大学信息管理学院召开主编换届会议。创刊主编马费成宣布，沈校亮担任新一届执行主编。该刊由武汉大学信息管理学院主办、Elsevier 出版，关注数据与信息的组织、分析、管理和利用，已被 ESCI、Ei Compendex 和 Scopus 收录。",
     "sources": [
       {
         "url": "https://sim.whu.edu.cn/info/2236/97022.htm",
@@ -2137,6 +2141,10 @@
       {
         "label": "武汉大学信息管理学院 · DIM 编委招募及编辑团队介绍",
         "url": "https://sim.whu.edu.cn/info/1681/97182.htm"
+      },
+      {
+        "label": "武汉大学 · 期刊简介与收录信息",
+        "url": "https://en.whu.edu.cn/info/4551/56201.htm"
       }
     ]
   },
@@ -2456,7 +2464,7 @@
     "date_label": "2026年出版",
     "title": "《Electronic Markets》专刊“Cyberspace Governance in the AI Era”",
     "role": "客座主编",
-    "detail": "沈校亮共同担任《Electronic Markets》专刊“Cyberspace Governance in the AI Era”客座主编。专题论文自2024年起陆续发表，专刊导言于2026年12月4日发表。",
+    "detail": "沈校亮共同担任《Electronic Markets》专刊“Cyberspace Governance in the AI Era”客座主编。专题论文自2024年起陆续发表，专刊导言于2026年12月4日发表。该刊由 Springer Nature 出版，关注数字平台与电子商务的社会、经济和技术问题，为 SSCI 收录期刊。",
     "sources": [
       {
         "url": "https://link.springer.com/collections/bhghgahhif",
@@ -2465,6 +2473,10 @@
       {
         "url": "https://doi.org/10.1007/s12525-026-00962-4",
         "label": "专刊导言 · DOI"
+      },
+      {
+        "label": "Springer Nature · 期刊简介",
+        "url": "https://link.springer.com/journal/12525"
       }
     ]
   },
@@ -2476,11 +2488,15 @@
     "date_label": "2024年出版",
     "title": "《Internet Research》专刊“Opportunities and Challenges in the Metaverse”",
     "role": "客座主编",
-    "detail": "沈校亮共同担任《Internet Research》专刊“Opportunities and Challenges in the Metaverse”客座主编。专刊于2024年出版，见第34卷第1期。",
+    "detail": "沈校亮共同担任《Internet Research》专刊“Opportunities and Challenges in the Metaverse”客座主编。专刊于2024年出版，见第34卷第1期。该刊由 Emerald 出版，关注互联网及数字技术带来的社会、伦理、经济与政策问题，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "url": "https://www.emerald.com/intr/issue/34/1",
         "label": "Emerald · 专刊目录"
+      },
+      {
+        "label": "Emerald · 期刊简介",
+        "url": "https://www.emerald.com/intr"
       }
     ]
   },
@@ -2524,11 +2540,15 @@
     "date_label": "2026年出版",
     "title": "《Information Processing & Management》专刊“Understanding Human Behaviors Through Large Language Models”",
     "role": "客座主编",
-    "detail": "沈校亮共同担任《Information Processing & Management》专刊“Understanding Human Behaviors Through Large Language Models”客座主编。专题论文分别收入该刊2026年的多个卷期。",
+    "detail": "沈校亮共同担任《Information Processing & Management》专刊“Understanding Human Behaviors Through Large Language Models”客座主编。专题论文分别收入该刊2026年的多个卷期。该刊由 Elsevier 出版，关注计算科学与信息科学交叉领域的理论、方法与应用，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "url": "https://www.sciencedirect.com/special-issue/305192/understanding-human-behaviors-through-large-language-models",
         "label": "Elsevier · 专刊专题页"
+      },
+      {
+        "label": "Elsevier · 期刊简介",
+        "url": "https://shop.elsevier.com/journals/information-processing-and-management/0306-4573"
       }
     ]
   },
@@ -2864,11 +2884,15 @@
     "date_label": "2023年出版",
     "title": "《Data and Information Management》专刊“Human-AI Interaction”",
     "role": "客座主编",
-    "detail": "沈校亮共同担任《Data and Information Management》专刊“Human-AI Interaction”客座主编。专刊于2023年出版，见第7卷第3期。",
+    "detail": "沈校亮共同担任《Data and Information Management》专刊“Human-AI Interaction”客座主编。专刊于2023年出版，见第7卷第3期。该刊由武汉大学信息管理学院主办、Elsevier 出版，关注数据与信息的组织、分析、管理和利用，已被 ESCI、Ei Compendex 和 Scopus 收录。",
     "sources": [
       {
         "url": "https://www.sciencedirect.com/journal/data-and-information-management/vol/7/issue/3",
         "label": "Elsevier · 专刊目录"
+      },
+      {
+        "label": "武汉大学 · 期刊简介与收录信息",
+        "url": "https://en.whu.edu.cn/info/4551/56201.htm"
       }
     ]
   },
@@ -3258,11 +3282,15 @@
     "date_label": "2022年出版",
     "title": "《Electronic Markets》专刊“The Dark Sides of AI”",
     "role": "客座主编",
-    "detail": "沈校亮共同担任《Electronic Markets》专刊“The Dark Sides of AI”客座主编。专刊于2022年出版，见第32卷第1期。",
+    "detail": "沈校亮共同担任《Electronic Markets》专刊“The Dark Sides of AI”客座主编。专刊于2022年出版，见第32卷第1期。该刊由 Springer Nature 出版，关注数字平台与电子商务的社会、经济和技术问题，为 SSCI 收录期刊。",
     "sources": [
       {
         "url": "https://link.springer.com/collections/aeeeicghgc",
         "label": "Springer Nature · 专刊专题页"
+      },
+      {
+        "label": "Springer Nature · 期刊简介",
+        "url": "https://link.springer.com/journal/12525"
       }
     ]
   },
@@ -3366,11 +3394,15 @@
     "date_label": "2021年起",
     "title": "《Internet Research》高级编辑",
     "role": "",
-    "detail": "沈校亮自2021年起担任《Internet Research》高级编辑（Senior Editor）。",
+    "detail": "沈校亮自2021年起担任《Internet Research》高级编辑（Senior Editor）。该刊由 Emerald 出版，关注互联网及数字技术带来的社会、伦理、经济与政策问题，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "label": "Emerald · Internet Research 编委会",
         "url": "https://www.emerald.com/intr/pages/editorial-board"
+      },
+      {
+        "label": "Emerald · 期刊简介",
+        "url": "https://www.emerald.com/intr"
       }
     ]
   },
@@ -3486,7 +3518,7 @@
     "date_label": "2021年",
     "title": "《Data and Information Management》执行副主编",
     "role": "",
-    "detail": "据武汉大学信息管理学院主编换届报道，沈校亮自2021年起担任《Data and Information Management》执行副主编，2024年4月转任执行主编。",
+    "detail": "据武汉大学信息管理学院主编换届报道，沈校亮自2021年起担任《Data and Information Management》执行副主编，2024年4月转任执行主编。该刊由武汉大学信息管理学院主办、Elsevier 出版，关注数据与信息的组织、分析、管理和利用，已被 ESCI、Ei Compendex 和 Scopus 收录。",
     "sources": [
       {
         "label": "武汉大学信息管理学院 · DIM 作者解读活动及执行副主编身份",
@@ -3495,6 +3527,10 @@
       {
         "url": "https://sim.whu.edu.cn/info/2236/97022.htm",
         "label": "武汉大学信息管理学院 · DIM主编换届会议"
+      },
+      {
+        "label": "武汉大学 · 期刊简介与收录信息",
+        "url": "https://en.whu.edu.cn/info/4551/56201.htm"
       }
     ]
   },
@@ -3547,11 +3583,15 @@
     "date_label": "2016年至2021年",
     "title": "《管理科学》管理信息系统领域副主编",
     "role": "",
-    "detail": "2016年至2021年担任《管理科学》“管理信息系统”领域副主编。",
+    "detail": "2016年至2021年担任《管理科学》“管理信息系统”领域副主编。该刊由哈尔滨工业大学经济与管理学院主办、《管理科学》编辑部出版，关注管理信息系统、运营管理、工商管理与宏观管理，为 CSSCI 来源期刊。",
     "sources": [
       {
         "url": "assets/journal-management-science-editor-certificate.pdf",
         "label": "《管理科学》编辑部 · 任职证明（PDF）"
+      },
+      {
+        "label": "哈尔滨工业大学 · 期刊简介",
+        "url": "https://glkx.hit.edu.cn/qkjs.htm"
       }
     ]
   },
@@ -3612,11 +3652,15 @@
     "date_label": "2020年起",
     "title": "《Electronic Commerce Research》副主编",
     "role": "",
-    "detail": "沈校亮自2020年起担任《Electronic Commerce Research》副主编（Associate Editor）。",
+    "detail": "沈校亮自2020年起担任《Electronic Commerce Research》副主编（Associate Editor）。该刊由 Springer Nature 出版，关注电子商务的理论、技术、应用及其社会与经济影响，为 SSCI 收录期刊。",
     "sources": [
       {
         "url": "https://link.springer.com/journal/10660/editorial-board",
         "label": "Springer Nature · Electronic Commerce Research"
+      },
+      {
+        "label": "Springer Nature · 期刊简介",
+        "url": "https://link.springer.com/journal/10660"
       }
     ]
   },
@@ -3628,7 +3672,7 @@
     "date_label": "2020年出版",
     "title": "《Electronic Commerce Research》专刊“Electronic Commerce in Social Networks”",
     "role": "客座主编",
-    "detail": "沈校亮共同担任《Electronic Commerce Research》专刊“Electronic Commerce in Social Networks”客座主编。专刊于2020年出版，见第20卷第1期。",
+    "detail": "沈校亮共同担任《Electronic Commerce Research》专刊“Electronic Commerce in Social Networks”客座主编。专刊于2020年出版，见第20卷第1期。该刊由 Springer Nature 出版，关注电子商务的理论、技术、应用及其社会与经济影响，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "武汉大学经济与管理学院 · 客座主编专刊出版报道",
@@ -3637,6 +3681,10 @@
       {
         "url": "https://link.springer.com/journal/10660/volumes-and-issues/20-1",
         "label": "Springer Nature · 专刊目录"
+      },
+      {
+        "label": "Springer Nature · 期刊简介",
+        "url": "https://link.springer.com/journal/10660"
       }
     ]
   },
@@ -3648,11 +3696,15 @@
     "date_label": "2021年出版",
     "title": "《Information Processing & Management》专刊“Dark Side of Online Information Behavior”",
     "role": "客座主编",
-    "detail": "沈校亮共同担任《Information Processing & Management》专刊“Dark Side of Online Information Behavior”客座主编。专刊于2021年出版。",
+    "detail": "沈校亮共同担任《Information Processing & Management》专刊“Dark Side of Online Information Behavior”客座主编。专刊于2021年出版。该刊由 Elsevier 出版，关注计算科学与信息科学交叉领域的理论、方法与应用，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "url": "https://www.sciencedirect.com/special-issue/10WJ3CXC7HK",
         "label": "Elsevier · 专刊专题页"
+      },
+      {
+        "label": "Elsevier · 期刊简介",
+        "url": "https://shop.elsevier.com/journals/information-processing-and-management/0306-4573"
       }
     ]
   },
@@ -3684,11 +3736,19 @@
     "date_label": "2018年出版",
     "title": "《Library Hi Tech》专刊“Library Management and Innovation in the Big Data Era”",
     "role": "客座主编",
-    "detail": "沈校亮共同担任《Library Hi Tech》专刊“Library Management and Innovation in the Big Data Era”客座主编。专刊于2018年出版，见第36卷第3期。",
+    "detail": "沈校亮共同担任《Library Hi Tech》专刊“Library Management and Innovation in the Big Data Era”客座主编。专刊于2018年出版，见第36卷第3期。该刊由 Emerald 出版，关注图书馆及其他机构的信息管理和信息技术应用，为 Scopus 收录期刊。",
     "sources": [
       {
         "url": "https://www.emerald.com/lht/issue/36/3",
         "label": "Emerald · 专刊目录"
+      },
+      {
+        "label": "Emerald · 期刊简介",
+        "url": "https://www.emerald.com/lht/pages/about"
+      },
+      {
+        "label": "Emerald · 期刊收录信息",
+        "url": "https://www.emerald.com/lht/pages/indexing-and-metrics"
       }
     ]
   },
@@ -3744,11 +3804,15 @@
     "date": "2020-09-22",
     "date_label": "2020.09.22",
     "role": "客座主编",
-    "detail": "沈校亮参与担任《Electronic Markets》“The Dark Sides of AI”专刊客座主编，专刊面向人工智能使用带来的风险与负面影响征稿。",
+    "detail": "沈校亮参与担任《Electronic Markets》“The Dark Sides of AI”专刊客座主编，专刊面向人工智能使用带来的风险与负面影响征稿。该刊由 Springer Nature 出版，关注数字平台与电子商务的社会、经济和技术问题，为 SSCI 收录期刊。",
     "sources": [
       {
         "url": "https://link.springer.com/collections/aeeeicghgc",
         "label": "Springer Nature · 专刊专题页"
+      },
+      {
+        "label": "Springer Nature · 期刊简介",
+        "url": "https://link.springer.com/journal/12525"
       }
     ]
   },
@@ -4470,8 +4534,13 @@
     "date": "2018",
     "date_label": "2018",
     "role": "",
-    "detail": "沈校亮于 2018–2021 年担任《Internet Research》副主编（Associate Editor）。",
-    "sources": []
+    "detail": "沈校亮于 2018–2021 年担任《Internet Research》副主编（Associate Editor）。该刊由 Emerald 出版，关注互联网及数字技术带来的社会、伦理、经济与政策问题，为 SCI/SSCI 收录期刊。",
+    "sources": [
+      {
+        "label": "Emerald · 期刊简介",
+        "url": "https://www.emerald.com/intr"
+      }
+    ]
   },
   {
     "id": "pub-7d7cc042c6593d",
@@ -5009,11 +5078,15 @@
     "date": "2016-10",
     "date_label": "2016年10月",
     "role": "",
-    "detail": "2016年至2021年担任《管理科学》“管理信息系统”领域副主编。",
+    "detail": "2016年至2021年担任《管理科学》“管理信息系统”领域副主编。该刊由哈尔滨工业大学经济与管理学院主办、《管理科学》编辑部出版，关注管理信息系统、运营管理、工商管理与宏观管理，为 CSSCI 来源期刊。",
     "sources": [
       {
         "url": "assets/journal-management-science-editor-certificate.pdf",
         "label": "《管理科学》编辑部 · 任职证明（PDF）"
+      },
+      {
+        "label": "哈尔滨工业大学 · 期刊简介",
+        "url": "https://glkx.hit.edu.cn/qkjs.htm"
       }
     ]
   },
