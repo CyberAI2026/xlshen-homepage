@@ -6,7 +6,8 @@ import re
 from archive_labels import RESEARCH_CITATION_TYPES, archive_tag, tag_link
 from build_facts import CATEGORIES, load_records, source_links
 from competition_awards import award_alias_markup, grouped_awards, order_source_links, ordered_sources
-from conference_schedule import (CONFERENCE_TYPES, conference_lead, conference_sources,
+from conference_schedule import (CONFERENCE_TYPES, conference_description, conference_lead,
+                                 conference_record, conference_sources,
                                  load_conference_events, load_conference_profiles, news_date_html)
 
 
@@ -23,7 +24,6 @@ ENTRY_DATE = re.compile(r'<time datetime="([\d-]+)">')
 HEADLINE = re.compile(r'(<a\b[^>]*class="entry-title"[^>]*>)([^<]+)(</a>)')
 DATE_LABEL = re.compile(r'<(?:a|small) class="news-date-label"[^>]*>[^<]+</(?:a|small)>')
 BASE_CATEGORY = re.compile(r'(<a\b[^>]*class="category"[^>]*>)[^<]+</a>')
-CONFERENCE_PROFILE = re.compile(r'<p class="conference-profile">.*?</p>', re.S)
 IMPACT_LINKS = re.compile(r'<p class="source-address impact-links">.*?</p>', re.S)
 TIME = r'<time datetime="[^"]+">[^<]+</time>'
 ENTRY_DATES = re.compile(TIME + rf'(?:<br>{TIME})*')
@@ -37,7 +37,7 @@ def category_label(row):
     return category if category == label else f'{category} · {label}'
 
 
-def conference_copy(row, venue, event):
+def conference_copy(row, venue, event, description=''):
     title = row['title']
     detail = row['detail']
     award_note = ''
@@ -57,10 +57,10 @@ def conference_copy(row, venue, event):
     lead = conference_lead(event)
     if '分会导言' in detail:
         return (f'分会导言《{title}》收录于 {venue} 论文集',
-                f'{lead}{authors}撰写的分会导言《{title}》收录于大会论文集。')
+                f'{lead}{authors}撰写的分会导言《{title}》收录于大会论文集。{description}')
     status = '录用为海报' if row['subcategory'] == '会议海报' else ORAL_ACCEPTANCE
     return (f'论文《{title}》获{venue}{status}',
-            f'{lead}{authors}合著的论文《{title}》获大会{status}。{award_note}')
+            f'{lead}{authors}合著的论文《{title}》获大会{status}。{description}{award_note}')
 
 
 def render_record(row, paper, event, *, archive_year):
@@ -255,17 +255,6 @@ def update_award_copy(entry, row, heading):
     return entry[:match.start()] + title + f'<p>{escape(row["detail"])}</p>' + body
 
 
-def add_conference_profile(entry, profile):
-    entry = CONFERENCE_PROFILE.sub('', entry)
-    if not profile:
-        return entry
-    opening = entry.find('<p class="source-address">')
-    if opening == -1:
-        opening = entry.rindex('</div></li>')
-    description = f'<p class="conference-profile">{escape(profile["description"])}</p>'
-    return entry[:opening] + description + entry[opening:]
-
-
 def format_entries(source, by_id, events, profiles, *, include_certificates=False):
     def format_entry(match):
         rid, entry = match.group(1), match.group(0)
@@ -285,19 +274,25 @@ def format_entries(source, by_id, events, profiles, *, include_certificates=Fals
         profile = profiles.get(rid)
         sources = conference_sources(row['sources'], profile)
         entry = add_public_sources(entry, sources, include_certificates=include_certificates)
-        entry = add_conference_profile(entry, profile)
         if row['subcategory'] == '竞赛指导':
             date = row['date']
             date_html = f'<time datetime="{escape(date)}">{escape(date.replace("-", "."))}</time>'
             entry = ENTRY_DATES.sub(date_html, update_award_copy(entry, row, HEADLINE), count=1)
             return order_source_links(entry)
-        if row['subcategory'] not in CONFERENCE_TYPES:
+        if not profile:
             return entry
-        event = events[rid]
-        entry = ENTRY_DATES.sub(news_date_html(event), entry, count=1)
         old_headline = HEADLINE.search(entry)
         if not old_headline:
             raise ValueError(f'Conference entry has no headline: {rid}')
+        if row['subcategory'] not in CONFERENCE_TYPES:
+            body_start = old_headline.end()
+            detail = escape(conference_record(row, profile)['detail'])
+            body, updated = re.subn(r'^\s*<p>.*?</p>', lambda _: f'<p>{detail}</p>',
+                                    entry[body_start:], count=1, flags=re.S)
+            if updated != 1:
+                raise ValueError(f'Conference role has no main paragraph: {rid}')
+            return entry[:body_start] + body
+        event = events[rid]
         if '分会导言' in row['detail']:
             pattern = re.escape(f'分会导言《{row["title"]}》收录于') + r'\s*(.+?)\s*论文集'
         else:
@@ -305,7 +300,7 @@ def format_entries(source, by_id, events, profiles, *, include_certificates=Fals
         venue = re.fullmatch(pattern, unescape(old_headline[2]))
         if not venue:
             raise ValueError(f'Conference entry has no recognizable venue: {rid}')
-        title, detail = conference_copy(row, venue[1], event)
+        title, detail = conference_copy(row, venue[1], event, conference_description(row, profile))
         body_start = old_headline.end()
         headline = f'{old_headline[1]}{escape(title)}{old_headline[3]}'
         body = entry[body_start:]
@@ -319,7 +314,8 @@ def format_entries(source, by_id, events, profiles, *, include_certificates=Fals
                 body = body.replace(opening, opening + link + ' ', 1)
             else:
                 body = f'<p class="source-address">{link}</p>' + body
-        return entry[:old_headline.start()] + headline + detail + body
+        entry = entry[:old_headline.start()] + headline + detail + body
+        return ENTRY_DATES.sub(news_date_html(event), entry, count=1)
 
     return ENTRY.sub(format_entry, source)
 

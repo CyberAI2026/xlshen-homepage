@@ -4,6 +4,7 @@ from datetime import date
 from html import escape
 import json
 from pathlib import Path
+import re
 
 
 CONFERENCE_TYPES = {'会议论文', '会议报告', '会议海报'}
@@ -38,13 +39,24 @@ def conference_sources(sources, profile):
     return [*sources, {'label': '会议简介', 'url': profile['url']}]
 
 
+def conference_description(row, profile):
+    abbreviation = profile.get('abbreviation')
+    if not abbreviation:
+        return '该会议' + profile['description']
+    year = (row['date'] or '')[:4]
+    # A role spanning several editions refers to the conference series.
+    if year and not re.search(rf'{year}\s*[—–-]\s*\d{{4}}', row['title']):
+        abbreviation += f' {year}'
+    return f'{abbreviation} {profile.get("kind", "会议")}{profile["description"]}'
+
+
 def conference_record(row, profile):
     if not profile:
         return row
     detail = row['detail']
     if detail and not detail.endswith(('。', '！', '？')):
         detail += '。'
-    return {**row, 'detail': detail + profile['description'],
+    return {**row, 'detail': detail + conference_description(row, profile),
             'sources': conference_sources(row['sources'], profile)}
 
 

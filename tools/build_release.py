@@ -19,7 +19,7 @@ from build_search import build_search
 from build_service import build_service
 from build_teaching import build_teaching
 from competition_awards import award_alias_markup, grouped_awards
-from conference_schedule import (archive_date, conference_lead, load_conference_events,
+from conference_schedule import (archive_date, conference_description, conference_lead, load_conference_events,
                                  load_conference_profiles, news_date_html)
 
 
@@ -66,6 +66,9 @@ def validate_archive(site):
 
     research = archive_entries(site / 'research.html')
     facts = archive_entries(site / 'facts.html')
+    service = archive_entries(site / 'service.html')
+    if 'class="conference-profile"' in news_source:
+        raise ValueError('Conference introductions belong in the main paragraph')
     competition_groups = grouped_awards({row['id']: row for row in records})
     competition_aliases = {rid for group in competition_groups.values() for rid in group['aliases']}
     for lead, group in competition_groups.items():
@@ -79,9 +82,15 @@ def validate_archive(site):
         if rid in news and tag_link(label, 'news.html', 'news-date-label') not in news[rid]:
             raise ValueError(f'Use the same tag link in news and records: {rid}')
         if rid in profiles:
-            description = escape(profiles[rid]['description'])
-            if description not in news.get(rid, '') or description not in facts.get(f'record-{rid}', ''):
-                raise ValueError(f'Include the conference description in news and records: {rid}')
+            description = escape(conference_description(row, profiles[rid]))
+            paragraphs = [
+                re.search(r'<p>(.*?)</p>', news[rid], re.S),
+                re.search(r'<p class="fact-detail">(.*?)</p>', facts[f'record-{rid}'], re.S),
+            ]
+            if row['subcategory'] == '会议服务':
+                paragraphs.append(re.search(r'<p>(.*?)</p>', service[rid], re.S))
+            if any(not paragraph or paragraph[1].count(description) != 1 for paragraph in paragraphs):
+                raise ValueError(f'Include one conference introduction in the main paragraph: {rid}')
         if row['subcategory'] == '竞赛指导':
             if rid not in competition_aliases:
                 title = competition_groups.get(rid, row)['title']

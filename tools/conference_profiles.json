@@ -1,41 +1,48 @@
 {
   "icnn": {
-    "description": "该会议由浙江大学主办，聚焦神经科学与管理学、经济学的交叉研究。",
+    "abbreviation": "ICNN",
+    "description": "由浙江大学主办，聚焦神经科学与管理学、经济学的交叉研究。",
     "url": "https://silc.shu.edu.cn/info/1036/100673.htm"
   },
   "asist": {
-    "description": "该会议是信息科学与技术学会（ASIS&T）的国际年会，关注社会中信息、人与技术之间的关系。",
+    "abbreviation": "ASIS&T",
+    "kind": "年会",
+    "description": "由信息科学与技术学会主办，关注信息、人与技术之间的关系。",
     "url": "https://www.asist.org/meetings-events/am/"
   },
   "china-intelligence": {
-    "description": "该会议由中国科学技术情报学会参与主办，围绕情报学研究与情报工作实践开展交流，并设全国情报学博士生学术论坛。",
+    "description": "由中国科学技术情报学会参与主办，聚焦情报学理论研究与情报工作实践。",
     "url": "https://im.nju.edu.cn/njdxhywz/info/1151/1221.htm",
     "service_records": [
       "china-intelligence-annual-conference-2025"
     ]
   },
   "jcdl": {
-    "description": "该会议是 ACM 与 IEEE 计算机学会联合发起的国际学术会议，关注数字图书馆的技术、实践与社会议题。",
+    "abbreviation": "JCDL",
+    "description": "是 ACM 与 IEEE 计算机学会联合发起的国际学术会议，关注数字图书馆的技术、实践与社会议题。",
     "url": "https://www.jcdl.org/about.php"
   },
   "cnais": {
-    "description": "该会议由中国系统工程学会信息系统工程专业委员会主办，聚焦信息系统领域的研究与实践。",
+    "description": "由中国系统工程学会信息系统工程专业委员会主办，聚焦信息系统领域的研究与实践。",
     "url": "https://cnais.sem.tsinghua.edu.cn/"
   },
   "iconference": {
-    "description": "该会议是由 iSchools 发起的国际学术年会，聚焦信息科学及其与技术、社会的交叉研究。",
+    "abbreviation": "iConference",
+    "description": "是由 iSchools 发起的国际学术年会，聚焦信息科学及其与技术、社会的交叉研究。",
     "url": "https://www.ischools.org/hosting-iconference"
   },
   "hicss": {
-    "description": "该会议是面向信息、计算机与系统科学跨学科研究的国际学术年会。",
-    "url": "https://hicss.hawaii.edu/about/",
+    "abbreviation": "HICSS",
+    "description": "由夏威夷大学马诺阿分校希德勒商学院组织，关注信息、计算机与系统科学的交叉研究。",
+    "url": "https://www.hawaii.edu/news/2024/01/12/hicss-harc-2024/",
     "service_records": [
       "fact-b72412a8a25b44",
       "fact-727464dd4f7748"
     ]
   },
   "pacis": {
-    "description": "该会议是国际信息系统协会（AIS）面向亚太地区的学术年会，交流信息系统领域的研究与实践。",
+    "abbreviation": "PACIS",
+    "description": "是国际信息系统协会（AIS）面向亚太地区的学术年会，交流信息系统领域的研究与实践。",
     "url": "https://aisnet.org/conferences/pacis/",
     "service_records": [
       "pacis-user-behavior-ae-2024",
@@ -46,11 +53,12 @@
     ]
   },
   "data-science-knowledge-systems": {
-    "description": "该会议由中国系统工程学会数据科学与知识系统工程专业委员会主办，聚焦复杂社会经济系统中的数据科学与知识系统工程。",
+    "description": "由中国系统工程学会数据科学与知识系统工程专业委员会主办，聚焦复杂社会经济系统中的数据科学与知识系统工程。",
     "url": "https://sem.dlut.edu.cn/info/1005/5785.htm"
   },
   "icis": {
-    "description": "该会议是国际信息系统协会（AIS）的全球学术年会，聚焦信息系统研究与应用。",
+    "abbreviation": "ICIS",
+    "description": "是国际信息系统协会（AIS）的全球学术年会，聚焦信息系统研究与应用。",
     "url": "https://aisnet.org/conferences/the-international-conference-on-information-systems/",
     "service_records": [
       "fact-5a5055b9a1ba05",
@@ -59,23 +67,26 @@
     ]
   },
   "csim": {
-    "description": "该会议是海峡两岸及港澳学者交流信息管理领域研究进展的系列学术研讨会。",
+    "description": "由海峡两岸及港澳高校轮流举办，关注信息管理研究及其创新应用。",
     "url": "https://www.csim.org.tw/news/8085"
   },
   "icaci": {
-    "description": "该会议是交流计算智能理论、算法及应用的国际学术会议。",
-    "url": "https://www.proceedings.com/39662.html"
+    "abbreviation": "ICACI",
+    "description": "由 IEEE 系统、人与控制论学会提供技术支持，聚焦计算智能理论、算法及应用。",
+    "url": "https://ieee-cis.blogspot.com/2017/08/"
   },
   "isd": {
-    "description": "该会议是国际信息系统协会（AIS）的关联学术会议，聚焦信息系统开发的方法、技术与实践。",
+    "abbreviation": "ISD",
+    "description": "是国际信息系统协会（AIS）的关联学术会议，聚焦信息系统开发的方法、技术与实践。",
     "url": "https://aisel.aisnet.org/isd2014/"
   },
   "management-science-engineering": {
-    "description": "该会议由中国管理科学与工程学会主办，围绕深化改革背景下管理科学与工程的发展开展学术交流。",
+    "description": "由中国管理科学与工程学会主办，围绕深化改革背景下管理科学与工程的发展开展学术交流。",
     "url": "https://sem.hrbeu.edu.cn/info/1081/1339.htm"
   },
   "whiceb": {
-    "description": "该会议是国际信息系统协会（AIS）的附属学术会议，关注电子商务及相关信息系统研究与应用。",
+    "abbreviation": "WHICEB",
+    "description": "是国际信息系统协会（AIS）的附属学术会议，关注电子商务及相关信息系统研究与应用。",
     "url": "https://whiceb.cug.edu.cn/",
     "service_records": [
       "fact-53b8926dbeec41",
@@ -86,22 +97,26 @@
     ]
   },
   "ecase-etech": {
-    "description": "该会议是探讨数字技术在商务、行政管理、社会与教育中应用的国际学术会议。",
-    "url": "https://profs.provost.nagoya-u.ac.jp/html/100006036_ja.html"
+    "abbreviation": "e-CASE & e-Tech",
+    "description": "由 Knowledge Association of Taiwan 和 International Business Academics Consortium 举办，探讨数字技术在商务、行政管理、社会与教育中的应用。",
+    "url": "https://sitecoll.tsust.edu.tw/FundingRelates/records/100/D1-100.pdf#page=59"
   },
   "iceb": {
-    "description": "该会议由国际电子商务联盟主办，面向国际学界开展电子商务研究与教育交流。",
+    "abbreviation": "ICEB",
+    "description": "由国际电子商务联盟主办，面向国际学界开展电子商务研究与教育交流。",
     "url": "https://aisel.aisnet.org/iceb/",
     "service_records": [
       "fact-c6a2a2aec8ea99"
     ]
   },
   "ice-b": {
-    "description": "该会议由信息、控制与通信系统与技术研究所（INSTICC）组织，关注电子商务中的信息系统、网络与移动服务及相关应用。",
+    "abbreviation": "ICE-B",
+    "description": "由信息、控制与通信系统与技术研究所（INSTICC）组织，关注电子商务中的信息系统、网络与移动服务及相关应用。",
     "url": "https://icsbt.scitevents.org/ICE-B2007/CallforPapers.html"
   },
   "ecis": {
-    "description": "该会议是国际信息系统协会（AIS）面向欧洲、中东和非洲地区的学术年会，交流信息系统领域的研究与实践。",
+    "abbreviation": "ECIS",
+    "description": "是国际信息系统协会（AIS）面向欧洲、中东和非洲地区的学术年会，交流信息系统领域的研究与实践。",
     "url": "https://aisnet.org/conferences/ecis/",
     "service_records": [
       "early-ecis-associate-editor-2019-2020",
@@ -111,37 +126,48 @@
     ]
   },
   "amcis": {
-    "description": "该会议是国际信息系统协会（AIS）面向美洲地区的学术年会，交流信息系统领域的研究与实践。",
+    "abbreviation": "AMCIS",
+    "description": "是国际信息系统协会（AIS）面向美洲地区的学术年会，交流信息系统领域的研究与实践。",
     "url": "https://aisnet.org/conferences/amcis/",
     "service_records": [
       "early-amcis-ai-track-2020"
     ]
   },
   "iscbi": {
-    "description": "该会议面向学术界与产业界，关注计算智能和商务智能的研究及应用。",
-    "url": "https://www.iscbi.com/cfp.html",
+    "abbreviation": "ISCBI",
+    "description": "由印度尼西亚比纳努桑塔拉大学承办，聚焦计算智能、商务智能及其应用。",
+    "url": "https://mie.binus.ac.id/2025/12/15/8th-international-symposium-on-computational-and-business-intelligence-iscbi/",
     "service_records": [
-      "iscbi-tpc-2027",
       "fact-bcec98113b9ff1"
     ]
   },
+  "iscbi-2027": {
+    "abbreviation": "ISCBI",
+    "description": "由澳门圣若瑟大学支持，聚焦计算智能、商务智能及其应用。",
+    "url": "https://www.iscbi.com/index.html",
+    "service_records": [
+      "iscbi-tpc-2027"
+    ]
+  },
   "ipmc": {
-    "description": "该会议是计算信息科学领域的国际学术会议，关注信息检索、知识组织、数据管理、智能系统与人智交互。",
-    "url": "https://www.elsevier.com/events/conferences/all/information-processing-and-management-conference",
+    "abbreviation": "IP&MC",
+    "description": "由爱思唯尔与武汉大学信息管理学院联合主办，关注信息检索、知识组织、数据管理、智能系统与人智交互。",
+    "url": "https://en.whu.edu.cn/info/4551/58841.htm",
     "service_records": [
       "fact-4e198e5d09d5e9"
     ]
   },
   "irm-forum": {
-    "description": "该会议由武汉大学信息管理学院与中国人民大学信息资源管理学院联合主办，聚焦信息资源管理学科自主知识体系建设。",
+    "description": "由武汉大学信息管理学院与中国人民大学信息资源管理学院联合主办，聚焦信息资源管理学科自主知识体系建设。",
     "url": "https://irm.ruc.edu.cn/publish/irm/xydt/tzgg/346714e141c04176b6bec0a0f8673a3c.htm",
     "service_records": [
       "irm-forum-2026"
     ]
   },
   "icseb": {
-    "description": "该会议是软件与电子商务领域的国际学术年会，关注软件工程、系统设计与电子商务应用。",
-    "url": "https://www.icseb.org/",
+    "abbreviation": "ICSeB",
+    "description": "由日本近畿大学等高校支持，关注软件工程、系统设计与电子商务应用。",
+    "url": "https://www.icseb.org/2025.html",
     "service_records": [
       "fact-427a26808c46b7",
       "fact-e4bfb93a939383",
@@ -149,7 +175,8 @@
     ]
   },
   "icebe": {
-    "description": "该会议是 IEEE 电子商务工程领域的国际学术会议，关注电子商务系统、软件、服务及工程应用。",
+    "abbreviation": "ICEBE",
+    "description": "是 IEEE 电子商务工程领域的国际学术会议，关注电子商务系统、软件、服务及工程应用。",
     "url": "https://conferences.computer.org/icebe/2023/",
     "service_records": [
       "fact-e53c8d65c47759",
@@ -157,21 +184,22 @@
     ]
   },
   "kmis": {
-    "description": "该会议是知识管理与信息系统领域的国际学术会议，关注组织知识的创建、共享与应用及相关信息系统。",
-    "url": "https://kmis.scitevents.org/CallForPapers.aspx?y=2022",
+    "abbreviation": "KMIS",
+    "description": "是国际知识发现、知识工程与知识管理联合会议（IC3K）的组成会议，由信息、控制与通信系统与技术研究所（INSTICC）支持，关注组织知识的创建、共享与应用及相关信息系统。",
+    "url": "https://kmis.scitevents.org/?y=2021",
     "service_records": [
       "fact-ba946c39598e2a"
     ]
   },
   "mobile-internet-management": {
-    "description": "该会议聚焦移动互联网环境下的中国企业管理创新与数字化转型。",
+    "description": "聚焦移动互联网环境下的数字商务、企业管理创新与数字化转型。",
     "url": "https://ssroff.whu.edu.cn/info/1154/4462.htm",
     "service_records": [
       "ems-mobile-internet-management-workshop-2017"
     ]
   },
   "knowledge-services-intelligence-engineering": {
-    "description": "该会议由中国科学技术情报学会知识组织专业委员会主办，围绕数智技术在知识服务与情报工程中的应用开展产学研交流。",
+    "description": "由中国科学技术情报学会知识组织专业委员会主办，围绕数智技术在知识服务与情报工程中的应用开展产学研交流。",
     "url": "https://dik.whu.edu.cn/jwk3/tsqbzs/CN/article/downloadArticleFile.do?attachType=PDF&id=5801",
     "service_records": [
       "knowledge-service-intelligence-engineering-roundtable-2021"
