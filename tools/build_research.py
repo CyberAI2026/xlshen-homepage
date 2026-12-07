@@ -20,6 +20,7 @@ RESEARCH_HONOR_RECORDS = {
     'fact-b14ca893e6550e',    # 爱思唯尔2022年度“中国高被引学者”
     'early-emerald-associate-editor-2020',
     'early-emerald-reviewer-2019',
+    'dik-outstanding-reviewer-2024',
 }
 CONFERENCE_HONOR = re.compile(r'^[^。]*合著的论文获(?P<award>[^。]*奖(?:提名)?)。')
 
@@ -107,15 +108,16 @@ def build_research(site):
     def awards(section):
         groups = []
         for row in by_id.values():
-            if row['category'] != 'research':
-                continue
             rid = row['id']
+            listed = rid in RESEARCH_HONOR_RECORDS
+            if row['category'] != 'research' and not listed:
+                continue
             kind = row['subcategory']
             title, detail = row['title'], row['detail']
             if kind == '会议论文' and (honor := CONFERENCE_HONOR.match(detail)):
                 title = f'论文《{title}》获{honor["award"]}'
                 detail = honor[0]
-            elif kind not in RESEARCH_HONOR_TYPES and rid not in RESEARCH_HONOR_RECORDS:
+            elif kind not in RESEARCH_HONOR_TYPES and not listed:
                 continue
             certificates = source_links([src for src in row['sources'] if src['url'].startswith('assets/')],
                                         css_class='source')
@@ -126,7 +128,7 @@ def build_research(site):
                      f'<a class="source" href="news.html#{rid}">查看新闻动态</a></li>')
             groups.append((row['date'], entry))
         return (section.split('</h2>', 1)[0] + '</h2>\n'
-                + '<p>科研成果奖与提名、学术影响力榜单及人才计划入选记录。</p>\n'
+                + '<p>科研成果奖与提名、审稿荣誉、学术影响力榜单及人才计划入选记录。</p>\n'
                 + '\n'.join(group_records(groups, heading_id=None, list_class='records sourced'))
                 + '<p><a href="honors.html">查看荣誉与获奖</a></p>\n')
 
