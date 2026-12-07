@@ -127,7 +127,7 @@
     "date": "2026-11-22",
     "date_label": "2026年11月22日",
     "role": "原论文第一作者",
-    "detail": "截至2026年11月22日，沈校亮、吴忧、孙永强合著的《信息素养对网络谣言验证的组合效应和动态影响：基于三期混合研究的实证分析》已在“科创中国”平台双语发布。",
+    "detail": "截至2026年11月22日，沈校亮、吴忧、孙永强合著的《信息素养对网络谣言验证的组合效应和动态影响：基于三期混合研究的实证分析》已在“科创中国”平台双语发布。该工程由中国科协实施，面向中、英文科技期刊遴选优秀论文，对其长摘要或结构化论文开展英汉互译并开放共享，促进科研成果传播和中外学术交流。",
     "sources": [
       {
         "url": "https://castsycb.cbpt.cnki.net/#/article-detail?id=TSQC202505009",
@@ -136,6 +136,10 @@
       {
         "url": "https://dik.whu.edu.cn/jwk3/tsqbzs/CN/10.13366/j.dik.2025.05.087",
         "label": "《图书情报知识》原文"
+      },
+      {
+        "label": "中国科协 · 科技期刊双语传播工程通知",
+        "url": "https://sj.cast.org.cn/xw/tzgg/KJCX/art/2026/art_2695d58a973fd246bd57138b3d00b101.html"
       }
     ]
   },
@@ -180,7 +184,7 @@
     "date": "2026-11-19",
     "date_label": "2026年11月19日",
     "role": "主持人",
-    "detail": "11月19日，沈校亮主持武汉大学青年教职工交流协会“规划引领·成长有约”职业规划分享会。",
+    "detail": "11月19日，沈校亮主持武汉大学青年教职工交流协会“规划引领·成长有约”职业规划分享会。此次分享会邀请武汉大学人事部副部长张晓平和人事部职工管理办公室主任何鹏，分别以《青年教师发展规划》和《青年教职工发展的几点思考》为题作分享。",
     "sources": [
       {
         "url": "https://gh.whu.edu.cn/info/1047/22001.htm",
@@ -306,11 +310,19 @@
     "date": "2026-10-30",
     "title": "主持 Siau Keng Leng 教授的人智交互讲座",
     "role": "讲座主持人",
-    "detail": "10月30日，沈校亮主持“珞珈信管·国际对话”讲座，新加坡管理大学 Siau Keng Leng 教授探讨人工智能与服务机器人如何在老年照护中建立信任。",
+    "detail": "10月30日，沈校亮主持“珞珈信管·国际对话”讲座，新加坡管理大学 萧庆龙（Siau Keng Leng）教授探讨人工智能与服务机器人如何在老年照护中建立信任。萧庆龙现任新加坡管理大学李光前信息系统讲席教授，为国际信息系统协会（AIS）会士，曾任该协会教育事务副主席及香港城市大学信息系统系主任。",
     "sources": [
       {
         "url": "https://mp.weixin.qq.com/s/QHd3P6pJjUHn60dfcDHBHw",
         "label": "武汉大学信息管理学院期刊与学术交流中心 · 讲座预告"
+      },
+      {
+        "label": "新加坡管理大学 · 萧庆龙教授履历",
+        "url": "https://computing.smu.edu.sg/sites/scis.smu.edu.sg/files/2024-07/klsiau-cv.pdf"
+      },
+      {
+        "label": "国际信息系统协会 · 会士名录",
+        "url": "https://aisnet.org/about-ais/awards/ais-fellow-award-2/"
       }
     ],
     "date_label": "2026年10月30日",
@@ -324,7 +336,7 @@
     "date_label": "2026年10月7日",
     "title": "全球前2%顶尖科学家年度影响力榜单",
     "role": "",
-    "detail": "入选2026年发布的全球前2%顶尖科学家年度影响力榜单，所属领域为信息系统；该版单年影响力统计基于2025年度引用数据。",
+    "detail": "入选2026年发布的全球前2%顶尖科学家年度影响力榜单，所属领域为信息系统。该榜单由斯坦福大学研究团队编制，在爱思唯尔数据平台发布，依据 Scopus 的2025年引文数据，综合被引次数、h 指数和合著等指标衡量学者的单年度学术影响力。",
     "sources": [
       {
         "url": "assets/shen-top-scientists-2026.pdf",
@@ -947,7 +959,7 @@
   {
     "id": "highly-cited-china-2025",
     "title": "入选爱思唯尔2025年度“中国高被引学者”",
-    "detail": "爱思唯尔发布2025年度“中国高被引学者”榜单，沈校亮入选管理科学与工程学科。",
+    "detail": "爱思唯尔发布2025年度“中国高被引学者”榜单，沈校亮入选管理科学与工程学科。该榜单由爱思唯尔发布，采用上海软科的方法，依据 Scopus 收录的科研成果与引文数据，按学科评估中国内地学者的科研影响力。",
     "date": "2026-01-30",
     "subcategory": "榜单发布",
     "category": "research",
@@ -1056,11 +1068,15 @@
     "date": "2025-12-12",
     "date_label": "2025年12月12日",
     "role": "",
-    "detail": "沈校亮入选中国知网“2025全国高被引学者TOP5%”。同方知网数字科技有限公司和中国科学文献计量评价研究中心于12月12日颁发证书。",
+    "detail": "沈校亮入选中国知网“2025全国高被引学者TOP5%”。同方知网数字科技有限公司和中国科学文献计量评价研究中心于12月12日颁发证书。该榜单由中国知网发布，统计其收录的2015—2024年期刊和会议论文，以作者总论文引证标准化指数（PCSI）为主要遴选依据。",
     "sources": [
       {
         "label": "中国知网2025全国高被引学者TOP5%入选证书（PDF）",
         "url": "assets/cnki-top5-2025.pdf"
+      },
+      {
+        "label": "中国科普研究所 · 知网榜单统计口径",
+        "url": "https://www.crsp.org.cn/zgkpyjsgb/xwzx/sndt/art/2025/art_0589fa26e41b4e75bc0bbc9454501244.html"
       }
     ]
   },
@@ -1476,7 +1492,7 @@
   {
     "id": "highly-cited-china-2024",
     "title": "入选爱思唯尔2024年度“中国高被引学者”",
-    "detail": "爱思唯尔发布2024年度“中国高被引学者”榜单，沈校亮入选管理科学与工程学科。",
+    "detail": "爱思唯尔发布2024年度“中国高被引学者”榜单，沈校亮入选管理科学与工程学科。该榜单由爱思唯尔发布，采用上海软科的方法，依据 Scopus 收录的科研成果与引文数据，按学科评估中国内地学者的科研影响力。",
     "date": "2025-03-25",
     "subcategory": "榜单发布",
     "category": "research",
@@ -2131,7 +2147,7 @@
   {
     "id": "highly-cited-china-2023",
     "title": "入选爱思唯尔2023年度“中国高被引学者”",
-    "detail": "爱思唯尔发布2023年度“中国高被引学者”榜单，沈校亮入选。",
+    "detail": "爱思唯尔发布2023年度“中国高被引学者”榜单，沈校亮入选。该榜单由爱思唯尔发布，采用上海软科的方法，依据 Scopus 收录的科研成果与引文数据，按学科评估中国内地学者的科研影响力。",
     "date": "2024-03-27",
     "subcategory": "榜单发布",
     "category": "research",
@@ -2535,7 +2551,7 @@
   {
     "id": "fact-b14ca893e6550e",
     "title": "入选爱思唯尔2022年度“中国高被引学者”",
-    "detail": "爱思唯尔发布2022年度“中国高被引学者”榜单，沈校亮入选。",
+    "detail": "爱思唯尔发布2022年度“中国高被引学者”榜单，沈校亮入选。该榜单由爱思唯尔发布，采用上海软科的方法，依据 Scopus 收录的科研成果与引文数据，按学科评估中国内地学者的科研影响力。",
     "date": "2023-03-28",
     "subcategory": "学术荣誉",
     "category": "research",
@@ -4143,15 +4159,39 @@
     ]
   },
   {
+    "id": "early-ecis-associate-editor-2020",
+    "category": "service",
+    "subcategory": "会议服务",
+    "title": "担任 ECIS 2020「信息通信技术使用的社会与伦理影响」分会副主编",
+    "date": "2020-06-15",
+    "date_label": "2020年6月15日至17日",
+    "role": "分会副主编",
+    "detail": "2020年6月15日至17日，第28届欧洲信息系统大会（ECIS 2020）在线举行。沈校亮担任「信息通信技术使用的社会与伦理影响」（Social and Ethical Implications of ICT Use）分会副主编。",
+    "sources": [
+      {
+        "label": "国际信息系统协会 · ECIS 2020 会期与举办形式",
+        "url": "https://cdn.ymaws.com/aisnet.org/resource/resmgr/insider/insider_2021/AIS_2020_Annual_Report.pdf#page=3"
+      },
+      {
+        "label": "武汉大学 · 教师公开简历",
+        "url": "https://jszy.whu.edu.cn/_resources/group1/M00/00/E8/wKgCBWZalb2ATm8wAAXwbiMZ6Gc952.pdf"
+      }
+    ]
+  },
+  {
     "id": "early-ecis-associate-editor-2019-2020",
     "category": "service",
     "subcategory": "会议服务",
-    "title": "担任 ECIS 2019、2020「信息通信技术使用的社会与伦理影响」分会副编辑",
-    "date": "2019",
-    "date_label": "2019",
-    "role": "",
-    "detail": "2019年6月，欧洲信息系统大会（ECIS 2019）在瑞典斯德哥尔摩举行。2020年6月，ECIS 2020 在线举行。沈校亮担任两届大会「信息通信技术使用的社会与伦理影响」（Social and Ethical Implications of ICT Use）分会副编辑。",
+    "title": "担任 ECIS 2019「信息通信技术使用的社会与伦理影响」分会副主编",
+    "date": "2019-06-12",
+    "date_label": "2019年6月12日至14日",
+    "role": "分会副主编",
+    "detail": "2019年6月12日至14日，第27届欧洲信息系统大会（ECIS 2019）主会在瑞典斯德哥尔摩举行。沈校亮担任「信息通信技术使用的社会与伦理影响」（Social and Ethical Implications of ICT Use）分会副主编。",
     "sources": [
+      {
+        "label": "ECIS 2019 · 主会时间与地点",
+        "url": "https://ecis2019.eu/polopoly_fs/1.392420.1530184758!/menu/standard/file/ECIS%202019%20flyer1.pdf"
+      },
       {
         "label": "武汉大学 · 教师公开简历",
         "url": "https://jszy.whu.edu.cn/_resources/group1/M00/00/E8/wKgCBWZalb2ATm8wAAXwbiMZ6Gc952.pdf"
