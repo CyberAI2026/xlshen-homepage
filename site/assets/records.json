@@ -27,8 +27,17 @@
     "date": "2026-12-07",
     "date_label": "2026年12月7日",
     "role": "",
-    "detail": "论文《多模态转译弥合文化遗产传播的语义鸿沟：基于认知地图与眼动追踪的实证研究》获《图书情报工作》录用。",
-    "sources": []
+    "detail": "论文《多模态转译弥合文化遗产传播的语义鸿沟：基于认知地图与眼动追踪的实证研究》获《图书情报工作》录用。该刊由中国科学院主管、中国科学院文献情报中心主办，聚焦信息资源管理及相关领域的理论与实践，入选 FMS 管理科学高质量中文期刊 T2 级，为 CSSCI 来源期刊，并被 Scopus 收录。",
+    "sources": [
+      {
+        "label": "FMS 管理科学高质量中文期刊目录",
+        "url": "https://fms-journal.net/journals_cn?num=20&page=3"
+      },
+      {
+        "label": "期刊简介与收录信息",
+        "url": "https://www.lis.ac.cn/CN/column/column30.shtml"
+      }
+    ]
   },
   {
     "id": "em-ai-cyberspace-governance-2026",
