@@ -72,8 +72,7 @@ def render_record(row, paper, event, *, archive_year):
     if kind in JOURNAL_TYPES and paper:
         journal = re.search(r'<p class="paper-meta"><em>([^<]+)</em>', paper)
         if journal and kind != '期刊录用':
-            prefix = '专刊导言' if kind == '期刊导言' else '论文'
-            title = f'{prefix}《{title}》发表于《{unescape(journal[1])}》'
+            title = f'论文《{title}》发表于《{unescape(journal[1])}》'
     if kind in CONFERENCE_TYPES and paper:
         venue = re.search(r'<p class="paper-meta"><em>([^<]+)</em>', paper)
         if venue:

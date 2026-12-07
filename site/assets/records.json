@@ -47,7 +47,7 @@
     "date": "2026-12-04",
     "date_label": "2026年12月4日",
     "role": "第一作者",
-    "detail": "论文《Cyberspace governance in the AI era: A conceptual framework for governing AI and governing through AI》发表于《Electronic Markets》。该论文是沈校亮教授牵头组织的“人工智能时代的网络空间治理”专刊的编辑社论。该专刊旨在推动学界围绕人工智能为网络空间治理带来的机遇和挑战展开讨论。社论梳理了相关研究进展，从治理人工智能和运用人工智能开展治理两个方向提出网络空间治理的概念框架，并据此指出未来研究方向。《Electronic Markets》为SSCI收录期刊。该刊位列商学类一区（23/323）和管理学类一区（30/426），期刊影响因子为8.8。",
+    "detail": "论文《Cyberspace governance in the AI era: A conceptual framework for governing AI and governing through AI》发表于《Electronic Markets》。该论文是沈校亮教授牵头组织的“人工智能时代的网络空间治理”专刊的编辑社论。该专刊旨在推动学界围绕人工智能为网络空间治理带来的机遇和挑战展开讨论。社论梳理了相关研究进展，从治理人工智能和运用人工智能开展治理两个方向提出网络空间治理的概念框架，并据此指出未来研究方向。该刊由 Springer Nature 出版，关注数字平台与电子商务的社会、经济和技术问题，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "Springer Nature · Electronic Markets 导言",
@@ -471,10 +471,10 @@
     "category": "service",
     "subcategory": "MEM项目",
     "title": "受聘担任武汉大学国家卓越工程师学院2026级工程管理二班班主任",
-    "detail": "2026年9月，武汉大学国家卓越工程师学院聘请沈校亮担任2026级工程管理二班班主任，聘期至2027年8月。",
+    "detail": "9月1日，武汉大学国家卓越工程师学院聘请沈校亮担任2026级工程管理2班班主任，聘期至2027年8月。",
     "role": "班主任",
-    "date": "2026-09",
-    "date_label": "2026年9月",
+    "date": "2026-09-01",
+    "date_label": "2026年9月1日",
     "sources": [
       {
         "label": "武汉大学国家卓越工程师学院2026级工程管理二班班主任聘书",
@@ -660,7 +660,7 @@
       }
     ],
     "date_label": "2026年6月12日",
-    "subcategory": "政府与企业服务"
+    "subcategory": "活动交流"
   },
   {
     "id": "dim-citescore-2025",
@@ -973,11 +973,15 @@
     "date_label": "2026年",
     "title": "Fear for me or fear for others? How self-others threat asymmetry drives misinformation correction",
     "role": "",
-    "detail": "You Wu, Xiao-Liang Shen, Yang-Jun Li · Journal of Documentation · 82(5), 1176–1196",
+    "detail": "论文《Fear for me or fear for others? How self-others threat asymmetry drives misinformation correction》发表于《Journal of Documentation》。该刊由 Emerald 出版，关注信息科学、知识组织与文献传播的理论和方法，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1108/JD-12-2025-0375"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.emerald.com/jd/pages/indexing-and-metrics"
       }
     ]
   },
@@ -989,11 +993,15 @@
     "date_label": "2026年",
     "title": "Unveiling the ethical decision-making process in rumor combating participation: a multi-method investigation in the USA and China",
     "role": "",
-    "detail": "Xiao-Liang Shen, You Wu, Yongqiang Sun · Internet Research · 2026-01-13 在线发表",
+    "detail": "论文《Unveiling the ethical decision-making process in rumor combating participation: a multi-method investigation in the USA and China》发表于《Internet Research》。该刊由 Emerald 出版，关注互联网及数字技术带来的社会、伦理、经济与政策问题，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1108/INTR-08-2024-1250"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.emerald.com/intr"
       }
     ]
   },
@@ -1595,11 +1603,15 @@
     "date_label": "2025年",
     "title": "An integrated model of ambivalence and deterrence of bystander inaction in delegitimizing doxing",
     "role": "",
-    "detail": "Yang-Jun Li, Zhi-Zhi He, Christy M. K. Cheung, Xiao-Liang Shen, Matthew K. O. Lee · Information & Management · 62(3), 104118",
+    "detail": "论文《An integrated model of ambivalence and deterrence of bystander inaction in delegitimizing doxing》发表于《Information & Management》。该刊由 Elsevier 出版，关注信息系统的设计、实施、使用与管理，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1016/j.im.2025.104118"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/information-and-management/0378-7206"
       }
     ]
   },
@@ -1611,11 +1623,15 @@
     "date_label": "2025年",
     "title": "Conceptualization of privacy concerns and their influence on consumers' resistance to AI-based recommender systems in e-commerce",
     "role": "",
-    "detail": "Ting Chen, Fuzhen Liu, Xiao-Liang Shen, Jiang Wu, Yiyuan Liu · Industrial Management & Data Systems · 125(5), 1844–1868",
+    "detail": "论文《Conceptualization of privacy concerns and their influence on consumers' resistance to AI-based recommender systems in e-commerce》发表于《Industrial Management & Data Systems》。该刊由 Emerald 出版，关注运营管理、信息系统及数字技术在企业中的应用，为 SCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1108/IMDS-03-2024-0251"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.emerald.com/imds/pages/indexing-and-metrics"
       }
     ]
   },
@@ -1627,11 +1643,15 @@
     "date_label": "2025年",
     "title": "Co-owned information disclosure and collective privacy calculus on social network platforms: the moderating role of information ownership",
     "role": "",
-    "detail": "Yafei Feng, Yongqiang Sun, Nan Wang, Xiao-Liang Shen · Internet Research · 35(3), 1154–1180",
+    "detail": "论文《Co-owned information disclosure and collective privacy calculus on social network platforms: the moderating role of information ownership》发表于《Internet Research》。该刊由 Emerald 出版，关注互联网及数字技术带来的社会、伦理、经济与政策问题，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1108/INTR-03-2023-0205"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.emerald.com/intr"
       }
     ]
   },
@@ -1643,11 +1663,15 @@
     "date_label": "2025年",
     "title": "Building harmonious human–AI relationship through empathy in frontline service encounters: underlying mechanisms and journey stage differences",
     "role": "",
-    "detail": "Bo Yang, Yongqiang Sun, Xiao-Liang Shen · International Journal of Contemporary Hospitality Management · 37(3), 740–762",
+    "detail": "论文《Building harmonious human–AI relationship through empathy in frontline service encounters: underlying mechanisms and journey stage differences》发表于《International Journal of Contemporary Hospitality Management》。该刊由 Emerald 出版，关注酒店与接待业的管理、营销和创新，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1108/IJCHM-05-2024-0676"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.emerald.com/ijchm"
       }
     ]
   },
@@ -1659,11 +1683,15 @@
     "date_label": "2025年6月",
     "title": "From Conflict to Cyber Deviance Among University Students: The Mediating Role of Negative Emotions and the Moderating Role of Confucian Values",
     "role": "",
-    "detail": "Eunji Choi, Jian Mou, Xiao-Liang Shen, Jinsung Kim · 인터넷전자상거래연구 (The Journal of Internet Electronic Commerce Research) · 25(3), 145–168",
+    "detail": "论文《From Conflict to Cyber Deviance Among University Students: The Mediating Role of Negative Emotions and the Moderating Role of Confucian Values》发表于《The Journal of Internet Electronic Commerce Research》。该刊由韩国互联网电子商务学会出版，关注电子商务的跨学科研究及应用，为 KCI 收录期刊。",
     "sources": [
       {
         "url": "https://doi.org/10.37272/JIECR.2025.6.25.3.145",
         "label": "出版原文 · DOI"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=001762"
       }
     ]
   },
@@ -2153,11 +2181,15 @@
     "date_label": "2024年",
     "title": "From whispers to warriors: Public atmosphere's role in mobilizing social media users against rumors",
     "role": "",
-    "detail": "Xiao-Liang Shen, You Wu · Telematics and Informatics · 90, 102133",
+    "detail": "论文《From whispers to warriors: Public atmosphere's role in mobilizing social media users against rumors》发表于《Telematics and Informatics》。该刊由 Elsevier 出版，关注数字技术的社会、经济、政治与文化影响，为 SSCI 收录期刊。",
     "sources": [
       {
         "url": "https://doi.org/10.1016/j.tele.2024.102133",
         "label": "出版原文 · DOI"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/telematics-and-informatics/0736-5853"
       }
     ]
   },
@@ -2169,11 +2201,15 @@
     "date_label": "2024年",
     "title": "Understanding users' voice assistant exploration intention: unraveling the differential mechanisms of the multiple dimensions of perceived intelligence",
     "role": "",
-    "detail": "Yiming Zhao, Yu Chen, Yongqiang Sun, Xiao-Liang Shen · Internet Research · 34(6), 2096–2122",
+    "detail": "论文《Understanding users' voice assistant exploration intention: unraveling the differential mechanisms of the multiple dimensions of perceived intelligence》发表于《Internet Research》。该刊由 Emerald 出版，关注互联网及数字技术带来的社会、伦理、经济与政策问题，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1108/INTR-10-2022-0807"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.emerald.com/intr"
       }
     ]
   },
@@ -2185,11 +2221,15 @@
     "date_label": "2024年",
     "title": "Disentangling the antecedents of rational versus emotional negative electronic word of mouth on a peer-to-peer accommodation platform",
     "role": "",
-    "detail": "Chaofan Yang, Yongqiang Sun, Nan Wang, Xiao-Liang Shen · Internet Research · 34(2), 563–585",
+    "detail": "论文《Disentangling the antecedents of rational versus emotional negative electronic word of mouth on a peer-to-peer accommodation platform》发表于《Internet Research》。该刊由 Emerald 出版，关注互联网及数字技术带来的社会、伦理、经济与政策问题，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1108/INTR-02-2022-0120"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.emerald.com/intr"
       }
     ]
   },
@@ -2201,11 +2241,15 @@
     "date_label": "2024年",
     "title": "Building an economically sustainable online learning ecosystem with freemium model: A sequential mixed-method approach",
     "role": "",
-    "detail": "Yujie Zhou, Ge Cao, Xiao-Liang Shen · Education and Information Technologies · 29(10), 12347–12375",
+    "detail": "论文《Building an economically sustainable online learning ecosystem with freemium model: A sequential mixed-method approach》发表于《Education and Information Technologies》。该刊由 Springer Nature 出版，关注信息与通信技术在教学中的应用及其对教育实践和政策的影响，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1007/s10639-023-12347-7"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://link.springer.com/journal/10639/aims-and-scope"
       }
     ]
   },
@@ -2217,11 +2261,15 @@
     "date_label": "2024年",
     "title": "Doxing on Social Networking Sites: An Extension of the Social Cognitive Theory of Moral Thought and Action",
     "role": "",
-    "detail": "Yang-Jun Li, Christy M. K. Cheung, Xiao-Liang Shen, Matthew K. O. Lee · Journal of the Association for Information Systems · 25(6), 1466–1499",
+    "detail": "论文《Doxing on Social Networking Sites: An Extension of the Social Cognitive Theory of Moral Thought and Action》发表于《Journal of the Association for Information Systems》。该刊由国际信息系统协会（AIS）出版，关注信息系统的理论、实证与方法研究，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "url": "https://doi.org/10.17705/1jais.00898",
         "label": "出版原文 · DOI"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://aisel.aisnet.org/jais/about.html"
       }
     ]
   },
@@ -2233,11 +2281,15 @@
     "date_label": "2024年",
     "title": "Guest editorial: Exploring the research opportunities and challenges in the metaverse",
     "role": "",
-    "detail": "Xusen Cheng, Jian Mou, Xiao-Liang Shen, Triparna de Vreede, Rainer Alt · Internet Research · 34(1), 1–8",
+    "detail": "论文《Guest editorial: Exploring the research opportunities and challenges in the metaverse》发表于《Internet Research》。该刊由 Emerald 出版，关注互联网及数字技术带来的社会、伦理、经济与政策问题，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1108/INTR-10-2023-0994"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.emerald.com/intr"
       }
     ]
   },
@@ -2509,11 +2561,15 @@
     "date_label": "2023年",
     "title": "Understanding AI-based customer service resistance: A perspective of defective AI features and tri-dimensional distrusting beliefs",
     "role": "",
-    "detail": "Bo Yang, Yongqiang Sun, Xiao-Liang Shen · Information Processing & Management · 60(3), 103257",
+    "detail": "论文《Understanding AI-based customer service resistance: A perspective of defective AI features and tri-dimensional distrusting beliefs》发表于《Information Processing & Management》。该刊由 Elsevier 出版，关注计算科学与信息科学交叉领域的理论、方法与应用，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "url": "https://doi.org/10.1016/j.ipm.2022.103257",
         "label": "出版原文 · DOI"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/information-processing-and-management/0306-4573"
       }
     ]
   },
@@ -2525,11 +2581,15 @@
     "date_label": "2023年",
     "title": "Establishing the typology and the underlying structure of rumor-combating behaviors: a multidimensional scaling approach",
     "role": "",
-    "detail": "You Wu, Xiao-Liang Shen, Yongqiang Sun · Information Technology & People · 36(7), 2661–2686",
+    "detail": "论文《Establishing the typology and the underlying structure of rumor-combating behaviors: a multidimensional scaling approach》发表于《Information Technology & People》。该刊由 Emerald 出版，关注人与信息技术的关系及技术的设计、使用和社会影响，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1108/ITP-01-2022-0072"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.emerald.com/itp/pages/indexing-and-metrics"
       }
     ]
   },
@@ -2541,11 +2601,15 @@
     "date_label": "2023年",
     "title": "Promoting collaborative learning in virtual worlds: the power of \"we\"",
     "role": "",
-    "detail": "Yang-Jun Li, Christy M. K. Cheung, Xiao-Liang Shen, Matthew K. O. Lee · Information Technology & People · 36(6), 2563–2586",
+    "detail": "论文《Promoting collaborative learning in virtual worlds: the power of \"we\"》发表于《Information Technology & People》。该刊由 Emerald 出版，关注人与信息技术的关系及技术的设计、使用和社会影响，为 SSCI 收录期刊。",
     "sources": [
       {
         "url": "https://doi.org/10.1108/ITP-11-2021-0870",
         "label": "出版原文 · DOI"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.emerald.com/itp/pages/indexing-and-metrics"
       }
     ]
   },
@@ -2557,11 +2621,15 @@
     "date_label": "2023年",
     "title": "Human-AI interaction",
     "role": "",
-    "detail": "Yongqiang Sun, Xiao-Liang Shen, Kem Z. K. Zhang · Data and Information Management · 7(3), 100048",
+    "detail": "论文《Human-AI interaction》发表于《Data and Information Management》。该刊由 Elsevier 出版，关注数据与信息的组织、分析、管理和利用，为 ESCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1016/j.dim.2023.100048"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://en.whu.edu.cn/info/4551/56201.htm"
       }
     ]
   },
@@ -2573,11 +2641,15 @@
     "date_label": "2023年",
     "title": "Fear appeal, coping appeal and mobile health technology persuasion: a two-stage scenario-based survey of the elderly",
     "role": "",
-    "detail": "Yongqiang Sun, Yafei Feng, Xiao-Liang Shen, Xitong Guo · Information Technology & People · 36(1), 362–386",
+    "detail": "论文《Fear appeal, coping appeal and mobile health technology persuasion: a two-stage scenario-based survey of the elderly》发表于《Information Technology & People》。该刊由 Emerald 出版，关注人与信息技术的关系及技术的设计、使用和社会影响，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1108/ITP-07-2021-0519"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.emerald.com/itp/pages/indexing-and-metrics"
       }
     ]
   },
@@ -2932,11 +3004,15 @@
     "date_label": "2022年",
     "title": "When Socialization Goes Wrong: Understanding the We-Intention to Participate in Collective Trolling in Virtual Communities",
     "role": "",
-    "detail": "Yang-Jun Li, Christy M. K. Cheung, Xiao-Liang Shen, Matthew K. O. Lee · Journal of the Association for Information Systems · 23(3), 678–706",
+    "detail": "论文《When Socialization Goes Wrong: Understanding the We-Intention to Participate in Collective Trolling in Virtual Communities》发表于《Journal of the Association for Information Systems》。该刊由国际信息系统协会（AIS）出版，关注信息系统的理论、实证与方法研究，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "url": "https://doi.org/10.17705/1jais.00737",
         "label": "出版原文 · DOI"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://aisel.aisnet.org/jais/about.html"
       }
     ]
   },
@@ -2948,7 +3024,7 @@
     "date_label": "2022年",
     "title": "Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions",
     "role": "",
-    "detail": "Yang-Jun Li, Jens Joachim Marga, Christy M. K. Cheung, Xiao-Liang Shen, Matthew K. O. Lee · AIS Transactions on Human-Computer Interaction · 14(2), 116–149",
+    "detail": "论文《Health Misinformation on Social Media: A Systematic Literature Review and Future Research Directions》发表于《AIS Transactions on Human-Computer Interaction》。该刊由国际信息系统协会（AIS）出版，关注人机交互及其在商业和组织中的应用，为 ESCI 收录期刊。",
     "sources": [
       {
         "url": "https://doi.org/10.17705/1thci.00164",
@@ -2957,6 +3033,10 @@
       {
         "label": "入选期刊 Most Popular Papers（AISeL）",
         "url": "https://aisel.aisnet.org/thci/topdownloads.html"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://aisel.aisnet.org/thci/about.html"
       }
     ]
   },
@@ -2968,11 +3048,15 @@
     "date_label": "2022年",
     "title": "Will extrinsic motivation motivate or demotivate knowledge contributors? A moderated mediation analysis",
     "role": "",
-    "detail": "Yongqiang Sun, Yiwen Zhang, Xiao-Liang Shen · Journal of Knowledge Management · 26(9), 2255–2274",
+    "detail": "论文《Will extrinsic motivation motivate or demotivate knowledge contributors? A moderated mediation analysis》发表于《Journal of Knowledge Management》。该刊由 Emerald 出版，关注组织知识的创造、共享与应用，为 SSCI 收录期刊。",
     "sources": [
       {
         "url": "https://doi.org/10.1108/jkm-01-2021-0048",
         "label": "出版原文 · DOI"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.emerald.com/jkm/pages/indexing-and-metrics"
       }
     ]
   },
@@ -2984,11 +3068,15 @@
     "date_label": "2022年",
     "title": "Beyond anger: A neutralization perspective of customer revenge",
     "role": "",
-    "detail": "Chaofan Yang, Yongqiang Sun, Xiao-Liang Shen · Journal of Business Research · 146, 363–374",
+    "detail": "论文《Beyond anger: A neutralization perspective of customer revenge》发表于《Journal of Business Research》。该刊由 Elsevier 出版，关注商业与管理研究及其在实践中的应用，为 SSCI 收录期刊。",
     "sources": [
       {
         "url": "https://doi.org/10.1016/j.jbusres.2022.03.076",
         "label": "出版原文 · DOI"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/journal-of-business-research/0148-2963"
       }
     ]
   },
@@ -3000,11 +3088,15 @@
     "date_label": "2022年",
     "title": "The dark sides of AI",
     "role": "",
-    "detail": "Xusen Cheng, Xiao Lin, Xiao-Liang Shen, Alex Zarifis, Jian Mou · Electronic Markets · 32(1), 11–15",
+    "detail": "论文《The dark sides of AI》发表于《Electronic Markets》。该刊由 Springer Nature 出版，关注数字平台与电子商务的社会、经济和技术问题，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1007/s12525-022-00531-5"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://link.springer.com/journal/12525"
       }
     ]
   },
@@ -3244,11 +3336,15 @@
     "date_label": "2021年",
     "title": "Calculus interdependency, personality contingency, and causal asymmetry: Toward a configurational privacy calculus model of information disclosure",
     "role": "",
-    "detail": "Yongqiang Sun, Nan Wang, Xiao-Liang Shen · Information & Management · 58(8), 103556",
+    "detail": "论文《Calculus interdependency, personality contingency, and causal asymmetry: Toward a configurational privacy calculus model of information disclosure》发表于《Information & Management》。该刊由 Elsevier 出版，关注信息系统的设计、实施、使用与管理，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "url": "https://doi.org/10.1016/j.im.2021.103556",
         "label": "出版原文 · DOI"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/information-and-management/0378-7206"
       }
     ]
   },
@@ -3260,11 +3356,15 @@
     "date_label": "2021年",
     "title": "Good for use, but better for choice: A relative model of competing social networking services",
     "role": "",
-    "detail": "Xiao-Liang Shen, Yang-Jun Li, Yongqiang Sun, Feng Wang · Information & Management · 58(3), 103448",
+    "detail": "论文《Good for use, but better for choice: A relative model of competing social networking services》发表于《Information & Management》。该刊由 Elsevier 出版，关注信息系统的设计、实施、使用与管理，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "url": "https://doi.org/10.1016/j.im.2021.103448",
         "label": "出版原文 · DOI"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/information-and-management/0378-7206"
       }
     ]
   },
@@ -3296,11 +3396,15 @@
     "date_label": "2021年",
     "title": "Understanding how firm attributes affect voice in brand community",
     "role": "",
-    "detail": "Yongqiang Sun, Cailian Zhao, Xiao-Liang Shen · Industrial Management & Data Systems · 121(5), 1045–1062",
+    "detail": "论文《Understanding how firm attributes affect voice in brand community》发表于《Industrial Management & Data Systems》。该刊由 Emerald 出版，关注运营管理、信息系统及数字技术在企业中的应用，为 SCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1108/IMDS-07-2020-0418"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.emerald.com/imds/pages/indexing-and-metrics"
       }
     ]
   },
@@ -3574,11 +3678,15 @@
     "date": "2020-10",
     "date_label": "2020.10",
     "role": "Y. Sun, C. Yang, Xiao-Liang Shen, N. Wang",
-    "detail": "论文《When digitalized customers meet digitalized services: A digitalized social cognitive perspective of omnichannel service usage》在《International Journal of Information Management》发表。该刊为Elsevier 旗下的信息管理期刊，关注信息管理及其在组织与社会中的应用。",
+    "detail": "论文《When digitalized customers meet digitalized services: A digitalized social cognitive perspective of omnichannel service usage》发表于《International Journal of Information Management》。该刊由 Elsevier 出版，关注组织和社会中的信息管理及信息技术应用，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1016/j.ijinfomgt.2020.102200"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/international-journal-of-information-management/0268-4012"
       }
     ]
   },
@@ -3774,11 +3882,15 @@
     "date": "2019-12",
     "date_label": "2019.12",
     "role": "Y. Sun, N. Wang, Xiao-Liang Shen, X. Zhang",
-    "detail": "论文《Bias effects, synergistic effects, and information contingency effects: Developing and testing an extended information adoption model in social Q&A》在《Journal of the Association for Information Science and Technology》发表。该刊为美国信息科学与技术学会（ASIS&T）的学术期刊，关注信息科学与技术。",
+    "detail": "论文《Bias effects, synergistic effects, and information contingency effects: Developing and testing an extended information adoption model in social Q&A》发表于《Journal of the Association for Information Science and Technology》。该刊由 Wiley 出版，关注信息的组织、检索、传播、利用及相关技术，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1002/asi.24228"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://asistdl.onlinelibrary.wiley.com/hub/journal/23301643/homepage/productinformation"
       }
     ]
   },
@@ -3790,11 +3902,15 @@
     "date": "2019-11",
     "date_label": "2019.11",
     "role": "Y. Sun, L. Ni, Y. Zhao, Xiao-Liang Shen, N. Wang",
-    "detail": "论文《Understanding students' engagement in MOOCs: An integration of self-determination theory and theory of relationship quality》在《British Journal of Educational Technology》发表。该刊由 Wiley 代表英国教育研究协会（BERA）出版，关注教育技术研究与实践。",
+    "detail": "论文《Understanding students' engagement in MOOCs: An integration of self-determination theory and theory of relationship quality》发表于《British Journal of Educational Technology》。该刊由 Wiley 出版，关注数字技术在教学、学习和培训中的应用，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1111/bjet.12724"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://bera-journals.onlinelibrary.wiley.com/hub/journal/14678535/productinformation.html"
       }
     ]
   },
@@ -3806,11 +3922,15 @@
     "date": "2019-09",
     "date_label": "2019.09",
     "role": "F. Wang, Y. Li, H. Zhang, T. Hu, Xiao-Liang Shen",
-    "detail": "论文《An adaptive weight vector guided evolutionary algorithm for preference-based multi-objective optimization》在《Swarm and Evolutionary Computation》发表。该刊为Elsevier 旗下期刊，关注群体智能与进化计算。",
+    "detail": "论文《An adaptive weight vector guided evolutionary algorithm for preference-based multi-objective optimization》发表于《Swarm and Evolutionary Computation》。该刊由 Elsevier 出版，关注群体智能与进化计算的理论、算法及应用，为 SCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1016/j.swevo.2019.06.009"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/swarm-and-evolutionary-computation/2210-6502"
       }
     ]
   },
@@ -3838,11 +3958,15 @@
     "date": "2019-04",
     "date_label": "2019.04",
     "role": "Xiao-Liang Shen, Y.J. Li, Y. Sun, J. Chen, F. Wang",
-    "detail": "论文《Knowledge Withholding in Online Knowledge Spaces: Social Deviance Behavior and Secondary Control Perspective》在《Journal of the Association for Information Science and Technology》发表。该刊为美国信息科学与技术学会（ASIS&T）的学术期刊，关注信息科学与技术。",
+    "detail": "论文《Knowledge Withholding in Online Knowledge Spaces: Social Deviance Behavior and Secondary Control Perspective》发表于《Journal of the Association for Information Science and Technology》。该刊由 Wiley 出版，关注信息的组织、检索、传播、利用及相关技术，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1002/asi.24192"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://asistdl.onlinelibrary.wiley.com/hub/journal/23301643/homepage/productinformation"
       }
     ]
   },
@@ -3854,11 +3978,15 @@
     "date": "2019-03",
     "date_label": "2019.03",
     "role": "Xiao-Liang Shen, Y.J. Li, Y. Sun, Z. Chen, F. Wang",
-    "detail": "论文《Understanding the Role of Technology Attractiveness in Promoting Social Commerce Engagement: Moderating Effect of Personal Interest》在《Information & Management》发表。该刊为Elsevier 旗下的信息系统期刊，关注信息技术的管理与应用。",
+    "detail": "论文《Understanding the Role of Technology Attractiveness in Promoting Social Commerce Engagement: Moderating Effect of Personal Interest》发表于《Information & Management》。该刊由 Elsevier 出版，关注信息系统的设计、实施、使用与管理，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "url": "https://doi.org/10.1016/j.im.2018.09.006",
         "label": "出版原文 · DOI"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/information-and-management/0378-7206"
       }
     ]
   },
@@ -3870,11 +3998,15 @@
     "date": "2019",
     "date_label": "2019",
     "role": "N. Wang, Y. Sun, Xiao-Liang Shen, D. Liu, X. Zhang",
-    "detail": "论文《Just Being There Matters: Investigating the Role of Sense of Presence in Like Behaviors from the Perspective of Symbolic Interactionism》在《Internet Research》发表。该刊为Emerald 旗下期刊，关注互联网技术及其社会与管理影响。",
+    "detail": "论文《Just Being There Matters: Investigating the Role of Sense of Presence in Like Behaviors from the Perspective of Symbolic Interactionism》发表于《Internet Research》。该刊由 Emerald 出版，关注互联网及数字技术带来的社会、伦理、经济与政策问题，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1108/IntR-08-2017-0299"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.emeraldgrouppublishing.com/journal/intr"
       }
     ]
   },
@@ -3886,11 +4018,15 @@
     "date": "2019",
     "date_label": "2019",
     "role": "N. Wang, Y. Sun, L. Zhan, Xiao-Liang Shen",
-    "detail": "论文《Social attachment, life satisfaction and SNS continuance: a dual-role perspective》在《International Journal of Mobile Communications》发表。该刊为Inderscience 旗下期刊，关注移动通信技术及其应用。",
+    "detail": "论文《Social attachment, life satisfaction and SNS continuance: a dual-role perspective》发表于《International Journal of Mobile Communications》。该刊由 Inderscience 出版，关注移动通信技术及其商业、管理和社会应用，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1504/ijmc.2019.102080"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.inderscience.com/jhome.php?jcode=ijmc"
       }
     ]
   },
@@ -4015,11 +4151,15 @@
     "date": "2018-12",
     "date_label": "2018.12",
     "role": "N. Wang, Y. Sun, Xiao-Liang Shen, X. Zhang",
-    "detail": "论文《A value-justice model of knowledge integration in wikis: The moderating role of knowledge equivocality》在《International Journal of Information Management》发表。该刊为Elsevier 旗下的信息管理期刊，关注信息管理及其在组织与社会中的应用。",
+    "detail": "论文《A value-justice model of knowledge integration in wikis: The moderating role of knowledge equivocality》发表于《International Journal of Information Management》。该刊由 Elsevier 出版，关注组织和社会中的信息管理及信息技术应用，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1016/j.ijinfomgt.2018.07.006"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/international-journal-of-information-management/0268-4012"
       }
     ]
   },
@@ -4074,11 +4214,15 @@
     "date": "2018-05",
     "date_label": "2018.05",
     "role": "Xiao-Liang Shen, Y.J. Li, Y. Sun, N. Wang",
-    "detail": "论文《Channel integration quality, perceived fluency and omnichannel service usage: The moderating roles of internal and external usage experience》在《Decision Support Systems》发表。该刊为Elsevier 旗下期刊，关注决策支持系统及其应用。",
+    "detail": "论文《Channel integration quality, perceived fluency and omnichannel service usage: The moderating roles of internal and external usage experience》发表于《Decision Support Systems》。该刊由 Elsevier 出版，关注决策支持系统的理论、方法、技术及应用，为 SCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1016/j.dss.2018.01.006"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/decision-support-systems/0167-9236"
       }
     ]
   },
@@ -4090,7 +4234,7 @@
     "date": "2018-04",
     "date_label": "2018.04",
     "role": "Xiao-Liang Shen, Y.J. Li, Y. Sun, Y. Zhou",
-    "detail": "论文《Person-environment fit, commitment, and customer contribution in online brand community: A nonlinear model》在《Journal of Business Research》发表。该刊为Elsevier 旗下期刊，刊载商学与管理研究。",
+    "detail": "论文《Person-environment fit, commitment, and customer contribution in online brand community: A nonlinear model》发表于《Journal of Business Research》。该刊由 Elsevier 出版，关注商业与管理研究及其在实践中的应用，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "武汉大学经济与管理学院 · 品牌社区顾客贡献论文介绍",
@@ -4099,6 +4243,10 @@
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1016/j.jbusres.2017.12.007"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/journal-of-business-research/0148-2963"
       }
     ]
   },
@@ -4126,11 +4274,15 @@
     "date": "2018",
     "date_label": "2018",
     "role": "Xiao-Liang Shen, Y.J. Li, Y. Sun",
-    "detail": "论文《Wearable Health Information Systems Intermittent Discontinuance: A Revised Expectation-Disconfirmation Model》在《Industrial Management & Data Systems》发表。该刊为Emerald 旗下期刊，关注信息技术与运营管理的交叉研究。",
+    "detail": "论文《Wearable Health Information Systems Intermittent Discontinuance: A Revised Expectation-Disconfirmation Model》发表于《Industrial Management & Data Systems》。该刊由 Emerald 出版，关注运营管理、信息系统及数字技术在企业中的应用，为 SCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1108/IMDS-05-2017-0222"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.emeraldgrouppublishing.com/journal/imds"
       }
     ]
   },
@@ -4142,11 +4294,15 @@
     "date": "2018",
     "date_label": "2018",
     "role": "Y. Sun, Y. Zhang, Xiao-Liang Shen, N. Wang, X. Zhang, Y. Wu",
-    "detail": "论文《Understanding the Trust Building Mechanisms in Social Media: Regulatory Effectiveness, Trust Transfer, and Gender Difference》在《Aslib Journal of Information Management》发表。该刊为Emerald 旗下期刊，关注信息管理与信息行为。",
+    "detail": "论文《Understanding the Trust Building Mechanisms in Social Media: Regulatory Effectiveness, Trust Transfer, and Gender Difference》发表于《Aslib Journal of Information Management》。该刊由 Emerald 出版，关注信息管理实践及相关技术、行为和社会问题，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1108/AJIM-03-2018-0072"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.emeraldgrouppublishing.com/journal/ajim"
       }
     ]
   },
@@ -4158,11 +4314,15 @@
     "date": "2018",
     "date_label": "2018",
     "role": "S. Liu, Xiao-Liang Shen",
-    "detail": "专刊导言《Library management and innovation in the Big Data Era》在《Library Hi Tech》发表。该刊为Emerald 旗下期刊，关注图书馆和信息服务中的技术应用。",
+    "detail": "论文《Library management and innovation in the Big Data Era》发表于《Library Hi Tech》。该刊由 Emerald 出版，关注图书馆及其他机构的信息管理和信息技术应用。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1108/lht-09-2018-272"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.emerald.com/lht/pages/about"
       }
     ]
   },
@@ -4174,11 +4334,15 @@
     "date": "2018",
     "date_label": "2018",
     "role": "F. Wang, H. Zhang, K. Li, Z. Lin, J. Yang, Xiao-Liang Shen",
-    "detail": "论文《A Hybrid Particle Swarm Optimization Algorithm Using Adaptive Learning Strategy》在《Information Sciences》发表。该刊为Elsevier 旗下期刊，关注信息科学、人工智能与信息系统。",
+    "detail": "论文《A Hybrid Particle Swarm Optimization Algorithm Using Adaptive Learning Strategy》发表于《Information Sciences》。该刊由 Elsevier 出版，关注信息科学、知识工程与智能系统，为 SCI 收录期刊。",
     "sources": [
       {
         "url": "https://doi.org/10.1016/j.ins.2018.01.027",
         "label": "出版原文 · DOI"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/information-sciences/0020-0255"
       }
     ]
   },
@@ -4239,11 +4403,15 @@
     "date": "2017-10",
     "date_label": "2017.10",
     "role": "Y. Sun, D. Liu, S. Chen, X. Wu, Xiao-Liang Shen, X. Zhang",
-    "detail": "论文《Understanding Users' Switching Behavior of Mobile Instant Messaging Applications: An Empirical Study from the Perspective of Push-Pull-Mooring Framework》在《Computers in Human Behavior》发表。该刊为Elsevier 旗下期刊，关注数字技术使用中的人类行为。",
+    "detail": "论文《Understanding Users' Switching Behavior of Mobile Instant Messaging Applications: An Empirical Study from the Perspective of Push-Pull-Mooring Framework》发表于《Computers in Human Behavior》。该刊由 Elsevier 出版，关注计算机及数字技术使用中的人类行为与心理，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1016/j.chb.2017.06.014"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/computers-in-human-behavior/0747-5632"
       }
     ]
   },
@@ -4489,7 +4657,7 @@
     "date": "2016-11",
     "date_label": "2016.11",
     "role": "Xiao-Liang Shen, K.Z.K. Zhang, S.J. Zhao",
-    "detail": "论文《Herd behavior in consumers' adoption of online reviews》在《Journal of the Association for Information Science and Technology》发表。该刊为美国信息科学与技术学会（ASIS&T）的学术期刊，关注信息科学与技术。",
+    "detail": "论文《Herd behavior in consumers' adoption of online reviews》发表于《Journal of the Association for Information Science and Technology》。该刊由 Wiley 出版，关注信息的组织、检索、传播、利用及相关技术，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "label": "武汉大学经济与管理学院 · 在线评论采纳论文介绍",
@@ -4498,6 +4666,10 @@
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1002/asi.23602"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://asistdl.onlinelibrary.wiley.com/hub/journal/23301643/homepage/productinformation"
       }
     ]
   },
@@ -4541,11 +4713,15 @@
     "date": "2016-08",
     "date_label": "2016.08",
     "role": "Y. Sun, Xiao-Liang Shen, N. Wang",
-    "detail": "论文《Standardization or Adaptation during the Web-Mobile Service Transition: Understanding the Moderating Role of Gender》在《Journal of Electronic Commerce Research》发表。该刊关注电子商务领域的理论与应用研究。",
+    "detail": "论文《Standardization or Adaptation during the Web-Mobile Service Transition: Understanding the Moderating Role of Gender》发表于《Journal of Electronic Commerce Research》。该刊由加州州立大学长滩分校商学院出版，关注电子商务的理论、基础设施、商业模式和应用技术，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文",
         "url": "https://jecr.org/index.php/node/501"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.csulb.edu/college-of-business/journal-of-electronic-commerce-research-jecr"
       }
     ]
   },
@@ -4855,7 +5031,7 @@
     "date": "2015-11",
     "date_label": "2015.11",
     "role": "J. Chen, Xiao-Liang Shen",
-    "detail": "论文《Consumers' decisions in social commerce context: An empirical investigation》在《Decision Support Systems》发表。该刊为Elsevier 旗下期刊，关注决策支持系统及其应用。",
+    "detail": "论文《Consumers' decisions in social commerce context: An empirical investigation》发表于《Decision Support Systems》。该刊由 Elsevier 出版，关注决策支持系统的理论、方法、技术及应用，为 SCI 收录期刊。",
     "sources": [
       {
         "label": "武汉大学经济与管理学院 · 社交商务决策论文介绍",
@@ -4868,6 +5044,10 @@
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1016/j.dss.2015.07.012"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/decision-support-systems/0167-9236"
       }
     ]
   },
@@ -4879,11 +5059,15 @@
     "date": "2015-11",
     "date_label": "2015.11",
     "role": "Y. Sun, N. Wang, Xiao-Liang Shen, J.X. Zhang",
-    "detail": "论文《Location information disclosure in location-based social network services: Privacy calculus, benefit structure, and gender differences》在《Computers in Human Behavior》发表。该刊为Elsevier 旗下期刊，关注数字技术使用中的人类行为。",
+    "detail": "论文《Location information disclosure in location-based social network services: Privacy calculus, benefit structure, and gender differences》发表于《Computers in Human Behavior》。该刊由 Elsevier 出版，关注计算机及数字技术使用中的人类行为与心理，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1016/j.chb.2015.06.006"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/computers-in-human-behavior/0747-5632"
       }
     ]
   },
@@ -4998,11 +5182,15 @@
     "date": "2015",
     "date_label": "2015",
     "role": "C.M.K. Cheung, Xiao-Liang Shen , Z. Lee, T. Chan",
-    "detail": "论文《Promoting Sales of Online Games through Customer Engagement》在《Electronic Commerce Research and Applications》发表。该刊为Elsevier 旗下期刊，关注电子商务研究及其应用。",
+    "detail": "论文《Promoting Sales of Online Games through Customer Engagement》发表于《Electronic Commerce Research and Applications》。该刊由 Elsevier 出版，关注电子商务的技术、商业模式及应用，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "url": "https://doi.org/10.1016/j.elerap.2015.03.001",
         "label": "出版原文 · DOI"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/electronic-commerce-research-and-applications/1567-4223"
       }
     ]
   },
@@ -5151,11 +5339,15 @@
     "date": "2014-11",
     "date_label": "2014.11",
     "role": "Xiao-Liang Shen, M.K.O. Lee, C.M.K. Cheung",
-    "detail": "论文《Exploring online social behavior in crowdsourcing communities: A relationship management perspective》在《Computers in Human Behavior》发表。该刊为Elsevier 旗下期刊，关注数字技术使用中的人类行为。",
+    "detail": "论文《Exploring online social behavior in crowdsourcing communities: A relationship management perspective》发表于《Computers in Human Behavior》。该刊由 Elsevier 出版，关注计算机及数字技术使用中的人类行为与心理，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1016/j.chb.2014.08.006"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/computers-in-human-behavior/0747-5632"
       }
     ]
   },
@@ -5183,11 +5375,15 @@
     "date": "2014-08",
     "date_label": "2014.08",
     "role": "Y. Sun, Xiao-Liang Shen, N. Wang",
-    "detail": "论文《Understanding the role of consistency during web–mobile service transition: Dimensions and boundary conditions》在《International Journal of Information Management》发表。该刊为Elsevier 旗下的信息管理期刊，关注信息管理及其在组织与社会中的应用。",
+    "detail": "论文《Understanding the role of consistency during web–mobile service transition: Dimensions and boundary conditions》发表于《International Journal of Information Management》。该刊由 Elsevier 出版，关注组织和社会中的信息管理及信息技术应用，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1016/j.ijinfomgt.2014.04.008"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/international-journal-of-information-management/0268-4012"
       }
     ]
   },
@@ -5310,11 +5506,15 @@
     "date": "2013-10",
     "date_label": "2013.10",
     "role": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee",
-    "detail": "论文《Perceived critical mass and collective intention in social media-supported small group communication》在《International Journal of Information Management》发表。该刊为Elsevier 旗下的信息管理期刊，关注信息管理及其在组织与社会中的应用。",
+    "detail": "论文《Perceived critical mass and collective intention in social media-supported small group communication》发表于《International Journal of Information Management》。该刊由 Elsevier 出版，关注组织和社会中的信息管理及信息技术应用，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1016/j.ijinfomgt.2013.04.005"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/international-journal-of-information-management/0268-4012"
       }
     ]
   },
@@ -5358,11 +5558,15 @@
     "date": "2013-05",
     "date_label": "2013.05",
     "role": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee",
-    "detail": "论文《What leads students to adopt information from Wikipedia? An empirical investigation into the role of trust and information usefulness》在《British Journal of Educational Technology》发表。该刊由 Wiley 代表英国教育研究协会（BERA）出版，关注教育技术研究与实践。",
+    "detail": "论文《What leads students to adopt information from Wikipedia? An empirical investigation into the role of trust and information usefulness》发表于《British Journal of Educational Technology》。该刊由 Wiley 出版，关注数字技术在教学、学习和培训中的应用，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1111/j.1467-8535.2012.01335.x"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://bera-journals.onlinelibrary.wiley.com/hub/journal/14678535/productinformation.html"
       }
     ]
   },
@@ -5374,11 +5578,15 @@
     "date": "2013-05",
     "date_label": "2013.05",
     "role": "Xiao-Liang Shen, Y. Sun, N. Wang",
-    "detail": "论文《Recommendations from Friends Anytime and Anywhere: Toward a Model of Contextual Offer and Consumption Values》在《Cyberpsychology, Behavior, and Social Networking》发表。该刊关注数字技术与社交网络中的心理和行为。",
+    "detail": "论文《Recommendations from Friends Anytime and Anywhere: Toward a Model of Contextual Offer and Consumption Values》发表于《Cyberpsychology, Behavior, and Social Networking》。该刊由 Sage 出版，关注社交网络及其他数字媒介对心理与行为的影响，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1089/cyber.2012.0215"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://journals.sagepub.com/home/cyb"
       }
     ]
   },
@@ -5390,11 +5598,15 @@
     "date": "2013-02",
     "date_label": "2013.02",
     "role": "N. Wang, Xiao-Liang Shen, Y. Sun",
-    "detail": "论文《Transition of electronic word-of-mouth services from web to mobile context: A trust transfer perspective》在《Decision Support Systems》发表。该刊为Elsevier 旗下期刊，关注决策支持系统及其应用。",
+    "detail": "论文《Transition of electronic word-of-mouth services from web to mobile context: A trust transfer perspective》发表于《Decision Support Systems》。该刊由 Elsevier 出版，关注决策支持系统的理论、方法、技术及应用，为 SCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1016/j.dss.2012.12.015"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://shop.elsevier.com/journals/decision-support-systems/0167-9236"
       }
     ]
   },
@@ -5406,11 +5618,15 @@
     "date": "2013",
     "date_label": "2013",
     "role": "Xiao-Liang Shen, N. Wang, Y. Sun, L. Xiang",
-    "detail": "论文《Unleash the Power of Mobile Word-of-Mouth: An Empirical Study of System and Information Characteristics in Ubiquitous Decision Making》在《Online Information Review》发表。该刊为Emerald 旗下期刊，关注数字环境中的信息传播、使用与管理。",
+    "detail": "论文《Unleash the Power of Mobile Word-of-Mouth: An Empirical Study of System and Information Characteristics in Ubiquitous Decision Making》发表于《Online Information Review》。该刊由 Emerald 出版，关注数字信息传播、平台及相关社会与伦理问题，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1108/14684521311311621"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.emeraldgrouppublishing.com/journal/oir"
       }
     ]
   },
@@ -5542,11 +5758,15 @@
     "date": "2012-12",
     "date_label": "2012.12",
     "role": "Xiao-Liang Shen, M.K.O. Lee, C.M.K. Cheung",
-    "detail": "论文《Harnessing collective intelligence of Web 2.0: group adoption and use of Internet-based collaboration technologies》在《Knowledge Management Research & Practice》发表。该刊关注知识管理的理论与实践。",
+    "detail": "论文《Harnessing collective intelligence of Web 2.0: group adoption and use of Internet-based collaboration technologies》发表于《Knowledge Management Research & Practice》。该刊由 Taylor & Francis 出版，关注知识管理、组织学习、智力资本与知识经济，为 SSCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1057/kmrp.2012.30"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://www.tandfonline.com/action/journalInformation?journalCode=tkmr20&show=aimsScope"
       }
     ]
   },
@@ -5661,11 +5881,15 @@
     "date": "2011",
     "date_label": "2011",
     "role": "Xiao-Liang Shen, C.M.K. Cheung, M.K.O. Lee, H. Chen",
-    "detail": "论文《How Social Influence Affects We-Intention to Use Instant Messaging: The Moderating Effect of Usage Experience》在《Information Systems Frontiers》发表。该刊为Springer Nature 旗下期刊，关注信息系统与信息技术的交叉研究。",
+    "detail": "论文《How Social Influence Affects We-Intention to Use Instant Messaging: The Moderating Effect of Usage Experience》发表于《Information Systems Frontiers》。该刊由 Springer Nature 出版，关注信息系统与信息技术领域的技术、行为和分析问题，为 SCI 收录期刊。",
     "sources": [
       {
         "label": "出版原文 · DOI",
         "url": "https://doi.org/10.1007/s10796-009-9193-9"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://link.springer.com/journal/10796"
       }
     ]
   },
@@ -5736,11 +5960,15 @@
     "date": "2010",
     "date_label": "2010",
     "role": "Xiao-Liang Shen, M.K.O. Lee, C.M.K. Cheung, H. Chen",
-    "detail": "论文《Gender Differences in Intentional Social Action: We-Intention to Engage in Social Network-Facilitated Team Collaboration》在《Journal of Information Technology》发表。该刊关注信息技术及其在组织和社会中的应用。",
+    "detail": "论文《Gender Differences in Intentional Social Action: We-Intention to Engage in Social Network-Facilitated Team Collaboration》发表于《Journal of Information Technology》。该刊由 Sage 出版，关注信息与通信技术在组织中的开发、应用、管理及影响，为 SCI/SSCI 收录期刊。",
     "sources": [
       {
         "url": "https://doi.org/10.1057/jit.2010.12",
         "label": "出版原文 · DOI"
+      },
+      {
+        "label": "期刊简介",
+        "url": "https://journals.sagepub.com/home/jin"
       }
     ]
   },
