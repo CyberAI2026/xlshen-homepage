@@ -3677,6 +3677,30 @@
     ]
   },
   {
+    "id": "ijiem-sharing-economy-editorial-2020",
+    "category": "research",
+    "subcategory": "编辑社论",
+    "title": "Editorial",
+    "date": "2020",
+    "date_label": "2020年",
+    "role": "Shan Liu, Xiao-Liang Shen, Yongqiang Sun, Wen Tian",
+    "detail": "论文《Editorial》发表于《International Journal of Internet and Enterprise Management》。该文是沈校亮参与组织的“共享经济中的互联网与企业管理”（Internet and Enterprise Management in the Sharing Economy）专刊的编辑社论。该专刊探讨共享经济为互联网应用和企业运营带来的机遇与挑战。社论概述了专刊收录的4篇研究论文，分别涉及 Airbnb 市场细分、德国与越南共享经济平台比较、RFID 标签防碰撞算法，以及社会资本与信任在购买决策中的作用，并提出可进一步开展企业和平台层面的研究。该刊由 Inderscience Publishers 出版，关注互联网和信息技术应用对企业组织结构、竞争战略和管理方式的影响，被 DBLP 和 ProQuest ABI/INFORM Collection 收录。",
+    "sources": [
+      {
+        "label": "出版原文（PDF）",
+        "url": "https://www.inderscience.com/info/dl.php?filename=2019%2Fijiem-6657.pdf"
+      },
+      {
+        "label": "Inderscience Publishers · 专刊目录与客座编辑名单",
+        "url": "https://www.inderscience.com/info/inarticletoc.php?issue=3&jcode=ijiem&vol=9&year=2020"
+      },
+      {
+        "label": "Inderscience Publishers · 期刊简介与收录信息",
+        "url": "https://www.inderscience.com/jhome.php?jcode=ijiem"
+      }
+    ]
+  },
+  {
     "id": "ecr-social-networks-special-2020",
     "category": "service",
     "subcategory": "期刊服务",
