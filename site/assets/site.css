@@ -76,10 +76,11 @@ button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px soli
 .award-project h4{margin:0;font-size:inherit}
 .award-project-list{list-style:none;padding:0;margin:.5rem 0 0}
 .student-awards .award-project-list li{border:0;padding:.25rem 0}
-.award-project-links{display:flex;flex-wrap:wrap;gap:.2rem .85rem;font-size:.875rem}
+.award-project-links{display:flex;align-items:baseline;flex-wrap:wrap;gap:.2rem .85rem;font-size:.875rem}
 @media(max-width:630px){.role-name{display:block}.profile-intro{margin-top:.75rem}.student-awards p{font-size:.94rem}}
 
 .external-source,.fact-sources a.external-source{display:block;width:fit-content;max-width:100%;line-height:1.5;margin:.3rem 0;overflow-wrap:anywhere}
+.award-project-links > .external-source{margin:0;line-height:inherit}
 .source-name,.fact-sources .source-name{font-weight:500;color:var(--green)}
 .source-address{margin:.18rem 0 .3rem;min-width:0}
 .source-address a{display:block;width:fit-content;max-width:100%}
