@@ -122,7 +122,11 @@ def validate_archive(site):
             if news_date_html(event) not in news[rid] or f'<p>{escape(conference_lead(event))}' not in news[rid]:
                 raise ValueError(f'Include the conference dates and location in its news entry: {rid}')
         headline = re.search(r'class="entry-title"[^>]*>([^<]+)</a>', news[rid])
-        if not headline or row['title'] not in unescape(headline.group(1)):
+        headline_text = unescape(headline[1]) if headline else ''
+        if 'news_title' in row:
+            if headline_text != row['news_title']:
+                raise ValueError(f'Use the editorial news title in its headline: {rid}')
+        elif row['title'] not in headline_text:
             raise ValueError(f'Include the full paper title in its news headline: {rid}')
         if row['subcategory'] in CONFERENCE_TYPES:
             if '分会导言' in row['detail']:

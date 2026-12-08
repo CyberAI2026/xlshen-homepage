@@ -38,7 +38,7 @@ def load_records(site):
         raise ValueError("records.json must contain public records")
     seen = set()
     for row in records:
-        if not isinstance(row, dict) or not FIELDS <= set(row) <= FIELDS | {'cited_papers', 'archive_tag'}:
+        if not isinstance(row, dict) or not FIELDS <= set(row) <= FIELDS | {'cited_papers', 'archive_tag', 'news_title'}:
             raise ValueError("Only reviewed public record fields are allowed")
         rid = row["id"]
         if (not isinstance(rid, str) or not re.fullmatch(r"[a-z][a-z0-9-]{0,100}", rid)
@@ -50,6 +50,9 @@ def load_records(site):
             raise ValueError(f"Missing public record text: {rid}")
         if row["subcategory"] not in TAGS or archive_tag(row) not in TAG_GROUPS:
             raise ValueError(f"Missing public tag for {rid}: {row['subcategory']}")
+        if 'news_title' in row and (row['subcategory'] != '编辑社论'
+                                    or not isinstance(row['news_title'], str) or not row['news_title'].strip()):
+            raise ValueError(f"Invalid editorial news title: {rid}")
         if row["date"] is not None and not isinstance(row["date"], str):
             raise ValueError(f"Invalid date: {rid}")
         if row["date_label"] is not None and not isinstance(row["date_label"], str):

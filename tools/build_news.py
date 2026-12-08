@@ -275,6 +275,9 @@ def format_entries(source, by_id, events, profiles, *, include_certificates=Fals
             return f'{opening}{escape(category_label(row))}</a>'
 
         entry = BASE_CATEGORY.sub(breadcrumb, entry, count=1)
+        if 'news_title' in row:
+            title = escape(row['news_title'])
+            entry = HEADLINE.sub(lambda link: f'{link[1]}{title}{link[3]}', entry, count=1)
         label = archive_tag(row)
         entry = DATE_LABEL.sub(lambda _: tag_link(label, 'news.html', 'news-date-label'), entry, count=1)
         profile = profiles.get(rid)
