@@ -20,6 +20,26 @@
     "role": "技术程序委员会委员"
   },
   {
+    "id": "cmit-xingban-national-2026",
+    "category": "teaching",
+    "subcategory": "竞赛指导",
+    "title": "指导“星伴”团队获第十四届全国大学生数字媒体科技作品及创意竞赛全国总决赛三等奖",
+    "date": "2026-12-09",
+    "date_label": "2026年12月9日",
+    "role": "指导教师",
+    "detail": "沈校亮指导的武汉大学“星伴”团队凭作品《星伴——多模态具身智能家庭机器人》（编号 355020），获第十四届全国大学生数字媒体科技作品及创意竞赛全国总决赛三等奖，参赛赛项为智能产品与硬件创意，组别为本科及以上。组委会于2026年12月9日公布正式名单。",
+    "sources": [
+      {
+        "label": "全国大学生数字媒体科技作品及创意竞赛组委会 · 全国总决赛获奖公告",
+        "url": "https://www.cmit.cn/html/tongzhigonggao/show-144-45910-1.html"
+      },
+      {
+        "label": "组委会 · 全国总决赛正式获奖名单（PDF 第275页）",
+        "url": "https://www.cmit.cn/uploadfile/2026/1209/2026%E5%B9%B4%E7%AC%AC%E5%8D%81%E5%9B%9B%E5%B1%8A%E5%85%A8%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%97%E5%AA%92%E4%BD%93%E7%A7%91%E6%8A%80%E4%BD%9C%E5%93%81%E5%8F%8A%E5%88%9B%E6%84%8F%E7%AB%9E%E8%B5%9B%E5%85%A8%E5%9B%BD%E6%80%BB%E5%86%B3%E8%B5%9B%E8%8E%B7%E5%A5%96%E5%90%8D%E5%8D%95.pdf#page=275"
+      }
+    ]
+  },
+  {
     "id": "lis-cultural-heritage-multimodal-translation-accepted-2026",
     "category": "research",
     "subcategory": "期刊录用",
@@ -122,6 +142,7 @@
   {
     "id": "rumor-verification-bilingual",
     "category": "research",
+    "archive_tag": "学术论文",
     "subcategory": "社会影响",
     "title": "网络谣言验证研究入选中国科协“科技期刊双语传播工程”",
     "date": "2026-11-22",
