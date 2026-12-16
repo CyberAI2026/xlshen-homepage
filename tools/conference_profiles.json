@@ -63,7 +63,10 @@
     "service_records": [
       "fact-5a5055b9a1ba05",
       "early-icis-associate-editor-2020",
-      "early-icis-associate-editor-2015"
+      "early-icis-associate-editor-2015",
+      "icis-general-topics-ae-2023",
+      "icis-user-behavior-ae-2022",
+      "icis-resilience-ae-2021"
     ]
   },
   "csim": {
@@ -122,7 +125,8 @@
       "early-ecis-associate-editor-2019-2020",
       "early-ecis-associate-editor-2020",
       "early-ecis-associate-editor-2013",
-      "ecis-associate-editor-2022"
+      "ecis-associate-editor-2022",
+      "ecis-ict-ethics-ae-2021"
     ]
   },
   "amcis": {
@@ -203,6 +207,14 @@
     "url": "https://dik.whu.edu.cn/jwk3/tsqbzs/CN/article/downloadArticleFile.do?attachType=PDF&id=5801",
     "service_records": [
       "knowledge-service-intelligence-engineering-roundtable-2021"
+    ]
+  },
+  "iceme": {
+    "abbreviation": "ICEME",
+    "description": "由北京工业大学主办，围绕人工智能驱动的电子商务决策开展学术交流。",
+    "url": "https://www.iceme.org/ICEME2025-CN.pdf",
+    "service_records": [
+      "iceme-publicity-chair-2025"
     ]
   }
 }
