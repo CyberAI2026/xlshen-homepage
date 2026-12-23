@@ -25,7 +25,7 @@ from conference_schedule import (archive_date, conference_description, conferenc
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = {
-    'about.html', 'course-lab.html', 'honors.html', 'index.html',
+    'about.html', 'course-lab.html', 'en.html', 'honors.html', 'index.html',
     'information-reception-lab.html', 'reception-comparison.html',
     'news.html', 'facts.html', 'research.html', 'research-qa.html', 'service.html', 'teaching.html',
 }
@@ -182,6 +182,8 @@ SEASON_ASSETS = ('assets/season.js', 'assets/season.css')
 
 def add_season_theme(page_name, source):
     """Run the date selection before first paint; load palette overrides last."""
+    if page_name == 'en.html':
+        return source  # The English profile has its own embedded theme.
     layout = {'information-reception-lab.html': 'receiver',
               'reception-comparison.html': 'comparison'}.get(page_name)
     if layout and 'data-season-layout=' not in source:

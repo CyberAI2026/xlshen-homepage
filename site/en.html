@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width,initial-scale=1" name="viewport">
+<meta content="Xiao-Liang Shen, Professor at Wuhan University, studies cyberspace governance, information and knowledge management, and human–AI interaction." name="description">
+<title>Xiao-Liang Shen | Wuhan University</title>
+<link rel="canonical" href="https://xlshen.cn/en.html">
+<link rel="alternate" hreflang="en" href="https://xlshen.cn/en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://xlshen.cn/">
+<style>
+:root{color-scheme:light;--paper:#f8f6ef;--white:#fffdf9;--ink:#1d2b26;--muted:#52625a;--green:#254f42;--deep:#16392f;--rust:#913d2a;--line:#d8ded4;--wash:#edf1e8;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--sans);text-rendering:optimizeLegibility}a{color:var(--green);text-underline-offset:4px}a:hover{color:var(--rust)}a:focus-visible{outline:2px solid var(--rust);outline-offset:4px}
+.wrap{max-width:1160px;width:calc(100% - 72px);margin-inline:auto}
+.skip{position:absolute;top:-4em;left:1rem}
+.skip:focus{top:1rem;z-index:9;background:var(--white);padding:8px 16px}
+.site-head{border-top:5px solid var(--green);border-bottom:1px solid var(--line);background:var(--paper)}
+.head{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px}
+.brand{color:var(--ink);font-weight:730;white-space:nowrap;text-decoration:none;letter-spacing:-.025em;font-size:1.13rem}
+.nav{display:flex;flex-wrap:wrap;gap:clamp(12px,2vw,23px);align-items:center}
+.nav a{text-decoration:none;color:var(--muted);font-size:.85rem;white-space:nowrap;display:inline-flex;align-items:center;min-height:44px}
+.nav a:hover{text-decoration:underline;color:var(--rust)}
+.nav .lang{border-left:1px solid var(--line);padding-left:18px;color:var(--green);font-size:.91rem;font-weight:700}
+.hero{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(32px,6vw,68px);align-items:center;padding:43px 0 34px}
+.portrait{margin:0;position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:8px;background:var(--wash);border:1px solid var(--line);box-shadow:0 12px 28px rgba(24,57,47,.06)}
+.portrait img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 29%}
+.kicker{font-size:.84rem;line-height:1.4;color:var(--rust);font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin:0 0 10px}h1,h2,h3,p{margin:0}h1,h2{font-family:var(--serif);letter-spacing:-.037em;line-height:1.14}h1{font-size:clamp(2.6rem,5.6vw,4.7rem);font-weight:700}
+.position{font-size:1.16rem;color:var(--green);font-weight:700;line-height:1.4;margin-top:17px}
+.school{font-weight:520;font-size:1.01rem;margin-top:5px}
+.school a{text-decoration:none}
+.school a:hover{text-decoration:underline}
+.actions{margin-top:22px;display:flex;gap:9px;flex-wrap:wrap}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border:1px solid var(--green);border-radius:5px;text-decoration:none;font-weight:660;background:var(--green);color:#fff;font-size:.88rem}
+.button:hover{background:var(--deep);color:#fff}
+.button.secondary{background:transparent;color:var(--green);border-color:#aabeb1}
+.button.secondary:hover{background:var(--wash);color:var(--deep)}
+.metrics{margin:0 0 32px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--white);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.metrics>div{padding:18px 21px;min-width:0;display:flex;flex-direction:column}
+.metrics>div+div{border-left:1px solid var(--line)}
+.metrics dt{order:2;color:var(--muted);font-size:.81rem;line-height:1.4;margin-top:3px}
+.metrics dd{order:1;color:var(--green);font-family:var(--serif);font-size:2rem;line-height:1.1;margin:0;font-weight:700;letter-spacing:-.04em}
+.metrics dd a{color:inherit;text-decoration:none}
+.metrics dd a:hover{text-decoration:underline}
+.section{border-top:1px solid var(--line);padding:36px 0 43px}h2{font-size:clamp(1.95rem,3.5vw,2.6rem);font-weight:700;margin-bottom:18px}h3{font-size:1.08rem;font-weight:710;line-height:1.38}
+.section-intro{color:var(--muted);margin:-2px 0 24px}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:0 0 24px;padding:0;list-style:none}
+.roles li,.domain,.impact-card{background:var(--white);border:1px solid var(--line);border-radius:7px;padding:20px 22px;min-width:0}
+.role{color:var(--green);font-weight:700;font-size:.88rem;margin-top:6px}
+.roles a,.impact-card h3 a{text-decoration:none;color:var(--ink)}
+.roles a:hover,.impact-card h3 a:hover{text-decoration:underline}
+.prior{color:var(--muted);font-size:.83rem;margin-top:4px}
+.dim{background:var(--deep);color:#fff;border-radius:9px;padding:28px 29px;display:grid;grid-template-columns:1.25fr 1fr;gap:32px}
+.dim .dim-kicker{color:#c9ddcf;font-weight:600;font-size:.84rem;letter-spacing:.05em;text-transform:uppercase;margin:0 0 8px}
+.dim h3{font:700 1.65rem/1.2 var(--serif);letter-spacing:-.025em}
+.dim p{color:#dce8e0;font-size:.9rem;line-height:1.55}
+.dim .dim-sub{margin:10px 0 19px}
+.bar-row{display:grid;grid-template-columns:10rem minmax(60px,1fr) 2.9rem;align-items:center;gap:10px;margin:10px 0}
+.bar-label{font-size:.8rem;color:#e8efea;line-height:1.2}
+.bar{width:100%;height:14px;position:relative;background:#365b4e;border-radius:2px}
+.bar>span{height:100%;display:block;background:#a7cfb7;border-radius:2px}
+.bar.tracker>span{background:repeating-linear-gradient(135deg,#b9d9c6,#b9d9c6 4px,#588773 4px,#588773 8px)}
+.bar-row strong{font-size:1rem;font-variant-numeric:tabular-nums;text-align:right}
+.dim-note{font-size:.76rem!important;line-height:1.5!important;color:#d2e2d7!important;margin-top:17px}
+.dim .sources{margin-top:12px}
+.dim .sources a{color:#e2f2e8}
+.dim-side{border-left:1px solid #537365;padding-left:26px;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.dim-side .big-num{font:700 clamp(2.5rem,4.3vw,3.6rem)/1.05 var(--serif);letter-spacing:-.035em;color:#fff}
+.dim-side .big-label{color:#c6ddce;font-size:.85rem;font-weight:650;margin:4px 0 18px;line-height:1.3}
+.dim-side .metric-sup{font-weight:700;font-size:1.15rem;color:#fff}
+.dim-side .metric-sup span{font-size:.85rem;font-weight:500;color:#c6ddce}
+.mini-heading{margin:25px 0 11px;font-size:1.08rem}
+.issue-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:28px;margin-top:12px}
+.issue{border-top:1px solid var(--line);display:grid;grid-template-columns:88px minmax(0,1fr);gap:11px;padding:12px 0}
+.issue time{color:var(--muted);font-size:.83rem;font-weight:650}
+.issue p{font-size:.88rem;line-height:1.45}
+.issue .journal{font-style:italic;color:var(--muted);font-size:.79rem;display:block;margin-top:4px}
+.sources{display:flex;gap:12px;flex-wrap:wrap;font-size:.81rem;line-height:1.4}
+.recognition{margin:16px 0 0;background:var(--wash);border-left:3px solid var(--green);padding:15px 19px;font-size:.9rem;color:var(--muted);border-radius:0 5px 5px 0}
+.recognition strong{color:var(--green)}
+.domain-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin-bottom:25px}
+.domain h3{color:var(--green);margin-bottom:8px}
+.domain p{font-size:.88rem;line-height:1.52;color:var(--muted)}
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li{border-top:1px solid var(--line);padding:14px 0;display:grid;grid-template-columns:76px minmax(0,1fr);gap:16px}
+.pubs time{font-size:.8rem;color:var(--muted);font-weight:700}
+.pubs strong{display:block;font-weight:670;line-height:1.4}
+.pubs a{text-decoration:none;color:var(--ink)}
+.pubs a:hover{text-decoration:underline;color:var(--rust)}
+.pubs .where{font-size:.85rem;color:var(--muted);margin-top:4px;display:block}
+.pubs .where em{font-style:italic}
+.pubs .person{font-size:.79rem;color:var(--muted);margin-top:4px}
+.all-pubs{margin-top:15px}
+.lead-block{padding:23px;background:var(--white);border:1px solid var(--line);border-radius:7px}
+.lead-block h3{color:var(--green);margin-bottom:9px}
+.lead-block p{color:var(--muted);font-size:.9rem;line-height:1.6}
+.lead-block p+p{margin-top:11px}
+.lead-block .sources{margin-top:13px}
+.lead-block .statline{font-weight:700;color:var(--green);margin:12px 0 5px;line-height:1.4}
+.impact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.impact-card time{font-size:.76rem;font-weight:720;color:var(--rust);display:block;margin:0 0 8px}
+.impact-card h3{font-size:1rem;color:var(--green);margin-bottom:8px}
+.impact-card p{color:var(--muted);font-size:.88rem;line-height:1.48}
+.impact-card .sources{margin-top:13px}
+.foot{border-top:1px solid var(--line);background:var(--wash);padding:22px 0;color:var(--muted)}
+.foot-content{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;font-size:.82rem}
+.foot-content a{margin-left:10px}
+.contact-line{display:flex;flex-wrap:wrap;gap:10px}
+@media(max-width:900px){.head{display:block;padding:11px 0 4px;min-height:auto}
+.brand{display:flex;align-items:center;min-height:35px}
+.nav{gap:0 19px}
+.nav .lang{padding-left:0;border-left:0}
+.hero{grid-template-columns:180px minmax(0,1fr);gap:30px;padding:39px 0 31px}
+.dim{gap:23px;padding:23px}
+.dim-side{padding-left:19px}
+.metrics>div{padding:16px}
+.issue-grid{column-gap:19px}
+.issue{grid-template-columns:68px 1fr}}
+@media(max-width:640px){.wrap{width:calc(100% - 38px)}
+.nav{gap:0 14px}
+.nav a{font-size:.8rem;min-height:40px}
+.hero{display:flex;flex-direction:column-reverse;align-items:flex-start;gap:18px;padding:29px 0 24px}
+.position{font-size:1.02rem;margin-top:13px}
+.school{font-size:.92rem}
+.portrait{width:164px;max-width:63vw;aspect-ratio:4/5}
+.actions{margin-top:17px}
+.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+.metrics>div{padding:15px}
+.metrics>div+div{border-left:0}
+.metrics>div:nth-child(2n){border-left:1px solid var(--line)}
+.metrics>div:nth-child(n+3){border-top:1px solid var(--line)}
+.metrics dd{font-size:1.7rem}
+.metrics dt{font-size:.76rem}
+.section{padding:27px 0 30px}h2{margin-bottom:15px}
+.roles li,.domain,.impact-card{padding:17px 18px}
+.dim{grid-template-columns:1fr;padding:20px;gap:20px}
+.dim-side{padding:18px 0 0;border-left:0;border-top:1px solid #537365}
+.dim-side .big-label{margin-bottom:10px}
+.bar-row{grid-template-columns:9.2rem minmax(25px,1fr) 35px;gap:7px}
+.issue-grid{grid-template-columns:1fr}
+.pubs li{grid-template-columns:45px 1fr;gap:10px}
+.lead-block{padding:18px}
+.foot-content a{margin-left:0}
+.foot-content{gap:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{background:white;color:#111;font-size:10pt}
+.site-head,.foot,.actions,.skip{display:none}
+.wrap{max-width:none;width:100%}
+.hero{padding:12px 0 17px;grid-template-columns:100px 1fr;gap:18px}
+.portrait{width:100px;max-height:130px}
+.metrics{margin:8px 0}
+.section{padding:20px 0}
+.dim{background:#edf1e8;color:#1d2b26}
+.dim h3,.dim p,.dim .dim-kicker,.dim .big-num,.dim .big-label,.dim .metric-sup,.dim .metric-sup span,.dim .bar-label,.dim-note,.dim .sources a{color:#1d2b26!important}
+.roles li,.domain,.impact-card,.lead-block,.pubs li,.dim{break-inside:avoid}
+.pubs a,.roles a{color:#111}
+.dim-side{border-color:#b0bdad} }
+
+
+/* Editorial and research profile */
+p, h1, h2, h3, li, dd { overflow-wrap: break-word; }
+p, .pubs strong, .impact-card h3, .lead-block h3, .roles h3 { text-wrap: pretty; }
+h2, .domain h3 { text-wrap: balance; }
+.section-intro { width:100%; max-width:none; }
+.research-interests h2 {font-size:clamp(1.65rem,3vw,2rem); margin-bottom:15px;}
+.domain {padding:18px 20px;}
+.domain-grid {margin-bottom:16px;}
+.domain h3 {font-size:1.03rem;}
+.domain p {line-height:1.55;}
+.metrics > div {align-items:flex-start;justify-content:flex-start;}
+.metrics dt {font-size:.82rem;text-wrap:pretty;}
+.metrics dd {font-variant-numeric:lining-nums tabular-nums;}
+.dim > div {min-width:0;}
+.tracker-bar span {background:repeating-linear-gradient(135deg,#dce9e1 0 5px,#6f9580 5px 10px);}
+
+.issue {grid-template-columns:3.3rem minmax(0,1fr);}
+.honours {margin-top:29px;}
+.honours ul {list-style:none;margin:0;padding:0;}
+.honours li {display:grid;align-items:baseline;grid-template-columns:5.75rem minmax(0,1fr) auto;gap:16px;padding:13px 0;border-top:1px solid var(--line);font-size:.91rem;}
+.honours .year {font-size:.82rem;font-weight:650;color:var(--muted);font-variant-numeric:tabular-nums;}
+.honours .award em {color:var(--muted);}
+.honours .award a {text-decoration:none;color:inherit;}
+.honours .award a:hover {text-decoration:underline;color:var(--green);}
+.evidence {font-size:.82rem;font-weight:620;text-decoration:underline;text-decoration-color:#91a89d;}
+
+.pubs .person {display:block;line-height:1.5;}
+.pubs .where {color:var(--green);line-height:1.5;}
+.service-list {display:grid;gap:15px;}
+.lead-block p, .journal-languages {font-size:.93rem; line-height:1.6;}
+.lead-block .statline {font-size:.89rem;margin:0 0 11px;font-weight:550;}
+.lead-block p+p {margin-top:7px;}
+.journal-languages {display:grid;gap:7px;margin:15px 0 0;padding:14px 0 0;border-top:1px solid var(--line);}
+.journal-languages div {display:grid;grid-template-columns:5rem 1fr;gap:10px;align-items:baseline;}
+.journal-languages dt {font-size:.82rem;color:var(--muted);font-weight:630;}
+.journal-languages dd {margin:0;min-width:0;}
+.journal-languages span {padding:0 6px;color:var(--muted);}
+.lead-block a, .sources a {text-decoration-color:#9eb0a7;}
+.lead-block a:hover, .sources a:hover {text-decoration-color:currentColor;}
+.impact-card {display:flex;flex-direction:column;}
+.impact-card p {flex-grow:1;line-height:1.57;}
+.impact-card .sources {gap:8px 18px;}
+@media(max-width:960px) {
+ .domain-grid {gap:10px;}
+ .domain {padding:16px;}
+ .domain h3 {font-size:.97rem;}
+ .honours li {grid-template-columns:5.3rem minmax(0,1fr);gap:4px 12px;}
+ .honours .evidence-group {grid-column:2;}
+ .journal-languages em {display:block;}
+ .journal-languages span {display:none;}
+}
+@media(max-width:800px) {
+ .metrics {grid-template-columns:repeat(2,minmax(0,1fr));}
+ .metrics>div:nth-child(3) {border-left:0;}
+ .metrics>div:nth-child(n+3) {border-top:1px solid var(--line);}
+ .domain-grid {grid-template-columns:1fr;}
+ .domain h3 {margin-bottom:5px;font-size:1.02rem;}
+ .dim {grid-template-columns:1fr;}
+ .dim-side {padding:19px 0 0;border-left:0;border-top:1px solid #537365;}
+ .nav {justify-content:flex-start;}
+}
+@media(max-width:640px) {
+ .head {padding-top:7px;}
+ .head .brand {display:none;}
+ .nav {justify-content:space-between;gap:0 6px;}
+ .nav a, .nav .lang {font-size:clamp(.71rem,3.34vw,.88rem);min-height:40px;}
+ .hero {display:grid;grid-template-columns:minmax(0,1fr) 23%;gap:12px;align-items:start;padding:26px 0;}
+ .hero-copy {display:contents;}
+ .portrait {grid-column:2;grid-row:1/3;width:100%;max-width:95px;justify-self:end;}
+ .hero .kicker {grid-column:1;grid-row:1;align-self:end;margin:0;font-size:.71rem;}
+ h1 {grid-column:1;grid-row:2;font-size:clamp(1.7rem,8.0vw,2.8rem);line-height:1.04;}
+ .position,.school,.hero .actions {grid-column:1/-1;margin:0;}
+ .position {font-size:1rem;}
+ .school {margin-top:-6px;}
+ .hero .actions {margin-top:4px;gap:7px;}
+ .button {font-size:.8rem;padding:7px 11px;}
+ .metrics {margin-bottom:22px;}
+ .metrics dt {font-size:.76rem;}
+ .metrics>div {padding:14px;}
+ .roles,.impact-grid,.issue-grid {grid-template-columns:1fr;}
+ .pubs li {grid-template-columns:2.5rem minmax(0,1fr);gap:7px;}
+ .pubs strong {font-size:.94rem;}
+ .pubs .where, .pubs .person {font-size:.8rem;}
+ .issue {grid-template-columns:2.5rem minmax(0,1fr);gap:7px;}
+ .section-intro {font-size:.93rem;}
+ .honours li {font-size:.875rem;grid-template-columns:4.6rem minmax(0,1fr);gap:5px 10px;}
+ .honours .year {font-size:.77rem;}
+ .lead-block {padding:17px;}
+ .journal-languages div {display:block;}
+ .journal-languages dt {margin-bottom:3px;}
+ .journal-languages div+div {margin-top:5px;}
+ .journal-languages em+span+em {margin-top:3px;}
+ .journal-languages em {line-height:1.55;}
+ .journal-languages a {text-underline-offset:3px;}
+}
+@media(max-width:400px) {
+ .wrap {width:calc(100% - 30px);}
+ .bar-row {grid-template-columns:minmax(0,8.9rem) minmax(23px,1fr) 33px;gap:6px;}
+ .bar-label {font-size:.735rem;}
+ .bar-row strong {font-size:.88rem;}
+ .hero .button {padding:6px 9px;}
+ .dim {padding:17px;}
+}
+@media print {
+ .section {break-inside:auto;}
+ h2, h3, .mini-heading {break-after:avoid;}
+ .domain, .honours li, .pubs li, .issue, .impact-card, .lead-block {break-inside:avoid;}
+ .section-intro, .actions {margin-bottom:8px;}
+ .metrics {grid-template-columns:repeat(4,1fr);}
+ .metrics>div {padding:10px;}
+ .dim, .roles, .impact-grid {grid-template-columns:1fr 1fr;}
+ .domain-grid {grid-template-columns:repeat(3,minmax(0,1fr));}
+ .bar-row {grid-template-columns:8rem 1fr 2rem;}
+ .bar {print-color-adjust:exact;}
+}
+
+.domain h3 {font-size:1rem;letter-spacing:-.018em;}
+.honours .year {white-space:nowrap;}
+.evidence-group {display:flex;gap:.35rem 1.1rem;flex-wrap:wrap;justify-content:flex-end;}
+.instrument-list {list-style:none;margin:.65rem 0 0;padding:0;font-size:.81rem;line-height:1.45;}
+.instrument-list li {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.24rem 1.2rem;align-items:baseline;border-top:1px solid var(--line);padding:.54rem 0;}
+.instrument-list li:last-child {padding-bottom:0;}
+.instrument-list a {text-decoration-color:#9eb0a7;text-underline-offset:3px;}
+.instrument-list .instrument {font-weight:550;}
+.instrument-list .original {white-space:nowrap;}
+.impact-card:has(.instrument-list) p {flex-grow:0;}
+@media (min-width:801px) and (max-width:1140px) {
+ .domain-grid {grid-template-columns:1fr 1.15fr 1fr;}
+ .domain h3 {font-size:.98rem;}
+}
+@media (max-width:960px) {
+ .evidence-group {justify-content:flex-start;}
+ .instrument-list li {grid-template-columns:1fr;}
+}
+@media (max-width:480px) {
+ .honours li {grid-template-columns:1fr;gap:.23rem;}
+ .honours .evidence-group {grid-column:1;}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+<div class="wrap head">
+<a class="brand" href="#top">Xiao-Liang Shen</a>
+<nav aria-label="Main navigation" class="nav">
+<a href="#editorial">Editorial</a><a href="#research">Research</a><a href="#engagement">Service</a><a href="#impact">Impact</a><a class="lang" href="https://xlshen.cn/" lang="zh-CN" aria-label="中文主页" title="中文主页">中文</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<div class="wrap hero" id="top">
+<figure class="portrait"><img alt="Professor Xiao-Liang Shen" height="2048" src="assets/shen-xiaoliang-portrait.jpg?v=35e9f3b3055f" width="1365" fetchpriority="high"></figure>
+<div class="hero-copy">
+<p class="kicker">Wuhan University</p>
+<h1>Xiao-Liang Shen</h1>
+<p class="position">Professor and Director of the Center for Journals and Academic Exchange</p>
+<p class="school"><a href="https://sim.whu.edu.cn/English/Home.htm" rel="noopener noreferrer" target="_blank">School of Information Management, Wuhan University</a></p>
+
+<div class="actions"><a class="button" href="https://scholar.google.com/citations?user=AXHR1g8AAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Google Scholar ↗</a><a class="button secondary" href="https://orcid.org/0000-0001-9426-9235" rel="noopener noreferrer" target="_blank">ORCID ↗</a><a class="button secondary" href="mailto:xlshen@whu.edu.cn">Email</a></div>
+</div>
+</div><section class="wrap research-interests" id="research-interests"><h2>Research interests</h2><div class="domain-grid"><article class="domain"><h3>Cyberspace Governance</h3><p>I study how governments, digital platforms and online communities shape the rules and norms of online life.</p></article><article class="domain"><h3>Information &amp; Knowledge Management</h3><p>I examine how people share, withhold and use information on social media, and how privacy shapes the exchange of knowledge.</p></article><article class="domain"><h3>Human–AI Interaction</h3><p>I explore how people work with AI systems and how these interactions affect trust, judgment and decision-making.</p></article></div></section>
+<div class="wrap">
+<dl class="metrics" aria-label="Publications and citation impact"><div><dt>English-language publications</dt><dd><a href="https://xlshen.cn/research.html#papers" aria-label="100+ · English-language publications">100+</a></dd></div><div><dt>Google Scholar citations</dt><dd><a href="https://scholar.google.com/citations?user=AXHR1g8AAAAJ&amp;hl=en" aria-label="7,000+ · Google Scholar citations" target="_blank" rel="noopener noreferrer">7,000+</a></dd></div><div><dt>Google Scholar h-index</dt><dd><a href="https://scholar.google.com/citations?user=AXHR1g8AAAAJ&amp;hl=en" aria-label="35 · Google Scholar h-index" title="Google Scholar h-index as of 23 December 2026" target="_blank" rel="noopener noreferrer">35</a></dd></div><div><dt>Stanford–Elsevier list of the world’s top scientists (2026)</dt><dd><a href="https://xlshen.cn/assets/shen-top-scientists-2026.pdf?v=a91ef6c97d9d" aria-label="Top 2% · Stanford–Elsevier list of the world’s top scientists (2026)" title="Stanford University and Elsevier · World’s Top 2% Scientists · 2026 single-year impact list">Top 2%</a></dd></div></dl>
+<section class="section" id="editorial">
+<h2>Editorial leadership</h2>
+<p class="section-intro">My editorial work focuses on journal strategy, peer review and international collaboration.</p>
+<ul class="roles">
+<li><h3><a href="https://www.sciencedirect.com/journal/data-and-information-management/about/editorial-board" rel="noopener noreferrer" target="_blank">Data and Information Management</a></h3><p class="role">Executive Editor-in-Chief · Apr 2024–present</p><p class="prior">Senior Editor, 2021–Apr 2024</p></li>
+<li><h3><a href="https://www.emerald.com/intr/pages/editorial-board" rel="noopener noreferrer" target="_blank">Internet Research</a></h3><p class="role">Senior Editor · 2021–present</p><p class="prior">Associate Editor, 2018–2021</p></li>
+<li><h3><a href="https://www.asist.org/publications/arist/arist-editorialboard/" rel="noopener noreferrer" target="_blank">Annual Review of Information Science and Technology (ARIST)</a></h3><p class="role">Editorial Board Member · 2024–present</p><p class="prior">ASIS&amp;T</p></li>
+<li><h3><a href="https://link.springer.com/journal/10660/editorial-board" rel="noopener noreferrer" target="_blank">Electronic Commerce Research</a></h3><p class="role">Associate Editor · 2018–present</p></li>
+</ul>
+<div aria-label="DIM development" class="dim">
+<div>
+<p class="dim-kicker">Journal development</p>
+<h3>Data and Information Management (DIM)</h3>
+<p class="dim-sub">Since April 2024, I have worked with Editor-in-Chief Wei Lu and the editorial team to set priorities for DIM, improve peer review and reach readers in more countries.</p>
+<div aria-label="Scopus CiteScore: 2023, 3.7; 2024, 5.5; 2025, 11.1; 2026 CiteScoreTracker, 15.0 (5 December 2026)"><div class="bar-row"><span class="bar-label">2023 CiteScore</span><div class="bar"><span style="width:24.7%"></span></div><strong>3.7</strong></div><div class="bar-row"><span class="bar-label">2024 CiteScore</span><div class="bar"><span style="width:36.7%"></span></div><strong>5.5</strong></div><div class="bar-row"><span class="bar-label">2025 CiteScore</span><div class="bar"><span style="width:74%"></span></div><strong>11.1</strong></div><div class="bar-row tracker-row"><span class="bar-label">2026 CiteScoreTracker</span><div class="bar tracker-bar"><span style="width:100%"></span></div><strong>15.0</strong></div></div>
+<p class="dim-note">The 2026 CiteScoreTracker figure is provisional and reflects data as of 5 December 2026.</p>
+<div class="sources"><a href="https://sim.whu.edu.cn/info/2236/97022.htm" rel="noopener noreferrer" target="_blank">Appointment</a><a href="https://sim.whu.edu.cn/info/2236/113002.htm" rel="noopener noreferrer" target="_blank">CiteScore report</a><a href="https://sim.whu.edu.cn/info/2236/113482.htm" rel="noopener noreferrer" target="_blank">JCR report</a></div>
+</div>
+<div class="dim-side">
+<div class="big-num">8.3</div>
+<div class="big-label">2025 Journal Impact Factor · First released in June 2026</div>
+<div class="metric-sup">No. 8 of 172 <span>journals</span></div>
+<p>Information Science &amp; Library Science · JCR Q1 (top 5%)</p>
+<div class="metric-sup" style="margin-top:15px">No. 18 of 296 <span>journals</span></div>
+<p>Library &amp; Information Sciences · Scopus 2025</p>
+</div>
+</div>
+<div class="recognition"><strong>Research beyond academia.</strong> Research published in DIM has also reached policy and professional audiences, including citations in reports by the <a href="https://documents1.worldbank.org/curated/en/099042226142014971/pdf/P500808-289f34bf-7999-473f-8cbd-63225ad20316.pdf#page=23" target="_blank" rel="noopener noreferrer">World Bank</a> and the <a href="https://unece.org/sites/default/files/2024-07/ECE_TRADE_483E.pdf#page=91" target="_blank" rel="noopener noreferrer">United Nations Economic Commission for Europe (UNECE)</a>. These examples illustrate the wider reach and relevance of the journal’s research.</div>
+<h3 class="mini-heading">Selected special issues as guest editor</h3>
+
+<div class="issue-grid">
+<article class="issue"><time datetime="2026">2026</time><p><a href="https://www.sciencedirect.com/special-issue/305192/understanding-human-behaviors-through-large-language-models" rel="noopener noreferrer" target="_blank">Understanding Human Behaviors Through Large Language Models</a><span class="journal">Information Processing &amp; Management</span></p></article>
+<article class="issue"><time datetime="2026">2026</time><p><a href="https://link.springer.com/collections/bhghgahhif" rel="noopener noreferrer" target="_blank">Cyberspace Governance in the AI Era</a><span class="journal">Electronic Markets</span></p></article>
+<article class="issue"><time datetime="2024">2024</time><p><a href="https://www.emerald.com/intr/issue/34/1" rel="noopener noreferrer" target="_blank">Opportunities and Challenges in the Metaverse</a><span class="journal">Internet Research</span></p></article>
+<article class="issue"><time datetime="2023">2023</time><p><a href="https://www.sciencedirect.com/journal/data-and-information-management/vol/7/issue/3" rel="noopener noreferrer" target="_blank">Human–AI Interaction</a><span class="journal">Data and Information Management</span></p></article>
+<article class="issue"><time datetime="2022">2022</time><p><a href="https://link.springer.com/collections/aeeeicghgc" rel="noopener noreferrer" target="_blank">The Dark Sides of AI</a><span class="journal">Electronic Markets</span></p></article>
+<article class="issue"><time datetime="2021">2021</time><p><a href="https://www.sciencedirect.com/special-issue/10WJ3CXC7HK" rel="noopener noreferrer" target="_blank">Dark Side of Online Information Behavior</a><span class="journal">Information Processing &amp; Management</span></p></article>
+<article class="issue"><time datetime="2020">2020</time><p><a href="https://link.springer.com/journal/10660/volumes-and-issues/20-1" rel="noopener noreferrer" target="_blank">Electronic Commerce in Social Networks</a><span class="journal">Electronic Commerce Research</span></p></article>
+<article class="issue"><time datetime="2018">2018</time><p><a href="https://www.emerald.com/lht/issue/36/3" rel="noopener noreferrer" target="_blank">Library Management and Innovation in the Big Data Era</a><span class="journal">Library Hi Tech</span></p></article>
+</div>
+<section class="honours" aria-labelledby="honours-title"><h3 class="mini-heading" id="honours-title">Editorial recognition</h3><ul>
+<li><span class="year">2020</span><span class="award">Outstanding Associate Editor Award · <em>Internet Research</em></span><span class="evidence-group"><a href="https://www.emeraldgrouppublishing.com/journal/intr/internet-research-literati-award-winners-2020" class="evidence" aria-label="2020 Outstanding Associate Editor, Emerald Literati Awards" target="_blank" rel="noopener noreferrer">Emerald Literati Awards ↗</a></span></li>
+<li><span class="year">2019</span><span class="award">Outstanding Reviewer Award · <em>Information Technology &amp; People</em></span><span class="evidence-group"><a href="https://jszy.whu.edu.cn/shen/en/zdylm/1376096/list/index.htm" class="evidence" aria-label="2019 Emerald Literati Outstanding Reviewer, Wuhan University awards list" target="_blank" rel="noopener noreferrer">Wuhan University ↗</a></span></li>
+<li><span class="year">2024–2026</span><span class="award">ASIS&amp;T Volunteer Recognition</span><span class="evidence-group"><a href="https://www.asist.org/2025/11/06/2024-25-volunteer-recognition/" class="evidence" aria-label="ASIS&amp;T Volunteer Recognition 2024–25" target="_blank" rel="noopener noreferrer">2024–25 ↗</a> <a href="https://www.asist.org/2026/10/22/volunteer-recognition-10-26/" class="evidence" aria-label="ASIS&amp;T Volunteer Recognition 2025–26" target="_blank" rel="noopener noreferrer">2025–26 ↗</a></span></li>
+</ul></section>
+</section>
+<section class="section" id="research">
+<h2>Selected publications</h2>
+<h3 class="mini-heading">Journal publications</h3>
+<ul class="pubs"><li><time datetime="2026">2026</time><div><strong><a href="https://doi.org/10.1007/s12525-026-00962-4" rel="noopener noreferrer" target="_blank">Cyberspace governance in the AI era: A conceptual framework for governing AI and governing through AI</a></strong><span class="where">Electronic Markets · 36, Article 97 · Special issue editorial</span><span class="person">Xiao-Liang Shen, Jian Mou, Emma Gritt, Jin Li &amp; Wei He</span></div></li>
+<li><time datetime="2026">2026</time><div><strong><a href="https://doi.org/10.1108/JD-12-2025-0375" rel="noopener noreferrer" target="_blank">Fear for me or fear for others? How self-others threat asymmetry drives misinformation correction</a></strong><span class="where">Journal of Documentation · 82(5), 1176–1196</span><span class="person">You Wu, Xiao-Liang Shen &amp; Yang-Jun Li</span></div></li>
+<li><time datetime="2026">2026</time><div><strong><a href="https://doi.org/10.1108/INTR-08-2024-1250" rel="noopener noreferrer" target="_blank">Unveiling the ethical decision-making process in rumor combating participation: A multi-method investigation in the USA and China</a></strong><span class="where">Internet Research · Published online 13 January 2026</span><span class="person">Xiao-Liang Shen, You Wu &amp; Yongqiang Sun</span></div></li>
+<li><time datetime="2025">2025</time><div><strong><a href="https://doi.org/10.1016/j.im.2025.104118" rel="noopener noreferrer" target="_blank">An integrated model of ambivalence and deterrence of bystander inaction in delegitimizing doxing</a></strong><span class="where">Information &amp; Management · 62(3), 104118</span><span class="person">Yang-Jun Li, Zhi-Zhi He, Christy M. K. Cheung, Xiao-Liang Shen &amp; Matthew K. O. Lee</span></div></li>
+<li><time datetime="2025">2025</time><div><strong><a href="https://doi.org/10.1108/IMDS-03-2024-0251" target="_blank" rel="noopener noreferrer">Conceptualization of privacy concerns and their influence on consumers’ resistance to AI-based recommender systems in e-commerce</a></strong><span class="where">Industrial Management &amp; Data Systems · 125(5), 1844–1868</span><span class="person">Ting Chen, Fuzhen Liu, Xiao-Liang Shen, Jiang Wu &amp; Yiyuan Liu</span></div></li>
+<li><time datetime="2024">2024</time><div><strong><a href="https://doi.org/10.17705/1jais.00898" rel="noopener noreferrer" target="_blank">Doxing on social networking sites: An extension of the social cognitive theory of moral thought and action</a></strong><span class="where">Journal of the Association for Information Systems · 25(6), 1466–1499</span><span class="person">Yang-Jun Li, Christy M. K. Cheung, Xiao-Liang Shen &amp; Matthew K. O. Lee</span></div></li>
+<li><time datetime="2024">2024</time><div><strong><a href="https://doi.org/10.1016/j.tele.2024.102133" rel="noopener noreferrer" target="_blank">From whispers to warriors: Public atmosphere’s role in mobilizing social media users against rumors</a></strong><span class="where">Telematics and Informatics · 90, 102133</span><span class="person">Xiao-Liang Shen &amp; You Wu</span></div></li>
+<li><time datetime="2023">2023</time><div><strong><a href="https://doi.org/10.1108/ITP-01-2022-0072" rel="noopener noreferrer" target="_blank">Establishing the typology and the underlying structure of rumor-combating behaviors: A multidimensional scaling approach</a></strong><span class="where">Information Technology &amp; People · 36(7), 2661–2686</span><span class="person">You Wu, Xiao-Liang Shen &amp; Yongqiang Sun</span></div></li>
+<li><time datetime="2023">2023</time><div><strong><a href="https://doi.org/10.1016/j.ipm.2022.103257" rel="noopener noreferrer" target="_blank">Understanding AI-based customer service resistance: A perspective of defective AI features and tri-dimensional distrusting beliefs</a></strong><span class="where">Information Processing &amp; Management · 60(3), 103257</span><span class="person">Bo Yang, Yongqiang Sun &amp; Xiao-Liang Shen</span></div></li>
+<li><time datetime="2022">2022</time><div><strong><a href="https://doi.org/10.17705/1thci.00164" rel="noopener noreferrer" target="_blank">Health misinformation on social media: A systematic literature review and future research directions</a></strong><span class="where">AIS Transactions on Human-Computer Interaction · 14(2), 116–149</span><span class="person">Yang-Jun Li, Jens Joachim Marga, Christy M. K. Cheung, Xiao-Liang Shen &amp; Matthew K. O. Lee</span></div></li>
+<li><time datetime="2022">2022</time><div><strong><a href="https://doi.org/10.17705/1jais.00737" rel="noopener noreferrer" target="_blank">When socialization goes wrong: Understanding the we-intention to participate in collective trolling in virtual communities</a></strong><span class="where">Journal of the Association for Information Systems · 23(3), 678–706</span><span class="person">Yang-Jun Li, Christy M. K. Cheung, Xiao-Liang Shen &amp; Matthew K. O. Lee</span></div></li>
+<li><time datetime="2022">2022</time><div><strong><a href="https://doi.org/10.1108/JKM-01-2021-0048" rel="noopener noreferrer" target="_blank">Will extrinsic motivation motivate or demotivate knowledge contributors? A moderated mediation analysis</a></strong><span class="where">Journal of Knowledge Management · 26(9), 2255–2274</span><span class="person">Yongqiang Sun, Yiwen Zhang &amp; Xiao-Liang Shen</span></div></li>
+<li><time datetime="2021">2021</time><div><strong><a href="https://doi.org/10.1016/j.im.2021.103556" rel="noopener noreferrer" target="_blank">Calculus interdependency, personality contingency, and causal asymmetry: Toward a configurational privacy calculus model of information disclosure</a></strong><span class="where">Information &amp; Management · 58(8), 103556</span><span class="person">Yongqiang Sun, Nan Wang &amp; Xiao-Liang Shen</span></div></li>
+<li><time datetime="2021">2021</time><div><strong><a href="https://doi.org/10.1016/j.im.2021.103448" rel="noopener noreferrer" target="_blank">Good for use, but better for choice: A relative model of competing social networking services</a></strong><span class="where">Information &amp; Management · 58(3), 103448</span><span class="person">Xiao-Liang Shen, Yang-Jun Li, Yongqiang Sun &amp; Feng Wang</span></div></li>
+<li><time datetime="2020">2020</time><div><strong><a href="https://doi.org/10.1016/j.ijinfomgt.2020.102200" rel="noopener noreferrer" target="_blank">When digitalized customers meet digitalized services: A digitalized social cognitive perspective of omnichannel service usage</a></strong><span class="where">International Journal of Information Management · 54, 102200</span><span class="person">Yongqiang Sun, Chaofan Yang, Xiao-Liang Shen &amp; Nan Wang</span></div></li>
+<li><time datetime="2019">2019</time><div><strong><a href="https://doi.org/10.1002/asi.24192" rel="noopener noreferrer" target="_blank">Knowledge withholding in online knowledge spaces: Social deviance behavior and secondary control perspective</a></strong><span class="where">Journal of the Association for Information Science and Technology · 70(4), 385–401</span><span class="person">Xiao-Liang Shen, Yang-Jun Li, Yongqiang Sun, Jun Chen &amp; Feng Wang</span></div></li>
+<li><time datetime="2019">2019</time><div><strong><a href="https://doi.org/10.1002/asi.24228" rel="noopener noreferrer" target="_blank">Bias effects, synergistic effects, and information contingency effects: Developing and testing an extended information adoption model in social Q&amp;A</a></strong><span class="where">Journal of the Association for Information Science and Technology · 70(12), 1368–1382</span><span class="person">Yongqiang Sun, Nan Wang, Xiao-Liang Shen &amp; Xi Zhang</span></div></li>
+<li><time datetime="2019">2019</time><div><strong><a href="https://doi.org/10.1016/j.im.2018.09.006" rel="noopener noreferrer" target="_blank">Understanding the role of technology attractiveness in promoting social commerce engagement: Moderating effect of personal interest</a></strong><span class="where">Information &amp; Management · 56(2), 294–305</span><span class="person">Xiao-Liang Shen, Yang-Jun Li, Yongqiang Sun, Zhenjiao Chen &amp; Feng Wang</span></div></li>
+<li><time datetime="2018">2018</time><div><strong><a href="https://doi.org/10.1108/AJIM-03-2018-0072" rel="noopener noreferrer" target="_blank">Understanding the trust building mechanisms in social media: Regulatory effectiveness, trust transfer, and gender difference</a></strong><span class="where">Aslib Journal of Information Management · 70(5), 498–517</span><span class="person">Yongqiang Sun, Yan Zhang, Xiao-Liang Shen, Nan Wang, Xi Zhang &amp; Yanqiu Wu</span></div></li>
+<li><time datetime="2018">2018</time><div><strong><a href="https://doi.org/10.1016/j.ijinfomgt.2018.07.006" rel="noopener noreferrer" target="_blank">A value-justice model of knowledge integration in wikis: The moderating role of knowledge equivocality</a></strong><span class="where">International Journal of Information Management · 43, 64–75</span><span class="person">Nan Wang, Yongqiang Sun, Xiao-Liang Shen &amp; Xi Zhang</span></div></li>
+<li><time datetime="2018">2018</time><div><strong><a href="https://doi.org/10.1016/j.dss.2018.01.006" rel="noopener noreferrer" target="_blank">Channel integration quality, perceived fluency and omnichannel service usage: The moderating roles of internal and external usage experience</a></strong><span class="where">Decision Support Systems · 109, 61–73</span><span class="person">Xiao-Liang Shen, Yang-Jun Li, Yongqiang Sun &amp; Nan Wang</span></div></li>
+</ul>
+<h3 class="mini-heading">Conference papers in information science</h3>
+<ul class="pubs"><li><time datetime="2026">2026</time><div><strong><a href="https://www.asist.org/am2026/am26-papers/" rel="noopener noreferrer" target="_blank">Unethical Pro-Celebrity Information Behavior (UPCIB): Conceptualization, Scale Development, and Validation</a></strong><span class="where">Annual Meeting of the Association for Information Science and Technology · ASIS&amp;T 2026 · Full research paper</span><span class="person">Xiao-Liang Shen &amp; Qianwen Qian</span></div></li>
+<li><time datetime="2025">2025</time><div><strong><a href="https://doi.org/10.1109/JCDL67857.2025.00018" rel="noopener noreferrer" target="_blank">The Indispensable Ren: A Multi-Method Study of Confucian Ethical Configurations in Trolling with Misinformation</a></strong><span class="where">Proceedings of the ACM/IEEE Joint Conference on Digital Libraries · JCDL 2025 · Full research paper</span><span class="person">Xiao-Liang Shen, Qianwen Qian &amp; Jian Mou</span></div></li>
+<li><time datetime="2025">2025</time><div><strong><a href="https://doi.org/10.1002/pra2.1284" rel="noopener noreferrer" target="_blank" title="Proceedings of the Association for Information Science and Technology · ASIS&amp;T 2025 · Full research paper · 62(1), 634–646">When distal duty prevails, does misconduct follow? A latent profile analysis of Confucian duty ethics and cyberdeviant behaviors</a></strong><span class="where">Annual Meeting of the Association for Information Science and Technology · ASIS&amp;T 2025 · Full research paper</span><span class="person">Xiao-Liang Shen &amp; Qianwen Qian</span></div></li>
+<li><time datetime="2025">2025</time><div><strong><a href="https://doi.org/10.47989/ir30iConf47596" rel="noopener noreferrer" target="_blank">Motivational duality and fake news reporting behavior: A polynomial regression with response surface analysis</a></strong><span class="where">Information Research · iConference 2025 · Full research paper</span><span class="person">Xiao-Liang Shen, Lin-Yao Liu &amp; Yang-Jun Li</span></div></li>
+<li><time datetime="2024">2024</time><div><strong><a href="https://doi.org/10.1007/978-3-031-57860-1_12" rel="noopener noreferrer" target="_blank">Understanding the Motivations Behind Knowingly Spreading Rumors on Social Media Using Q Methodology</a></strong><span class="where">Wisdom, Well-Being, Win-Win · iConference 2024 · Full research paper</span><span class="person">Xiao-Liang Shen, Qianwen Qian &amp; You Wu</span></div></li>
+<li><time datetime="2024">2024</time><div><strong><a href="https://doi.org/10.1007/978-3-031-57860-1_20" rel="noopener noreferrer" target="_blank">Multidimensional Information Literacy and Fact-Checking Behavior: A Person-Centered Approach Using Latent Profile Analysis</a></strong><span class="where">Wisdom, Well-Being, Win-Win · iConference 2024 · Full research paper</span><span class="person">Xiao-Liang Shen &amp; You Wu</span></div></li>
+</ul>
+<div class="actions all-pubs"><a class="button secondary" href="https://scholar.google.com/citations?user=AXHR1g8AAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Google Scholar ↗</a><a class="button secondary" href="https://xlshen.cn/research.html#papers">Full publication list (Chinese) ↗</a></div>
+</section>
+<section class="section" id="engagement">
+<h2>Academic exchange and service</h2>
+<div class="service-list">
+<article class="lead-block">
+<h3>Center for Journals and Academic Exchange</h3>
+<div class="statline"><a href="https://sim.whu.edu.cn/info/2236/109582.htm" target="_blank" rel="noopener noreferrer">Director</a> · School of Information Management, Wuhan University · Since November 2025</div>
+<p>I coordinate editorial planning for the School’s four journals and organize lectures and workshops with visiting scholars.</p>
+<dl class="journal-languages">
+<div><dt>Chinese</dt><dd><em><a href="https://dik.whu.edu.cn/jwk3/tsqbzs/EN/column/column190.shtml" target="_blank" rel="noopener noreferrer">Documentation, Information &amp; Knowledge</a></em> <span>·</span> <em><a href="https://cbkx.whu.edu.cn/jwk3/cbkx/EN/1009-5853/current.shtml" target="_blank" rel="noopener noreferrer">Publishing Journal</a></em> <span>·</span> <em><a href="https://jirm.whu.edu.cn/jwk3/xxzyglxb/EN/2095-2171/home.shtml" target="_blank" rel="noopener noreferrer">Journal of Information Resources Management</a></em></dd></div>
+<div><dt>English</dt><dd><em><a href="https://www.sciencedirect.com/journal/data-and-information-management" target="_blank" rel="noopener noreferrer">Data and Information Management</a></em></dd></div></dl>
+</article>
+<article class="lead-block">
+<h3>Association for Information Science and Technology (ASIS&amp;T)</h3>
+<p>As a member of the editorial board of the <em><a href="https://www.asist.org/publications/arist/arist-editorialboard/" target="_blank" rel="noopener noreferrer">Annual Review of Information Science and Technology</a></em> (ARIST), I handle manuscripts and coordinate peer review. I also review submissions for both ARIST and the <em><a href="https://www.asist.org/publications/jasist/" target="_blank" rel="noopener noreferrer">Journal of the Association for Information Science and Technology</a></em> (JASIST), which publishes the ARIST review series.</p>
+<p>ASIS&amp;T recognized my volunteer service in <a href="https://www.asist.org/2025/11/06/2024-25-volunteer-recognition/" target="_blank" rel="noopener noreferrer">2024–25</a> and <a href="https://www.asist.org/2026/10/22/volunteer-recognition-10-26/" target="_blank" rel="noopener noreferrer">2025–26</a>.</p>
+</article></div>
+</section>
+<section class="section" id="impact">
+<h2>Research communication and policy impact</h2>
+<p class="section-intro">Public agencies and educators cite our work on misinformation and digital services.</p>
+<div class="impact-grid"><article class="impact-card"><time datetime="2024-06-24">2024 · ASIS&amp;T</time><h3>Information Matters</h3><p>You Wu and I explain how communities can encourage people to verify and challenge rumors in our article <em>Can Anti-Rumor Campaigns Foster Positive Behavioral Change?</em></p><div class="sources"><a href="https://informationmatters.org/2024/06/can-anti-rumor-campaigns-foster-positive-behavioral-change/" rel="noopener noreferrer" target="_blank">Read the article</a><a href="https://doi.org/10.1016/j.tele.2024.102133" rel="noopener noreferrer" target="_blank" aria-label="Original study · Information Matters">Original study</a></div></article>
+<article class="impact-card"><time datetime="2026-06-26">2026 · European Commission</time><h3>Joint Research Centre</h3><p>The Centre’s framework for public services in the EU cites our work on how people move between online and in-person services.</p><div class="sources"><a href="https://publications.jrc.ec.europa.eu/repository/handle/JRC146640" rel="noopener noreferrer" target="_blank">EU report</a><a href="https://doi.org/10.1016/j.dss.2018.01.006" rel="noopener noreferrer" target="_blank" aria-label="Original study · Joint Research Centre">Original study</a></div></article>
+<article class="impact-card"><time datetime="2022-10-21">2022 · World Health Organization</time><h3>WHO Regional Office for Europe</h3><p>WHO’s toolkit on noncommunicable diseases cites our work to highlight a gap in evidence on how misinformation affects behavior.</p><div class="sources"><a href="https://www.who.int/europe/publications/i/item/WHO-EURO-2022-6260-46025-66542" rel="noopener noreferrer" target="_blank">WHO toolkit</a><a href="https://aisel.aisnet.org/pacis2019/194/" rel="noopener noreferrer" target="_blank" aria-label="Original study · WHO Regional Office for Europe">Original study</a></div></article>
+<article class="impact-card"><time datetime="2026-05-14">2026 · United Kingdom</time><h3>Government Office for Science</h3><p>An evidence map for policymakers and practitioners includes our work of health misinformation on social media.</p><div class="sources"><a href="https://usher.ed.ac.uk/sites/default/files/2026-05/False%20and%20Misleading%20Information%3A%20An%20Evidence%20Summary%20and%20Map%20for%20Policy%20and%20Practice%20.pdf#page=109" rel="noopener noreferrer" target="_blank">Evidence map · p. 109</a><a href="https://doi.org/10.17705/1thci.00164" rel="noopener noreferrer" target="_blank" aria-label="Original study · Government Office for Science">Original study</a></div></article>
+<article class="impact-card"><time datetime="2026-04-17">2026 · Canada</time><h3>School Mental Health Ontario</h3><p>A guide for students cites our work to explain how even accurate information about mental health can mislead when taken out of context.</p><div class="sources"><a href="https://smho-smso.ca/mental-health-misinformation-on-social-media/" rel="noopener noreferrer" target="_blank">Student guide</a><a href="https://doi.org/10.17705/1thci.00164" rel="noopener noreferrer" target="_blank" aria-label="Original study · School Mental Health Ontario">Original study</a></div></article>
+<article class="impact-card"><time datetime="2026-07-27">2026 · Belgium</time><h3>Government of Flanders</h3><p>A report on digital inclusion cites our work in recommending that residents retain the choice of online or in-person public services.</p><div class="sources"><a href="https://www.vlaanderen.be/inclusie/nieuwsberichten/onderzoek-toont-aan-hoe-regelgeving-digitale-inclusie-kan-versterken" rel="noopener noreferrer" target="_blank">Government release</a><a href="https://doi.org/10.1016/j.dss.2018.01.006" rel="noopener noreferrer" target="_blank" aria-label="Original study · Government of Flanders">Original study</a></div></article>
+<article class="impact-card"><time datetime="2021-06-15">2021 · European Union</time><h3>Body of European Regulators for Electronic Communications (BEREC)</h3><p>A study of digital platforms in the EU cites our findings on why people switch between mobile messaging apps.</p><div class="sources"><a href="https://www.berec.europa.eu/sites/default/files/files/document_register_store/2021/6/BoR_%2821%29_89_Consumer_Behaviour_and_Digital_Platforms_Report.pdf#page=70" rel="noopener noreferrer" target="_blank">BEREC report · p. 70</a><a href="https://doi.org/10.1016/j.chb.2017.06.014" rel="noopener noreferrer" target="_blank" aria-label="Original study · Body of European Regulators for Electronic Communications (BEREC)">Original study</a></div></article>
+<article class="impact-card"><time datetime="2015">2015–2022 · Research tools</time><h3>American Psychological Association</h3><p>APA PsycTests includes three measures from our studies.</p><ul class="instrument-list">
+<li><a href="https://doi.org/10.1037/t52366-000" class="instrument" target="_blank" rel="noopener noreferrer">Social Commerce Questionnaire</a><a href="https://doi.org/10.1016/j.dss.2015.07.012" class="original" aria-label="Original study for Social Commerce Questionnaire" target="_blank" rel="noopener noreferrer">Original study</a></li>
+<li><a href="https://doi.org/10.1037/t86008-000" class="instrument" target="_blank" rel="noopener noreferrer">Determinants of We-Intention to Use Social Networking Services — Model</a><a href="https://doi.org/10.1016/j.im.2021.103448" class="original" aria-label="Original study for Determinants of We-Intention to Use Social Networking Services — Model" target="_blank" rel="noopener noreferrer">Original study</a></li>
+<li><a href="https://doi.org/10.1037/t88408-000" class="instrument" target="_blank" rel="noopener noreferrer">Neutralization Techniques and Customer Revenge Behavior — Model</a><a href="https://doi.org/10.1016/j.jbusres.2022.03.076" class="original" aria-label="Original study for Neutralization Techniques and Customer Revenge Behavior — Model" target="_blank" rel="noopener noreferrer">Original study</a></li>
+</ul></article>
+</div>
+</section>
+</div>
+</main>
+<footer class="foot">
+<div class="wrap foot-content"><div><strong>Xiao-Liang Shen</strong> · School of Information Management, Wuhan University, China</div><div class="contact-line"><a href="mailto:xlshen@whu.edu.cn">xlshen@whu.edu.cn</a><a href="https://xlshen.cn/" lang="zh-CN">中文主页</a><a href="#top">Back to top ↑</a></div></div>
+</footer>
+</body>
+</html>
