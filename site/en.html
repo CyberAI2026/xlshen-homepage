@@ -275,11 +275,28 @@ h2, .domain h3 { text-wrap: balance; }
 .domain h3 {font-size:1rem;letter-spacing:-.018em;}
 .honours .year {white-space:nowrap;}
 .evidence-group {display:flex;gap:.35rem 1.1rem;flex-wrap:wrap;justify-content:flex-end;}
-.instrument-list {list-style:none;margin:.65rem 0 0;padding:0;font-size:.81rem;line-height:1.45;}
-.instrument-list li {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.24rem 1.2rem;align-items:baseline;border-top:1px solid var(--line);padding:.54rem 0;}
+.instrument-list {container:instruments / inline-size;list-style:none;margin:.65rem 0 0;padding:0;font-size:.81rem;line-height:1.45;}
+.instrument-list li {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.24rem .65rem;align-items:baseline;border-top:1px solid var(--line);padding:.54rem 0;}
 .instrument-list li:last-child {padding-bottom:0;}
 .instrument-list a {text-decoration-color:#9eb0a7;text-underline-offset:3px;}
-.instrument-list .instrument {font-weight:550;}
+.instrument-list .instrument {font-weight:550;letter-spacing:-.01em;}
+@container instruments (max-width: 29rem) {
+ .tool-term {display:none;}
+}
+@container instruments (max-width: 25rem) {
+ .tool-scope {display:none;}
+}
+@container instruments (max-width: 21.25rem) {
+ .tool-context {display:none;}
+ .instrument-list li {font-size:.79rem;column-gap:.48rem;}
+}
+@container instruments (max-width: 19rem) {
+ .tool-kind {display:none;}
+ .instrument-list li {font-size:.76rem;}
+}
+@container instruments (max-width: 15.5rem) {
+ .instrument-list li {grid-template-columns:1fr;}
+}
 .instrument-list .original {white-space:nowrap;}
 .impact-card:has(.instrument-list) p {flex-grow:0;}
 @media (min-width:801px) and (max-width:1140px) {
@@ -288,7 +305,6 @@ h2, .domain h3 { text-wrap: balance; }
 }
 @media (max-width:960px) {
  .evidence-group {justify-content:flex-start;}
- .instrument-list li {grid-template-columns:1fr;}
 }
 @media (max-width:480px) {
  .honours li {grid-template-columns:1fr;gap:.23rem;}
@@ -351,10 +367,10 @@ h2, .domain h3 { text-wrap: balance; }
 <div>
 <p class="dim-kicker">Journal development</p>
 <h3>Data and Information Management (DIM)</h3>
-<p class="dim-sub">Since April 2024, I have worked with Editor-in-Chief Wei Lu and the editorial team to set priorities for DIM, improve peer review and reach readers in more countries.</p>
+<p class="dim-sub">I have served as DIM’s Executive Editor-in-Chief since April 2024. I set editorial priorities, oversee peer review and develop special issues with guest editors from around the world.</p>
 <div aria-label="Scopus CiteScore: 2023, 3.7; 2024, 5.5; 2025, 11.1; 2026 CiteScoreTracker, 15.0 (5 December 2026)"><div class="bar-row"><span class="bar-label">2023 CiteScore</span><div class="bar"><span style="width:24.7%"></span></div><strong>3.7</strong></div><div class="bar-row"><span class="bar-label">2024 CiteScore</span><div class="bar"><span style="width:36.7%"></span></div><strong>5.5</strong></div><div class="bar-row"><span class="bar-label">2025 CiteScore</span><div class="bar"><span style="width:74%"></span></div><strong>11.1</strong></div><div class="bar-row tracker-row"><span class="bar-label">2026 CiteScoreTracker</span><div class="bar tracker-bar"><span style="width:100%"></span></div><strong>15.0</strong></div></div>
 <p class="dim-note">The 2026 CiteScoreTracker figure is provisional and reflects data as of 5 December 2026.</p>
-<div class="sources"><a href="https://sim.whu.edu.cn/info/2236/97022.htm" rel="noopener noreferrer" target="_blank">Appointment</a><a href="https://sim.whu.edu.cn/info/2236/113002.htm" rel="noopener noreferrer" target="_blank">CiteScore report</a><a href="https://sim.whu.edu.cn/info/2236/113482.htm" rel="noopener noreferrer" target="_blank">JCR report</a></div>
+<div class="sources"><a href="https://sim.whu.edu.cn/info/1212/97072.htm" rel="noopener noreferrer" target="_blank">Appointment</a><a href="https://en.whu.edu.cn/info/4661/57871.htm#:~:text=Data%20and%20Information%20Management%20%28DIM%29%20received" rel="noopener noreferrer" target="_blank">CiteScore and JCR report</a></div>
 </div>
 <div class="dim-side">
 <div class="big-num">8.3</div>
@@ -433,8 +449,7 @@ h2, .domain h3 { text-wrap: balance; }
 </article>
 <article class="lead-block">
 <h3>Association for Information Science and Technology (ASIS&amp;T)</h3>
-<p>As a member of the editorial board of the <em><a href="https://www.asist.org/publications/arist/arist-editorialboard/" target="_blank" rel="noopener noreferrer">Annual Review of Information Science and Technology</a></em> (ARIST), I handle manuscripts and coordinate peer review. I also review submissions for both ARIST and the <em><a href="https://www.asist.org/publications/jasist/" target="_blank" rel="noopener noreferrer">Journal of the Association for Information Science and Technology</a></em> (JASIST), which publishes the ARIST review series.</p>
-<p>ASIS&amp;T recognized my volunteer service in <a href="https://www.asist.org/2025/11/06/2024-25-volunteer-recognition/" target="_blank" rel="noopener noreferrer">2024–25</a> and <a href="https://www.asist.org/2026/10/22/volunteer-recognition-10-26/" target="_blank" rel="noopener noreferrer">2025–26</a>.</p>
+<p>I am a professional member of ASIS&amp;T and serve on the editorial board of the <em><a href="https://www.asist.org/publications/arist/arist-editorialboard/" rel="noopener noreferrer" target="_blank">Annual Review of Information Science and Technology</a></em> (ARIST), where I handle manuscripts and coordinate peer review. I also review manuscripts for ARIST and the <em><a href="https://www.asist.org/publications/jasist/" rel="noopener noreferrer" target="_blank">Journal of the Association for Information Science and Technology</a></em> (JASIST), as well as conference papers for the ASIS&amp;T Annual Meeting. ASIS&amp;T recognized my volunteer service in <a href="https://www.asist.org/2025/11/06/2024-25-volunteer-recognition/" target="_blank" rel="noopener noreferrer">2024–25</a> and <a href="https://www.asist.org/2026/10/22/volunteer-recognition-10-26/" target="_blank" rel="noopener noreferrer">2025–26</a>.</p>
 </article></div>
 </section>
 <section class="section" id="impact">
@@ -443,14 +458,14 @@ h2, .domain h3 { text-wrap: balance; }
 <div class="impact-grid"><article class="impact-card"><time datetime="2024-06-24">2024 · ASIS&amp;T</time><h3>Information Matters</h3><p>You Wu and I explain how communities can encourage people to verify and challenge rumors in our article <em>Can Anti-Rumor Campaigns Foster Positive Behavioral Change?</em></p><div class="sources"><a href="https://informationmatters.org/2024/06/can-anti-rumor-campaigns-foster-positive-behavioral-change/" rel="noopener noreferrer" target="_blank">Read the article</a><a href="https://doi.org/10.1016/j.tele.2024.102133" rel="noopener noreferrer" target="_blank" aria-label="Original study · Information Matters">Original study</a></div></article>
 <article class="impact-card"><time datetime="2026-06-26">2026 · European Commission</time><h3>Joint Research Centre</h3><p>The Centre’s framework for public services in the EU cites our work on how people move between online and in-person services.</p><div class="sources"><a href="https://publications.jrc.ec.europa.eu/repository/handle/JRC146640" rel="noopener noreferrer" target="_blank">EU report</a><a href="https://doi.org/10.1016/j.dss.2018.01.006" rel="noopener noreferrer" target="_blank" aria-label="Original study · Joint Research Centre">Original study</a></div></article>
 <article class="impact-card"><time datetime="2022-10-21">2022 · World Health Organization</time><h3>WHO Regional Office for Europe</h3><p>WHO’s toolkit on noncommunicable diseases cites our work to highlight a gap in evidence on how misinformation affects behavior.</p><div class="sources"><a href="https://www.who.int/europe/publications/i/item/WHO-EURO-2022-6260-46025-66542" rel="noopener noreferrer" target="_blank">WHO toolkit</a><a href="https://aisel.aisnet.org/pacis2019/194/" rel="noopener noreferrer" target="_blank" aria-label="Original study · WHO Regional Office for Europe">Original study</a></div></article>
-<article class="impact-card"><time datetime="2026-05-14">2026 · United Kingdom</time><h3>Government Office for Science</h3><p>An evidence map for policymakers and practitioners includes our work of health misinformation on social media.</p><div class="sources"><a href="https://usher.ed.ac.uk/sites/default/files/2026-05/False%20and%20Misleading%20Information%3A%20An%20Evidence%20Summary%20and%20Map%20for%20Policy%20and%20Practice%20.pdf#page=109" rel="noopener noreferrer" target="_blank">Evidence map · p. 109</a><a href="https://doi.org/10.17705/1thci.00164" rel="noopener noreferrer" target="_blank" aria-label="Original study · Government Office for Science">Original study</a></div></article>
+<article class="impact-card"><time datetime="2026-05-14">2026 · United Kingdom</time><h3>Government Office for Science</h3><p>An evidence map for policymakers and practitioners includes our work on health misinformation on social media.</p><div class="sources"><a href="https://usher.ed.ac.uk/sites/default/files/2026-05/False%20and%20Misleading%20Information%3A%20An%20Evidence%20Summary%20and%20Map%20for%20Policy%20and%20Practice%20.pdf#page=109" rel="noopener noreferrer" target="_blank">Evidence map · p. 109</a><a href="https://doi.org/10.17705/1thci.00164" rel="noopener noreferrer" target="_blank" aria-label="Original study · Government Office for Science">Original study</a></div></article>
 <article class="impact-card"><time datetime="2026-04-17">2026 · Canada</time><h3>School Mental Health Ontario</h3><p>A guide for students cites our work to explain how even accurate information about mental health can mislead when taken out of context.</p><div class="sources"><a href="https://smho-smso.ca/mental-health-misinformation-on-social-media/" rel="noopener noreferrer" target="_blank">Student guide</a><a href="https://doi.org/10.17705/1thci.00164" rel="noopener noreferrer" target="_blank" aria-label="Original study · School Mental Health Ontario">Original study</a></div></article>
 <article class="impact-card"><time datetime="2026-07-27">2026 · Belgium</time><h3>Government of Flanders</h3><p>A report on digital inclusion cites our work in recommending that residents retain the choice of online or in-person public services.</p><div class="sources"><a href="https://www.vlaanderen.be/inclusie/nieuwsberichten/onderzoek-toont-aan-hoe-regelgeving-digitale-inclusie-kan-versterken" rel="noopener noreferrer" target="_blank">Government release</a><a href="https://doi.org/10.1016/j.dss.2018.01.006" rel="noopener noreferrer" target="_blank" aria-label="Original study · Government of Flanders">Original study</a></div></article>
 <article class="impact-card"><time datetime="2021-06-15">2021 · European Union</time><h3>Body of European Regulators for Electronic Communications (BEREC)</h3><p>A study of digital platforms in the EU cites our findings on why people switch between mobile messaging apps.</p><div class="sources"><a href="https://www.berec.europa.eu/sites/default/files/files/document_register_store/2021/6/BoR_%2821%29_89_Consumer_Behaviour_and_Digital_Platforms_Report.pdf#page=70" rel="noopener noreferrer" target="_blank">BEREC report · p. 70</a><a href="https://doi.org/10.1016/j.chb.2017.06.014" rel="noopener noreferrer" target="_blank" aria-label="Original study · Body of European Regulators for Electronic Communications (BEREC)">Original study</a></div></article>
-<article class="impact-card"><time datetime="2015">2015–2022 · Research tools</time><h3>American Psychological Association</h3><p>APA PsycTests includes three measures from our studies.</p><ul class="instrument-list">
-<li><a href="https://doi.org/10.1037/t52366-000" class="instrument" target="_blank" rel="noopener noreferrer">Social Commerce Questionnaire</a><a href="https://doi.org/10.1016/j.dss.2015.07.012" class="original" aria-label="Original study for Social Commerce Questionnaire" target="_blank" rel="noopener noreferrer">Original study</a></li>
-<li><a href="https://doi.org/10.1037/t86008-000" class="instrument" target="_blank" rel="noopener noreferrer">Determinants of We-Intention to Use Social Networking Services — Model</a><a href="https://doi.org/10.1016/j.im.2021.103448" class="original" aria-label="Original study for Determinants of We-Intention to Use Social Networking Services — Model" target="_blank" rel="noopener noreferrer">Original study</a></li>
-<li><a href="https://doi.org/10.1037/t88408-000" class="instrument" target="_blank" rel="noopener noreferrer">Neutralization Techniques and Customer Revenge Behavior — Model</a><a href="https://doi.org/10.1016/j.jbusres.2022.03.076" class="original" aria-label="Original study for Neutralization Techniques and Customer Revenge Behavior — Model" target="_blank" rel="noopener noreferrer">Original study</a></li>
+<article class="impact-card"><time datetime="2015">2015–2022 · Research tools</time><h3>American Psychological Association</h3><p>APA PsycTests catalogs one questionnaire and two models from our research.</p><ul class="instrument-list">
+<li><a href="https://doi.org/10.1037/t52366-000" class="instrument" target="_blank" rel="noopener noreferrer" title="Social Commerce Questionnaire" aria-label="Social Commerce Questionnaire">Social Commerce<span class="tool-kind"> Questionnaire</span></a><a href="https://doi.org/10.1016/j.dss.2015.07.012" class="original" aria-label="Original study for Social Commerce Questionnaire" target="_blank" rel="noopener noreferrer">Original study</a></li>
+<li><a href="https://doi.org/10.1037/t86008-000" class="instrument" target="_blank" rel="noopener noreferrer" title="Determinants of We-Intention to Use Social Networking Services — Model" aria-label="Determinants of We-Intention to Use Social Networking Services — Model"><span class="tool-scope">Determinants of </span>We-Intention to Use SNSs</a><a href="https://doi.org/10.1016/j.im.2021.103448" class="original" aria-label="Original study for Determinants of We-Intention to Use Social Networking Services — Model" target="_blank" rel="noopener noreferrer">Original study</a></li>
+<li><a href="https://doi.org/10.1037/t88408-000" class="instrument" target="_blank" rel="noopener noreferrer" title="Neutralization Techniques and Customer Revenge Behavior — Model" aria-label="Neutralization Techniques and Customer Revenge Behavior — Model">Neutralization<span class="tool-term"> Techniques</span> &amp; <span class="tool-context">Customer </span>Revenge<span class="tool-term"> Behavior</span></a><a href="https://doi.org/10.1016/j.jbusres.2022.03.076" class="original" aria-label="Original study for Neutralization Techniques and Customer Revenge Behavior — Model" target="_blank" rel="noopener noreferrer">Original study</a></li>
 </ul></article>
 </div>
 </section>
