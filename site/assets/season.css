@@ -101,4 +101,5 @@
 [data-season-layout="comparison"] .qdef17 { border-color: var(--season-brand); }
 [data-season-layout="comparison"] :is(.hero-notes, .nav-links a) { color: var(--muted); }
 [data-season-layout="comparison"] .nav-links a:hover { color: var(--teal); }
+[data-season-layout="comparison"] .nav-in > a[hreflang="en"] { color: var(--green); font-size: 14px; font-weight: 700; padding-block: 10px; }
 [data-season-layout="comparison"] .foot a { color: var(--season-paper); }

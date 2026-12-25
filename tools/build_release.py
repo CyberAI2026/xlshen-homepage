@@ -182,8 +182,6 @@ SEASON_ASSETS = ('assets/season.js', 'assets/season.css')
 
 def add_season_theme(page_name, source):
     """Run the date selection before first paint; load palette overrides last."""
-    if page_name == 'en.html':
-        return source  # The English profile has its own embedded theme.
     layout = {'information-reception-lab.html': 'receiver',
               'reception-comparison.html': 'comparison'}.get(page_name)
     if layout and 'data-season-layout=' not in source:
@@ -196,6 +194,30 @@ def add_season_theme(page_name, source):
     if 'href="assets/season.css' not in source:
         source = source.replace('</head>', '<link rel="stylesheet" href="assets/season.css"></head>', 1)
     return source
+
+
+def add_english_link(page_name, source):
+    """Keep the language switch on all Chinese pages, including rebuilt archives."""
+    if page_name == 'en.html':
+        return source
+    # The classroom exercise uses a separate header with collapsible navigation.
+    # Keep this link visible outside that menu, also in the offline student copy.
+    classroom = page_name == 'reception-comparison.html'
+    target = 'https://xlshen.cn/en.html' if classroom else 'en.html'
+    link = f'<a class="nav-link" href="{target}" lang="en" hreflang="en">English</a>'
+    header = re.search(r'<header\b.*?</header>', source, re.S)
+    if not header:
+        raise ValueError(f'Missing header in {page_name}')
+    if 'hreflang="en"' in header[0]:
+        return source
+    if classroom:
+        insert = header[0].index('</details>') + len('</details>')
+    else:
+        insert = header[0].index('</nav>', header[0].index('aria-label="主导航"'))
+        if '\n' in header[0]:
+            link = '  ' + link + '\n    '
+    offset = header.start() + insert
+    return source[:offset] + link + source[offset:]
 
 
 def build_offline_lab(site):
@@ -295,7 +317,8 @@ def version_page_assets(files):
     for name in sorted(PAGES):
         page = files[name]
         source = page.read_text(encoding='utf-8')
-        updated = asset_urls.sub(with_version, add_season_theme(name, source))
+        themed = add_season_theme(name, source)
+        updated = asset_urls.sub(with_version, add_english_link(name, themed))
         if updated != source:
             page.write_text(updated, encoding='utf-8')
 

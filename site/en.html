@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><script src="assets/season.js?v=5fd63d28b842"></script>
 <meta content="width=device-width,initial-scale=1" name="viewport">
 <meta content="Xiao-Liang Shen, Professor at Wuhan University, studies cyberspace governance, information and knowledge management, and human–AI interaction." name="description">
 <title>Xiao-Liang Shen | Wuhan University</title>
@@ -9,7 +9,7 @@
 <link rel="alternate" hreflang="en" href="https://xlshen.cn/en.html">
 <link rel="alternate" hreflang="zh-CN" href="https://xlshen.cn/">
 <style>
-:root{color-scheme:light;--paper:#f8f6ef;--white:#fffdf9;--ink:#1d2b26;--muted:#52625a;--green:#254f42;--deep:#16392f;--rust:#913d2a;--line:#d8ded4;--wash:#edf1e8;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+:root{color-scheme:light;--paper:#f8f6ef;--white:#fffdf8;--ink:#1d2b26;--muted:#52625a;--green:#254f42;--deep:var(--season-deep,#16392f);--rust:#913d2a;--line:#d8ded4;--wash:#edf1e8;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--sans);text-rendering:optimizeLegibility}a{color:var(--green);text-underline-offset:4px}a:hover{color:var(--rust)}a:focus-visible{outline:2px solid var(--rust);outline-offset:4px}
 .wrap{max-width:1160px;width:calc(100% - 72px);margin-inline:auto}
 .skip{position:absolute;top:-4em;left:1rem}
@@ -48,27 +48,26 @@
 .role{color:var(--green);font-weight:700;font-size:.88rem;margin-top:6px}
 .roles a,.impact-card h3 a{text-decoration:none;color:var(--ink)}
 .roles a:hover,.impact-card h3 a:hover{text-decoration:underline}
-.roles .prior a {color:var(--green);text-decoration:underline;text-decoration-color:#a4b5ad;text-underline-offset:3px;}
+.roles .prior a {color:var(--green);text-decoration:underline;text-decoration-color:var(--season-control,#a4b5ad);text-underline-offset:3px;}
 .prior{color:var(--muted);font-size:.83rem;margin-top:4px}
 .dim{background:var(--deep);color:#fff;border-radius:9px;padding:28px 29px;display:grid;grid-template-columns:1.25fr 1fr;gap:32px}
-.dim .dim-kicker{color:#c9ddcf;font-weight:600;font-size:.84rem;letter-spacing:.05em;text-transform:uppercase;margin:0 0 8px}
+.dim .dim-kicker{color:var(--wash);font-weight:600;font-size:.84rem;letter-spacing:.05em;text-transform:uppercase;margin:0 0 8px}
 .dim h3{font:700 1.65rem/1.2 var(--serif);letter-spacing:-.025em}
-.dim p{color:#dce8e0;font-size:.9rem;line-height:1.55}
+.dim p{color:var(--wash);font-size:.9rem;line-height:1.55}
 .dim .dim-sub{margin:10px 0 19px}
 .bar-row{display:grid;grid-template-columns:10rem minmax(60px,1fr) 2.9rem;align-items:center;gap:10px;margin:10px 0}
-.bar-label{font-size:.8rem;color:#e8efea;line-height:1.2}
-.bar{width:100%;height:14px;position:relative;background:#365b4e;border-radius:2px}
-.bar>span{height:100%;display:block;background:#a7cfb7;border-radius:2px}
-.bar.tracker>span{background:repeating-linear-gradient(135deg,#b9d9c6,#b9d9c6 4px,#588773 4px,#588773 8px)}
+.bar-label{font-size:.8rem;color:var(--wash);line-height:1.2}
+.bar{width:100%;height:14px;position:relative;background:rgba(255,255,255,.17);border-radius:2px}
+.bar>span{height:100%;display:block;background:var(--wash);border-radius:2px}
 .bar-row strong{font-size:1rem;font-variant-numeric:tabular-nums;text-align:right}
-.dim-note{font-size:.76rem!important;line-height:1.5!important;color:#d2e2d7!important;margin-top:17px}
+.dim-note{font-size:.76rem!important;line-height:1.5!important;color:var(--wash)!important;margin-top:17px}
 .dim .sources{margin-top:12px}
-.dim .sources a{color:#e2f2e8}
-.dim-side{border-left:1px solid #537365;padding-left:26px;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.dim .sources a{color:var(--wash)}
+.dim-side{border-left:1px solid rgba(255,255,255,.3);padding-left:26px;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
 .dim-side .big-num{font:700 clamp(2.5rem,4.3vw,3.6rem)/1.05 var(--serif);letter-spacing:-.035em;color:#fff}
-.dim-side .big-label{color:#c6ddce;font-size:.85rem;font-weight:650;margin:4px 0 18px;line-height:1.3}
+.dim-side .big-label{color:var(--wash);font-size:.85rem;font-weight:650;margin:4px 0 18px;line-height:1.3}
 .dim-side .metric-sup{font-weight:700;font-size:1.15rem;color:#fff}
-.dim-side .metric-sup span{font-size:.85rem;font-weight:500;color:#c6ddce}
+.dim-side .metric-sup span{font-size:.85rem;font-weight:500;color:var(--wash)}
 .mini-heading{margin:25px 0 11px;font-size:1.08rem}
 .issue-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:28px;margin-top:12px}
 .issue{border-top:1px solid var(--line);display:grid;grid-template-columns:88px minmax(0,1fr);gap:11px;padding:12px 0}
@@ -98,7 +97,7 @@
 .lead-block .sources{margin-top:13px}
 .lead-block .statline{font-weight:700;color:var(--green);margin:12px 0 5px;line-height:1.4}
 .impact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
-.impact-card time{font-size:.76rem;font-weight:720;color:var(--rust);display:block;margin:0 0 8px}
+.impact-card > time,.impact-card .impact-dates{font-size:.76rem;font-weight:720;color:var(--rust);display:block;margin:0 0 8px}
 .impact-card h3{font-size:1rem;color:var(--green);margin-bottom:8px}
 .impact-card p{color:var(--muted);font-size:.88rem;line-height:1.48}
 .impact-card .sources{margin-top:13px}
@@ -134,7 +133,7 @@
 .section{padding:27px 0 30px}h2{margin-bottom:15px}
 .roles li,.domain,.impact-card{padding:17px 18px}
 .dim{grid-template-columns:1fr;padding:20px;gap:20px}
-.dim-side{padding:18px 0 0;border-left:0;border-top:1px solid #537365}
+.dim-side{padding:18px 0 0;border-left:0;border-top:1px solid rgba(255,255,255,.3)}
 .dim-side .big-label{margin-bottom:10px}
 .bar-row{grid-template-columns:9.2rem minmax(25px,1fr) 35px;gap:7px}
 .issue-grid{grid-template-columns:1fr}
@@ -171,7 +170,7 @@ h2, .domain h3 { text-wrap: balance; }
 .metrics dt {font-size:.82rem;text-wrap:pretty;}
 .metrics dd {font-variant-numeric:lining-nums tabular-nums;}
 .dim > div {min-width:0;}
-.tracker-bar span {background:repeating-linear-gradient(135deg,#dce9e1 0 5px,#6f9580 5px 10px);}
+.tracker-bar span {background:repeating-linear-gradient(135deg,var(--wash) 0 5px,rgba(255,255,255,.34) 5px 10px);}
 
 .issue {grid-template-columns:3.3rem minmax(0,1fr);}
 .honours {margin-top:29px;}
@@ -181,7 +180,7 @@ h2, .domain h3 { text-wrap: balance; }
 .honours .award em {color:var(--muted);}
 .honours .award a {text-decoration:none;color:inherit;}
 .honours .award a:hover {text-decoration:underline;color:var(--green);}
-.evidence {font-size:.82rem;font-weight:620;text-decoration:underline;text-decoration-color:#91a89d;}
+.evidence {font-size:.82rem;font-weight:620;text-decoration:underline;text-decoration-color:var(--season-control,#91a89d);}
 
 .pubs .person {display:block;line-height:1.5;}
 .pubs .where {color:var(--green);line-height:1.5;}
@@ -200,11 +199,12 @@ h2, .domain h3 { text-wrap: balance; }
 .journal-languages dt {font-size:.82rem;color:var(--muted);font-weight:630;}
 .journal-languages dd {margin:0;min-width:0;}
 .journal-languages span {padding:0 6px;color:var(--muted);}
-.lead-block a, .sources a {text-decoration-color:#9eb0a7;}
+.lead-block a, .sources a {text-decoration-color:var(--season-control,#9eb0a7);}
 .lead-block a:hover, .sources a:hover {text-decoration-color:currentColor;}
 .impact-card {display:flex;flex-direction:column;}
-.impact-card p {flex-grow:1;line-height:1.57;}
+.impact-card p {flex-grow:1;line-height:1.57;text-wrap:balance;}
 .impact-card .sources {gap:8px 18px;}
+@media screen and (max-width:1019px) {.impact-grid {grid-template-columns:1fr;}}
 @media(max-width:960px) {
  .domain-grid {gap:10px;}
  .domain {padding:16px;}
@@ -221,7 +221,7 @@ h2, .domain h3 { text-wrap: balance; }
  .domain-grid {grid-template-columns:1fr;}
  .domain h3 {margin-bottom:5px;font-size:1.02rem;}
  .dim {grid-template-columns:1fr;}
- .dim-side {padding:19px 0 0;border-left:0;border-top:1px solid #537365;}
+ .dim-side {padding:19px 0 0;border-left:0;border-top:1px solid rgba(255,255,255,.3);}
  .nav {justify-content:flex-start;}
 }
 @media(max-width:640px) {
@@ -285,7 +285,7 @@ h2, .domain h3 { text-wrap: balance; }
 .instrument-list {container:instruments / inline-size;list-style:none;margin:.65rem 0 0;padding:0;font-size:.81rem;line-height:1.45;}
 .instrument-list li {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.24rem .65rem;align-items:baseline;border-top:1px solid var(--line);padding:.54rem 0;}
 .instrument-list li:last-child {padding-bottom:0;}
-.instrument-list a {text-decoration-color:#9eb0a7;text-underline-offset:3px;}
+.instrument-list a {text-decoration-color:var(--season-control,#9eb0a7);text-underline-offset:3px;}
 .instrument-list .instrument {font-weight:550;letter-spacing:-.01em;}
 @container instruments (max-width: 29rem) {
  .tool-term {display:none;}
@@ -321,7 +321,7 @@ h2, .domain h3 { text-wrap: balance; }
 .academic-bio {margin-bottom:1.65rem;color:var(--ink);font-size:1rem;line-height:1.68;}
 .academic-bio p {max-width:none;}
 .academic-bio p+p {margin-top:.62rem;}
-.honours .award a {color:var(--green);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#a4b5ad;}
+.honours .award a {color:var(--green);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--season-control,#a4b5ad);}
 .honours .award a:hover {text-decoration-color:currentColor;}
 @media (max-width:800px) {
  .academic-bio {font-size:.95rem;margin-bottom:1.35rem;}
@@ -335,7 +335,7 @@ h2, .domain h3 { text-wrap: balance; }
  .hero .button {padding:7px 5px;}
 }
 </style>
-</head>
+<link rel="stylesheet" href="assets/season.css?v=aaa350fc69f2"></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
@@ -361,7 +361,7 @@ h2, .domain h3 { text-wrap: balance; }
 <section class="wrap academic-bio" id="biography" aria-labelledby="bio-title">
 <h2 id="bio-title">Brief biography</h2>
 <p>In 2009, I earned a PhD in Management Science and Engineering from the <a href="https://en.ustc.edu.cn/" rel="noopener noreferrer" target="_blank">University of Science and Technology of China</a> and a PhD in Information Systems from <a href="https://www.cityu.edu.hk/" rel="noopener noreferrer" target="_blank">City University of Hong Kong</a> through a joint doctoral program. After postdoctoral research there, I spent a decade at Wuhan University’s <a href="https://ems.whu.edu.cn/en/index.htm" rel="noopener noreferrer" target="_blank">Economics and Management School</a> before joining its <a href="https://sim.whu.edu.cn/English/Home.htm" rel="noopener noreferrer" target="_blank">School of Information Management</a> in 2021.</p>
-<p>My research spans information science, information systems, social psychology and management. I use methods ranging from surveys and behavioral experiments to functional neuroimaging and large-scale data analysis. My recent work traces how harmful online content is created, accessed and shared, and examines how platform policies and the design of human–AI interactions can curb its spread and limit its impact.</p>
+<p>My research spans information science, information systems, social psychology and management. I use methods ranging from surveys and behavioral experiments to functional neuroimaging and large-scale data analysis. My recent work traces how harmful online content is created, accessed and shared, and examines how platform policies and technological interventions can curb its spread and mitigate its adverse effects.</p>
 </section>
 <section class="wrap research-interests" id="research-interests"><h2>Research interests</h2><div class="domain-grid"><article class="domain"><h3>Cyberspace Governance</h3><p>I study how users respond to online risks and platform rules, and how their individual and collective actions shape the governance of online communities.</p></article><article class="domain"><h3>Information &amp; Knowledge Management</h3><p>I examine how people create, share, adopt, use and withhold information and knowledge, and how privacy concerns shape these choices on social media and beyond.</p></article><article class="domain"><h3>Human–AI Interaction</h3><p>I explore how AI systems behave in different settings and how people and AI influence one another as they communicate, collaborate and make decisions.</p></article></div></section>
 <div class="wrap">
@@ -480,12 +480,12 @@ h2, .domain h3 { text-wrap: balance; }
 <section class="section" id="impact">
 <h2>Selected outreach and policy impact</h2>
 <p class="section-intro">I write about research for a wider audience. Public agencies, educators and professional associations also draw on our findings in their reports, guidance and research tools.</p>
-<div class="impact-grid"><article class="impact-card"><time datetime="2024-06-24">2024 · ASIS&amp;T</time><h3>Information Matters</h3><p>You Wu and I explain how communities can encourage people to verify and challenge rumors in our article <em>Can Anti-Rumor Campaigns Foster Positive Behavioral Change?</em></p><div class="sources"><a href="https://informationmatters.org/2024/06/can-anti-rumor-campaigns-foster-positive-behavioral-change/" rel="noopener noreferrer" target="_blank">Read the article</a><a href="https://doi.org/10.1016/j.tele.2024.102133" rel="noopener noreferrer" target="_blank" aria-label="Original study · Information Matters">Original study</a></div></article>
-<article class="impact-card"><time datetime="2026-06-26">2026 · European Commission</time><h3>Joint Research Centre</h3><p>The Centre’s framework for public services in the EU cites our work on how people move between online and in-person services.</p><div class="sources"><a href="https://interoperable-europe.ec.europa.eu/sites/default/files/file-visibility/resource/2026-06/from-fragmented-to-seamless-a-framework-for-omnichannel-public-service-delivery-in-the-eu.pdf#page=24" rel="noopener noreferrer" target="_blank">EU report</a><a href="https://doi.org/10.1016/j.dss.2018.01.006" rel="noopener noreferrer" target="_blank" aria-label="Original study · Joint Research Centre">Original study</a></div></article>
-<article class="impact-card"><time datetime="2022-10-21">2022 · World Health Organization</time><h3>WHO Regional Office for Europe</h3><p>WHO’s toolkit on noncommunicable diseases cites our work to highlight a gap in evidence on how misinformation affects behavior.</p><div class="sources"><a href="https://www.who.int/europe/publications/i/item/WHO-EURO-2022-6260-46025-66542" rel="noopener noreferrer" target="_blank">WHO toolkit</a><a href="https://aisel.aisnet.org/pacis2019/194/" rel="noopener noreferrer" target="_blank" aria-label="Original study · WHO Regional Office for Europe">Original study</a></div></article>
-<article class="impact-card"><time datetime="2026-05-14">2026 · United Kingdom</time><h3>Government Office for Science</h3><p>An evidence map for policymakers and practitioners includes our work on health misinformation on social media.</p><div class="sources"><a href="https://usher.ed.ac.uk/sites/default/files/2026-05/False%20and%20Misleading%20Information%3A%20An%20Evidence%20Summary%20and%20Map%20for%20Policy%20and%20Practice%20.pdf#page=109" rel="noopener noreferrer" target="_blank">Evidence map · p. 109</a><a href="https://doi.org/10.17705/1thci.00164" rel="noopener noreferrer" target="_blank" aria-label="Original study · Government Office for Science">Original study</a></div></article>
-<article class="impact-card"><time datetime="2026-04-17">2026 · Canada</time><h3>School Mental Health Ontario</h3><p>A guide for students cites our work to explain how even accurate information about mental health can mislead when taken out of context.</p><div class="sources"><a href="https://smho-smso.ca/mental-health-misinformation-on-social-media/" rel="noopener noreferrer" target="_blank">Student guide</a><a href="https://doi.org/10.17705/1thci.00164" rel="noopener noreferrer" target="_blank" aria-label="Original study · School Mental Health Ontario">Original study</a></div></article>
-<article class="impact-card"><time datetime="2026-07-27">2026 · Belgium</time><h3>Government of Flanders</h3><p>A report on digital inclusion cites our work in recommending that residents retain the choice of online or in-person public services.</p><div class="sources"><a href="https://www.vlaanderen.be/inclusie/nieuwsberichten/onderzoek-toont-aan-hoe-regelgeving-digitale-inclusie-kan-versterken" rel="noopener noreferrer" target="_blank">Government release</a><a href="https://doi.org/10.1016/j.dss.2018.01.006" rel="noopener noreferrer" target="_blank" aria-label="Original study · Government of Flanders">Original study</a></div></article>
+<div class="impact-grid"><article class="impact-card"><time datetime="2024-06-24">2024 · ASIS&amp;T</time><h3>Information Matters</h3><p>You Wu and I explain how community campaigns can encourage people to check and challenge online rumors.</p><div class="sources"><a href="https://informationmatters.org/2024/06/can-anti-rumor-campaigns-foster-positive-behavioral-change/" rel="noopener noreferrer" target="_blank" title="Can Anti-Rumor Campaigns Foster Positive Behavioral Change?">Read the article</a><a href="https://doi.org/10.1016/j.tele.2024.102133" rel="noopener noreferrer" target="_blank" aria-label="Original study · Information Matters">Original study</a></div></article>
+<article class="impact-card"><time datetime="2026-06-26">2026 · European Commission</time><h3>Joint Research Centre</h3><p>The EU framework for public service delivery quotes our definition of omnichannel management.</p><div class="sources"><a href="https://interoperable-europe.ec.europa.eu/sites/default/files/file-visibility/resource/2026-06/from-fragmented-to-seamless-a-framework-for-omnichannel-public-service-delivery-in-the-eu.pdf#page=24" rel="noopener noreferrer" target="_blank">EU report</a><a href="https://doi.org/10.1016/j.dss.2018.01.006" rel="noopener noreferrer" target="_blank" aria-label="Original study · Joint Research Centre">Original study</a></div></article>
+<article class="impact-card"><time datetime="2022-10-21">2022 · World Health Organization</time><h3>WHO Regional Office for Europe</h3><p>A WHO toolkit cites our work to highlight gaps in evidence on how misinformation affects behavior.</p><div class="sources"><a href="https://www.who.int/europe/publications/i/item/WHO-EURO-2022-6260-46025-66542" rel="noopener noreferrer" target="_blank">WHO toolkit</a><a href="https://aisel.aisnet.org/pacis2019/194/" rel="noopener noreferrer" target="_blank" aria-label="Original study · WHO Regional Office for Europe">Original study</a></div></article>
+<article class="impact-card"><time datetime="2026">2026 · United Kingdom</time><h3>Government Office for Science</h3><p>In a letter to Parliament, UK minister Ian Murray cited a report that includes our work on health misinformation.</p><div class="sources"><a href="https://usher.ed.ac.uk/sites/default/files/2026-05/False%20and%20Misleading%20Information%3A%20An%20Evidence%20Summary%20and%20Map%20for%20Policy%20and%20Practice%20.pdf#page=109" rel="noopener noreferrer" target="_blank">Evidence map · p. 109</a><a href="https://committees.parliament.uk/publications/55952/standard/pdf/#page=2" rel="noopener noreferrer" target="_blank">Minister’s letter · p. 2</a><a href="https://doi.org/10.17705/1thci.00164" rel="noopener noreferrer" target="_blank" aria-label="Original study · Government Office for Science">Original study</a></div></article>
+<article class="impact-card"><div class="impact-dates"><time datetime="2023">2023</time> &amp; <time datetime="2026">2026</time> · Canada</div><h3>School Mental Health Ontario and Québec’s <abbr title="Institut national de santé publique du Québec">INSPQ</abbr></h3><p>An Ontario student guide and a Québec public health report cite our work on health misinformation.</p><div class="sources"><a href="https://smho-smso.ca/mental-health-misinformation-on-social-media/" rel="noopener noreferrer" target="_blank">Student guide</a><a href="https://www.inspq.qc.ca/sites/default/files/2023-06/3336-representation-sociale-consommation-cannabis-grossesse.pdf#page=40" rel="noopener noreferrer" target="_blank" aria-label="Institut national de santé publique du Québec · Report, p. 33">INSPQ report · p. 33</a><a href="https://doi.org/10.17705/1thci.00164" rel="noopener noreferrer" target="_blank" aria-label="Original study · School Mental Health Ontario and Québec’s INSPQ">Original study</a></div></article>
+<article class="impact-card"><time datetime="2019-11-20">2019 · Wikipedia</time><h3>Wikimedia Foundation</h3><p>A report on the gender gap among Wikipedia readers cites our study of what makes articles useful to students.</p><div class="sources"><a href="https://meta.wikimedia.org/wiki/Research:Explaining_the_Wikipedia_reader_gender_gap#Key_findings" rel="noopener noreferrer" target="_blank">Research report</a><a href="https://doi.org/10.1111/j.1467-8535.2012.01335.x" rel="noopener noreferrer" target="_blank" aria-label="Original study · Wikimedia Foundation">Original study</a></div></article>
 <article class="impact-card"><time datetime="2021-06-15">2021 · European Union</time><h3>Body of European Regulators for Electronic Communications (BEREC)</h3><p>A study of digital platforms in the EU cites our findings on why people switch between mobile messaging apps.</p><div class="sources"><a href="https://www.berec.europa.eu/sites/default/files/files/document_register_store/2021/6/BoR_%2821%29_89_Consumer_Behaviour_and_Digital_Platforms_Report.pdf#page=70" rel="noopener noreferrer" target="_blank">BEREC report · p. 70</a><a href="https://doi.org/10.1016/j.chb.2017.06.014" rel="noopener noreferrer" target="_blank" aria-label="Original study · Body of European Regulators for Electronic Communications (BEREC)">Original study</a></div></article>
 <article class="impact-card"><time datetime="2015">2015–2022 · Research tools</time><h3>American Psychological Association</h3><p>APA PsycTests catalogs one questionnaire and two models from our research.</p><ul class="instrument-list">
 <li><a href="https://doi.org/10.1037/t52366-000" class="instrument" target="_blank" rel="noopener noreferrer" title="Social Commerce Questionnaire" aria-label="Social Commerce Questionnaire">Social Commerce<span class="tool-kind"> Questionnaire</span></a><a href="https://doi.org/10.1016/j.dss.2015.07.012" class="original" aria-label="Original study for Social Commerce Questionnaire" target="_blank" rel="noopener noreferrer">Original study</a></li>
