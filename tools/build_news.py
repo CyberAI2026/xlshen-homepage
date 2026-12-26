@@ -183,10 +183,27 @@ def merge_generated_news(source, records):
 
 
 def sort_year_entries(source):
+    # Regroup dated news across the ordinary annual sections before sorting.
+    # Historical records and future conference previews have their own sections.
+    sections = list(YEAR_ENTRIES.finditer(source))
+    buckets = {section[2]: [] for section in sections}
+    for section in sections:
+        for entry in ENTRY.finditer(section[3]):
+            date = ENTRY_DATE.search(entry[0])[1]
+            year = date[:4] if date[:4] in buckets else section[2]
+            content = entry[0]
+            if year == date[:4]:
+                opening, body = content.split('>', 1)
+                opening = re.sub(r'data-year="[^"]+"', f'data-year="{year}"', opening)
+                content = opening + '>' + body
+            buckets[year].append((date, content))
+
     def sort_section(section):
-        entries = ENTRY.finditer(section[3])
-        ordered = sorted(entries, key=lambda entry: ENTRY_DATE.search(entry[0])[1], reverse=True)
-        return section[1] + '\n' + '\n'.join(entry[0] for entry in ordered) + '\n' + section[4]
+        ordered = [content for _, content in sorted(buckets[section[2]], key=lambda item: item[0], reverse=True)]
+        # Keep unrelated sections' markup untouched if the order is already right.
+        if ordered == [entry[0] for entry in ENTRY.finditer(section[3])]:
+            return section[0]
+        return section[1] + '\n' + '\n'.join(ordered) + '\n' + section[4]
 
     return YEAR_ENTRIES.sub(sort_section, source)
 
