@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 
 from build_facts import CATEGORIES, load_records
+from archive_labels import archive_tag
 
 
 PAGES = {
@@ -117,8 +118,10 @@ def record_entry(row, anchors):
     node = anchors[page][anchor]
     news = anchors['news.html'].get(row['id'], Element('li'))
     title = node.by_class('paper-title') or row['title']
-    label = ' · '.join([CATEGORIES[row['category']][0], row['subcategory']])
-    keywords = [row['role'], news.by_class('entry-title'), node.by_class('paper-authors'),
+    kind = archive_tag(row) if archive_tag(row) == '学会与校内服务' else row['subcategory']
+    label = ' · '.join([CATEGORIES[row['category']][0], kind])
+    keywords = [row['subcategory'] if kind != row['subcategory'] else '',
+                row['role'], news.by_class('entry-title'), node.by_class('paper-authors'),
                 node.by_class('paper-meta')]
     for source in row['sources']:
         keywords.append(source.get('label'))

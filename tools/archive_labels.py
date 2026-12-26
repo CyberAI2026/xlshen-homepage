@@ -10,9 +10,8 @@ TAG_GROUPS = {
     PAPER_REPRINT: set(),
     '期刊工作': {'期刊服务'},
     '会议服务': set(),
-    'MEM项目': set(),
     '政府与企业服务': set(),
-    '协会与校内服务': {'社会服务', '青年教职工交流', '校园志愿服务'},
+    '学会与校内服务': {'社会服务', '青年教职工交流', '校园志愿服务', 'MEM项目'},
     '活动交流': {'学术交流', '学术讲座', '学术会议', '会议预告'},
     '研究项目': {'教学改革', '项目获批'},
     '教学荣誉': {'教学获奖'},
@@ -32,7 +31,7 @@ TAG_GROUPS = {
 }
 TAGS = {kind: label for label, kinds in TAG_GROUPS.items() for kind in kinds | {label}}
 RESEARCH_CITATION_TYPES = {'社会影响', '专家引用'}
-SERVICE_TAGS = {'期刊工作', '会议服务', 'MEM项目', '政府与企业服务', '协会与校内服务'}
+SERVICE_TAGS = {'期刊工作', '会议服务', '政府与企业服务', '学会与校内服务'}
 
 
 def archive_tag(row):

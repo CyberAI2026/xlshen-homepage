@@ -55,7 +55,7 @@
     "id": "whu-faculty-research-salon-2026",
     "category": "service",
     "subcategory": "青年教职工交流",
-    "archive_tag": "活动交流",
+    "archive_tag": "学会与校内服务",
     "title": "出席“择题立论·立项有道”跨学科融合沙龙并作总结",
     "date": "2026-12-24",
     "date_label": "2026年12月24日",
@@ -292,7 +292,7 @@
   {
     "id": "whu-faculty-career-2026",
     "category": "service",
-    "archive_tag": "活动交流",
+    "archive_tag": "学会与校内服务",
     "subcategory": "青年教职工交流",
     "title": "主持“规划引领·成长有约”职业规划分享会",
     "date": "2026-11-19",
@@ -511,7 +511,7 @@
   {
     "id": "whu-mem-open-day-2026",
     "category": "service",
-    "archive_tag": "活动交流",
+    "archive_tag": "学会与校内服务",
     "subcategory": "MEM项目",
     "date": "2026-09-19",
     "date_label": "2026年9月19日",
@@ -559,12 +559,13 @@
         "url": "https://gh.whu.edu.cn/info/1047/20671.htm",
         "label": "武汉大学工会 · 青年教职工主题实践暨工会新会员培训报道"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "mem-offline-admissions-briefing-2026",
     "category": "service",
-    "archive_tag": "活动交流",
+    "archive_tag": "学会与校内服务",
     "date": "2026-09-05",
     "title": "在首场线下宣讲会上解读武汉大学2027级MEM招生政策",
     "role": "招生政策宣讲",
@@ -581,12 +582,12 @@
   {
     "id": "mem-welcome-2026",
     "category": "service",
-    "archive_tag": "活动交流",
+    "archive_tag": "学会与校内服务",
     "subcategory": "MEM项目",
     "date": "2026-09-02",
-    "date_label": "2026年9月2日（报道）",
+    "date_label": "2026年9月2日",
     "title": "在武汉大学2026级MEM新生迎新大会上解读培养方案",
-    "detail": "9月2日，武汉大学工程管理项目中心发布2026级工程管理硕士新生迎新大会报道。沈校亮在会上介绍学制、双导师制和分段培养安排，并说明课程学分、专业实践和学位论文要求。",
+    "detail": "在武汉大学2026级MEM新生迎新大会上，沈校亮介绍学制、双导师制和分段培养安排，并说明课程学分、专业实践与学位论文要求。",
     "role": "培养方案解读",
     "sources": [
       {
@@ -609,7 +610,8 @@
         "label": "武汉大学国家卓越工程师学院2026级工程管理二班班主任聘书",
         "url": "assets/whu-mem-class-two-appointment-2026.jpg"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "fact-c6a2a2aec8ea99",
@@ -619,7 +621,7 @@
     "date_label": "2026年7月16日至20日",
     "title": "担任 ICEB 2026 网络内容治理专题分会联合主席及博士生论坛导师",
     "role": "",
-    "detail": "2026年7月16日至20日，第26届电子商务国际会议（ICEB 2026）在北京航空航天大学举行。沈校亮担任「人工智能时代的网络空间内容治理」专题分会联合主席，并在7月17日的博士生论坛担任导师，与另外三位导师共同点评了14位博士生的论文报告。",
+    "detail": "2026年7月16日至20日，第26届电子商务国际会议（ICEB 2026）在北京航空航天大学举行，为国际信息系统学会（AIS）的关联会议。沈校亮担任「人工智能时代的网络空间内容治理」专题分会联合主席，并在7月17日的博士生论坛担任导师，与另外三位导师共同点评了14位博士生的论文报告。",
     "sources": [
       {
         "url": "https://iceb2026.johogo.com/conference_tracks.php",
@@ -637,13 +639,18 @@
       {
         "label": "ICEB 2026 博士生论坛导师证书（PDF含签名，需密码）",
         "url": "assets/iceb-doctoral-consortium-mentor-2026.pdf"
+      },
+      {
+        "label": "AIS 官方关联会议目录",
+        "url": "https://aisel.aisnet.org/affiliated/"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "mem-national-presentation-2026",
     "category": "service",
-    "archive_tag": "活动交流",
+    "archive_tag": "学会与校内服务",
     "subcategory": "MEM项目",
     "date": "2026-07-04",
     "date_label": "2026年7月4日",
@@ -676,7 +683,7 @@
   {
     "id": "mem-xian-alumni-2026",
     "category": "service",
-    "archive_tag": "活动交流",
+    "archive_tag": "学会与校内服务",
     "subcategory": "MEM项目",
     "date": "2026-07-02",
     "date_label": "2026年7月2日",
@@ -769,7 +776,7 @@
   {
     "id": "whu-faculty-interdisciplinary-2026",
     "category": "service",
-    "archive_tag": "活动交流",
+    "archive_tag": "学会与校内服务",
     "subcategory": "青年教职工交流",
     "title": "出席“自科交叉 跨界成长”跨学科融合沙龙",
     "date": "2026-06-17",
@@ -909,7 +916,8 @@
         "url": "https://mem.whu.edu.cn/info/1261/3441.htm",
         "label": "武汉大学工程管理项目中心 · “薪火引航”校友班主任计划正式启动"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "huoshanbei-luojia-xinqiao-2026",
@@ -954,7 +962,7 @@
   {
     "id": "whu-young-faculty-practice-2026",
     "category": "service",
-    "archive_tag": "活动交流",
+    "archive_tag": "学会与校内服务",
     "subcategory": "青年教职工交流",
     "date": "2026-05-16",
     "date_label": "2026年5月16日",
@@ -983,7 +991,8 @@
         "label": "武汉大学工会成立大会报道",
         "note": "校工会于4月27日报道4月26日的成立大会及理事长选举。"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "irm-forum-2026",
@@ -1486,7 +1495,7 @@
   {
     "id": "china-intelligence-annual-conference-2025",
     "category": "service",
-    "archive_tag": "活动交流",
+    "archive_tag": "学会与校内服务",
     "subcategory": "会议服务",
     "date": "2025-07-11",
     "date_label": "2025年7月11日至14日",
@@ -1650,7 +1659,8 @@
         "url": "https://mem.whu.edu.cn/about/gztd.htm"
       }
     ],
-    "date_label": "2025年3月26日起"
+    "date_label": "2025年3月26日起",
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "highly-cited-china-2024",
@@ -1702,7 +1712,8 @@
         "url": "assets/whu-mem-committee-vice-chair-2025.jpg"
       }
     ],
-    "date_label": "2025年3月20日起"
+    "date_label": "2025年3月20日起",
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "fact-3a5ba955552980",
@@ -2021,7 +2032,8 @@
         "label": "ICIS 2024 · 会议官网",
         "url": "https://icis2024.aisconferences.org/"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "sim-class-mentor-award-2024",
@@ -2072,7 +2084,8 @@
     "category": "service",
     "role": "项目主任",
     "sources": [],
-    "date_label": "2024年9月4日起"
+    "date_label": "2024年9月4日起",
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "sanchuang-silu-national-instructor-2024",
@@ -2172,7 +2185,8 @@
         "label": "PACIS 2024 · 会议议程",
         "url": "https://pacis2024.aisconferences.org/program/conference-program/"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "sim-dongfang-dahua-visit-2024",
@@ -2720,7 +2734,8 @@
         "label": "ICIS 2023 · 会议简介与会期",
         "url": "https://archives.aisconferences.org/icis2023/icis2023.aisconferences.org/about/index.html"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "teaching-internet-plus",
@@ -3000,7 +3015,8 @@
         "label": "HICSS 2023 · 会议时间与地点",
         "url": "https://dblp.org/rec/conf/hicss/2023.html"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "fact-6ce93660438456",
@@ -3175,7 +3191,8 @@
         "label": "ICIS 2022 · 会议征稿通知",
         "url": "https://archives.aisconferences.org/icis2022/submissions/call-for-papers/index.html"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "student-innovation-online-class-2022",
@@ -3202,7 +3219,8 @@
         "url": "https://sim.whu.edu.cn/info/2236/88592.htm",
         "label": "武汉大学信息管理学院 · 闻令而动 冲锋在前——信息管理学院党员突击队抗疫工作纪实"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "summer-teacher-training-2022",
@@ -3442,7 +3460,8 @@
         "label": "夏威夷大学希德勒商学院 · 会议报道",
         "url": "https://shidler.hawaii.edu/news/2022/01/26/hicss-2022-welcomes-1400-world-wide-participants"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "pacis-track-2022",
@@ -3462,7 +3481,8 @@
         "label": "PACIS 2022 · 会议时间与形式",
         "url": "https://archives.aisconferences.org/pacis2022/about/index.html"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "fact-e4e2f945d1c956",
@@ -3538,7 +3558,8 @@
         "label": "中国地质大学（武汉）经济管理学院 · 会议报道",
         "url": "https://jgxy.cug.edu.cn/info/1037/8284.htm"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "icis-resilience-ae-2021",
@@ -3558,7 +3579,8 @@
         "label": "ICIS 2021 · 会议官网",
         "url": "https://archives.aisconferences.org/icis2021/index.html"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "faculty-curriculum-2021",
@@ -3614,7 +3636,8 @@
         "label": "ECIS 2021 · 会议总结与专题目录（PDF）",
         "url": "https://cdn.ymaws.com/aisnet.org/resource/resmgr/ecis_insider/2024/ecis_2021_final_report-3.pdf"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "internet-research-editor-2018",
@@ -3790,7 +3813,8 @@
         "label": "华南理工大学 · 会议时间与主办单位",
         "url": "https://www2.scut.edu.cn/io/2022/0712/c32902a476624/page.htm"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "fact-ba946c39598e2a",
@@ -3858,7 +3882,8 @@
         "url": "https://jgxy.cug.edu.cn/info/1037/7308.htm"
       }
     ],
-    "role": "专题分会共同主席（会议通知）"
+    "role": "专题分会共同主席（会议通知）",
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "whu-ai-privacy-regulation-2021",
@@ -4169,7 +4194,8 @@
         "label": "AIS · 线上会期公告",
         "url": "https://cdn.ymaws.com/aisnet.org/resource/resmgr/community_newsletters/July_2020_-_Community_Leader.pdf#page=2"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "early-pacis-associate-editor-2020",
@@ -4189,7 +4215,8 @@
         "label": "AIS · 2020年度报告第3页",
         "url": "https://cdn.ymaws.com/aisnet.org/resource/resmgr/insider/insider_2021/AIS_2020_Annual_Report.pdf#page=3"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "early-icis-associate-editor-2020",
@@ -4209,7 +4236,8 @@
         "label": "AIS · 会议时间与形式",
         "url": "https://insider.aisnet.org/aisnet.org/news/517644/ICIS-2020-is-Going-Virtual.html"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "pub-8db413bb6f7780",
@@ -4503,7 +4531,8 @@
         "label": "武汉大学 · 教师公开简历",
         "url": "https://jszy.whu.edu.cn/_resources/group1/M00/00/E8/wKgCBWZalb2ATm8wAAXwbiMZ6Gc952.pdf"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "early-ecis-associate-editor-2019-2020",
@@ -4523,7 +4552,8 @@
         "label": "武汉大学 · 教师公开简历",
         "url": "https://jszy.whu.edu.cn/_resources/group1/M00/00/E8/wKgCBWZalb2ATm8wAAXwbiMZ6Gc952.pdf"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "pub-8cb7b794518426",
@@ -5074,7 +5104,8 @@
         "label": "中国地质大学（武汉） · WHICEB 历届会议",
         "url": "https://whiceb.cug.edu.cn/"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "early-whu-teaching-competition-2016",
@@ -5357,7 +5388,7 @@
   {
     "id": "early-surrey-cooperation-platform",
     "category": "service",
-    "subcategory": "协会与校内服务",
+    "subcategory": "学会与校内服务",
     "title": "任武汉大学–萨里大学国际合作创新平台中方负责人",
     "date": "2016",
     "date_label": "2016",
@@ -5368,7 +5399,8 @@
         "label": "武汉大学 · 教师主页",
         "url": "https://jszy.whu.edu.cn/xlshen/zh_CN/index.htm"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "early-management-science-associate-editor-2016",
@@ -5408,7 +5440,8 @@
         "label": "武汉大学 · 教师公开简历",
         "url": "https://jszy.whu.edu.cn/_resources/group1/M00/00/E8/wKgCBWZalb2ATm8wAAXwbiMZ6Gc952.pdf#page=14"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "early-pacis-associate-editor-2016",
@@ -5424,7 +5457,8 @@
         "label": "AIS · 会议时间与地点",
         "url": "https://insider.aisnet.org/aisnet.org/news/292124/20th-PACIS-is-Record-Breaking.html"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "early-ems-young-faculty-association",
@@ -5444,7 +5478,8 @@
         "label": "武汉大学经济与管理学院 · 2021 年换届报道",
         "url": "https://ems.whu.edu.cn/info/1587/22734.htm"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "early-data-analysis-center",
@@ -5460,7 +5495,8 @@
         "label": "武汉大学 · 教师主页",
         "url": "https://jszy.whu.edu.cn/xlshen/zh_CN/index.htm"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "pub-df6f0fc265e72c",
@@ -5627,7 +5663,8 @@
         "url": "https://news.whu.edu.cn/info/1002/43823.htm",
         "label": "武汉大学新闻网 · 青年教师交流报道"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "pub-f88e311943601d",
@@ -5737,7 +5774,8 @@
         "label": "ICIS 2015 · 会议官网存档",
         "url": "https://archives.aisconferences.org/icis2015/"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "social-commerce-questionnaire-2015",
@@ -5955,7 +5993,8 @@
         "label": "武汉大学经济与管理学院 · 报道",
         "url": "https://ems.whu.edu.cn/info/1539/17541.htm"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "pub-786e5fa7be08e9",
@@ -6191,7 +6230,8 @@
         "label": "哥本哈根商学院 · 会期与地点",
         "url": "https://research.cbs.dk/en/publications/influence-and-dissemination-of-sentiments-in-social-network-commu/"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "early-management-science-deputy-chair",
@@ -6207,7 +6247,8 @@
         "label": "武汉大学 · 教师主页",
         "url": "https://jszy.whu.edu.cn/xlshen/zh_CN/index.htm"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "pub-533a5b2cb5de71",
@@ -6638,7 +6679,7 @@
   {
     "id": "ems-young-faculty-roundtable-2018",
     "category": "service",
-    "archive_tag": "活动交流",
+    "archive_tag": "学会与校内服务",
     "subcategory": "青年教职工交流",
     "title": "主持武汉大学经济与管理学院青年教师座谈会",
     "date": "2018-01-04",
@@ -6666,7 +6707,8 @@
         "label": "武汉大学经济与管理学院 · “青椒之家”启用报道",
         "url": "https://ems.whu.edu.cn/info/1587/6262.htm"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "ems-mobile-internet-management-workshop-2017",
@@ -6692,7 +6734,7 @@
   {
     "id": "ems-young-faculty-gathering-2016",
     "category": "service",
-    "archive_tag": "活动交流",
+    "archive_tag": "学会与校内服务",
     "subcategory": "青年教职工交流",
     "title": "参加武汉大学经济与管理学院青年教师协会联谊活动",
     "date": "2016-12-22",
@@ -7880,7 +7922,8 @@
         "label": "ECIS 2022 · 会议官网",
         "url": "https://ecis2022.eu/"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "early-whiceb-2018-special-address",
@@ -7916,7 +7959,8 @@
         "label": "中国地质大学（武汉）经济管理学院 · 会议报道",
         "url": "https://jgxy.cug.edu.cn/info/1037/9722.htm"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "icebe-programme-committee-2023",
@@ -7936,7 +7980,8 @@
         "label": "IEEE ICEBE 2023 · 会议官网",
         "url": "https://conferences.computer.org/icebe/2023/"
       }
-    ]
+    ],
+    "archive_tag": "学会与校内服务"
   },
   {
     "id": "impact-uk-minister-letter-2026",
@@ -12250,7 +12295,7 @@
   {
     "id": "asist-volunteer-recognition-2024-2026",
     "category": "service",
-    "archive_tag": "协会与校内服务",
+    "archive_tag": "学会与校内服务",
     "subcategory": "社会服务",
     "title": "连续两年入选 ASIS&T Volunteer Recognition 名单",
     "date": "2026-10-22",
@@ -12271,7 +12316,7 @@
   {
     "id": "asist-volunteer-recognition-2024-2025",
     "category": "service",
-    "archive_tag": "协会与校内服务",
+    "archive_tag": "学会与校内服务",
     "subcategory": "社会服务",
     "title": "入选 ASIS&T 2024–2025 Volunteer Recognition 名单",
     "date": "2025-11-06",

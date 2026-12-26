@@ -3,7 +3,7 @@ from collections import defaultdict
 from html import escape
 from urllib.parse import urlencode
 
-from archive_labels import TAGS
+from archive_labels import TAGS, archive_tag
 from build_facts import load_records, source_links
 from build_research import group_records
 from conference_schedule import conference_record, load_conference_profiles
@@ -12,9 +12,8 @@ from conference_schedule import conference_record, load_conference_profiles
 SECTIONS = (
     ('editorial-work', '期刊服务'),
     ('conference-organization', '会议服务'),
-    ('mem-program', 'MEM项目'),
     ('public-industry-service', '政府与企业服务'),
-    ('campus-service', '协会与校内服务'),
+    ('campus-service', '学会与校内服务'),
     ('activity-exchange', '活动交流'),
 )
 
@@ -57,7 +56,9 @@ def build_service(site):
         section = SECTION_OVERRIDES.get(rid)
         if (row['category'] != 'service' and not section) or rid in alternate_ids:
             continue
-        section = section or RECORD_SECTIONS.get(TAGS[row['subcategory']], 'activity-exchange')
+        section = section or RECORD_SECTIONS.get(
+            archive_tag(row) if archive_tag(row) == '学会与校内服务' else TAGS[row['subcategory']],
+            'activity-exchange')
         record = conference_record(row, profiles.get(rid))
         sections[section].append((row['date'] or '', service_entry(record)))
 
@@ -69,9 +70,11 @@ def build_service(site):
         nav.append(f'  <a class="button secondary" href="#{section}" target="_self">{title}</a>')
         records = ''.join(group_records(sections[section], heading_id=None, list_class='records sourced'))
         news_link = ''
-        if section == 'mem-program':
-            filters = urlencode({'category': 'service', 'tag': 'MEM项目'})
-            news_link = f'<a class="category-entry" href="news.html?{escape(filters)}">查看MEM项目动态 →</a>\n'
+        if section == 'campus-service':
+            filters = urlencode({'category': 'service', 'tag': '学会与校内服务'})
+            # Keep old MEM section bookmarks valid.
+            news_link = (f'<span id="mem-program"></span>'
+                         f'<a class="category-entry" href="news.html?{escape(filters)}">查看学会与校内服务动态 →</a>\n')
         blocks.append(f'<section class="block" id="{section}"><h2>{title}</h2>\n{news_link}{records}</section>')
     nav.append('  <a class="button secondary" href="news.html?category=service">服务动态</a>')
     nav.append('</nav>')
